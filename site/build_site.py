@@ -52,7 +52,8 @@ FEATURES = [
          adapt="The background picture is pre-rendered by gen_region_map_bg.py; the province rectangles, colours and "
                "regions are generated from your map files. The Schools mode reads SS6.3's school system: drop that "
                "mode or point it at your own data.",
-         shots=[("map-panel", "Campaign map, click [Diplomatic]", "The strategy map panel in its Diplomatic mode")]),
+         shots=[("map-panel", "Campaign map, click [Diplomatic]", "The strategy map panel in its Diplomatic mode"),
+               ("map-regions", "Campaign map, click [Regions]", "The Regions mode: one colour block per realm region")]),
     dict(id="map-tint", title="On-map tint", modules=["map_tint"],
          what="Paints a map mode straight onto the 3D campaign map: every visible province filled in its colour, "
               "with its name, and a gold outline round the province under the cursor. The outlines are projected "
@@ -102,7 +103,8 @@ FEATURES = [
          where="The \"show bodyguard\" button on a general's character scroll.",
          adapt="The lines come from bodyguard_lines.py (bodyguard_lines.nut). The unit is swapped with swapBodyguard: "
                "retyping infantry to cavalry hides the horses.",
-         shots=[("bodyguards", "Open a general's character scroll, click the bodyguard button", "The bodyguard window: lines by tier")]),
+         shots=[("bodyguards", "Open a general's character scroll, click the bodyguard button", "The bodyguard window: lines by tier"),
+               ("unsworn", "Army window, [Unsworn & upgrades]", "Unsworn generals and the ones with a higher bodyguard tier open")]),
     dict(id="school-choice", title="Choosing a school for a region", modules=["school_choice", "schools"],
          what="When the player takes the first province of a region, a prompt asks which school (nation) gets it, "
               "with the price and how long it takes. The choice gates recruitment through hidden resources.",
@@ -137,7 +139,8 @@ FEATURES = [
          what="Conquered provinces grow a secondary castle, and the player can raise one with an army in the field.",
          where="Select an army standing in the field: a bar above the unit rack offers to raise a castle.",
          adapt="Uses Faction.foundSettlement. castle_data.nut comes from gen_castle_data.py.",
-         shots=[("castle-build", "Select a Commonwealth army in the field", "The Raise a castle bar above the unit rack")]),
+         shots=[("castle-build", "Select a Commonwealth army in the field", "The Raise a castle bar above the unit rack"),
+               ("castle-map", "Campaign map, next to a town with a raised castle", "A raised castle beside its town on the campaign map")]),
     dict(id="dark-attrition", title="Attrition in the dark lands", modules=["dark_attrition_ui", "dark_attrition"],
          what="Armies of the living that end their turn on land held by the dark factions lose men; a plaque "
               "warns while such an army is selected.",
@@ -148,7 +151,8 @@ FEATURES = [
          what="War damage on settlements, refugees, ruins that can be resettled, and land grants for veterans.",
          where="A card right of your own settlement's scroll; a Settle button on unit cards.",
          adapt="All the numbers are in scars_data.nut.",
-         shots=[("scars", "Open the scroll of a war-damaged settlement", "The war-damage card next to a settlement scroll")]),
+         shots=[("scars", "Open the scroll of a war-damaged settlement", "The war-damage card next to a settlement scroll"),
+               ("land-grant", "Select a unit in a town, click Settle beside Disband", "The land grant: veterans settled in a town for people, peace and local recruits")]),
     dict(id="espionage", title="Espionage window", modules=["espionage"],
          what="A debug window with every faction's treasury, income and settlements, sortable by column. Handy "
               "when you balance AI money.",
@@ -173,7 +177,8 @@ FEATURES = [
          where="The main menu, before starting a campaign.",
          adapt="Shows how to hand a choice from Lua to Quirrel through event counters. Never set a counter while "
                "the front end is showing: it crashes the engine.",
-         shots=[("start-panel", "Main menu", "The start panel on the main menu")]),
+         shots=[("start-panel", "Main menu", "The start panel on the main menu"),
+               ("start-moved", "Pick Random: World, start the campaign", "A Random: World start: the Commonwealth begins in Punjab, holding Multan and Lahore")]),
     dict(id="letters", title="Dynamic letters", modules=["letters_world", "letters"],
          what="Event letters to the player when something happens in the world: a capital falls, a faction is down "
               "to its last town, the dark takes a settlement. Each faction writes in its own voice.",
