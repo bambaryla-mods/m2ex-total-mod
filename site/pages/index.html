@@ -1,0 +1,42 @@
+<!-- title: Guides -->
+<!-- nav: index -->
+<h1>Guides for M2EX modders</h1>
+<p class="lead">SS6.3 is a total conversion of <em>Medieval II: Total War</em> on the
+<a href="https://github.com/Pannoniae/rex">M2EX</a> engine. These guides show how to set up its scripts and tools and
+reuse them in your own mod: a Quirrel plugin with a few dozen in-game features, a unit viewer, and Python tools for the
+game's unit, model and map files.</p>
+
+<h2>Start here</h2>
+<div class="cards">
+  <a class="card" href="setup.html"><strong>1. Setup</strong><span>M2EX, the mod's folder layout, the launch config, Python, and checking that the plugin loads.</span></a>
+  <a class="card" href="plugin.html"><strong>2. Writing an M2EX plugin</strong><span>How the plugin is laid out, loaded and tested, and the engine pitfalls we hit along the way.</span></a>
+  <a class="card" href="features.html"><strong>3. Reusing the features</strong><span>Every in-game feature with a screenshot, where to find it, and the exact files to copy.</span></a>
+</div>
+
+<h2>Tools</h2>
+<div class="cards">
+  <a class="card" href="viewer.html"><strong>Unit viewer</strong><span>Browse every unit of your mod and the base game in 3D, compare armour levels, play animations, tag units.</span></a>
+  <a class="card" href="stats.html"><strong>Stat generator</strong><span>Derive every unit's stats from a few descriptive tags and editable tables.</span></a>
+  <a class="card" href="map.html"><strong>Editing the campaign map</strong><span>Land bridges, new regions, coastlines and validation with the map tools.</span></a>
+  <a class="card" href="models.html"><strong>Editing unit models</strong><span>Read and patch .mesh, .texture and modeldb files; move weapons between models.</span></a>
+  <a class="card" href="tools.html"><strong>The Python tools</strong><span>Setup, conventions and the tool families in _session_tools.</span></a>
+</div>
+
+<h2>Reference</h2>
+<ul>
+<li><a href="modules.html">Plugin modules</a>: every file of the plugin with its description.</li>
+<li><a href="catalog.html">Tool catalogue</a>: every Python tool with its description, searchable.</li>
+<li><a href="https://github.com/bambaryla-mods/m2ex-total-mod">The repository on GitHub</a>.</li>
+</ul>
+
+<div class="note">
+<p><strong>Code only.</strong> The repository has no models, textures, sounds, pictures, saves or game data. Those
+come from other mods, including Stainless Steel, Third Age: Total War, Divide and Conquer, BOTET and others, and belong
+to their authors. You get the code, its configuration and these guides, not a playable mod.</p>
+</div>
+
+<h2>License</h2>
+<p>The code and writing are under the <a href="https://github.com/bambaryla-mods/m2ex-total-mod/blob/main/LICENSE">MIT license</a>.
+The unit viewer in <code>unit_viewer/</code> is a modified version of Medieval 2 GUI Toolkit by ProJ-Yeet and
+contributors and stays under the <a href="https://github.com/bambaryla-mods/m2ex-total-mod/blob/main/unit_viewer/LICENSE">GNU GPL version 3</a>.
+Names and other material that the generated data files copy from <em>Medieval II</em> and other mods belong to their authors.</p>

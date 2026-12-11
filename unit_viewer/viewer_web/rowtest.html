@@ -1,0 +1,30 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>rowtest</title>
+<style>body{margin:0} iframe{border:0}</style></head>
+<body>
+<iframe id="f" src="/?source=SS6.3&type=Gondor%20Guardsmen" style="width:1500px;height:1000px"></iframe>
+<pre id="out">running</pre>
+<script>
+/* Side-by-side rows: clicking any officer shows all officers; clicking a level
+   goes back to all levels. Reports the captions the page drew. */
+const out = document.getElementById('out');
+const log = s => { out.textContent += '\n' + s; };
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+document.getElementById('f').addEventListener('load', async () => {
+  const w = document.getElementById('f').contentWindow, d = w.document;
+  w.addEventListener('error', e => log('ERROR ' + e.message + ' @' + e.lineno));
+  for(let i = 0; i < 200 && d.querySelectorAll('#m-cap span').length === 0; i++) await sleep(100);
+  const caps = () => [...d.querySelectorAll('#m-cap span')].map(s => s.title).join(' | ');
+  const on = () => [...d.querySelectorAll('#m-pick button.on')].map(b => b.textContent).join(' | ');
+  log('opened: ' + caps());
+  [...d.querySelectorAll('#m-pick button')].find(b => b.textContent === 'gondor_officer').click();
+  await sleep(4000);
+  log('clicked gondor_officer -> captions: ' + caps());
+  log('   highlighted: ' + on());
+  [...d.querySelectorAll('#m-pick button')].find(b => b.textContent.startsWith('L2')).click();
+  await sleep(4000);
+  log('clicked L2 -> captions: ' + caps());
+  document.title = 'done';
+});
+</script>
+</body></html>

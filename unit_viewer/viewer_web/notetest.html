@@ -1,0 +1,41 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>notetest</title><style>body{margin:0}iframe{border:0}</style></head>
+<body>
+<iframe id="f" style="width:1500px;height:1000px"></iframe>
+<pre id="out">running</pre>
+<script>
+/* comment box next to the name: typing saves, switching units keeps each unit's comment,
+   clearing removes it; the details sit below the renderer. Leaves comments.json as it found it. */
+const out = document.getElementById('out');
+const log = s => { out.textContent += '\n' + s; };
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const f = document.getElementById('f');
+const A = 'Kings Axes', B = 'Kings Shields';
+f.src = '/?source=SS6.3&type=' + encodeURIComponent(A);
+f.addEventListener('load', async () => {
+  const w = f.contentWindow, d = w.document, $ = id => d.getElementById(id);
+  w.addEventListener('error', e => log('ERROR ' + e.message + ' @' + e.lineno));
+  const saved = async () => (await (await fetch('/api/notes')).json()).comments
+      .filter(c => c.source === 'SS6.3' && [A, B].includes(c.type)).map(c => c.type + ': ' + c.comment);
+  for(let i = 0; i < 200 && $('u-name').textContent === ''; i++) await sleep(100);
+  const before = await saved();
+  const order = [...d.querySelectorAll('#detail > section')].filter(s => !s.hidden).map(s => s.id);
+  log('visible order: ' + order.join(' > '));
+  const type = async text => { $('u-note').value = text; $('u-note').dispatchEvent(new w.Event('input')); };
+  await type('test comment A'); await sleep(1200);
+  log('state: ' + $('u-note-state').textContent + ' | saved: ' + JSON.stringify(await saved()));
+  // type on A then switch to B straight away: A's comment must still save
+  await type('test comment A2');
+  const open = async t => { const u = w.eval('S').units.find(u => u.source === 'SS6.3' && u.type === t); await w.eval('pick')(u); };
+  await open(B); await sleep(1500);
+  log('on B box="' + $('u-note').value + '" | saved: ' + JSON.stringify(await saved()));
+  await open(A); await sleep(800);
+  log('back on A box="' + $('u-note').value + '"');
+  log('list tag on A: ' + !!d.querySelector('.item.sel .tag.note'));
+  await type(''); await sleep(1200);
+  log('cleared: ' + JSON.stringify(await saved()));
+  log('file back to start: ' + (JSON.stringify(await saved()) === JSON.stringify(before)));
+  document.title = 'done';
+});
+</script>
+</body></html>

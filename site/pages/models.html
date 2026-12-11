@@ -1,0 +1,75 @@
+<!-- title: Editing unit models -->
+<!-- nav: tools -->
+<h1>Editing unit models</h1>
+<p class="lead">Units are <code>.mesh</code> files, <code>.texture</code> files and entries in
+<code>battle_models.modeldb</code>. The tools in <code>_session_tools/unit_models/</code> read and write all three byte for
+byte, so you can remove a lance, move a gun from one model to another, or turn sword infantry into gunmen without a 3D
+editor.</p>
+
+<div class="shots-row">
+<shot name="model-texpreview" how="python texpreview.py &lt;mesh&gt; &lt;body.texture&gt; &lt;attachment.texture&gt; out.png primary">A textured preview rendered by texpreview.py</shot>
+<shot name="model-ingame" how="Custom battle with a unit built by build_gunmen.py, zoom in on a soldier">The same unit in battle</shot>
+</div>
+
+<h2>The texture rule</h2>
+<div class="note"><p>A vertex with <strong>u &lt; 0.5</strong> samples the <strong>body</strong> texture at (2u, v). A vertex with
+<strong>u &ge; 0.5</strong> samples the <strong>attachment</strong> texture at (2u-1, v). Nothing else chooses the sheet:
+not the group's name, not its category.</p></div>
+<p>To copy a weapon between models, read its texels from the source at (2u-1)·W, paste them into free texels of a copy
+of the target's attachment sheet, and write the new UVs as <code>u = 0.5 + x/(2W)</code>, <code>v = y/H</code>. Never
+rescale existing UVs.</p>
+
+<h2>The tools</h2>
+<table>
+<thead><tr><th>File</th><th>Use</th></tr></thead>
+<tbody>
+<tr><td><code>m2mesh.py</code></td><td><code>Mesh(path)</code>: groups (category, name, triangles), positions, bone indexes, vertex arrays; <code>save()</code>. Round-trips byte for byte.</td></tr>
+<tr><td><code>modeldb.py</code></td><td><code>parse(text)</code> gives every entry with its raw span; <code>emit(entry)</code> writes one. Replace in place or append (and bump the count).</td></tr>
+<tr><td><code>texio.py</code></td><td><code>load(path)</code> and <code>save(path, img, header)</code> for <code>.texture</code> (a 48-byte header and a DXT5 DDS with mips).</td></tr>
+<tr><td><code>texpreview.py</code>, <code>render.py</code></td><td>Previews: textured with the rule, or flat-coloured by part (red primary, yellow secondary, blue shield).</td></tr>
+<tr><td><code>build_meshes.py</code></td><td>The worked example of a weapon transplant, with texture island packing.</td></tr>
+<tr><td><code>build_gunmen.py</code>, <code>install_gunmen.py</code></td><td>Sword-and-shield infantry to gunman with a sidearm, then install as a unit (<code>--dry</code> first).</td></tr>
+<tr><td><code>install.py</code></td><td>The template for registering a unit: modeldb, EDU, EDB, text and cards, with backups.</td></tr>
+<tr><td><code>fix_mount_factions.py</code></td><td>Invisible horses: adds every owning faction to every mount model.</td></tr>
+<tr><td><code>sprite_fix.py</code></td><td>Broken or wrong distance sprites.</td></tr>
+<tr><td><code>make_cards.py</code></td><td>Unit cards cut from screenshots, saved like the game's own (RLE TGA).</td></tr>
+<tr><td><code>events_patch.py</code></td><td>Adds new unit names to the compiled sound pack, so gunners don't fire bow sounds.</td></tr>
+</tbody>
+</table>
+<p>Add the folder to <code>sys.path</code> as a Windows path (<code>C:\...</code>), not <code>/c/...</code>.</p>
+
+<h2>The procedure</h2>
+<ol class="steps">
+<li><strong>Find the visible model.</strong> The EDU's <code>armour_ug_models</code> decides what the player sees, not
+  the <code>soldier</code> line. Read its modeldb entry: levels of detail, textures, skeletons.</li>
+<li><strong>Load and verify.</strong> <code>Mesh(path).tobytes()</code> must equal the file before you change anything.</li>
+<li><strong>Edit with group operations only.</strong> Never add or remove groups: their trailers carry Boost object IDs.
+  To drop a part, rename its category to an unused name and make it one degenerate triangle. To make the secondary
+  weapon the primary, rename <code>secondaryactiveN</code> to <code>primaryactiveN</code> and give the modeldb mount a
+  single skeleton.</li>
+<li><strong>Preview with the rule:</strong> <code>python texpreview.py &lt;mesh&gt; &lt;body&gt; &lt;attachment&gt; out.png primary</code>.
+  A flat render is not enough.</li>
+<li><strong>Register:</strong> modeldb entry through <code>modeldb.py</code>, the EDU block, the EDB recruit lines,
+  <code>text/export_units.txt</code> (UTF-16) and the cards in <code>ui/units/&lt;faction&gt;/</code> and
+  <code>ui/unit_info/&lt;faction&gt;/</code>. Back up first.</li>
+<li><strong>Launch and look.</strong> An in-game screenshot is the only real test.</li>
+</ol>
+
+<h2>What goes wrong</h2>
+<table>
+<thead><tr><th>Symptom in battle</th><th>Cause</th></tr></thead>
+<tbody>
+<tr><td>Faces or garbage on a weapon</td><td>UVs moved across u = 0.5, so the part reads the other sheet.</td></tr>
+<tr><td>Transplanted weapon black or dull</td><td>Its art was read at u·W instead of (2u-1)·W.</td></tr>
+<tr><td>Invisible weapon on some soldiers</td><td>A degenerate group still sits in a weapon category; rename it out of <code>primaryactive*</code> / <code>secondaryactive*</code>.</td></tr>
+<tr><td>Crash or missing model</td><td>The modeldb count or a string length is wrong; write entries only through <code>modeldb.py</code>.</td></tr>
+<tr><td>Invisible horses</td><td>The mount model lacks a texture line for the rider's faction (<code>fix_mount_factions.py</code>).</td></tr>
+<tr><td>Fatal assert "no texture specified for ... merc"</td><td>A unit that can be hired as a mercenary uses a model without a <code>merc</code> texture line.</td></tr>
+<tr><td>Crash at startup after a <code>soldiers { }</code> block</td><td>Mixed-model units cannot have officer lines.</td></tr>
+<tr><td>Garbled body on a model imported from another mod</td><td>That mod defines the name twice; the game uses the first definition.</td></tr>
+</tbody>
+</table>
+<p>When stuck, swap in solid-colour diagnostic textures (body red, attachment blue) and take a screenshot.</p>
+<p>The formats in detail are in
+<a href="https://github.com/bambaryla-mods/m2ex-total-mod/tree/main/.claude/skills/editing-unit-models"><code>.claude/skills/editing-unit-models/</code></a>.
+The <a href="viewer.html">unit viewer</a> shows any model in 3D, which is the fastest way to check a change.</p>

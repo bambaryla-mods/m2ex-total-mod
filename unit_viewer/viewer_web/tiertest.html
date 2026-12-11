@@ -1,0 +1,37 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>tiertest</title><style>body{margin:0}iframe{border:0}</style></head>
+<body>
+<iframe id="f" style="width:1500px;height:1000px"></iframe>
+<pre id="out">running</pre>
+<script>
+/* tier checkboxes on the unit page: ticking one picks that tier (the others untick), the badge, the list tag
+   and the tier menu follow, ticking another replaces it, unticking clears it. Leaves tiers.json as it found it. */
+const out = document.getElementById('out');
+const log = s => { out.textContent += '\n' + s; };
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const f = document.getElementById('f');
+const A = 'Kings Axes';
+f.src = '/?source=SS6.3&type=' + encodeURIComponent(A);
+f.addEventListener('load', async () => {
+  const w = f.contentWindow, d = w.document, $ = id => d.getElementById(id);
+  w.addEventListener('error', e => log('ERROR ' + e.message + ' @' + e.lineno));
+  const saved = async () => JSON.stringify((await (await fetch('/api/tiers')).json()).tiers
+      .filter(t => t.source === 'SS6.3' && t.type === A).map(t => t.tier));
+  for(let i = 0; i < 200 && $('u-name').textContent === ''; i++) await sleep(100);
+  const before = await saved();
+  const box = t => d.querySelector(`#u-tiers input[data-tier="${t}"]`);
+  const state = () => [...d.querySelectorAll('#u-tiers input')].map(b => b.dataset.tier + (b.checked ? '*' : '')).join(' ')
+    + ` | badge "${$('u-tier').textContent}" ${$('u-tier').className} | list tag "${(d.querySelector('.item.sel .tag[class*=tier-]') || {}).textContent}"`;
+  log('start: ' + state() + ' | saved ' + before);
+  const click = async t => { box(t).click(); await sleep(700); };
+  await click('royal');
+  log('royal: ' + state() + ' | saved ' + await saved() + ' | menu ' + [...$('f-tier').options].map(o => o.text).filter(x => /Royal/.test(x)));
+  await click('militia');
+  log('militia: ' + state() + ' | saved ' + await saved());
+  await click('militia');
+  log('cleared: ' + state() + ' | saved ' + await saved());
+  log('file back to start: ' + (await saved() === before));
+  document.title = 'done';
+});
+</script>
+</body></html>

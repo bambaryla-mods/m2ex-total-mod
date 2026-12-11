@@ -1,0 +1,72 @@
+<!-- title: Stat generator -->
+<!-- nav: tools -->
+<h1>The stat generator</h1>
+<p class="lead">Instead of typing attack, defence and morale for hundreds of units, describe each unit with a few tags
+(what armour it wears, who its men are, how they were trained) and let editable tables turn the tags into numbers on
+the vanilla scale. Change one table row and every unit it reaches follows.</p>
+
+<ul class="toc">
+<li><a href="#idea">How the numbers are made</a></li>
+<li><a href="#men">Men per unit</a></li>
+<li><a href="#run">Running it</a></li>
+<li><a href="#adapt">Using it with your mod</a></li>
+</ul>
+
+<h2 id="idea">How the numbers are made</h2>
+<p>Every stat is a sum. The generator starts from the plain man in <code>tables/base.csv</code> and adds one row from
+each table the unit's tags and gear pick:</p>
+<table>
+<thead><tr><th>Table</th><th>Picked by</th></tr></thead>
+<tbody>
+<tr><td><code>armour.csv</code>, <code>helmet.csv</code></td><td>the armour and helmet tags, per armour level</td></tr>
+<tr><td><code>social.csv</code>, <code>kind.csv</code>, <code>level.csv</code></td><td>social class, training kind, training level</td></tr>
+<tr><td><code>species.csv</code>, <code>nation.csv</code></td><td>who the men are; the nation adds to the species</td></tr>
+<tr><td><code>homeland.csv</code></td><td>the homeland tag; it counts only when the unit's gear <em>fits</em> it (a column lists the fitting gear)</td></tr>
+<tr><td><code>weapon.csv</code>, <code>missile.csv</code>, <code>shield.csv</code>, <code>mount.csv</code></td><td>the unit's gear, read from the unit file</td></tr>
+<tr><td><code>speciality.csv</code></td><td>a small lean per species or nation for one kind of gear (elves and bows, dwarves and axes)</td></tr>
+<tr><td><code>override.csv</code></td><td>a last word per home faction or unit</td></tr>
+</tbody>
+</table>
+<p>The anchors are vanilla units: the plain militiaman, professional and noble land on the numbers of Town Militia,
+Armored Sergeants and Dismounted Chivalric Knights, and tests pin them there. Every number comes with its breakdown,
+so the sheet shows <em>why</em> a unit has attack 9.</p>
+<p>Tags come from the <a href="viewer.html#tags">unit viewer</a>: your picks, else the same-body guess, else the
+guesses file, through <code>tags.effective()</code>.</p>
+
+<h2 id="men">Men per unit</h2>
+<p><code>tables/men.json</code> sets how many men a unit has: a base (60) times a species factor (swarms of undead, few
+elves) times a social factor (many peasants, few nobles), times a cavalry factor for mounted units, clamped to a
+minimum and maximum. Big beasts such as trolls use their own counts.</p>
+
+<h2 id="run">Running it</h2>
+<pre><code>cd _session_tools
+python -m stat_generator              # dry run: out/sheet.csv, out/analysis.md, out/spot_checks.md
+python -m stat_generator --write      # write the stats and prices into the unit file and the mercenary costs
+python -m stat_generator --undo       # put back the values from before the first write</code></pre>
+<ol class="steps">
+<li>Run the dry run and read <code>out/analysis.md</code>. It checks the tier ladder (do elites beat professionals, and
+  professionals beat militia?), with both Lanchester's square and linear laws, and lists units that nothing in the game
+  hands out.</li>
+<li>Edit a table, run again, compare. Or use the viewer's <a href="viewer.html#stats">Stat tables mode</a>, which
+  previews each edit.</li>
+<li><code>--write</code> when you are happy. The first write freezes the old values in <code>baseline.json</code>, so
+  <code>--undo</code> always returns to them. If something else changed a field since the last write, the writer stops
+  and asks for <code>--force</code>.</li>
+</ol>
+<shot name="stats-sheet" how="Open stat_generator/out/analysis.md (or sheet.csv) after a dry run">The analysis after a dry run: the tier ladder per faction</shot>
+<p>Tests: <code>python -m unittest tests.test_stat_generator</code> from <code>_session_tools</code>.</p>
+
+<h2 id="adapt">Using it with your mod</h2>
+<ol class="steps">
+<li>Copy <code>_session_tools/stat_generator/</code> and <code>_session_tools/tier_rebalance/</code> (it uses that
+  folder's unit-file reader) into your mod's <code>_session_tools/</code>.</li>
+<li>Put an unmodded <code>export_descr_unit.txt</code> in <code>_session_tools/vanilla_reference/</code>; the generator
+  reads the vanilla scale from it. Take it from your own game's packs.</li>
+<li>Set up the <a href="viewer.html#adapt">unit viewer for your mod</a> and tag your units.</li>
+<li>Replace the rows of <code>species.csv</code>, <code>nation.csv</code>, <code>speciality.csv</code> and
+  <code>override.csv</code> with your own peoples. The armour, helmet, social, training and gear tables carry over
+  as they are.</li>
+<li>Dry run, read the analysis, adjust, then write.</li>
+</ol>
+<div class="note"><p>The generator owns the fields it writes. Edit the tables and re-run it; don't hand-edit those numbers
+in the unit file, or the next write will stop and ask for <code>--force</code>.</p></div>

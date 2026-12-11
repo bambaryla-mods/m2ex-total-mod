@@ -1,0 +1,84 @@
+<!-- title: Setup -->
+<!-- nav: setup -->
+<h1>Setup</h1>
+<p class="lead">This guide gets the plugin loading in your own mod folder and Python ready for the tools. It assumes
+<em>Medieval II: Total War</em> with <em>Kingdoms</em> from Steam.</p>
+
+<ul class="toc">
+<li><a href="#m2ex">1. Install M2EX</a></li>
+<li><a href="#layout">2. Lay out the mod folder</a></li>
+<li><a href="#cfg">3. The launch config</a></li>
+<li><a href="#check">4. Check that the plugin loads</a></li>
+<li><a href="#python">5. Python for the tools</a></li>
+<li><a href="#viewer">6. The unit viewer</a></li>
+</ul>
+
+<h2 id="m2ex">1. Install M2EX</h2>
+<p>Get M2EX from <a href="https://github.com/Pannoniae/rex">its repository</a> and follow its install notes. M2EX replaces
+the game's executable and reads mods from <code>&lt;game&gt;/mods/&lt;your mod&gt;/</code>. The plugin here was written
+against the M2EX build of 4 December 2026 (script API version 1). Older builds may not have scripting at all.</p>
+
+<h2 id="layout">2. Lay out the mod folder</h2>
+<p>Clone or download the repository, then copy what you need into your mod folder. The plugin and the tools expect this
+layout:</p>
+<pre><code>&lt;game&gt;/
+  M2EX.exe
+  mods/
+    &lt;your mod&gt;/
+      default.cfg                     launch config (step 3)
+      data/                           your mod's data files
+      script/
+        manifest.nut                  names the plugin; keys its save data
+        main.nut                      loads the modules
+        ss63/                         the modules (rename the folder and the require() prefix if you like)
+      youneuoy_data/plugins/lua/      optional Lua plugin
+      _session_tools/                 the Python tools (they find data/ next to them)
+    Medieval2-GUI-Toolkit/            the unit viewer (copy of unit_viewer/, step 6)</code></pre>
+<p>To start your own plugin, copy <code>script/manifest.nut</code> and <code>script/main.nut</code>, change the
+<code>name</code> in the manifest, and empty the module lists in <code>main.nut</code>. Then add modules one at a time;
+the <a href="features.html">Features</a> guide lists what each one needs.</p>
+
+<h2 id="cfg">3. The launch config</h2>
+<p>M2EX takes its settings from a config file passed on the command line. Start from the repository's
+<a href="https://github.com/bambaryla-mods/m2ex-total-mod/blob/main/default.cfg"><code>default.cfg</code></a> and change
+the mod folder:</p>
+<pre><code>[features]
+mod=mods/&lt;your mod&gt;
+
+[log]
+level=* error          ; "* info" shows the plugin's println lines while you debug</code></pre>
+<p>Launch from the game folder, or use a <code>.bat</code> like the repository's
+<a href="https://github.com/bambaryla-mods/m2ex-total-mod/blob/main/Stainless%20Steel%206.3.bat"><code>Stainless Steel 6.3.bat</code></a>:</p>
+<pre><code>cd ..\..
+start M2EX.exe @mods\&lt;your mod&gt;\default.cfg</code></pre>
+<p>SS6.3's config also sets the army mode (<code>army_mode=2</code>: 20-unit stacks with 40 units in battle, HD UI),
+which its menus no longer let you pick.</p>
+
+<h2 id="check">4. Check that the plugin loads</h2>
+<p>M2EX writes <code>system.log.txt</code> in the game folder. With <code>level=* info</code>, a working plugin logs one line
+per module:</p>
+<pre><code>ss63: plugin up - api 1, engine ...
+ss63: loaded [ss63.difficulty]
+...
+ss63: overlay installed with 21 layers</code></pre>
+<p>A module that fails says <code>FAILED [name]</code> with the error, and the others keep loading. The UI modules load
+only when the campaign map opens, so start or load a campaign before you judge them.</p>
+<div class="note"><p>Some <code>[fatal]</code> lines appear on every launch and are harmless, for example "Model blank doesn't
+have a primary weapon skeleton". A real startup failure closes the game.</p></div>
+
+<h2 id="python">5. Python for the tools</h2>
+<ol class="steps">
+<li>Install Python 3.12 and the libraries:
+<pre><code>pip install pillow numpy scipy</code></pre></li>
+<li>Put <code>_session_tools/</code> in your mod folder, next to <code>data/</code>.</li>
+<li>Open a tool before you run it. Most set the mod folder at the top as the full path
+  <code>C:/Program Files (x86)/Steam/steamapps/common/Medieval II Total War/mods/SS6.3</code>; change it to yours.</li>
+<li>Run tools from inside <code>_session_tools/</code>. Tools that change files print what they would do and only
+  write with <code>--apply</code> (or <code>--write</code>).</li>
+</ol>
+<p>The <a href="tools.html">Tools guide</a> covers the conventions and the tool families.</p>
+
+<h2 id="viewer">6. The unit viewer</h2>
+<p>Copy <code>unit_viewer/</code> to <code>&lt;game&gt;/mods/Medieval2-GUI-Toolkit/</code> and run
+<code>Launch-Unit-Viewer.bat</code>. It needs Python with Pillow. The <a href="viewer.html">Unit viewer guide</a>
+explains the rest.</p>

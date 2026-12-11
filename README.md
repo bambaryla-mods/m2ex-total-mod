@@ -2,23 +2,24 @@
 
 The scripts, tools and launch setup behind SS6.3, a *Medieval II: Total War* total conversion that runs on the [M2EX](https://github.com/Pannoniae/rex) engine. They are shared so that other M2EX modders can read them, copy them and adapt them.
 
-**Website:** https://bambaryla-mods.github.io/m2ex-total-mod/ has a plugin guide, a tools guide and searchable catalogues of every module and tool.
+**Website:** https://bambaryla-mods.github.io/m2ex-total-mod/ has guides for setting up and reusing everything here: the plugin and its features, the unit viewer, the stat generator, map and model editing, plus searchable catalogues of every module and tool.
 
 | Path | Contents |
 |---|---|
 | `script/` | The M2EX Quirrel plugin: `manifest.nut`, `main.nut`, feature modules in `ss63/`, test hooks in `dev/` |
 | `youneuoy_data/plugins/lua/` | The Lua plugin (EOP-compatible loader) and a front-end ImGui panel |
 | `_session_tools/` | Python tools: EDU / modeldb / .mesh / .texture / animation DB readers and writers, map editing, the generators that write the plugin's data modules, the stat generator, tests |
+| `unit_viewer/` | The unit viewer: browse every unit of your mod and the base game in 3D, compare armour levels, play animations, tag units for the stat generator. Copy it to `mods/Medieval2-GUI-Toolkit/` (GPLv3, see below) |
 | `.claude/skills/` | Step-by-step guides with format references: editing the campaign map, editing unit models |
 | `docs/` | Design notes and catalogues |
 | `default.cfg`, `Stainless Steel 6.3.bat` | The M2EX launch setup |
-| `site/` | The website (built and deployed by `.github/workflows/pages.yml`) |
+| `site/` | The website: guides in `site/pages/`, screenshots in `site/shots/`, built by `site/build_site.py` and deployed by `.github/workflows/pages.yml` |
 
 **Code only.** Models, textures, sounds, pictures, saves and the mod's data files are not included. They come from other mods (Stainless Steel, Third Age: Total War, Divide and Conquer, BOTET and others) and belong to their authors. `.gitignore` admits only the code and text files listed above.
 
 **Before running a tool:** paths are hard-coded at the top of most scripts, so change them to point at your mod. Tools that change game files only report what they would do until you pass `--apply` (or `--write`). Back up your mod first.
 
-**License:** [MIT](LICENSE), for the code and writing in this repository. It does not cover what the generated data modules and some JSON files copy from *Medieval II* and other mods, such as unit, settlement and character names. That material belongs to its authors. `_session_tools/map/data/ne_50m_lakes.geojson` is [Natural Earth](https://www.naturalearthdata.com/) data, which is in the public domain.
+**License:** [MIT](LICENSE), for the code and writing in this repository, except `unit_viewer/`: that is a modified version of Medieval 2 GUI Toolkit by ProJ-Yeet and contributors and stays under the [GNU GPL version 3](unit_viewer/LICENSE) (see [its NOTICE](unit_viewer/NOTICE)). The MIT license does not cover what the generated data modules and some JSON files copy from *Medieval II* and other mods, such as unit, settlement and character names. That material belongs to its authors. `_session_tools/map/data/ne_50m_lakes.geojson` is [Natural Earth](https://www.naturalearthdata.com/) data, which is in the public domain.
 
 The rest of this file describes the mod itself.
 

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit Viewer</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<aside id="side">
+  <div class="bar">
+    <input id="q" type="search" placeholder="Search name, type, faction…" autofocus>
+    <div class="row">
+      <select id="src"><option value="">All sources</option></select>
+      <select id="mode">
+        <option value="units">Units</option>
+        <option value="orphans">Models without a unit</option>
+        <option value="marked">Marked to delete</option>
+        <option value="stats">Stat tables</option>
+      </select>
+    </div>
+    <div id="ss-filters" hidden>
+      <div class="row"><select id="f-fac" title="SS6.3: units this faction owns"><option value="">All factions</option></select>
+        <select id="f-tier" title="SS6.3 tier: volunteers / militia / professional / elite (hover a tier tag to see where it comes from)"></select></div>
+      <div class="row"><select id="f-tags" title="SS6.3 tags: units whose guessed tags want a look, units you have not touched, units you filled"></select></div>
+      <div id="ss-cw" class="row" hidden>
+        <select id="f-group" title="Commonwealth: the school or people whose recruit lines offer the unit"></select>
+        <select id="f-sub" title="Commonwealth: the protectorate subregion whose recruit lines offer the unit"></select>
+      </div>
+    </div>
+    <div class="row muted"><label id="merge-label"><input id="merge" type="checkbox" checked> Merge identical models</label>
+      <label class="push"><input id="dark" type="checkbox"> Dark mode</label></div>
+    <div id="count" class="muted"></div>
+  </div>
+  <div id="list"><div id="spacer"></div><div id="rows"></div></div>
+  <div id="stats-side"></div>
+</aside>
+<main id="detail">
+  <div id="empty" class="muted">Pick a unit on the left.</div>
+  <section id="unit" hidden>
+    <div id="u-members" class="members" hidden></div>
+    <header>
+      <h1 id="u-name"></h1>
+      <span id="u-tier" class="tag" hidden></span>
+      <span id="u-tiers" class="tiers" title="Your tier for this unit (config/tiers.json); overrides the one SS6.3's files give. Tick again to clear.">
+        <label><input type="checkbox" data-tier="militia"> Militia</label>
+        <label><input type="checkbox" data-tier="prof"> Professional</label>
+        <label><input type="checkbox" data-tier="elite"> Elite</label>
+        <label><input type="checkbox" data-tier="royal"> Royal</label>
+      </span>
+      <label class="del"><input id="u-del" type="checkbox"> To delete</label>
+      <input id="u-note" type="text" placeholder="Comment (saved as you type)…" title="Saved to config/comments.json">
+      <span id="u-note-state" class="muted"></span>
+    </header>
+    <div id="u-tags" class="tagrows" hidden></div>
+  </section>
+  <section id="model" hidden>
+    <div class="modelbar">
+      <span id="m-pick"></span>
+      <label>LOD <select id="m-lod"></select></label>
+      <label>Skin <select id="m-skin"></select></label>
+      <label>Animation <select id="m-anim"><option value="">T-pose</option></select></label>
+      <button id="m-play" title="Play / pause" disabled>&#9654;</button>
+      <select id="m-speed" title="Speed"><option value="0.25">0.25x</option><option value="0.5">0.5x</option><option value="1" selected>1x</option><option value="2">2x</option></select>
+      <input id="m-time" type="range" min="0" max="1000" value="0" title="Scrub" disabled>
+      <label title="Brighten the model (dark textures)">Light <input id="m-light" type="range" min="50" max="300" value="100"></label>
+      <span id="m-note" class="muted"></span>
+    </div>
+    <div class="stage"><canvas id="gl"></canvas><div id="m-cap" class="mcap"></div></div>
+  </section>
+  <section id="u-details" hidden>
+    <div id="u-meta" class="muted"></div>
+    <div class="cards">
+      <figure><img id="u-card" alt=""><figcaption>Card</figcaption></figure>
+      <figure><img id="u-info" alt=""><figcaption>Info card</figcaption></figure>
+      <div class="cardctl">
+        <label id="u-fac-wrap" hidden>Faction <select id="u-fac"></select></label>
+        <p id="u-descr"></p>
+      </div>
+    </div>
+  </section>
+  <details id="edu-wrap" hidden><summary>Unit entry (export_descr_unit)</summary><pre id="u-raw"></pre></details>
+  <section id="stats" hidden>
+    <header><h1 id="st-title"></h1><span id="st-file" class="muted"></span></header>
+    <div id="st-gridbar" class="st-bar">
+      <input id="st-filter" type="search" placeholder="Filter rows…">
+      <button id="st-add" title="An empty row at the end of the table">Add row</button>
+      <span id="st-rowinfo" class="muted"></span>
+    </div>
+    <div id="st-grid-wrap"><table id="st-grid"></table></div>
+    <div id="st-json-wrap" hidden>
+      <textarea id="st-json" spellcheck="false"></textarea>
+      <div id="st-json-reach" class="muted"></div>
+      <div id="st-json-err" class="st-bad"></div>
+    </div>
+    <div class="st-bar st-actions">
+      <button id="st-discard" disabled>Discard</button>
+      <button id="st-save" disabled>Save</button>
+      <button id="st-savewrite" disabled>Save + write</button>
+      <span class="st-gap"></span>
+      <button id="st-undo" disabled>Undo last change</button>
+      <button id="st-old" disabled title="Every unit back to its stats from before the generator (the tables stay)">Back to the old stats</button>
+    </div>
+    <div id="st-result" class="st-box" hidden></div>
+    <div class="st-panel">
+      <div id="st-status" class="muted"></div>
+      <div id="st-error" class="st-box st-bad" hidden></div>
+      <div id="st-errors" class="st-box st-bad" hidden></div>
+      <div id="st-blocked" class="st-box st-warn" hidden></div>
+      <div id="st-drift" class="st-box st-warn" hidden></div>
+      <div id="st-checks"></div>
+      <div id="st-summary"></div>
+      <table id="st-units"></table>
+      <button id="st-more" hidden></button>
+      <div id="st-mercs"></div>
+      <div id="st-notes"></div>
+    </div>
+  </section>
+</main>
+<script src="/static/model3d.js"></script>
+<script src="/static/stattables.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

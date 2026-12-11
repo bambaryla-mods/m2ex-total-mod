@@ -1,0 +1,87 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>selftest</title></head>
+<body>
+<pre id="out">running</pre>
+<iframe id="f" src="/?source=OiM2_1550" style="width:1500px;height:1000px"></iframe>
+<script>
+const out = document.getElementById('out');
+const log = s => { out.textContent += '\n' + s; };
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+async function waitFor(fn, ms = 20000){
+  const t0 = Date.now();
+  while(Date.now() - t0 < ms){ const v = fn(); if(v) return v; await sleep(100); }
+  return null;
+}
+document.getElementById('f').addEventListener('load', async () => {
+  const w = document.getElementById('f').contentWindow, d = w.document;
+  w.addEventListener('error', e => log('ERROR ' + e.message + ' @' + e.lineno));
+  w.addEventListener('unhandledrejection', e => log('REJECT ' + (e.reason && e.reason.stack || e.reason)));
+  await waitFor(() => d.querySelectorAll('#rows .item').length > 3);
+  const list = d.getElementById('list');
+  const state = () => {
+    const bar = d.getElementById('u-members');
+    // what is DRAWN, not the flag: CSS can keep a [hidden] element on screen
+    const shown = w.getComputedStyle(bar).display !== 'none';
+    return `header="${d.getElementById('u-name').textContent}" bar=${shown ? '"' + bar.textContent.slice(0, 120) + '"' : 'hidden'}`;
+  };
+  async function clickRow(name, nth = 0){
+    // scroll until the row is rendered, then click it like a user
+    for(let y = 0; y < list.scrollHeight; y += 400){
+      list.scrollTop = y; list.dispatchEvent(new Event('scroll')); await sleep(120);
+      const items = [...d.querySelectorAll('#rows .item')].filter(e => e.querySelector('.n').textContent.startsWith(name));
+      if(items.length > nth){ items[nth].scrollIntoView({block: 'center'}); await sleep(200);
+        const again = [...d.querySelectorAll('#rows .item')].filter(e => e.querySelector('.n').textContent.startsWith(name));
+        again[nth].click(); return true; }
+    }
+    return false;
+  }
+  // 1: Cossack Hetman alone
+  log('click Cossack Hetman: ' + await clickRow('Cossack Hetman'));
+  await sleep(2500); log('  -> ' + state());
+  // 2: the group above it, then Cossack again
+  log('click Commander\'s Guard x2 row');
+  for(const e of [...d.querySelectorAll('#rows .item')]) if(e.querySelector('.n').textContent.startsWith("Commander's Guard") && e.textContent.includes('Winged Hussars (late)')){ e.click(); break; }
+  await sleep(2500); log('  -> ' + state());
+  log('click Cossack Hetman again: ' + await clickRow('Cossack Hetman'));
+  await sleep(2500); log('  -> ' + state());
+  // 3: fast double: group then Cossack immediately
+  for(const e of [...d.querySelectorAll('#rows .item')]) if(e.querySelector('.n').textContent.startsWith("Commander's Guard") && e.textContent.includes('Winged Hussars (late)')){ e.click(); break; }
+  await clickRow('Cossack Hetman');
+  await sleep(3000); log('fast group->Cossack -> ' + state());
+  // 4: group row, then one of its member buttons, then Cossack
+  for(const e of [...d.querySelectorAll('#rows .item')]) if(e.querySelector('.n').textContent.startsWith("Commander's Guard") && e.textContent.includes('Winged Hussars (late)')){ e.click(); break; }
+  await sleep(2000);
+  const mb = [...d.querySelectorAll('#u-members button[data-i]')].find(b => b.textContent.startsWith('Winged'));
+  if(mb){ mb.click(); await sleep(2000); log('member button -> ' + state()); }
+  await clickRow('Cossack Hetman'); await sleep(2500); log('then Cossack -> ' + state());
+  // 5: a plain single unit, then Cossack
+  const single = [...d.querySelectorAll('#rows .item')].find(e => !e.textContent.includes('×') && !e.textContent.includes('Cossack'));
+  if(single){ single.click(); await sleep(2000); log('single "' + single.querySelector('.n').textContent + '" -> ' + state()); }
+  await clickRow('Cossack Hetman'); await sleep(2500); log('then Cossack -> ' + state());
+  // 6: a group far away (scrolled), then Cossack
+  list.scrollTop = list.scrollHeight / 2; await sleep(300);
+  const far = [...d.querySelectorAll('#rows .item')].find(e => e.textContent.includes('×'));
+  if(far){ far.click(); await sleep(2000); log('far group "' + far.querySelector('.n').textContent + '" -> ' + state()); }
+  log('clickRow -> ' + await clickRow('Cossack Hetman')); await sleep(2500); log('then Cossack -> ' + state());
+  // 7: press Cossack, the list redraws before the release, release
+  await clickRow('Commander\'s Guard'); await sleep(2000);
+  list.scrollTop = 0; list.dispatchEvent(new Event('scroll')); await sleep(200);
+  const ck = [...d.querySelectorAll('#rows .item')].find(e => e.querySelector('.n').textContent.startsWith('Cossack Hetman'));
+  if(ck){
+    ck.dispatchEvent(new w.PointerEvent('pointerdown', {bubbles: true}));
+    w.paint(true);                                  // the redraw a scroll would do
+    d.getElementById('list').dispatchEvent(new w.PointerEvent('pointerup', {bubbles: true}));
+    await sleep(2500); log('press, redraw, release -> ' + state());
+  }
+  // 8: keyboard - Delete marks the unit and moves to the next row; Down/Up walk
+  await clickRow('Cossack Hetman'); await sleep(2000);
+  const key = k => d.dispatchEvent(new w.KeyboardEvent('keydown', {key: k, bubbles: true}));
+  key('Delete'); await sleep(2500);
+  log('Delete on Cossack -> ' + state() + ' marked=' + w.eval('isMarked')({source: 'OiM2_1550', type: 'ZK Bodyguard'}));
+  key('ArrowUp'); await sleep(2000); log('ArrowUp -> ' + state());
+  key('Delete'); await sleep(1500);
+  log('Delete again (unmark) -> ' + state() + ' marked=' + w.eval('isMarked')({source: 'OiM2_1550', type: 'ZK Bodyguard'}));
+  document.title = 'done';
+});
+</script>
+</body></html>

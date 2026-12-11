@@ -1,0 +1,55 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>leveltest</title><style>body{margin:0}iframe{border:0}</style></head>
+<body>
+<iframe id="f" style="width:1500px;height:1000px"></iframe>
+<pre id="out">running</pre>
+<script>
+/* armour and helmet rows per armour-upgrade model: the upgrade row guesses one step better than the level before
+   it and follows what is picked there. Run it on a viewer started on a COPY of tags.json (it clicks):
+   ?type=<unit type with an upgrade model>. Puts back the picks the unit had. */
+const out = document.getElementById('out');
+const log = s => { out.textContent += '\n' + s; };
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const f = document.getElementById('f');
+const A = new URLSearchParams(location.search).get('type') || 'Sea-ward Spearmen';
+f.src = '/?source=SS6.3&type=' + encodeURIComponent(A);
+f.addEventListener('load', async () => {
+  const w = f.contentWindow, d = w.document, $ = id => d.getElementById(id);
+  w.addEventListener('error', e => log('ERROR ' + e.message + ' @' + e.lineno));
+  w.alert = m => log('ALERT ' + m);
+  const mine = async () => (await (await fetch('/api/tags')).json()).tags
+      .filter(t => t.source === 'SS6.3' && t.type.toLowerCase() === A.toLowerCase());
+  const saved = async () => JSON.stringify((await mine()).map(t => t.group + '=' + t.value));
+  for(let i = 0; i < 200 && !d.querySelector('#u-tags .tagrow'); i++) await sleep(100);
+  await sleep(300);
+  const before = await mine();
+  const rows = () => [...d.querySelectorAll('#u-tags .tagrow')];
+  const row = g => d.querySelector(`#u-tags .tagrow[data-group="${g}"]`);
+  const state = g => {
+    const r = row(g);
+    return `${r.querySelector('.tl').textContent} [${g}] = ` + [...r.querySelectorAll('input:checked')].map(b => b.dataset.value).join('+')
+      + (r.classList.contains('unpicked') ? ' (pale)' : ' (strong)');
+  };
+  const levelRows = rows().map(r => r.dataset.group).filter(g => /^(armour|helmet)/.test(g));
+  log('unit ' + A + ' | rows: ' + rows().map(r => r.querySelector('.tl').textContent).join(', '));
+  log('saved at start ' + JSON.stringify(before.map(t => t.group + '=' + t.value)));
+  const all = () => levelRows.map(state).join(' | ');
+  log('start: ' + all());
+  const up = levelRows.find(g => g.startsWith('armour@'));
+  if(!up){ log('NO UPGRADE ROW'); document.title = 'done'; return; }
+  const click = async (g, v) => { row(g).querySelector(`input[data-value="${v}"]`).click(); await sleep(700); };
+  await click('armour', 'plate');
+  log('base = plate: ' + all() + ' | saved ' + await saved());
+  await click('armour', 'plate');
+  log('base unticked: ' + all() + ' | saved ' + await saved());
+  await click(up, 'leather');
+  log('upgrade = leather: ' + all() + ' | saved ' + await saved());
+  await click(up, 'leather');
+  log('upgrade unticked: ' + all() + ' | saved ' + await saved());
+  for(const t of before)
+    await fetch('/api/tags', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(t)});
+  log('picks back to start: ' + (await saved() === JSON.stringify(before.map(t => t.group + '=' + t.value))));
+  document.title = 'done';
+});
+</script>
+</body></html>

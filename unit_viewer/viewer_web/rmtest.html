@@ -1,0 +1,32 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>rmtest</title><style>body{margin:0}iframe{border:0}</style></head>
+<body>
+<iframe id="f" style="width:1500px;height:1000px"></iframe>
+<pre id="out">running</pre>
+<script>
+/* "remove model from unit" buttons: one under every model of an SS6.3 upgrade row;
+   click marks (first model: next one takes over), click again unmarks. Leaves the marks file as it found it. */
+const out = document.getElementById('out');
+const log = s => { out.textContent += '\n' + s; };
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const unit = new URLSearchParams(location.search).get('type') || 'Kings Axes';
+const f = document.getElementById('f');
+f.src = '/?source=SS6.3&type=' + encodeURIComponent(unit);
+f.addEventListener('load', async () => {
+  const w = f.contentWindow, d = w.document;
+  w.addEventListener('error', e => log('ERROR ' + e.message + ' @' + e.lineno));
+  for(let i = 0; i < 200 && d.querySelectorAll('#m-cap button.rm').length === 0; i++) await sleep(100);
+  const rms = () => [...d.querySelectorAll('#m-cap button.rm')];
+  const saved = async () => (await (await fetch('/api/same')).json()).same
+      .filter(m => m.type.toLowerCase() === unit.toLowerCase()).map(m => `${m.action} ${m.index}: ${m.model} -> ${m.same_as}`);
+  log('remove buttons: ' + rms().length + ' | same buttons: ' + d.querySelectorAll('#m-cap button.same').length);
+  const before = await saved();
+  rms()[0].click(); await sleep(1500);
+  log('after click first: ' + rms().map(b => b.textContent + (b.classList.contains('on') ? ' [on]' : '')).join(' | '));
+  log('saved: ' + JSON.stringify(await saved()));
+  rms()[0].click(); await sleep(1500);
+  log('file back to start: ' + (JSON.stringify(await saved()) === JSON.stringify(before)));
+  document.title = 'done';
+});
+</script>
+</body></html>

@@ -1,0 +1,132 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>stattabletest</title><style>body{margin:0}iframe{border:0}</style></head>
+<body>
+<iframe id="f" style="width:1500px;height:1000px"></iframe>
+<pre id="out">running</pre>
+<div id="result">RUNNING</div>
+<script>
+/* the Stat tables mode (2026-12-09). Run ONLY on a test instance whose UV_STAT_TOOLS is a sandbox with the stub
+   generator of tests/test_stattables.py (Snaga attack a -> Crag Spearmen pri_atk 7 -> 5 + a; a "Gone" row -> a unit
+   error; reach nation Snaga 23): it saves and undoes once, on the sandbox's tables. */
+const out = document.getElementById('out');
+const fails = [];
+const log = s => { out.textContent += '\n' + s; };
+const check = (ok, what) => { log((ok ? 'ok   ' : 'FAIL ') + what); if(!ok) fails.push(what); };
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const f = document.getElementById('f');
+// it saves and writes: only on a test instance (UV_STAT_TOOLS set), never on the real viewer (final review 2026-12-09)
+fetch('/api/stats/tables').then(r => r.json()).then(t => {
+  if(t.sandbox !== true){
+    log('REFUSED: this viewer is not a sandbox test instance (start one with UV_STAT_TOOLS = a stub sandbox)');
+    document.getElementById('result').textContent = 'FAIL: not a sandbox instance';
+    document.title = 'done';
+    return;
+  }
+  f.src = '/?mode=stats&table=nation';
+});
+f.addEventListener('load', async () => {
+  try { await run(); } catch(e){ fails.push('threw ' + e.message); log('THREW ' + e.stack); }
+  document.getElementById('result').textContent = fails.length ? 'FAIL: ' + fails.join('; ') : 'PASS';
+  document.title = 'done';
+});
+async function run(){
+  const w = f.contentWindow, d = w.document, $ = id => d.getElementById(id);
+  w.addEventListener('error', e => { fails.push('page error ' + e.message); log('ERROR ' + e.message + ' @' + e.lineno); });
+  w.alert = m => log('ALERT ' + m);
+  const until = async (cond, what, ms = 15000) => {
+    for(let t = 0; t < ms; t += 100){ try { if(cond()) return true; } catch(e){} await sleep(100); }
+    check(false, 'timed out waiting for ' + what); return false;
+  };
+  // the mode opens on the nation table and previews the saved tables
+  if(!await until(() => w.StatTables && !$('stats').hidden && d.querySelector('#st-grid tr[data-key="Snaga"]'), 'the nation grid')) return;
+  check($('mode').value === 'stats', 'the mode select shows Stat tables');
+  check($('list').offsetParent === null, 'the unit list is hidden');
+  await until(() => d.querySelector('#st-units tr'), 'the first preview');
+  const row = () => d.querySelector('#st-grid tr[data-key="Snaga"]');
+  const cell = c => row().querySelector(`input[data-c="${c}"]`);
+  check(row().querySelector('.st-reach').textContent.trim() === '23', 'Snaga row shows its 23 units (reach)');
+  check(/\d/.test(d.querySelector('#stats-side [data-table="nation"] .st-n').textContent), 'sidebar shows a unit count');
+  const unitText = () => $('st-units').textContent;
+  check(unitText().includes('Crag Spearmen'), 'panel lists the unit before any edit');
+  // an older preview answer that comes back late is dropped: hold the next preview reply 2.5 s
+  const realFetch = w.fetch.bind(w);
+  let held = 0;
+  w.fetch = async (url, opts) => {
+    const r = await realFetch(url, opts);
+    if(String(url).includes('/api/stats/preview') && held++ === 0) await sleep(2500);
+    return r;
+  };
+  const type = (c, v) => { const i = cell(c); i.value = v; i.dispatchEvent(new Event('input', {bubbles: true})); };
+  type(1, '4');
+  await sleep(1400);                                     // its preview is now in flight (held)
+  type(1, '6');
+  await until(() => unitText().includes('11'), 'the newer preview (7 -> 11)');
+  await sleep(2500);                                     // the held answer (7 -> 9) arrives now
+  check(unitText().includes('11') && !unitText().includes('9'), 'the late older preview was dropped');
+  w.fetch = realFetch;
+  check(cell(1).closest('td').classList.contains('changed'), 'the edited cell is marked');
+  check(!cell(2).closest('td').classList.contains('changed'), 'an untouched cell is not');
+  check(d.querySelector('#stats-side [data-table="nation"]').classList.contains('dirty'), 'the sidebar marks the table unsaved');
+  check(w.StatTables.dirty() === true, 'dirty() is true');
+  // leaving the mode with unsaved edits asks; "no" keeps the mode
+  w.confirm = () => false;
+  $('mode').value = 'units'; $('mode').dispatchEvent(new Event('input', {bubbles: true}));
+  await sleep(200);
+  check($('mode').value === 'stats' && !$('stats').hidden, 'leaving refused keeps the mode and the edits');
+  // a unit error blocks the Save buttons
+  $('st-add').click();
+  await sleep(100);
+  const last = d.querySelector('#st-grid tbody tr:last-child input[data-c="0"]');
+  last.value = 'Gone'; last.dispatchEvent(new Event('input', {bubbles: true}));
+  await until(() => $('st-errors').textContent.includes('Gone'), 'the unit error from the Gone row');
+  check($('st-save').disabled && $('st-savewrite').disabled, 'unit errors disable Save and Save + write');
+  // delete the added row (asks first)
+  w.confirm = () => true;
+  d.querySelector('#st-grid tbody tr:last-child .st-del').click();
+  await until(() => !$('st-errors').textContent.includes('Gone') && !$('st-save').disabled, 'the error to clear after deleting the row');
+  // Discard drops every edit
+  $('st-discard').click();
+  await sleep(300);
+  check(cell(1).value === '2' && !cell(1).closest('td').classList.contains('changed'), 'Discard puts the cell back, mark gone');
+  check(!d.querySelector('#stats-side .dirty') && !w.StatTables.dirty(), 'nothing unsaved after Discard');
+  // Save on the sandbox, then Undo last change puts the table back
+  const before = await (await fetch('/api/stats/tables')).json();
+  type(1, '5');
+  await until(() => unitText().includes('10'), 'the preview of the edit to save');
+  $('st-save').click();
+  await until(() => $('st-result').textContent.includes('Saved'), 'the save');
+  const after = await (await fetch('/api/stats/tables')).json();
+  check(after.tables.nation.hash !== before.tables.nation.hash, 'the sandbox table changed on disk');
+  check(after.history.length === before.history.length + 1, 'the save is a history step');
+  check(!w.StatTables.dirty() && cell(1).value === '5', 'after Save the table reloads, no draft left');
+  let asked = '';
+  w.confirm = m => { asked = m; return true; };
+  $('st-undo').click();
+  await until(() => $('st-result').textContent.includes('Undone'), 'the undo');
+  check(/nation/.test(asked) && /\d\d:\d\d/.test(asked), 'the undo confirm names the table and the time');
+  const back = await (await fetch('/api/stats/tables')).json();
+  check(back.tables.nation.hash === before.tables.nation.hash, 'Undo last change put the table back');
+  check(cell(1).value === '2', 'the grid shows the table as it was');
+  // men.json: the textarea gives LF, the file may be CRLF; typing a letter and deleting it leaves nothing unsaved
+  d.querySelector('#stats-side [data-table="men"]').click();
+  await sleep(200);
+  const ta = $('st-json'), orig = ta.value;
+  ta.value = orig + ' '; ta.dispatchEvent(new Event('input', {bubbles: true}));
+  check(w.StatTables.dirty(), 'men.json edit is unsaved');
+  ta.value = orig; ta.dispatchEvent(new Event('input', {bubbles: true}));
+  check(!w.StatTables.dirty(), 'men.json back as it was: nothing unsaved');
+  await sleep(1500);
+  // a write that crashed with exit 1 is a failure, not "nothing to do"; --undo's exit 1 is
+  w.StatTables._test.runText('Write', {code: 1, out: '', err: 'Traceback (most recent call last):\nPermissionError: locked'});
+  check(/failed/.test($('st-result').textContent) && !/nothing/.test($('st-result').textContent), 'a crashed write reads "failed"');
+  w.StatTables._test.runText('Back to the old stats', {code: 1, out: 'nothing to undo: no written.json', err: ''}, '', null, true);
+  check(/nothing to undo/.test($('st-result').textContent), 'undo exit 1 reads "nothing to undo"');
+  // leaving with nothing unsaved asks nothing
+  let askedLeave = false;
+  w.confirm = () => { askedLeave = true; return true; };
+  $('mode').value = 'units'; $('mode').dispatchEvent(new Event('input', {bubbles: true}));
+  await sleep(300);
+  check(!askedLeave && $('stats').hidden && $('list').offsetParent !== null, 'leaving with no edits: units list back, no question');
+}
+</script>
+</body></html>

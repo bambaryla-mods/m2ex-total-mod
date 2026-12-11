@@ -1,0 +1,55 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>unsuretest</title><style>body{margin:0}iframe{border:0}</style></head>
+<body>
+<iframe id="f" style="width:1500px;height:1000px"></iframe>
+<pre id="out">running</pre>
+<script>
+/* rows whose guess Claude is not sure of: the row says so, the list's tag menu counts and finds the unit, and a
+   pick on the row (the guessed box too) settles it. Run it on a viewer started on a COPY of tags.json (it clicks)
+   whose guesses file lists ?type=<unit type> under "unsure" with the rows armour and helmet and no pick on them.
+   Puts back the picks the unit had. */
+const out = document.getElementById('out');
+const log = s => { out.textContent += '\n' + s; };
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const f = document.getElementById('f');
+const A = new URLSearchParams(location.search).get('type');
+f.src = '/?source=SS6.3&type=' + encodeURIComponent(A);
+f.addEventListener('load', async () => {
+  const w = f.contentWindow, d = w.document, $ = id => d.getElementById(id);
+  w.addEventListener('error', e => log('ERROR ' + e.message + ' @' + e.lineno));
+  w.alert = m => log('ALERT ' + m);
+  const mine = async () => (await (await fetch('/api/tags')).json()).tags
+      .filter(t => t.source === 'SS6.3' && t.type.toLowerCase() === A.toLowerCase());
+  for(let i = 0; i < 200 && !d.querySelector('#u-tags .tagrow'); i++) await sleep(100);
+  await sleep(300);
+  const before = await mine();
+  const row = g => d.querySelector(`#u-tags .tagrow[data-group="${g}"]`);
+  const state = g => `${g}: "${row(g).querySelector('.ts').textContent}"${row(g).classList.contains('unsure') ? ' UNSURE' : ''}`;
+  const menu = () => [...$('f-tags').options].map(o => o.textContent).join(' | ');
+  const count = () => +(/\((\d+)\)/.exec($('f-tags').options[1].textContent) || [0, -1])[1];
+  log('unit ' + A);
+  log('start: ' + ['armour', 'helmet', 'social'].map(state).join(', '));
+  log('menu: ' + menu());
+  const n0 = count();
+  const click = async (g, v) => { row(g).querySelector(`input[data-value="${v}"]`).click(); await sleep(700); };
+  const guessed = g => row(g).querySelector('input:checked').dataset.value;
+  await click('armour', guessed('armour'));                 // the guessed box itself: kept as the pick
+  log('armour settled: ' + ['armour', 'helmet'].map(state).join(', ') + ' | unsure units ' + (count() - n0));
+  const other = [...row('helmet').querySelectorAll('input')].find(b => !b.checked).dataset.value;
+  await click('helmet', other);
+  log('helmet settled: ' + ['armour', 'helmet'].map(state).join(', ') + ' | unsure units ' + (count() - n0));
+  $('f-tags').value = 'unsure'; $('f-tags').dispatchEvent(new Event('input', {bubbles: true}));
+  await sleep(500);
+  log('filter "unsure": ' + $('count').textContent + ' | menu says ' + count());
+  $('f-tags').value = 'mine'; $('f-tags').dispatchEvent(new Event('input', {bubbles: true}));
+  await sleep(500);
+  log('filter "mine": ' + $('count').textContent + ' | ' + $('f-tags').options[3].textContent);
+  await click('helmet', other); await click('armour', guessed('armour'));
+  log('both unticked: ' + ['armour', 'helmet'].map(state).join(', ') + ' | unsure units ' + (count() - n0));
+  for(const t of before)
+    await fetch('/api/tags', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(t)});
+  log('picks back to start: ' + (JSON.stringify(await mine()) === JSON.stringify(before)));
+  document.title = 'done';
+});
+</script>
+</body></html>

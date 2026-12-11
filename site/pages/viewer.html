@@ -1,0 +1,185 @@
+<!-- title: Unit viewer -->
+<!-- nav: viewer -->
+<h1>The unit viewer</h1>
+<p class="lead">A local web page that lists every unit of your mod, of the base game and of any other mod you gather.
+It shows each unit's cards and text, its raw unit entry and its 3D model with every armour level side by side and its
+animations. You can also mark, comment on and tag units while you browse.</p>
+
+<shot name="viewer-list" how="Launch-Unit-Viewer.bat, source = your mod, search for a faction">The unit list with its filters; identical models are merged into one row</shot>
+
+<ul class="toc">
+<li><a href="#install">Install and launch</a></li>
+<li><a href="#sources">Where the units come from</a></li>
+<li><a href="#browse">Browsing</a></li>
+<li><a href="#models">Models, levels and animations</a></li>
+<li><a href="#marks">Marks and comments</a></li>
+<li><a href="#tags">Tags: describing units for the stat generator</a></li>
+<li><a href="#tiers">Tiers</a></li>
+<li><a href="#stats">The stat tables mode</a></li>
+<li><a href="#adapt">Using it with your mod</a></li>
+<li><a href="#tests">Tests</a></li>
+<li><a href="#license">License</a></li>
+</ul>
+
+<h2 id="install">Install and launch</h2>
+<ol class="steps">
+<li>Copy the repository's <code>unit_viewer/</code> folder to <code>&lt;game&gt;/mods/Medieval2-GUI-Toolkit/</code>.
+  The viewer finds the game two folders up, and SS6.3's stat generator looks for it under that name.</li>
+<li>Install Python 3.12 and Pillow (<code>pip install pillow</code>). The original toolkit shipped its own Python in
+  <code>runtime/</code>; the launchers use it when it is there and fall back to <code>python</code> on your PATH.</li>
+<li>Double-click <code>Launch-Unit-Viewer.bat</code>. Your browser opens <code>http://127.0.0.1:8757/</code>. Close the
+  black window to stop the viewer.</li>
+</ol>
+<p>From a command line, in the viewer's folder:</p>
+<pre><code>python viewer.py --mod &lt;your mod&gt;            # list mods/&lt;your mod&gt; live
+python viewer.py --mod ModA --mod ModB        # several mods
+python viewer.py --port 8758 --no-browser     # a second instance, no browser</code></pre>
+
+<h2 id="sources">Where the units come from</h2>
+<table>
+<thead><tr><th>Source</th><th>What it is</th></tr></thead>
+<tbody>
+<tr><td>Your mod (live)</td><td>Read straight from <code>mods/&lt;your mod&gt;/</code>, the folders you name with <code>--mod</code>
+  (default <code>SS6.3</code>). Edits to its files show up within a couple of seconds.</td></tr>
+<tr><td>Vanilla</td><td>The base game, read from its <code>packs/</code> without unpacking them.</td></tr>
+<tr><td>Library mods</td><td>Other mods' units, gathered into <code>&lt;game&gt;/UnitLibrary/&lt;Mod&gt;/</code>.</td></tr>
+</tbody>
+</table>
+<h3>Gathering another mod's units</h3>
+<p>The unit library keeps only what units need from a mod: the unit file, the model database, unit text, cards, the
+meshes, textures and sprites the model database names, animations, skeletons and the mount, projectile and engine
+files. That way you can delete a 10 GB mod and still browse its 500 units, or pull one of them into your own mod
+later.</p>
+<ol class="steps">
+<li>Unpack the mod into <code>mods/</code> (or anywhere).</li>
+<li>Drag its folder onto <code>Gather.bat</code>, or double-click it and pick the mod. The gatherer copies into a
+  temporary folder, verifies every file, and only then swaps the result into <code>UnitLibrary/&lt;Mod&gt;/</code>. The mod
+  itself is not changed.</li>
+<li>When you are happy, <code>Gather.bat --remove-source &lt;Mod&gt;</code> deletes the original. It refuses unless the
+  last gather verified, and it asks first.</li>
+</ol>
+
+<h2 id="browse">Browsing</h2>
+<ul>
+<li><strong>Search</strong> by name, type or faction, and pick a source. SS6.3's units also get menus for owning
+  faction, school and subregion.</li>
+<li><strong>Merge identical models</strong> (on by default) shows units whose visible model is the same mesh as one
+  row, across mods (for example "x13"). The panel lists every member; click one for its own card, text and stats.
+  Ships and artillery are never merged.</li>
+<li><strong>Models without a unit</strong> lists, per source, the model entries no unit uses: good for cleaning up.</li>
+<li><strong>Keys:</strong> <span class="kbd">Up</span>/<span class="kbd">Down</span> move between rows,
+  <span class="kbd">Left</span>/<span class="kbd">Right</span> between the members of a merged row,
+  <span class="kbd">Delete</span> marks the unit on screen "to delete" and moves on.</li>
+<li><strong>Deep links:</strong> <code>?source=SS6.3&amp;type=&lt;unit type&gt;</code> opens one unit;
+  <code>&amp;dark=1</code> sets dark mode.</li>
+</ul>
+
+<h2 id="models">Models, levels and animations</h2>
+<shot name="viewer-levels" how="Open a unit with three or more armour upgrade models">A unit's armour levels side by side, earliest on the left</shot>
+<ul>
+<li>A unit opens with <strong>all its armour upgrade models in one view</strong>, captioned L0, L1 and so on. Clicking an
+  officer shows all the officers side by side; the mount shows on its own.</li>
+<li>Drag to turn, use the wheel to zoom, and pick the level of detail and the faction skin. The light slider brightens
+  dark textures.</li>
+<li><strong>Animations:</strong> pick any slot the model's skeletons fill (walk, charge_attack, die_backward_1 ...) to play
+  it in place, with play/pause, speed and a scrub bar. Weapons and shields ride the hands.</li>
+</ul>
+<shot name="viewer-anim" how="Unit page, pick an attack animation, pause mid-swing">An animation paused mid-swing</shot>
+
+<h2 id="marks">Marks and comments</h2>
+<p>Nothing is changed in a mod while you click. Marks are saved in the viewer's <code>config/</code> folder and applied
+by a command when you are ready.</p>
+<table>
+<thead><tr><th>Mark</th><th>Saved in</th><th>Applied by</th></tr></thead>
+<tbody>
+<tr><td><strong>To delete</strong> (next to the name; <span class="kbd">Delete</span>)</td><td><code>config/to_delete.json</code></td>
+  <td><code>python gather.py --yeet</code>: library units lose their entry, cards and the model files only they used;
+  live and base-game units are only hidden.</td></tr>
+<tr><td><strong>= previous</strong> (under an upgrade level)</td><td><code>config/same_models.json</code></td>
+  <td><code>python gather.py --apply-same</code> (<code>--dry-run</code> first): the level reuses the previous level's
+  model and the copy is dropped when nothing else uses it.</td></tr>
+<tr><td><strong>Remove model from unit</strong></td><td><code>config/same_models.json</code></td>
+  <td>The same command: the model before it takes its levels.</td></tr>
+<tr><td><strong>Comment</strong> (box next to the name)</td><td><code>config/comments.json</code></td>
+  <td>Nothing: notes for yourself. Units with a comment show a pencil in the list.</td></tr>
+</tbody>
+</table>
+<p>The <code>--apply-same</code> step is written for SS6.3; point it at your mod by changing the folder in
+<code>gather.py</code>.</p>
+
+<h2 id="tags">Tags: describing units for the stat generator</h2>
+<shot name="viewer-tags" how="Unit page of a unit with picks, scrolled to the tag rows">The tag rows under a unit's name: armour per level, helmet, social class, training, homeland, species, nation</shot>
+<p>Tags describe what a unit <em>is</em>, so that its stats can be derived instead of typed in. The
+<a href="stats.html">stat generator</a> turns them into numbers. The rules are general; only the value lists are SS6.3's.</p>
+<table>
+<thead><tr><th>Row</th><th>Values (SS6.3)</th><th>Per armour level?</th></tr></thead>
+<tbody>
+<tr><td>Armour</td><td>none, leather, chainmail, scaled, lamellar, half plate, plate, advanced plate</td><td>yes</td></tr>
+<tr><td>Helmet</td><td>none, cap, half, full, advanced</td><td>yes</td></tr>
+<tr><td>Social class</td><td>slave, peasant, citizen, sellsword, soldier, noble</td><td>no</td></tr>
+<tr><td>Training kind</td><td>none, militia, professional, old guard</td><td>no</td></tr>
+<tr><td>Training level</td><td>none, recruit, professional, veteran, elite</td><td>no</td></tr>
+<tr><td>Homeland</td><td>grasslands, hills, mountains, riverside, rural, steppes, coast, desert, forest</td><td>no</td></tr>
+<tr><td>Species</td><td>your peoples (SS6.3: Commonwealth, Eneidain, Northmen, Europeans, Elves, Dwarves, Orcs ...)</td><td>no</td></tr>
+<tr><td>Nation</td><td>free text, up to 60 characters</td><td>no</td></tr>
+</tbody>
+</table>
+<h3>How a unit's tags are worked out</h3>
+<ol class="steps">
+<li><strong>Your pick wins.</strong> A ticked box is saved in <code>config/tags.json</code>.</li>
+<li><strong>Then the same body.</strong> Units that share a body model (the same mesh and body texture, with other
+  weapons) share their tags: a pick on one is the guess on the others, labelled "as on &lt;unit&gt;". Armour and helmet
+  are shared per level; social class, training kind, homeland and nation follow the unit's first body. Training level
+  and species are not shared. The body links come from <code>config/model_twins.json</code>, written by
+  <code>_session_tools/model_twins.py --apply</code>. Re-run it after you change models.</li>
+<li><strong>Then the guesses file.</strong> <code>config/tag_prefill.json</code> holds a guess for every unit. It is shown
+  ticked, so an untouched guess counts as accepted. Guesses can be flagged "not sure", and the list's tag menu finds
+  those.</li>
+<li><strong>Then the armour ladder.</strong> An armour level nobody filled is one step up the ladder from the level
+  before it, and its helmet is the one that goes with that armour, never worse than the level before.</li>
+</ol>
+<p>The one function that applies these rules is <code>effective()</code> in
+<a href="https://github.com/bambaryla-mods/m2ex-total-mod/blob/main/unit_viewer/unitlib/tags.py"><code>unitlib/tags.py</code></a>;
+anything that reads tags should go through it.</p>
+<div class="note"><p>Body sharing means one pick can move other units' tags. After you retag many units at once,
+compare the result with a backup of <code>config/tags.json</code>.</p></div>
+
+<h2 id="tiers">Tiers</h2>
+<p>Each unit can carry a tier, Militia, Professional, Elite or Royal, picked with the checkboxes by its name and saved in
+<code>config/tiers.json</code>. A pick overrides anything else. For SS6.3 units the viewer also derives a tier from the
+mod's own files (upgrade tables, recruit gates, the unit's name); that part is in <code>unitlib/ss63meta.py</code> and is
+specific to SS6.3.</p>
+
+<h2 id="stats">The stat tables mode</h2>
+<shot name="viewer-stat-tables" how="Mode menu: Stat tables, open the armour table, change a number">The stat tables mode: a table, the units each row reaches, and the preview</shot>
+<p>With SS6.3 as a source, the mode menu offers <strong>Stat tables</strong>: the stat generator's tables in a grid, with the
+number of units each row reaches and a preview a second after each edit. <strong>Save</strong> keeps the table,
+<strong>Save + write</strong> also writes the stats into the unit file, and <strong>Back to the old stats</strong> undoes
+the generator's writes. See the <a href="stats.html">Stat generator guide</a>.</p>
+
+<h2 id="adapt">Using it with your mod</h2>
+<ul>
+<li><strong>Browsing</strong> works for any mod: run <code>python viewer.py --mod &lt;your mod&gt;</code>.</li>
+<li><strong>Tags</strong> show for the units of the source named in the guesses file. Create
+  <code>config/tag_prefill.json</code> containing <code>{"source": "&lt;your mod&gt;", "units": {}}</code> and the tag rows
+  appear on your units. Change the value lists in <code>TAG_GROUPS</code> in <code>unitlib/marks.py</code>: the species
+  list in particular is SS6.3's. Saved picks whose value is no longer on a list are dropped when the viewer loads them.</li>
+<li><strong>Guesses</strong> are optional. Write <code>config/tag_prefill.json</code> with any script of your own
+  (<code>{"source": ..., "units": {"&lt;unit type, lower case&gt;": {"armour": "chainmail", ...}}}</code>).
+  SS6.3's <code>_session_tools/tag_prefill.py</code> is a worked example, with rules per faction.</li>
+<li><strong>SS6.3-only parts:</strong> the school and subregion filters and the derived tiers (<code>ss63meta.py</code>),
+  and the stat tables mode, which looks for SS6.3's <code>_session_tools</code>.</li>
+</ul>
+
+<h2 id="tests">Tests</h2>
+<p>From the viewer's folder:</p>
+<pre><code>python -m unittest tests.test_plan tests.test_lenient tests.test_gather tests.test_index tests.test_server tests.test_tags tests.test_ss63meta tests.test_stattables</code></pre>
+<p>Tests about specific library mods skip themselves while those mods aren't gathered. The <code>viewer_web/*test.html</code>
+pages drive the real page in a browser; some of them change the saved marks, so run them on a second instance
+(<code>--port 8758</code>) with copies of your config files.</p>
+
+<h2 id="license">License</h2>
+<p>The viewer is a cut-down and extended version of <strong>Medieval 2 GUI Toolkit</strong> v2.5.0 by ProJ-Yeet and the
+toolkit's contributors, under the <a href="https://github.com/bambaryla-mods/m2ex-total-mod/blob/main/unit_viewer/LICENSE">GNU
+GPL version 3</a>; see its <a href="https://github.com/bambaryla-mods/m2ex-total-mod/blob/main/unit_viewer/NOTICE">NOTICE</a>.
+Our changes (the viewer itself, the gatherer, the tags) are under the same license.</p>

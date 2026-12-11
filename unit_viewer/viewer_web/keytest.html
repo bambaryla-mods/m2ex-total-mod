@@ -1,0 +1,43 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>keytest</title></head>
+<body>
+<pre id="out">running</pre>
+<iframe id="f" src="/?source=OiM2_1550&type=ZK%20Bodyguard" style="width:1500px;height:1000px"></iframe>
+<script>
+/* Keyboard shortcuts, driven for real. Leaves the marks file as it found it. */
+const out = document.getElementById('out');
+const log = s => { out.textContent += '\n' + s; };
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+document.getElementById('f').addEventListener('load', async () => {
+  const w = document.getElementById('f').contentWindow, d = w.document;
+  w.addEventListener('error', e => log('ERROR ' + e.message + ' @' + e.lineno));
+  for(let i = 0; i < 200 && d.getElementById('u-name').textContent !== 'Cossack Hetman'; i++) await sleep(100);
+  const name = () => d.getElementById('u-name').textContent;
+  const cossack = {source: 'OiM2_1550', type: 'ZK Bodyguard'};
+  const isMarked = u => w.eval('isMarked')(u);   // a page const, not a window property
+  const key = k => d.body.dispatchEvent(new w.KeyboardEvent('keydown', {key: k, bubbles: true}));
+  const wasMarked = isMarked(cossack);
+  log('start: ' + name() + ' marked=' + wasMarked);
+  key('Delete'); await sleep(1500);
+  log('Delete -> now on "' + name() + '", Cossack marked=' + isMarked(cossack));
+  key('ArrowUp'); await sleep(1500);
+  log('ArrowUp -> "' + name() + '"');
+  key('Delete'); await sleep(1500);
+  log('Delete on a marked unit -> stays on "' + name() + '", marked=' + isMarked(cossack));
+  // typing in the search box must not mark anything
+  const q = d.getElementById('q'); q.focus();
+  q.dispatchEvent(new w.KeyboardEvent('keydown', {key: 'Delete', bubbles: true}));
+  await sleep(500);
+  log('Delete inside search box -> marked=' + isMarked(cossack));
+  q.blur();
+  // a merged row: right arrow walks its members
+  const row = [...d.querySelectorAll('#rows .item')].find(e => e.textContent.includes('×'));
+  if(row){ row.click(); await sleep(1500);
+    const before = name(); key('ArrowRight'); await sleep(1500);
+    log('merged row "' + before + '" ArrowRight -> "' + name() + '"'); }
+  if(isMarked(cossack) !== wasMarked) await w.setMarks([Object.assign({name: 'Cossack Hetman'}, cossack)], wasMarked);
+  log('restored: marked=' + isMarked(cossack));
+  document.title = 'done';
+});
+</script>
+</body></html>

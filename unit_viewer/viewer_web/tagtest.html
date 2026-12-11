@@ -1,0 +1,65 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>tagtest</title><style>body{margin:0}iframe{border:0}</style></head>
+<body>
+<iframe id="f" style="width:1500px;height:1000px"></iframe>
+<pre id="out">running</pre>
+<script>
+/* tag rows on the unit page: the guess shows ticked (pale, nothing saved), ticking another box picks it, unticking
+   the pick goes back to the guess, ticking the guess keeps it as a pick; nation is a text box. Leaves tags.json
+   as it found it. */
+const out = document.getElementById('out');
+const log = s => { out.textContent += '\n' + s; };
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const f = document.getElementById('f');
+const A = 'Gondor Infantry';
+f.src = '/?source=SS6.3&type=' + encodeURIComponent(A);
+f.addEventListener('load', async () => {
+  const w = f.contentWindow, d = w.document, $ = id => d.getElementById(id);
+  w.addEventListener('error', e => log('ERROR ' + e.message + ' @' + e.lineno));
+  w.alert = m => log('ALERT ' + m);
+  const mine = async () => (await (await fetch('/api/tags')).json()).tags
+      .filter(t => t.source === 'SS6.3' && t.type.toLowerCase() === A.toLowerCase());
+  const saved = async () => JSON.stringify((await mine()).map(t => t.group + '=' + t.value));
+  for(let i = 0; i < 200 && $('u-name').textContent === ''; i++) await sleep(100);
+  await sleep(300);
+  const before = await mine();
+  const row = g => d.querySelector(`#u-tags .tagrow[data-group="${g}"]`);
+  const box = (g, v) => row(g).querySelector(`input[data-value="${v}"]`);
+  const state = g => {
+    const r = row(g), t = r.querySelector('input[type=text]');
+    return `${g}: ` + (t ? `"${t.value}"` : [...r.querySelectorAll('input:checked')].map(b => b.dataset.value).join('+'))
+      + (r.classList.contains('unpicked') ? ' (pale)' : ' (strong)') + ` [${r.querySelector('.ts').textContent}]`;
+  };
+  log('rows shown: ' + !$('u-tags').hidden + ' | ' + [...d.querySelectorAll('#u-tags .tagrow')].map(r => state(r.dataset.group)).join(' | '));
+  log('saved at start ' + JSON.stringify(before.map(t => t.group + '=' + t.value)));
+  const guess = row('armour').querySelector('label.guessed input').dataset.value;
+  const other = guess === 'advplate' ? 'none' : 'advplate';
+  const click = async (g, v) => { box(g, v).click(); await sleep(600); };
+  await click('armour', other);
+  log(`pick ${other}: ` + state('armour') + ' | saved ' + await saved()
+      + ' | guess still marked: ' + row('armour').querySelector('label.guessed input').dataset.value);
+  await click('armour', other);
+  log('untick it: ' + state('armour') + ' | saved ' + await saved());
+  await click('armour', guess);
+  log('tick the guess: ' + state('armour') + ' | saved ' + await saved());
+  await click('armour', guess);
+  log('untick it: ' + state('armour') + ' | saved ' + await saved());
+  const nation = row('nation').querySelector('input[type=text]'), type = async v => {
+    nation.value = v; nation.dispatchEvent(new Event('change', {bubbles: true})); await sleep(600); };
+  log('nation suggestions: ' + d.querySelectorAll('#tags-nation option').length);
+  await type('  Test   Nation ');
+  log('type a nation: ' + state('nation') + ' | saved ' + await saved()
+      + ' | now suggested: ' + !!d.querySelector('#tags-nation option[value="Test Nation"]'));
+  await type('');
+  log('empty it: ' + state('nation') + ' | saved ' + await saved());
+  // a refused value: the row goes back and the page says so
+  const r = await fetch('/api/tags', {method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({source: 'SS6.3', type: A, group: 'armour', value: 'adamantium'})});
+  log('server refuses an unknown value: ' + r.status);
+  for(const t of before)                       // put back whatever the unit had
+    await fetch('/api/tags', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(t)});
+  log('file back to start: ' + (JSON.stringify(await mine()) === JSON.stringify(before) || await saved() === JSON.stringify(before.map(t => t.group + '=' + t.value))));
+  document.title = 'done';
+});
+</script>
+</body></html>

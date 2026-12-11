@@ -1,0 +1,72 @@
+<!-- title: Editing the campaign map -->
+<!-- nav: tools -->
+<h1>Editing the campaign map</h1>
+<p class="lead">The campaign map is a set of aligned TGA pictures that the game compiles into <code>map.rwm</code>. Every
+change is a coordinated edit of the region tiles and the high-resolution height, ground and climate pixels under them.
+The tools in <code>_session_tools/map/</code> do that work; this guide is the procedure around them.</p>
+
+<shot name="map-landbridge" how="Campaign map, zoom to the London-Bruges land bridge">A land bridge painted with landbridge.py, in game</shot>
+
+<h2>The layers</h2>
+<p>All in <code>data/world/maps/base/</code>. Sizes are SS6.3's original ones; the tools work at any scale.</p>
+<table>
+<thead><tr><th>File</th><th>Resolution</th><th>What a pixel means</th></tr></thead>
+<tbody>
+<tr><td><code>map_regions.tga</code></td><td>1 pixel per tile</td><td>The region colour (from <code>descr_regions.txt</code>). Black = settlement; white = port, on a water tile. Sea is (41,140,233).</td></tr>
+<tr><td><code>map_heights.tga</code></td><td>2 per tile, +1</td><td>Land is grey (v,v,v): coast 1-3, nearby land 6-11. Sea is blue.</td></tr>
+<tr><td><code>map_ground_types.tga</code></td><td>2 per tile, +1</td><td>Fixed colours: (0,128,0) fertile, (0,64,0) dense forest, (0,128,128) sparse forest, (64,64,64) impassable, (196,0,0) shallow sea ... <strong>An unknown colour crashes M2EX.</strong></td></tr>
+<tr><td><code>map_climates.tga</code></td><td>2 per tile, +1</td><td>Climate zones; copy the nearest land colour.</td></tr>
+<tr><td><code>map_features.tga</code></td><td>1 per tile</td><td>Rivers and cliffs; black is nothing.</td></tr>
+</tbody>
+</table>
+<p>Tile (x, row) covers the high-resolution block <code>[2x..2x+2] x [2row..2row+2]</code>. Game coordinates count rows
+from the bottom: <code>y = height - 1 - row</code>. Pillow loads TGAs top-down, so patch the bytes in place to keep the
+header; the <code>Tga</code> class in <code>landbridge.py</code> handles the orientation.</p>
+
+<h2>The procedure</h2>
+<ol class="steps">
+<li><strong>Locate.</strong> Find the regions' colours in <code>descr_regions.txt</code> and their tiles in
+  <code>map_regions.tga</code>. Print an ASCII grid of the area (one letter per region, <code>~</code> for sea) and plan in
+  tile coordinates.</li>
+<li><strong>Check what stands there.</strong> Search <code>descr_strat.txt</code> for characters, fleets and resources
+  near the target, so nothing ends up on the wrong terrain.</li>
+<li><strong>Back up</strong> the TGAs, <code>map.rwm</code> and any text file you will touch.</li>
+<li><strong>Paint all four layers:</strong> the region colour on the tiles; heights in the high-resolution block (coast 1,
+  the next ring 3, inland 6-13); ground and climate copied from the nearest land pixel. Never invent a ground colour.</li>
+<li><strong>Repair side effects:</strong> fill sea pockets the edit cut off, raise old shoreline heights that are now
+  inland (they show as ditches), and convert inland beach.</li>
+<li><strong>Validate:</strong> <code>python check_map.py &lt;base folder&gt; &lt;backup folder&gt;</code> must print
+  <code>RESULT: ok</code>.</li>
+<li><strong>Rebuild:</strong> delete <code>map.rwm</code>, launch, and check it comes back. Search
+  <code>system.log.txt</code> for <code>port</code>, <code>region</code> and <code>world_map</code>. Test on a new campaign,
+  not a save.</li>
+</ol>
+
+<h2>Recipes</h2>
+<table>
+<thead><tr><th>Task</th><th>How</th><th>Tool</th></tr></thead>
+<tbody>
+<tr><td>Land bridge</td><td>Make it 3 tiles wide and split it between the two regions so they share a border.</td><td><code>landbridge.py</code></td></tr>
+<tr><td>Fill a strait and add a region</td><td>Paint the land, then follow the new-region checklist below.</td><td><code>aland.py</code></td></tr>
+<tr><td>Irregular coast</td><td>Move the tile edge per column by -1 to +2 and roughen the high-resolution edge by 1 pixel. Straight edges look artificial.</td><td><code>aland_coast.py</code></td></tr>
+<tr><td>Port</td><td>A water tile whose high-resolution block is at most about 3/9 sea, open sea beyond, touching only its own region's land. Otherwise the log says "move this port ... it is in the sea" and the port is dropped.</td><td></td></tr>
+<tr><td>New regions from old ones</td><td>Carve new regions out of existing ones without moving other borders.</td><td><code>add_regions.py</code>, <code>carve_regions.py</code></td></tr>
+<tr><td>Double the map</td><td>The same world at twice the distances.</td><td><code>rescale2x.py</code></td></tr>
+<tr><td>New minimap</td><td>Render <code>radar_map1/2.tga</code> from the layers.</td><td><code>render_radar.py</code></td></tr>
+</tbody>
+</table>
+
+<h3>New region checklist</h3>
+<ol>
+<li><code>descr_regions.txt</code>: a new entry with an unused colour (copying a neighbour's lines works).</li>
+<li><code>descr_strat.txt</code>: a <code>settlement</code> block in the owner's section, plus a garrison character and army.</li>
+<li><code>data/text/imperial_campaign_regions_and_settlement_names.txt</code> (UTF-16): the province and settlement names.</li>
+<li><code>descr_regions_and_settlement_name_lookup.txt</code>: both keys.</li>
+<li><code>descr_mercenaries.txt</code>: add the region to a pool.</li>
+<li><code>descr_sounds_music_types.txt</code>: add it to a <code>regions</code> line.</li>
+</ol>
+
+<shot name="map-before-after" how="Render a before/after with the map tools (e.g. the mountain split pictures in _session_tools/map_layers)">A map edit, before and after, rendered by the tools</shot>
+
+<p>The full reference with every colour and the step-by-step procedure is in
+<a href="https://github.com/bambaryla-mods/m2ex-total-mod/tree/main/.claude/skills/editing-campaign-map"><code>.claude/skills/editing-campaign-map/</code></a>.</p>

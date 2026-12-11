@@ -61,12 +61,14 @@
 /.claude/*
 !/.claude/skills/
 
-# --- GitHub Pages site and workflow ---
+# --- Unit viewer: a copy of mods/Medieval2-GUI-Toolkit's code (GPLv3), kept in step by
+# _session_tools/sync_unit_viewer.py ---
+!/unit_viewer/
+
+# --- GitHub Pages site and workflow (site/build_site.py writes site/_site/) ---
 !/site/
 !/.github/
-# built by site/build_catalog.py in the Pages workflow
-/site/modules.html
-/site/catalog.html
+/site/_site/
 
 # --- Never commit these, wherever they are ---
 __pycache__/
@@ -114,3 +116,6 @@ _backup*/
 *.db
 *.bin
 *.sav
+
+# Screenshots for the guides (after the image patterns above, so they win)
+!/site/shots/*.png

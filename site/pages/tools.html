@@ -1,16 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tools guide - M2EX Total Mod scripts</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<header class="top"><div class="wrap"><a class="brand" href="index.html">M2EX Total Mod <span>scripts &amp; tools</span></a>
-<nav><a href="index.html">Overview</a><a href="plugin.html">Plugin guide</a><a href="modules.html">Modules</a><a href="tools.html" class="on">Tools guide</a><a href="catalog.html">Tool catalogue</a></nav></div></header>
-<main class="wrap">
-
+<!-- title: The Python tools -->
+<!-- nav: tools -->
 <h1>The Python tools</h1>
 <p class="lead"><code>_session_tools/</code> holds about a thousand Python scripts written while building SS6.3. They
 read and write the game's text and binary formats, edit the campaign map, import units from other mods, and generate
@@ -76,43 +65,21 @@ high-quality DXT5 textures (the <code>TEXCONV</code> constant) and Real-ESRGAN f
 </tbody>
 </table>
 
-<h3>Campaign map (<code>map/</code>)</h3>
-<p>The campaign map is a set of aligned TGA layers in <code>data/world/maps/base/</code>. Every change is a
-coordinated edit of the region tiles and the high-resolution height, ground and climate pixels under them.
-<code>landbridge.py</code> is the template for small edits, <code>add_regions.py</code> and
-<code>carve_regions.py</code> add regions, <code>rescale2x.py</code> doubles the map, <code>check_map.py</code>
-validates an edit against a backup, and <code>render_radar.py</code> redraws the minimap. After an edit, delete
-<code>map.rwm</code> so the game rebuilds it.</p>
-<p>The full procedure, the layer table and a checklist for adding a region are in
-<a href="https://github.com/bambaryla-mods/m2ex-total-mod/tree/main/.claude/skills/editing-campaign-map"><code>.claude/skills/editing-campaign-map/</code></a>.</p>
-
-<h3>Unit models (<code>unit_models/</code>)</h3>
-<p>Tools for taking existing models apart and putting new units together: removing a lance or shield, moving a weapon
-from one model to another, turning sword infantry into gunmen (<code>build_gunmen.py</code>, then
-<code>install_gunmen.py --dry</code>), fixing invisible horses (<code>fix_mount_factions.py</code>), repairing distance
-sprites (<code>sprite_fix.py</code>), cutting unit cards from screenshots (<code>make_cards.py</code>), and adding new
-unit names to the compiled sound pack (<code>events_patch.py</code>).</p>
-<p>The procedure and the file-format reference are in
-<a href="https://github.com/bambaryla-mods/m2ex-total-mod/tree/main/.claude/skills/editing-unit-models"><code>.claude/skills/editing-unit-models/</code></a>.</p>
+<h3>Guides for the larger tool sets</h3>
+<div class="cards">
+  <a class="card" href="map.html"><strong>Campaign map</strong><span><code>map/</code>: land bridges, new regions, coastlines, validation.</span></a>
+  <a class="card" href="models.html"><strong>Unit models</strong><span><code>unit_models/</code>: meshes, textures, modeldb, gunmen, cards.</span></a>
+  <a class="card" href="stats.html"><strong>Stat generator</strong><span><code>stat_generator/</code>: stats from tags and tables.</span></a>
+  <a class="card" href="viewer.html"><strong>Unit viewer</strong><span><code>unit_viewer/</code>: browse, compare and tag units.</span></a>
+</div>
 
 <h3>Plugin data generators (<code>gen_*.py</code>)</h3>
 <p>These read the game's text files and write the <code>*_data.nut</code> modules the plugin loads. Examples:
 <code>gen_realms.py</code> (regions, provinces, realm clusters), <code>gen_recruit_filter.py</code> (recruitment groups),
 <code>gen_event_schedule.py</code> (the upcoming-events panel), <code>gen_unit_upgrades.py</code> (upgrade chains),
 <code>gen_merc_pools.py</code> (per-province mercenary pools) and <code>gen_cw_name_pools.py</code> (name pools). The
-header of each data module names the tool that wrote it.</p>
-
-<h3>Stat generator (<code>stat_generator/</code>)</h3>
-<p>Works out every unit's fighting stats on the vanilla scale from descriptive tags (armour, training, social rank,
-species, nation, weapon, mount). All the numbers are editable CSV tables in <code>stat_generator/tables/</code>.</p>
-<pre><code>cd _session_tools
-python -m stat_generator                 # dry run: out/sheet.csv, analysis.md, spot_checks.md
-python -m stat_generator --write         # write stats and prices into the unit file and mercenary costs
-python -m stat_generator --undo          # put the values from before the first write back</code></pre>
-<p>It needs two things that are not in this repository: a vanilla <code>export_descr_unit.txt</code> in
-<code>_session_tools/vanilla_reference/</code> (copy it from your own game), and the unit tags, which it reads from
-the separate Medieval2-GUI-Toolkit unit viewer (<code>unitlib</code>). Without the viewer, use the code and the tables
-as a reference.</p>
+header of each data module names the tool that wrote it, and the <a href="features.html">Features</a> guide lists the
+generators each feature needs.</p>
 
 <h2 id="formats">File-format lessons</h2>
 <ul>
@@ -146,8 +113,3 @@ as a reference.</p>
 another mod, adding a set of nations, or renaming ids across every file. They are records more than reusable tools.
 For a recipe like "import a unit from mod X", look at how one of them copies the model files, the modeldb entry,
 the EDU and EDB lines, the text and the cards. Most of the steps carry over to other mods.</p>
-
-</main>
-<footer class="wrap"><a href="https://github.com/bambaryla-mods/m2ex-total-mod">Source on GitHub</a></footer>
-</body>
-</html>
