@@ -1,0 +1,118 @@
+<!-- title: Gunmen from any infantry -->
+<!-- nav: tools -->
+<h1>Gunmen from any infantry</h1>
+<p class="lead"><code>build_gunmen.py</code> turns a sword-and-shield (or spear, or crossbow) infantry model into a gunman
+with a sidearm. It copies a gun from one model into another, packs the gun's texture into free space of the target's
+own sheets, and rewires the weapon groups. No 3D editor is needed, and the target's own art is never moved.
+<code>register_gunmen.py</code> then adds the result to your mod's <code>battle_models.modeldb</code>.</p>
+
+<shot name="gunmen-before-after" how="python texpreview.py on the source model and on the built one">A Dale swordsman (left) and the gunman built from it: a bandolet as the primary weapon, his own sword as the sidearm</shot>
+
+<h2>What you need</h2>
+<ul>
+<li>Python 3 with <code>numpy</code> and <code>Pillow</code>.</li>
+<li>The folder <code>_session_tools/unit_models/</code> from this repository. The two scripts use <code>m2mesh.py</code>,
+  <code>modeldb.py</code> and <code>texio.py</code> next to them; <code>texpreview.py</code> is for checking the result.</li>
+<li>Your mod's <code>data</code> folder, with the source model and the gun donor in it (both as files and, unless your
+  recipe names every file, as modeldb entries).</li>
+</ul>
+
+<h2>How it works</h2>
+<ol class="steps">
+<li><strong>The gun.</strong> Every triangle of the donor's gun group is copied. Vertices bound to the right hand or the
+  weapon bones are shifted by the difference between the two models' right hands, so the gun lands in the new hand.</li>
+<li><strong>Its texture.</strong> The gun's art is read from the donor sheet that the UV rule names (u &lt; 0.5 body,
+  u &ge; 0.5 attachment) and pasted into texels that no triangle of the target uses: a copy of the target's attachment
+  sheet first, then a copy of its body sheet. If an island does not fit, it is shrunk to 75, 60 or 50 percent.</li>
+<li><strong>The groups.</strong> Every <code>primaryactive*</code> group becomes the gun. The target's sword moves into its
+  shield groups, which become <code>secondaryactive0</code>; shield belts are hidden. A target that already has a
+  sidearm keeps it and loses its shields. No group is added or removed, so the mesh stays valid.</li>
+<li><strong>The mount.</strong> The manifest carries the donor's skeletons (for example <code>MTW2_Musket</code> with
+  <code>MTW2_Non_Shield</code> as the secondary), so the new model shoots like the donor and fights like a swordsman.</li>
+</ol>
+
+<h2>Step by step</h2>
+<ol class="steps">
+<li><strong>Find the gun group.</strong> List the donor's groups and look for the gun (a <code>primaryactive</code>
+  group, usually the longest weapon). The last column says which sheet its art is on.
+<pre><code>python build_gunmen.py &lt;mod&gt;/data --groups unit_models/_Units/&lt;folder&gt;/&lt;donor&gt;_lod0.mesh</code></pre></li>
+<li><strong>Write a recipe.</strong> A JSON file with your guns and your targets. A target is
+  <code>[source modeldb entry, faction whose textures to use, gun]</code>, plus an optional options object.
+<pre><code>{
+  "guns": {
+    "my_musket": {
+      "mesh":  "unit_models/_Units/handgunners/handgunners_lod0.mesh",
+      "group": "musket_1",
+      "att":   "unit_models/_Units/handgunners/handgunners_att.texture",
+      "body":  "unit_models/_Units/handgunners/handgunners_body.texture",
+      "mount": {"type": "None", "pskel": "MTW2_Musket", "sskel": "MTW2_Non_Shield",
+                "pri": ["MTW2_Musket_Primary"], "sec": ["MTW2_Sword_Primary"]}
+    }
+  },
+  "targets": {
+    "town_militia_musket": ["town_militia", "england", "my_musket"],
+    "orc_musket":          ["orc_warriors", "mordor", "my_musket", {"tint": "dark"}]
+  }
+}</code></pre>
+  A gun needs <code>mesh</code> and <code>group</code>. Give <code>body</code>, <code>att</code> and <code>mount</code>,
+  or give <code>model</code> (its modeldb entry) and the script takes whatever is missing from there. Normal maps are
+  found next to the diffuse sheet (<code>_diff</code> to <code>_norm</code>, or <code>_normal</code>); name them with
+  <code>body_norm</code> / <code>att_norm</code> when they live elsewhere. Add <code>sec_group</code> when the donor's
+  sidearm should come along too (a bayonet, a sabre).</li>
+<li><strong>Check it.</strong> <code>--no-builtin</code> drops the recipes this repository ships for its own mod.
+<pre><code>python build_gunmen.py &lt;mod&gt;/data --list --no-builtin --recipes my_guns.json</code></pre>
+  Every target says <code>ok</code> or why it cannot be built: a missing model entry, mesh, texture or group.</li>
+<li><strong>Build</strong> into a staging folder. <code>--prefix</code> is where the files will live under
+  <code>data/</code>; every path in the manifest uses it.
+<pre><code>python build_gunmen.py &lt;mod&gt;/data stage --no-builtin --recipes my_guns.json --prefix unit_models/_Units/my_guns</code></pre></li>
+<li><strong>Look at it</strong> before it goes near the game, once per weapon:
+<pre><code>python texpreview.py stage/town_militia_musket_lod0.mesh &lt;body sheet&gt; stage/town_militia_musket_att_diff.texture gun.png primary
+python texpreview.py stage/town_militia_musket_lod0.mesh &lt;body sheet&gt; stage/town_militia_musket_att_diff.texture sword.png secondary</code></pre>
+  The body and attachment sheets to use are in <code>stage/manifest.json</code>.</li>
+<li><strong>Register the models.</strong> Name every faction that will field the unit, plus <code>merc</code> if it can be
+  hired. Run it with <code>--dry</code> first.
+<pre><code>python register_gunmen.py &lt;mod&gt;/data stage --factions england,merc,slave --dry
+python register_gunmen.py &lt;mod&gt;/data stage --factions england,merc,slave</code></pre>
+  It copies the files into place, appends one modeldb entry per model (the source's LOD distance and flags, your
+  sheets, the donor's mount) and keeps a <code>.before_gunmen</code> backup of the modeldb.</li>
+<li><strong>Make it a unit.</strong> Point a unit's <code>soldier</code> line and every <code>armour_ug_models</code> entry
+  at the new model, add recruit lines, text and cards as described in <a href="models.html">Editing unit models</a>.
+  Give the unit a gun's projectile and sounds; <code>events_patch.py</code> adds the unit to the sound pack so it does
+  not fire bow sounds.</li>
+<li><strong>Test in a custom battle.</strong> Shoot, then let the men draw their sidearm.</li>
+</ol>
+
+<h2>Options</h2>
+<p>The optional fourth item of a target.</p>
+<table>
+<thead><tr><th>Option</th><th>Use</th></tr></thead>
+<tbody>
+<tr><td><code>"tint": "dark"</code> / <code>"gold"</code></td><td>Recolour the pasted gun: blackened iron for orcs, warm gilding for elves.</td></tr>
+<tr><td><code>"hide": [names]</code></td><td>Hide groups by name or category: quivers, pavises, slung crossbows.</td></tr>
+<tr><td><code>"cats": {"Sword": "pri", "Shield": "shield"}</code></td><td>For models with non-standard category names: say which is the primary weapon, the sidearm or the shield.</td></tr>
+<tr><td><code>"gun_hip": false</code></td><td>Drop the donor's pelvis-bound triangles (a scabbard or powder flask on the gun group).</td></tr>
+<tr><td><code>"grip": true</code></td><td>Also shift the gun across its length so it passes through the target's fist where the old weapon did.</td></tr>
+<tr><td><code>"keep_shields": true</code></td><td>Only replace the primary weapon; shields stay (spear-and-shield units).</td></tr>
+<tr><td><code>"sidearm": true</code></td><td>With <code>keep_shields</code> and a donor <code>sec_group</code>: give a target without a sidearm the donor's.</td></tr>
+<tr><td><code>"sec_drop_bones": [5]</code></td><td>Remove triangles bound to these bones from a kept sidearm group (a crossbow slung on the back).</td></tr>
+</tbody>
+</table>
+
+<h2>When it fails</h2>
+<table>
+<thead><tr><th>Message or symptom</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td><code>no group 'x'</code></td><td>The group name is wrong; the message lists the donor's groups.</td></tr>
+<tr><td><code>no room for gun island even at 50%</code></td><td>The target's sheets are full. Use a target with a larger attachment sheet, or a donor with a smaller gun.</td></tr>
+<tr><td><code>gun triangle straddles u=0.5</code></td><td>A donor triangle samples both sheets; the donor is broken for this purpose. Pick another.</td></tr>
+<tr><td><code>no primary weapon group</code></td><td>The target names its weapon differently: map it with <code>cats</code>.</td></tr>
+<tr><td>Gun floats beside the hand</td><td>Try <code>"grip": true</code>; check that both models use the same skeleton family.</td></tr>
+<tr><td>Gun shows garbage or faces</td><td>Read the texture rule on <a href="models.html">Editing unit models</a>; preview with <code>texpreview.py</code>.</td></tr>
+<tr><td>Fatal assert about a missing <code>merc</code> texture</td><td>The unit can be hired but the model has no <code>merc</code> line: register again with <code>merc</code> in <code>--factions</code>.</td></tr>
+</tbody>
+</table>
+
+<div class="note"><p>Build from models that stay in your mod. If a later cleanup deletes the source or the donor, the
+recipe can no longer be rebuilt (the units already built keep working). <code>--db</code> reads names from an older copy
+of the modeldb, which helps as long as the files themselves are still on disk; <code>--list</code> says which recipes
+are affected.</p></div>

@@ -1,6 +1,6 @@
 # Screenshots for the guides
 
-37 of 38 taken. Save each as `site/shots/<name>.png` (PNG, cropped to the feature, at most 1600 px wide), then run `python site/build_site.py`. This file is rewritten by that build.
+38 of 39 taken. Save each as `site/shots/<name>.png` (PNG, cropped to the feature, at most 1600 px wide), then run `python site/build_site.py`. This file is rewritten by that build.
 
 | Done | File | Page | What to show | How to get it on screen |
 |---|---|---|---|---|
@@ -33,6 +33,7 @@
 | x | `unit-names.png` | features | Regiment names on the unit cards | Select an army; hover a unit card |
 | x | `unit-upgrade.png` | features | The upgrade window: the unit, what it becomes, the price | Right-click a unit card, click Upgrade |
 | x | `unsworn.png` | features | Unsworn generals and the ones with a higher bodyguard tier open | Army window, [Unsworn & upgrades] |
+| x | `gunmen-before-after.png` | gunmen | A Dale swordsman (left) and the gunman built from it: a bandolet as the primary weapon, his own sword as the sidearm | python texpreview.py on the source model and on the built one |
 | x | `map-before-after.png` | map | A mountain split along the Urals, before (left) and after (right): the border now follows the ridge | Render a before/after with the map tools (e.g. the mountain split pictures in _session_tools/map_layers) |
 | x | `map-landbridge.png` | map | A land bridge painted with landbridge.py, in game | Campaign map, zoom to the London-Bruges land bridge |
 | x | `model-ingame.png` | models | Units built with the model tools, in battle | Custom battle with a unit built by the model tools, zoom in on a soldier |

@@ -19,7 +19,7 @@ Units are `.mesh` files (Boost binary), `.texture` files (a 48-byte header plus 
    - **Drop equipment:** set the category to an unused name (`nolance`, `noshieldbelts`) and the triangles to one degenerate triangle.
    - **Promote the secondary weapon:** rename `secondaryactiveN` to `primaryactiveN` and set the modeldb mount to a single skeleton (e.g. `MTW2_HR_Sword`, secondary `''`).
    - **Infantry → gunman:** this is solved generically.
-     1. Add a line to `TARGETS` (and a gun to `GUNS` if new) in `build_gunmen.py`. Run it, then check the `texpreview` renders.
+     1. Add a line to `TARGETS` (and a gun to `GUNS` if new) in `build_gunmen.py`, or put them in a `--recipes` JSON file. `--list` says what can be built and why not; `--groups <mesh>` lists a donor's groups. Run it, then check the `texpreview` renders.
      2. Add the unit to `UNITS` in `install_gunmen.py`. Run it with `--dry` first.
      - **Guns:** `musket`, `bandolet`, `rifle` (Greystokes, bayonet secondary) and `thunderer` (axe secondary). The last two bring their own secondary group.
      - **Slots:** the gun replaces every primary group. The sidearm goes into the shield groups, or into the target's own `secondaryactive` groups.

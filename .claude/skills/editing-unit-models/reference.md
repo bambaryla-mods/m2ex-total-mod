@@ -9,7 +9,7 @@
 | `texpreview.py` | Textured preview using the u = 0.5 rule (back, side and three-quarter views; primary or secondary mode). |
 | `render.py` | Flat-colour preview by group category (red = primary, yellow = secondary, blue = shield). Good for geometry. |
 | `build_meshes.py` | The worked example for both units. It includes island packing and coverage masking. |
-| `build_gunmen.py` | Generic gunman builder. `TARGETS` = model → (source modeldb entry, texture faction, gun). `GUNS` = musket (Ostland `svet_prost_1`, MTW2_Musket) and bandolet (wybraniecka `arquebus_32`, MTW2_Fast_Arquebus). Packs into the attachment copy first, then the body copy, and writes `manifest.json`. |
+| `build_gunmen.py` | Generic gunman builder. `TARGETS` = model → (source modeldb entry, texture faction, gun). `GUNS` = musket (Ostland `svet_prost_1`, MTW2_Musket) and bandolet (`gun_1` of the built `dale_bandolet` since 2026-12-11, when the original donor wybraniecka was gone; MTW2_Fast_Arquebus), plus rifle and thunderer. `--list`, `--groups`, `--recipes`, `--db`, `--prefix`; `register_gunmen.py` adds built models to any mod's modeldb. Site guide: site/pages/gunmen.html. Packs into the attachment copy first, then the body copy, and writes `manifest.json`. |
 | `install_gunmen.py` | Installs the manifest: modeldb, EDU (clones Gondor Arquebusiers), EDB (next to the Gondor Arquebusiers lines), text and cards. Backups go to `data/_backup_gunmen_2026-11-09/`. |
 | `install.py` | The worked example for modeldb, EDU, EDB, text and UI cards, with backups and a `--dry` option. |
 

@@ -1,5 +1,17 @@
 """Generic "sword-and-shield infantry -> gunman with sword sidearm" builder (the Gondor Arquebusier recipe).
-usage: python build_gunmen.py <SS6.3/data> <out_dir> [name ...]     (no names = all TARGETS)
+usage: python build_gunmen.py <mod>/data <out_dir> [name ...] [options]    (no names = every buildable target)
+       python build_gunmen.py <mod>/data --list [--recipes FILE]          (what can be built, and why not)
+       python build_gunmen.py <mod>/data --groups <data-relative .mesh>   (a model's groups: category, name, sheet)
+options:
+  --recipes FILE   JSON {"guns": {...}, "targets": {...}} merged over the built-in GUNS / TARGETS below
+                   (a target is [source modeldb entry, faction, gun] or [entry, faction, gun, {opts}])
+  --db FILE        an extra battle_models.modeldb to look names up in when the live one lacks them (repeatable),
+                   e.g. a backup made before a model cleanup; the mesh and texture files must still exist
+  --no-builtin     drop the built-in SS6.3 targets (the built-in guns stay available)
+  --prefix PATH    where the written files will live under data/ (default unit_models/_Units/ss63_custom/);
+                   the manifest's paths use it
+A gun donor needs its mesh and group; body/att sheets and the mount come from the recipe when given, else from
+the donor's modeldb entry. Only the sheets the gun's triangles actually sample are read.
 
 Per target:
   * gun vertices are copied from the gun source mesh (whole gun group, incl. its hip-bound bits),
@@ -27,18 +39,22 @@ GUNS = {
                    att="unit_models/_Units/warhammer/empire/model/PROVINCES/attachmentsets/Att_ostland_infantry_diff.texture",
                    mount=dict(type="None", pskel="MTW2_Musket", sskel="MTW2_Non_Shield",
                               pri=["MTW2_Musket_Primary"], sec=["MTW2_Sword_Primary"])),
-    # Pospolite Ruszenie with Bandolety (default model wybraniecka): shorter arquebus, art on its BODY sheet
-    "bandolet": dict(model="wybraniecka", mesh="unit_models/_Units/Poland/wybraniecka_lod0.mesh", group="arquebus_32",
-                     body="unit_models/_Units/Poland/textures/wybraniecka.texture",
-                     att="unit_models/_Units/Weapons/h_weapons.texture",
+    # the short Polish bandolet. Its first donor (Pospolite Ruszenie's wybraniecka model) went in the 2026-12-05 model
+    # cleanup; dale_bandolet, which this script built from it, carries the same gun (hip parts already dropped) and is
+    # still in use, so it is the donor now (2026-12-11).
+    "bandolet": dict(model="dale_bandolet", mesh="unit_models/_Units/ss63_custom/dale_bandolet_lod0.mesh", group="gun_1",
+                     body="unit_models/_Units/EN_Lmail_Hmail/textures/swordsmen_dale.texture",
+                     body_norm="unit_models/_Units/EN_Lmail_Hmail/textures/swordsmen_normal.texture",
+                     att="unit_models/_Units/ss63_custom/dale_bandolet_att_diff.texture",
                      mount=dict(type="None", pskel="MTW2_Fast_Arquebus", sskel="MTW2_Non_Shield_Fast",
-                                pri=["MTW2_Arquebus_Primary"], sec=["MTW2_Sword_Primary"]), drop_hip=True),
-    # bandolet + wybraniecka's own sabre as sidearm (for targets without a sword, e.g. spearmen). Keeps the hip parts:
-    # sheathed sabre while shooting, empty scabbard in melee - like the Pospolite bandolet man.
-    "bandolet_sabre": dict(model="wybraniecka", mesh="unit_models/_Units/Poland/wybraniecka_lod0.mesh", group="arquebus_32",
-                           sec_group="scimitar secondary_3",
-                           body="unit_models/_Units/Poland/textures/wybraniecka.texture",
-                           att="unit_models/_Units/Weapons/h_weapons.texture",
+                                pri=["MTW2_Arquebus_Primary"], sec=["MTW2_Sword_Primary"])),
+    # bandolet + a sword as sidearm, for targets without one (e.g. spearmen). Was wybraniecka's sabre with its
+    # scabbard; now dale_bandolet's sword (2026-12-11, same reason as above).
+    "bandolet_sabre": dict(model="dale_bandolet", mesh="unit_models/_Units/ss63_custom/dale_bandolet_lod0.mesh", group="gun_1",
+                           sec_group="sword_secondary_1",
+                           body="unit_models/_Units/EN_Lmail_Hmail/textures/swordsmen_dale.texture",
+                           body_norm="unit_models/_Units/EN_Lmail_Hmail/textures/swordsmen_normal.texture",
+                           att="unit_models/_Units/ss63_custom/dale_bandolet_att_diff.texture",
                            mount=dict(type="None", pskel="MTW2_Fast_Arquebus", sskel="MTW2_Non_Shield_Fast",
                                       pri=["MTW2_Arquebus_Primary"], sec=["MTW2_Sword_Primary"])),
     # Greystokes Riflemen: rifle in hand (primary) + the same rifle with bayonet used as a pike (secondary).
@@ -89,7 +105,7 @@ TARGETS = {  # new model name: (source modeldb entry, faction whose textures to 
     # replaced after testing at the user's request: uruk_hai_arquebus -> uruk_hai_rifle, thorn_arquebus -> thorn_rifle,
     # lorien_rifle -> lorien_bandolet
 }
-# opts: gun_hip=False drops the gun group's pelvis-bound triangles (the bandolet's are wybraniecka's scabbard;
+# opts: gun_hip=False drops the gun group's pelvis-bound triangles (the first bandolet donor carried a scabbard there;
 #       guns with drop_hip=True default to that). cats: non-standard category -> role ("pri", "sec", "shield").
 #       hide: group names or categories to hide (one degenerate triangle, category renamed).
 #       extra_into: target group that receives the gun's G['extra'] donor groups (quiver etc.), appended triangles.
@@ -217,20 +233,66 @@ def grip_shift(tm, sm, gun_tris, cap=0.08):
     return (shift if np.linalg.norm(shift) <= cap else np.zeros(3)).astype('<f4')
 
 
-def build(data, out, name):
+class BuildError(Exception):
+    """a recipe that cannot be built as things stand (missing model entry, file or group): the message says why"""
+
+
+def load_db(data, extra=()):
+    """modeldb names -> entry: the live battle_models.modeldb first, then each extra file for names it lacks"""
+    E = {}
+    for path in [norm_path(data, "unit_models/battle_models.modeldb")] + list(extra):
+        t = open(path, encoding="latin-1", newline="").read()
+        for e in parse(t)[2]:
+            E.setdefault(e['name'], e)
+    return E
+
+
+def target_sheets(te, fac):
+    """(body diffuse, body normal, sprite), (att diffuse, att normal) of a source entry for one faction; the entry's
+    first faction when it has no lines for `fac`"""
+    texd = {f: (a, b, s) for f, a, b, s in te['tex']}; attd = {f: (a, b) for f, a, b, _ in te['att']}
+    return texd.get(fac) or next(iter(texd.values())), attd.get(fac) or next(iter(attd.values()))
+
+
+def check(data, E, name):
+    """why `name` cannot be built, or None. Cheap: names and files only, no mesh is read."""
+    if name not in TARGETS:
+        return f"no target named {name!r} (see --list)"
+    src_entry, fac, gun_key, *rest = TARGETS[name]
+    if gun_key not in GUNS:
+        return f"unknown gun {gun_key!r}"
+    G = GUNS[gun_key]
+    if src_entry not in E:
+        return f"source model {src_entry!r} is not in the modeldb"
+    if not os.path.exists(norm_path(data, E[src_entry]['lods'][0][0])):
+        return f"source mesh missing: {E[src_entry]['lods'][0][0]}"
+    for p in [*target_sheets(E[src_entry], fac)[0][:2], *target_sheets(E[src_entry], fac)[1]]:
+        if not os.path.exists(norm_path(data, p)):
+            return f"source texture missing: {p}"
+    if not os.path.exists(norm_path(data, G['mesh'])):
+        return f"gun donor mesh missing: {G['mesh']}"
+    if not (G.get('body') and G.get('att') and G.get('mount')) and G.get('model') not in E:
+        return f"gun donor {G.get('model')!r} is not in the modeldb (give body, att and mount in the recipe instead)"
+    return None
+
+
+def build(data, out, name, E, prefix="unit_models/_Units/ss63_custom/"):
+    why = check(data, E, name)
+    if why:
+        raise BuildError(f"{name}: {why}")
     src_entry, fac, gun_key, *rest = TARGETS[name]
     opts = rest[0] if rest else {}
     G = GUNS[gun_key]
-    t = open(norm_path(data, "unit_models/battle_models.modeldb"), encoding="latin-1", newline="").read()
-    E = {e['name']: e for e in parse(t)[2]}
     te = E[src_entry]
-    texd = {f: (a, b, s) for f, a, b, s in te['tex']}; attd = {f: (a, b) for f, a, b, _ in te['att']}
-    tex = texd.get(fac) or next(iter(texd.values()))          # fall back to the entry's first faction
-    att = attd.get(fac) or next(iter(attd.values()))
-    ge = E[G['model']]
+    tex, att = target_sheets(te, fac)
+    ge = E.get(G.get('model'))                                    # only needed for what the recipe leaves out
     mount = G.get('mount') or {k: (list(v) if isinstance(v, list) else v) for k, v in ge['mounts'][0].items()}
 
     tm = Mesh(norm_path(data, te['lods'][0][0])); sm = Mesh(norm_path(data, G['mesh']))
+    for key in ('group', 'sec_group'):
+        if G.get(key) and not any(g.name == G[key] for g in sm.groups):
+            raise BuildError(f"{name}: gun donor {G['mesh']} has no group {G[key]!r} "
+                             f"(it has: {', '.join(g.name for g in sm.groups)})")
     assert sm.narr == 7 and tm.narr in (5, 7)                 # 5-array targets just drop tangent/binormal
     SB = sm.bone_idx(); SUV = np.frombuffer(sm.array(0), '<f4').reshape(-1, 2)
     TUV = np.frombuffer(tm.array(0), '<f4').reshape(-1, 2).copy()
@@ -249,13 +311,24 @@ def build(data, out, name):
     moved = gun.tris + (sec_src.tris if sec_src else []) + extra_src_tris
     need = sorted({i for tr in moved for i in tr})
 
-    # source sheets (diffuse + normal), indexed by half: 0 body, 1 att
+    # source sheets (diffuse + normal), indexed by half: 0 body, 1 att. Only the halves the moved triangles sample
+    # are read (2026-12-11: the musket's art is all on its attachment sheet, and its body normal map is gone).
+    halves = {int(SUV[tr[0], 0] >= 0.5) for tr in moved}
     S = {}
-    for half, key, fb in ((0, 'body', ge['tex'][0][1:3]), (1, 'att', ge['att'][0][1:3])):
-        d, n = (norm_path(data, G[key]), None) if G.get(key) else (norm_path(data, fb[0]), norm_path(data, fb[1]))
+    for half, key in ((0, 'body'), (1, 'att')):
+        if half not in halves:
+            continue
+        if G.get(key):
+            d, n = norm_path(data, G[key]), None
+        else:
+            fb = (ge['tex'][0][1:3] if half == 0 else ge['att'][0][1:3])
+            d, n = norm_path(data, fb[0]), norm_path(data, fb[1])
         if G.get(key + '_norm'):                  # explicit normal map (2026-11-23: shared sheets like LN_peasant_normal)
             n = norm_path(data, G[key + '_norm'])
-        S[half] = (texio.load(d)[0], texio.load(n or normal_of(d))[0])
+        try:
+            S[half] = (texio.load(d)[0], texio.load(n or normal_of(d))[0])
+        except FileNotFoundError as e:
+            raise BuildError(f"{name}: gun donor {key} sheet: {e}")
     # target sheets: copies we may write into
     T = {}
     for half, (dpath, npath) in ((0, tex[:2]), (1, att)):
@@ -421,20 +494,80 @@ def build(data, out, name):
             dn, nn = f"{name}_{key}_diff.texture", f"{name}_{key}_norm.texture"
             texio.save(os.path.join(out, dn), tt['diff'], tt['hdr'])
             texio.save(os.path.join(out, nn), tt['norm'], tt['nhdr'])
-            textures[key] = ["unit_models/_Units/ss63_custom/" + dn, "unit_models/_Units/ss63_custom/" + nn]
+            textures[key] = [prefix + dn, prefix + nn]
         else:
             textures[key] = list(tt['src'])
     print(f"{name}: from {src_entry} ({fac}) + {gun_key}; +{len(need)} verts, {len(todo)} islands -> "
-          f"{'+'.join(k for k in ('body', 'att') if textures[k][0].startswith('unit_models/_Units/ss63_custom'))}; "
+          f"{'+'.join(k for k in ('body', 'att') if textures[k][0].startswith(prefix))}; "
           f"{len(prim)} gun groups, {len(slots) or len(secs)} secondary groups, {len(spare) + len(R.get('hide', []))} hidden;"
           f" delta {np.round(delta, 3)}")
-    return dict(name=name, src_entry=src_entry, gun=gun_key, sidearm=sidearm, mesh="unit_models/_Units/ss63_custom/" + os.path.basename(mesh_out),
+    return dict(name=name, src_entry=src_entry, gun=gun_key, sidearm=sidearm, mesh=prefix + os.path.basename(mesh_out),
                 body=textures['body'], att=textures['att'], sprite=tex[2], mount=mount)
 
 
+def load_recipes(path):
+    """merge a JSON recipe file over GUNS / TARGETS (targets as lists: entry, faction, gun[, opts])"""
+    r = json.load(open(path, encoding="utf-8"))
+    GUNS.update(r.get("guns", {}))
+    TARGETS.update({k: tuple(v) for k, v in r.get("targets", {}).items()})
+
+
+def main(argv):
+    import argparse
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("data", help="the mod's data folder")
+    ap.add_argument("out", nargs="?", help="folder for the built files and manifest.json")
+    ap.add_argument("names", nargs="*", help="targets to build (none = every buildable one)")
+    ap.add_argument("--list", action="store_true", help="list the targets and whether each can be built")
+    ap.add_argument("--groups", metavar="MESH", help="print the groups of a data-relative .mesh (to find a gun group)")
+    ap.add_argument("--recipes", help="JSON file with extra guns and targets")
+    ap.add_argument("--no-builtin", action="store_true", help="drop the built-in SS6.3 targets (keep the guns)")
+    ap.add_argument("--db", action="append", default=[], help="extra modeldb to look names up in")
+    ap.add_argument("--prefix", default="unit_models/_Units/ss63_custom/", help="data-relative folder of the output")
+    a = ap.parse_args(argv)
+    if a.no_builtin:
+        TARGETS.clear()
+    if a.recipes:
+        load_recipes(a.recipes)
+    if a.groups:
+        m = Mesh(norm_path(a.data, a.groups))
+        UV = np.frombuffer(m.array(0), '<f4').reshape(-1, 2)
+        for g in m.groups:
+            us = UV[[i for tr in g.tris for i in tr], 0] if len(g.tris) > 1 else np.zeros(0)
+            sheet = '-' if not len(us) else 'att' if (us >= 0.5).all() else 'body' if (us < 0.5).all() else 'both'
+            print(f"{g.cat:22} {g.name:32} {len(g.tris):6} tris  {sheet}")
+        return 0
+    E = load_db(a.data, a.db)
+    if a.list:
+        for n in TARGETS:
+            why = check(a.data, E, n)
+            print(f"{'ok  ' if why is None else 'NO  '}{n:28} {TARGETS[n][2]:15} {why or 'from ' + TARGETS[n][0]}")
+        return 0
+    if not a.out:
+        ap.error("give an output folder (or --list)")
+    prefix = a.prefix if a.prefix.endswith("/") else a.prefix + "/"
+    if a.names:
+        names = a.names
+    else:                                        # everything buildable; say what is skipped
+        names = []
+        for n in TARGETS:
+            why = check(a.data, E, n)
+            if why:
+                print(f"skip {n}: {why}")
+            else:
+                names.append(n)
+    man, failed = [], 0
+    for n in names:
+        try:
+            man.append(build(a.data, a.out, n, E, prefix))
+        except BuildError as e:
+            print(f"FAILED {e}"); failed += 1
+    if man:
+        json.dump(man, open(os.path.join(a.out, "manifest.json"), "w"), indent=1)
+    print(f"built {len(man)}, failed {failed}" + (f"; manifest: {os.path.join(a.out, 'manifest.json')}" if man else ""))
+    return 1 if failed else 0
+
+
 if __name__ == "__main__":
-    data, out = sys.argv[1], sys.argv[2]
-    names = sys.argv[3:] or list(TARGETS)
-    man = [build(data, out, n) for n in names]
-    json.dump(man, open(os.path.join(out, "manifest.json"), "w"), indent=1)
+    sys.exit(main(sys.argv[1:]))
 # terminology-2026-12: faction ids converted in this file (noldor -> galadhrim, eregion -> noldor). Do not convert again.
