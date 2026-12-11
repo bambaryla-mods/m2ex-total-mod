@@ -1,0 +1,24 @@
+type,faction,weapon,shield,armour,helmet,social,species,training,mounted,geo
+british swordsmen of empire,poland,sword,shield,half armour,helmet,citizen,british,watchman,none,grasslands
+polish swordsmen of empire,poland,sword,shield,half armour,helmet,citizen,polish,watchman,none,riverside
+roman swordsmen of empire,poland,sword,shield,half armour,helmet,citizen,roman,watchman,none,steppes
+swordsmen of empire,poland,sword,shield,half armour,helmet,citizen,burgher,watchman,none,hills
+kataphracts,rhun elite,sword,shield,heavy armour,full helmet,noble,rhun legion,elite,armoured horse,steppes
+heavy hussars lance,poland elite,lance,shield,heavy armour,helmet,noble,polish,elite,heavy horse,steppes
+heavy hussars sabre,poland elite,sword,shield,heavy armour,helmet,noble,polish,elite,heavy horse,steppes
+desert spearmen,harad,spear,shield,light armour,none,peasant,harad tribesmen,no,none,desert
+uruk-hai infantry,isengard elite,sword,big shield,heavy armour,full helmet,slave,uruk-hai,praetorian,none,hills
+gondor infantry,gondor,sword,shield,light armour,helmet,soldier,dunedain,soldier,none,grasslands
+dol amroth infantry,gondor,sword,shield,light armour,helmet,soldier,dol amroth,veteran,none,coast
+breeland militia,eriador,spear,shield,light armour,none,peasant,eriador,militia,none,rural
+mordor uruks,mordor elite,sword,shield,heavy armour,helmet,slave,uruk,veteran,none,hills
+moria archers,misty elite,bow,none,heavy armour,helmet,slave,goblins,veteran,none,mountains
+iron guard,dwarves elite,axe,shield,superheavy armour,full helmet,soldier,dwarves,praetorian,none,mountains
+eldar spearmen,high elite,spear,shield,heavy armour,full helmet,soldier,high,praetorian,none,coast
+vampire skeleton spears,evil,spear,big shield,no armour,none,slave,skeleton,no,none,desert
+vampire skeleton khorne,evil elite,2haxe,none,heavy armour,full helmet,slave,skeleton,guard,none,grasslands
+chaos warriors of nurgle,evil elite,hammer,big shield,superheavy armour,full helmet,noble,chaos,knight,none,grasslands
+carlsson inf,poland,sword,shield,light armour,helmet,sellsword,burgher,veteran,none,rural
+carlsson cav,poland,sword,none,light armour,helmet,sellsword,noble,knight,horse,rural
+dunlending pikemen,evil,pike,none,light armour,helmet,peasant,dunlending,watchman,none,hills
+rhudaur nobles,gundabad elite,sword,shield,light armour,helmet,bravo,rhudaur,squire,none,hills

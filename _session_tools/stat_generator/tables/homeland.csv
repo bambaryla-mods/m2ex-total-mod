@@ -1,0 +1,10 @@
+value,attack,charge,armour,skill,morale,missile,fits,note
+grasslands,1,0,0,0,0,1,sword xbow arquebus musket lance,2017 GRASSLAND_RULES
+hills,1,0,0,0,0,1,axe javelin throwaxe light,2017 HILLS_RULES
+mountains,1,0,0,0,1,0,axe mace twohand throwaxe heavy,2017 MOUNTAIN_RULES
+riverside,0,0,0,1,0,1,spear javelin,2017 RIVERSIDE_RULES
+rural,1,0,0,0,0,0,pike spear polearm,2017 RURAL_RULES
+steppes,0,1,0,0,0,1,bow mounted,2017 STEPPES_RULES
+coast,0,0,0,1,0,1,javelin sword light,2017 COAST_RULES
+desert,0,0,0,0,1,0,spear light,2017 DESERT_RULES
+forest,1,0,0,0,0,1,bow axe spear javelin throwaxe light,2017 FOREST_RULES

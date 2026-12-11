@@ -1,0 +1,13 @@
+tag,value,points,note
+kind,none,0,training kind (user 2026-12-09: a spectrum across training type and level)
+kind,militia,1,
+kind,professional,2,
+kind,oldguard,3,
+level,none,0,
+level,recruit,0,
+level,professional,1,
+level,veteran,2,
+level,elite,3,
+band,untrained,0,lowest score of the band: 0-1 untrained (peasants and militia recruits)
+band,trained,2,2-4 trained (vanilla Town Militia / Armored Sergeants / Dismounted Chivalric Knights)
+band,highly_trained,5,5+ highly trained (professional elite / oldguard veteran and up)

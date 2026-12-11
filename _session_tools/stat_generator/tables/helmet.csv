@@ -1,0 +1,6 @@
+value,attack,charge,armour,skill,morale,missile,note
+none,0,0,0,0,0,0,
+cap,0,0,0,0,0,0,hood / hat / turban
+half,0,0,1,0,0,0,open helmet
+full,0,0,2,0,0,0,helmet + coif or closed face
+advanced,0,0,3,0,0,0,ornate

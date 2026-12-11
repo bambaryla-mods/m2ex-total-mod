@@ -1,0 +1,6 @@
+value,hp,attack,charge,armour,skill,morale,missile,note
+default,8,18,14,10,3,10,0,armour = hide on top of the armour tags; few men are kept from the unit file in the dry run
+orcs,8,18,14,10,3,10,0,trolls: stone-hard hide
+beastmen,6,17,14,6,3,9,0,minotaurs and the like
+dwarves,8,16,10,12,3,14,0,iron and stone constructs
+northmen,8,18,12,8,2,10,0,

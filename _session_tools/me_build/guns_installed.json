@@ -1,0 +1,1172 @@
+{
+ "stage": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Medieval II Total War\\mods\\SS6.3\\_session_tools\\me_build\\guns_stage",
+ "modeldb_entries": [
+  "gun_gondor_arq",
+  "gun_gondor_rifle",
+  "gun_lebennin_arq",
+  "gun_lebennin_rifle",
+  "gun_lamedon_arq",
+  "gun_lamedon_rifle",
+  "gun_amroth_arq",
+  "gun_amroth_rifle",
+  "gun_arthedain_arq",
+  "gun_arthedain_rifle",
+  "gun_cardolan_arq",
+  "gun_eriador_arq",
+  "gun_rohan_arq",
+  "gun_dale_arq",
+  "gun_dorwinion_arq",
+  "gun_dorwinion_rifle",
+  "gun_imladris_arq",
+  "gun_imladris_rifle",
+  "gun_lorien_arq",
+  "gun_lorien_rifle",
+  "gun_woodland_arq",
+  "gun_anduin_arq",
+  "gun_rhun_arq",
+  "gun_rhun_rifle",
+  "gun_mordor_arq",
+  "gun_isengard_arq",
+  "gun_isengard_rifle",
+  "gun_moria_arq",
+  "gun_gundabad_arq",
+  "gun_bluecrag_arq",
+  "gun_noldor_arq",
+  "gun_noldor_rifle",
+  "gun_lindon_arq",
+  "gun_lindon_rifle",
+  "gun_gondor_crew",
+  "gun_lebennin_crew",
+  "gun_lamedon_crew",
+  "gun_amroth_crew",
+  "gun_arthedain_crew",
+  "gun_cardolan_crew",
+  "gun_eriador_crew",
+  "gun_rohan_crew",
+  "gun_dale_crew",
+  "gun_dorwinion_crew",
+  "gun_imladris_crew",
+  "gun_lorien_crew",
+  "gun_woodland_crew",
+  "gun_anduin_crew",
+  "gun_rhun_crew",
+  "gun_mordor_crew",
+  "gun_isengard_crew",
+  "gun_moria_crew",
+  "gun_gundabad_crew",
+  "gun_bluecrag_crew",
+  "gun_noldor_crew",
+  "gun_lindon_crew",
+  "gun_isengard_crew_ribault",
+  "gun_isengard_crew_monster_ribault"
+ ],
+ "texture_rows": [
+  {
+   "model": "isengard_captain_early_flag",
+   "faction": "merc",
+   "from": "yrch"
+  }
+ ],
+ "edu_new": [
+  "gun_gondor_cannon",
+  "gun_gondor_rifle",
+  "gun_lebennin_cannon",
+  "gun_lebennin_arq",
+  "gun_lebennin_rifle",
+  "gun_lamedon_cannon",
+  "gun_lamedon_arq",
+  "gun_lamedon_rifle",
+  "gun_amroth_cannon",
+  "gun_amroth_rifle",
+  "gun_arthedain_cannon",
+  "gun_arthedain_rifle",
+  "gun_cardolan_cannon",
+  "gun_cardolan_arq",
+  "gun_eriador_cannon",
+  "gun_rohan_cannon",
+  "gun_dale_cannon",
+  "gun_dorwinion_cannon",
+  "gun_dorwinion_arq",
+  "gun_imladris_cannon",
+  "gun_imladris_arq",
+  "gun_lorien_cannon",
+  "gun_lorien_rifle",
+  "gun_woodland_cannon",
+  "gun_woodland_arq",
+  "gun_anduin_cannon",
+  "gun_anduin_arq",
+  "gun_rhun_cannon",
+  "gun_rhun_arq",
+  "gun_rhun_rifle",
+  "gun_isengard_arq",
+  "gun_moria_cannon",
+  "gun_gundabad_cannon",
+  "gun_gundabad_arq",
+  "gun_bluecrag_cannon",
+  "gun_bluecrag_arq",
+  "gun_noldor_cannon",
+  "gun_noldor_arq",
+  "gun_noldor_rifle",
+  "gun_lindon_cannon",
+  "gun_lindon_arq",
+  "gun_lindon_rifle"
+ ],
+ "edu_changes": {
+  "Gondor Arquebusiers": {
+   "before": "type             Gondor Arquebusiers\ndictionary       Gondor_Arquebusiers\ncategory         infantry\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gondor_infantry_arquebus, 60, 0, 2\nofficer          banner_gondor\nofficer          gondor_banner_carrier_ug1\nofficer          gondor_officer_ug2\nmount_effect     elephant -4\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, hardy, mercenary_unit, legionary_name\nformation        1.2, 1.5, 2.4, 3, 2, square\nstat_health      1, 2\nstat_pri         8, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         14, 1, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1\nstat_sec_attr    no\nstat_pri_armour  10, 12, 0, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        7\nstat_ground      -1, -2, 0, -3\nstat_mental      13, normal, trained\nstat_charge_dist 40\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        1, 490, 370, 90, 75, 1230, 4, 200\narmour_ug_levels 0, 3, 4\narmour_ug_models gondor_infantry_arquebus, gondor_infantry_arquebus, gondor_infantry_arquebus\nownership        gondor\nrecruit_priority_offset   30\n",
+   "after": "type             Gondor Arquebusiers\ndictionary       Gondor_Arquebusiers\ncategory         infantry\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_gondor_arq, 60, 0, 2\nofficer          banner_gondor\nofficer          gondor_banner_carrier_ug1\nofficer          gondor_officer_ug2\nmount_effect     elephant -4\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, hardy, mercenary_unit, legionary_name\nformation        1.2, 1.5, 2.4, 3, 2, square\nstat_health      1, 2\nstat_pri         8, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         14, 1, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1\nstat_sec_attr    no\nstat_pri_armour  10, 12, 0, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        7\nstat_ground      -1, -2, 0, -3\nstat_mental      13, normal, trained\nstat_charge_dist 40\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        1, 490, 370, 90, 75, 1230, 4, 200\narmour_ug_levels 0, 3, 4\narmour_ug_models gun_gondor_arq, gun_gondor_arq, gun_gondor_arq\nownership        gondor\nrecruit_priority_offset   30\n"
+  },
+  "Dol Amroth Arquebusiers": {
+   "before": "type             Dol Amroth Arquebusiers\ndictionary       Dol_Amroth_Arquebusiers\ncategory         infantry\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          dol_amroth_arquebus, 64, 0, 2\nofficer          banner_amroth\nofficer          gondor_dol_amroth_banner_carrier\nofficer          swan_infantry_ug1\nmount_effect     elephant -4\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, hardy, mercenary_unit, legionary_name\nformation        1.2, 1.5, 2.4, 3, 2, square\nstat_health      1, 2\nstat_pri         10, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         18, 1, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1\nstat_sec_attr    no\nstat_pri_armour  12, 15, 0, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        7\nstat_ground      -1, -2, 0, -3\nstat_mental      15, normal, trained\nstat_charge_dist 40\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        1, 770, 575, 90, 75, 1925, 4, 200\narmour_ug_levels 0, 3, 4\narmour_ug_models dol_amroth_arquebus, dol_amroth_arquebus, dol_amroth_arquebus\nownership        amroth\nrecruit_priority_offset   30\n",
+   "after": "type             Dol Amroth Arquebusiers\ndictionary       Dol_Amroth_Arquebusiers\ncategory         infantry\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_amroth_arq, 64, 0, 2\nofficer          banner_amroth\nofficer          gondor_dol_amroth_banner_carrier\nofficer          swan_infantry_ug1\nmount_effect     elephant -4\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, hardy, mercenary_unit, legionary_name\nformation        1.2, 1.5, 2.4, 3, 2, square\nstat_health      1, 2\nstat_pri         10, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         18, 1, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1\nstat_sec_attr    no\nstat_pri_armour  12, 15, 0, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        7\nstat_ground      -1, -2, 0, -3\nstat_mental      15, normal, trained\nstat_charge_dist 40\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        1, 770, 575, 90, 75, 1925, 4, 200\narmour_ug_levels 0, 3, 4\narmour_ug_models gun_amroth_arq, gun_amroth_arq, gun_amroth_arq\nownership        amroth\nrecruit_priority_offset   30\n"
+  },
+  "Arnor Arquebusiers": {
+   "before": "type             Arnor Arquebusiers\ndictionary       Arnor_Arquebusiers\ncategory         infantry\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          arnor_infantry_arquebus, 72, 0, 2\nofficer          banner_arnor\nofficer          arnor_captain_early_flag\nofficer          arnor_captain\nmount_effect     elephant -4\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, hardy, mercenary_unit, legionary_name\nformation        1.2, 1.5, 2.4, 3, 2, square\nstat_health      1, 2\nstat_pri         9, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         16, 1, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1\nstat_sec_attr    no\nstat_pri_armour  13, 16, 0, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        7\nstat_ground      -1, -2, 0, -3\nstat_mental      17, normal, trained\nstat_charge_dist 40\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        1, 815, 610, 90, 75, 2040, 4, 200\narmour_ug_levels 0, 3, 4\narmour_ug_models arnor_infantry_arquebus, arnor_infantry_arquebus, arnor_infantry_arquebus\nownership        arnor\nrecruit_priority_offset   30\n",
+   "after": "type             Arnor Arquebusiers\ndictionary       Arnor_Arquebusiers\ncategory         infantry\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_arthedain_arq, 72, 0, 2\nofficer          banner_arnor\nofficer          arnor_captain_early_flag\nofficer          arnor_captain\nmount_effect     elephant -4\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, hardy, mercenary_unit, legionary_name\nformation        1.2, 1.5, 2.4, 3, 2, square\nstat_health      1, 2\nstat_pri         9, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         16, 1, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1\nstat_sec_attr    no\nstat_pri_armour  13, 16, 0, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        7\nstat_ground      -1, -2, 0, -3\nstat_mental      17, normal, trained\nstat_charge_dist 40\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        1, 815, 610, 90, 75, 2040, 4, 200\narmour_ug_levels 0, 3, 4\narmour_ug_models gun_arthedain_arq, gun_arthedain_arq, gun_arthedain_arq\nownership        arnor\nrecruit_priority_offset   30\n"
+  },
+  "Eriador Bandolet Infantry": {
+   "before": "type             Eriador Bandolet Infantry\ndictionary       Eriador_Bandolet_Infantry\ncategory         infantry\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          eriador_bandolet, 70, 0, 2\nofficer          banner_eriador\nofficer          eriador_captain_early_flag\nofficer          eriador_captain\nmount_effect     elephant -4\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, hardy, mercenary_unit\nformation        1.2, 1.5, 2.4, 3, 2, square\nstat_health      1, 2\nstat_pri         5, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         9, 1, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1\nstat_sec_attr    no\nstat_pri_armour  6, 7, 0, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        7\nstat_ground      -1, -2, 0, -3\nstat_mental      11, normal, trained\nstat_charge_dist 40\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        1, 260, 195, 90, 75, 655, 4, 200\narmour_ug_levels 0, 3, 4\narmour_ug_models eriador_bandolet, eriador_bandolet, eriador_bandolet\nownership        eriador\nrecruit_priority_offset   30\n",
+   "after": "type             Eriador Bandolet Infantry\ndictionary       Eriador_Bandolet_Infantry\ncategory         infantry\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_eriador_arq, 70, 0, 2\nofficer          banner_eriador\nofficer          eriador_captain_early_flag\nofficer          eriador_captain\nmount_effect     elephant -4\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, hardy, mercenary_unit\nformation        1.2, 1.5, 2.4, 3, 2, square\nstat_health      1, 2\nstat_pri         5, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         9, 1, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1\nstat_sec_attr    no\nstat_pri_armour  6, 7, 0, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        7\nstat_ground      -1, -2, 0, -3\nstat_mental      11, normal, trained\nstat_charge_dist 40\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        1, 260, 195, 90, 75, 655, 4, 200\narmour_ug_levels 0, 3, 4\narmour_ug_models gun_eriador_arq, gun_eriador_arq, gun_eriador_arq\nownership        eriador\nrecruit_priority_offset   30\n"
+  },
+  "Rohan Bandolet Infantry": {
+   "before": "type             Rohan Bandolet Infantry\ndictionary       Rohan_Bandolet_Infantry\ncategory         infantry\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          rohan_bandolet, 42, 0, 2\nofficer          banner_rohan\nofficer          rohan_captain_early_flag\nofficer          rohan_captain\nmount_effect     elephant -4\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, hardy, mercenary_unit\nformation        1.2, 1.5, 2.4, 3, 2, square\nstat_health      1, 2\nstat_pri         6, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         10, 1, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1\nstat_sec_attr    no\nstat_pri_armour  8, 10, 0, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        7\nstat_ground      -1, -2, 0, -3\nstat_mental      14, normal, trained\nstat_charge_dist 40\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        1, 220, 165, 90, 75, 555, 4, 200\narmour_ug_levels 0, 3, 4\narmour_ug_models rohan_bandolet, rohan_bandolet, rohan_bandolet\nownership        rohan\nrecruit_priority_offset   30\n",
+   "after": "type             Rohan Bandolet Infantry\ndictionary       Rohan_Bandolet_Infantry\ncategory         infantry\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_rohan_arq, 42, 0, 2\nofficer          banner_rohan\nofficer          rohan_captain_early_flag\nofficer          rohan_captain\nmount_effect     elephant -4\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, hardy, mercenary_unit\nformation        1.2, 1.5, 2.4, 3, 2, square\nstat_health      1, 2\nstat_pri         6, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         10, 1, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1\nstat_sec_attr    no\nstat_pri_armour  8, 10, 0, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        7\nstat_ground      -1, -2, 0, -3\nstat_mental      14, normal, trained\nstat_charge_dist 40\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        1, 220, 165, 90, 75, 555, 4, 200\narmour_ug_levels 0, 3, 4\narmour_ug_models gun_rohan_arq, gun_rohan_arq, gun_rohan_arq\nownership        rohan\nrecruit_priority_offset   30\n"
+  },
+  "Dale Bandolet Infantry": {
+   "before": "type             Dale Bandolet Infantry\ndictionary       Dale_Bandolet_Infantry\ncategory         infantry\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          dale_bandolet, 56, 0, 2\nofficer          banner_dale\nofficer          dale_captain_early_flag\nofficer          dale_captain\nmount_effect     elephant -4\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, hardy, mercenary_unit\nformation        1.2, 1.5, 2.4, 3, 2, square\nstat_health      1, 2\nstat_pri         6, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         11, 1, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1\nstat_sec_attr    no\nstat_pri_armour  8, 10, 0, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        7\nstat_ground      -1, -2, 0, -3\nstat_mental      11, normal, trained\nstat_charge_dist 40\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        1, 310, 230, 90, 75, 770, 4, 200\narmour_ug_levels 0, 3, 4\narmour_ug_models dale_bandolet, dale_bandolet, dale_bandolet\nownership        dale\nrecruit_priority_offset   30\n",
+   "after": "type             Dale Bandolet Infantry\ndictionary       Dale_Bandolet_Infantry\ncategory         infantry\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_dale_arq, 56, 0, 2\nofficer          banner_dale\nofficer          dale_captain_early_flag\nofficer          dale_captain\nmount_effect     elephant -4\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, hardy, mercenary_unit\nformation        1.2, 1.5, 2.4, 3, 2, square\nstat_health      1, 2\nstat_pri         6, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         11, 1, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1\nstat_sec_attr    no\nstat_pri_armour  8, 10, 0, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        7\nstat_ground      -1, -2, 0, -3\nstat_mental      11, normal, trained\nstat_charge_dist 40\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        1, 310, 230, 90, 75, 770, 4, 200\narmour_ug_levels 0, 3, 4\narmour_ug_models gun_dale_arq, gun_dale_arq, gun_dale_arq\nownership        dale\nrecruit_priority_offset   30\n"
+  },
+  "Thorn Riflemen": {
+   "before": "type             Thorn Riflemen\ndictionary       Thorn_Riflemen\ncategory         infantry        ; professional, noarmour, elite, musket/sword, gunman;        V4 BALANCED\nclass            missile\nvoice_type       Light\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          thorn_rifle, 80, 0, 1.75\nofficer          banner_thorns\nofficer          court_knights\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunpowder_unit, gunmen, stakes, mercenary_unit, legionary_name\nmove_speed_mod   1.1\nformation        1.4, 1.0, 2.4, 1.2, 2, square\nstat_health      1, 0\nstat_pri         23, 0, musket_bullet, 150, 10, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         23, 5, no, 0, 0, melee, melee_blade, piercing, spear, 25, 1\nstat_sec_attr    spear, spear_bonus_4\nstat_pri_armour  10, 10, 0, flesh\nstat_sec_armour  0, 0, flesh\nstat_heat        2\nstat_ground      1, -1, 0, 0\nstat_mental      25, normal, trained\nstat_charge_dist 10\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        4, 1415, 1060, 100, 50, 3540, 5, 450\narmour_ug_levels 2, 3\narmour_ug_models thorn_rifle, thorn_rifle\nownership        thorns\nrecruit_priority_offset    50\n",
+   "after": "type             Thorn Riflemen\ndictionary       Thorn_Riflemen\ncategory         infantry        ; professional, noarmour, elite, musket/sword, gunman;        V4 BALANCED\nclass            missile\nvoice_type       Light\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_dorwinion_rifle, 80, 0, 1.75\nofficer          banner_thorns\nofficer          court_knights\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunpowder_unit, gunmen, stakes, mercenary_unit, legionary_name\nmove_speed_mod   1.1\nformation        1.4, 1.0, 2.4, 1.2, 2, square\nstat_health      1, 0\nstat_pri         23, 0, musket_bullet, 150, 10, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         23, 5, no, 0, 0, melee, melee_blade, piercing, spear, 25, 1\nstat_sec_attr    spear, spear_bonus_4\nstat_pri_armour  10, 10, 0, flesh\nstat_sec_armour  0, 0, flesh\nstat_heat        2\nstat_ground      1, -1, 0, 0\nstat_mental      25, normal, trained\nstat_charge_dist 10\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        4, 1415, 1060, 100, 50, 3540, 5, 450\narmour_ug_levels 2, 3\narmour_ug_models gun_dorwinion_rifle, gun_dorwinion_rifle\nownership        thorns\nrecruit_priority_offset    50\n"
+  },
+  "Eldar Riflemen": {
+   "before": "type             Eldar Riflemen\ndictionary       Eldar_Riflemen\ncategory         infantry        ; professional, noarmour, elite, musket/sword, gunman;        V4 BALANCED\nclass            missile\nvoice_type       Light\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          eldar_rifle, 56, 0, 1.75\nofficer          highel_captain_early_flag\nofficer          high_elves_captain\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunpowder_unit, gunmen, stakes, mercenary_unit\nmove_speed_mod   1.1\nformation        1.4, 1.0, 2.4, 1.2, 2, square\nstat_health      1, 0\nstat_pri         31, 0, musket_bullet, 150, 10, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         31, 7, no, 0, 0, melee, melee_blade, piercing, spear, 25, 1\nstat_sec_attr    spear, spear_bonus_4\nstat_pri_armour  18, 18, 0, flesh\nstat_sec_armour  0, 0, flesh\nstat_heat        2\nstat_ground      1, -1, 0, 0\nstat_mental      25, normal, trained\nstat_charge_dist 10\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        4, 2050, 1535, 100, 50, 5120, 5, 450\narmour_ug_levels 2, 3\narmour_ug_models eldar_rifle, eldar_rifle\nownership        eldar\nrecruit_priority_offset    50\n",
+   "after": "type             Eldar Riflemen\ndictionary       Eldar_Riflemen\ncategory         infantry        ; professional, noarmour, elite, musket/sword, gunman;        V4 BALANCED\nclass            missile\nvoice_type       Light\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_imladris_rifle, 56, 0, 1.75\nofficer          highel_captain_early_flag\nofficer          high_elves_captain\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunpowder_unit, gunmen, stakes, mercenary_unit\nmove_speed_mod   1.1\nformation        1.4, 1.0, 2.4, 1.2, 2, square\nstat_health      1, 0\nstat_pri         31, 0, musket_bullet, 150, 10, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         31, 7, no, 0, 0, melee, melee_blade, piercing, spear, 25, 1\nstat_sec_attr    spear, spear_bonus_4\nstat_pri_armour  18, 18, 0, flesh\nstat_sec_armour  0, 0, flesh\nstat_heat        2\nstat_ground      1, -1, 0, 0\nstat_mental      25, normal, trained\nstat_charge_dist 10\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        4, 2050, 1535, 100, 50, 5120, 5, 450\narmour_ug_levels 2, 3\narmour_ug_models gun_imladris_rifle, gun_imladris_rifle\nownership        eldar\nrecruit_priority_offset    50\n"
+  },
+  "Lorien Bandolet Infantry": {
+   "before": "type             Lorien Bandolet Infantry\ndictionary       Lorien_Bandolet_Infantry\ncategory         infantry\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          lorien_bandolet, 32, 0, 2\nofficer          lorien_captain_early_flag\nofficer          lorien_captain\nmount_effect     elephant -4\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, hardy, mercenary_unit\nformation        1.2, 1.5, 2.4, 3, 2, square\nstat_health      1, 2\nstat_pri         10, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         17, 1, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1\nstat_sec_attr    no\nstat_pri_armour  6, 7, 0, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        7\nstat_ground      -1, -2, 0, -3\nstat_mental      10, normal, trained\nstat_charge_dist 40\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        1, 235, 175, 90, 75, 580, 4, 200\narmour_ug_levels 0, 3, 4\narmour_ug_models lorien_bandolet, lorien_bandolet, lorien_bandolet\nownership        galadhrim\nrecruit_priority_offset   30\n",
+   "after": "type             Lorien Bandolet Infantry\ndictionary       Lorien_Bandolet_Infantry\ncategory         infantry\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_lorien_arq, 32, 0, 2\nofficer          lorien_captain_early_flag\nofficer          lorien_captain\nmount_effect     elephant -4\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, hardy, mercenary_unit\nformation        1.2, 1.5, 2.4, 3, 2, square\nstat_health      1, 2\nstat_pri         10, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         17, 1, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1\nstat_sec_attr    no\nstat_pri_armour  6, 7, 0, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        7\nstat_ground      -1, -2, 0, -3\nstat_mental      10, normal, trained\nstat_charge_dist 40\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        1, 235, 175, 90, 75, 580, 4, 200\narmour_ug_levels 0, 3, 4\narmour_ug_models gun_lorien_arq, gun_lorien_arq, gun_lorien_arq\nownership        galadhrim\nrecruit_priority_offset   30\n"
+  },
+  "Mordor Cannon": {
+   "before": "type             Mordor Cannon\ndictionary       Mordor_Cannon\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          uruks_gun_crew, 20, 6, 1\nofficer          mordor_captain_early_flag\nofficer          mordor_captain\nengine           basilisk\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         65, 3, basilisk_shot, 425, 30, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp, area, launching\nstat_ter                 65, 3, grape_shot, 115, 10, siege_missile, artillery_gunpowder, blunt, none, 26, 1\nstat_ter_attr         ap, launching\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models uruks_gun_crew\nownership        uruks\nrecruit_priority_offset   5\n",
+   "after": "type             Mordor Cannon\ndictionary       Mordor_Cannon\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_mordor_crew, 20, 6, 1\nofficer          mordor_captain_early_flag\nofficer          mordor_captain\nengine           basilisk\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         65, 3, basilisk_shot, 425, 30, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp, area, launching\nstat_ter                 65, 3, grape_shot, 115, 10, siege_missile, artillery_gunpowder, blunt, none, 26, 1\nstat_ter_attr         ap, launching\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models gun_mordor_crew\nownership        uruks\nrecruit_priority_offset   5\n"
+  },
+  "Uruk Arquebusiers": {
+   "before": "type             Uruk Arquebusiers\ndictionary       Uruk_Arquebusiers\ncategory         infantry\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          mordor_uruks_arquebus, 82, 0, 2\nofficer          mordor_captain_early_flag\nofficer          mordor_captain\nmount_effect     elephant -4\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, hardy, mercenary_unit\nformation        1.2, 1.5, 2.4, 3, 2, square\nstat_health      1, 2\nstat_pri         9, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         15, 1, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1\nstat_sec_attr    no\nstat_pri_armour  8, 10, 0, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        7\nstat_ground      -1, -2, 0, -3\nstat_mental      9, normal, trained\nstat_charge_dist 40\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        1, 650, 485, 90, 75, 1620, 4, 200\narmour_ug_levels 0, 3, 4\narmour_ug_models mordor_uruks_arquebus, mordor_uruks_arquebus, mordor_uruks_arquebus\nownership        uruks\nrecruit_priority_offset   30\n",
+   "after": "type             Uruk Arquebusiers\ndictionary       Uruk_Arquebusiers\ncategory         infantry\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_mordor_arq, 82, 0, 2\nofficer          mordor_captain_early_flag\nofficer          mordor_captain\nmount_effect     elephant -4\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, hardy, mercenary_unit\nformation        1.2, 1.5, 2.4, 3, 2, square\nstat_health      1, 2\nstat_pri         9, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         15, 1, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1\nstat_sec_attr    no\nstat_pri_armour  8, 10, 0, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        7\nstat_ground      -1, -2, 0, -3\nstat_mental      9, normal, trained\nstat_charge_dist 40\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        1, 650, 485, 90, 75, 1620, 4, 200\narmour_ug_levels 0, 3, 4\narmour_ug_models gun_mordor_arq, gun_mordor_arq, gun_mordor_arq\nownership        uruks\nrecruit_priority_offset   30\n"
+  },
+  "Isengard Cannon": {
+   "before": "type             Isengard Cannon\ndictionary       Isengard_Cannon\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          yrch_gun_crew, 20, 6, 1\nofficer          isengard_captain_early_flag\nofficer          IS_captain\nengine           basilisk\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         65, 3, basilisk_shot, 425, 30, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp, area, launching\nstat_ter                 65, 3, grape_shot, 115, 10, siege_missile, artillery_gunpowder, blunt, none, 26, 1\nstat_ter_attr         ap, launching\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models yrch_gun_crew\nownership        yrch\nrecruit_priority_offset   5\n",
+   "after": "type             Isengard Cannon\ndictionary       Isengard_Cannon\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_isengard_crew, 20, 6, 1\nofficer          isengard_captain_early_flag\nofficer          IS_captain\nengine           basilisk\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         65, 3, basilisk_shot, 425, 30, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp, area, launching\nstat_ter                 65, 3, grape_shot, 115, 10, siege_missile, artillery_gunpowder, blunt, none, 26, 1\nstat_ter_attr         ap, launching\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models gun_isengard_crew\nownership        yrch\nrecruit_priority_offset   5\n"
+  },
+  "Yrch Riflemen": {
+   "before": "type             Yrch Riflemen\ndictionary       Yrch_Riflemen\ncategory         infantry        ; professional, noarmour, elite, musket/sword, gunman;        V4 BALANCED\nclass            missile\nvoice_type       Light\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          uruk_hai_rifle, 102, 0, 1.75\nofficer          isengard_captain_early_flag\nofficer          IS_captain\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunpowder_unit, gunmen, stakes, mercenary_unit\nmove_speed_mod   1.1\nformation        1.4, 1.0, 2.4, 1.2, 2, square\nstat_health      1, 0\nstat_pri         27, 0, musket_bullet, 150, 10, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         27, 6, no, 0, 0, melee, melee_blade, piercing, spear, 25, 1\nstat_sec_attr    spear, spear_bonus_4\nstat_pri_armour  13, 13, 0, flesh\nstat_sec_armour  0, 0, flesh\nstat_heat        2\nstat_ground      1, -1, 0, 0\nstat_mental      16, normal, trained\nstat_charge_dist 10\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        4, 2540, 1905, 100, 50, 6355, 5, 450\narmour_ug_levels 2, 3\narmour_ug_models uruk_hai_rifle, uruk_hai_rifle\nownership        yrch\nrecruit_priority_offset    50\n",
+   "after": "type             Yrch Riflemen\ndictionary       Yrch_Riflemen\ncategory         infantry        ; professional, noarmour, elite, musket/sword, gunman;        V4 BALANCED\nclass            missile\nvoice_type       Light\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_isengard_rifle, 102, 0, 1.75\nofficer          isengard_captain_early_flag\nofficer          IS_captain\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunpowder_unit, gunmen, stakes, mercenary_unit\nmove_speed_mod   1.1\nformation        1.4, 1.0, 2.4, 1.2, 2, square\nstat_health      1, 0\nstat_pri         27, 0, musket_bullet, 150, 10, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         27, 6, no, 0, 0, melee, melee_blade, piercing, spear, 25, 1\nstat_sec_attr    spear, spear_bonus_4\nstat_pri_armour  13, 13, 0, flesh\nstat_sec_armour  0, 0, flesh\nstat_heat        2\nstat_ground      1, -1, 0, 0\nstat_mental      16, normal, trained\nstat_charge_dist 10\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        4, 2540, 1905, 100, 50, 6355, 5, 450\narmour_ug_levels 2, 3\narmour_ug_models gun_isengard_rifle, gun_isengard_rifle\nownership        yrch\nrecruit_priority_offset    50\n"
+  },
+  "Goblin Bandolet Infantry": {
+   "before": "type             Goblin Bandolet Infantry\ndictionary       Goblin_Bandolet_Infantry\ncategory         infantry\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          goblin_bandolet, 84, 0, 2\nofficer          orcsmm_captain_early_flag\nofficer          orcsmm_captain_early_flag\nmount_effect     elephant -4\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, hardy, mercenary_unit\nformation        1.2, 1.5, 2.4, 3, 2, square\nstat_health      1, 2\nstat_pri         5, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         8, 1, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1\nstat_sec_attr    no\nstat_pri_armour  6, 7, 0, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        7\nstat_ground      -1, -2, 0, -3\nstat_mental      9, normal, trained\nstat_charge_dist 40\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        1, 295, 225, 90, 75, 745, 4, 200\narmour_ug_levels 0, 3, 4\narmour_ug_models goblin_bandolet, goblin_bandolet, goblin_bandolet\nownership        goblins\nrecruit_priority_offset   30\n",
+   "after": "type             Goblin Bandolet Infantry\ndictionary       Goblin_Bandolet_Infantry\ncategory         infantry\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_moria_arq, 84, 0, 2\nofficer          orcsmm_captain_early_flag\nofficer          orcsmm_captain_early_flag\nmount_effect     elephant -4\nattributes       sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, hardy, mercenary_unit\nformation        1.2, 1.5, 2.4, 3, 2, square\nstat_health      1, 2\nstat_pri         5, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         8, 1, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1\nstat_sec_attr    no\nstat_pri_armour  6, 7, 0, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        7\nstat_ground      -1, -2, 0, -3\nstat_mental      9, normal, trained\nstat_charge_dist 40\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        1, 295, 225, 90, 75, 745, 4, 200\narmour_ug_levels 0, 3, 4\narmour_ug_models gun_moria_arq, gun_moria_arq, gun_moria_arq\nownership        goblins\nrecruit_priority_offset   30\n"
+  },
+  "Eldar Serpentine": {
+   "before": "type             Eldar Serpentine\ndictionary       Eldar_Serpentine\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          eldar_gun_crew, 20, 6, 1\nofficer          highel_captain_early_flag\nofficer          high_elves_captain\nengine           serpentine\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         25, 3, serpentine_shot, 600, 50, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models eldar_gun_crew\nownership        eldar\nrecruit_priority_offset   5\n",
+   "after": "type             Eldar Serpentine\ndictionary       Eldar_Serpentine\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_imladris_crew, 20, 6, 1\nofficer          highel_captain_early_flag\nofficer          high_elves_captain\nengine           serpentine\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         25, 3, serpentine_shot, 600, 50, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models gun_imladris_crew\nownership        eldar\nrecruit_priority_offset   5\n"
+  },
+  "Woodland Serpentine": {
+   "before": "type             Woodland Serpentine\ndictionary       Woodland_Serpentine\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          silvan_gun_crew, 20, 6, 1\nofficer          silvan_captain_early_flag\nofficer          mirk_captain\nengine           serpentine\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         25, 3, serpentine_shot, 600, 50, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models silvan_gun_crew\nownership        silvan\nrecruit_priority_offset   5\n",
+   "after": "type             Woodland Serpentine\ndictionary       Woodland_Serpentine\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_woodland_crew, 20, 6, 1\nofficer          silvan_captain_early_flag\nofficer          mirk_captain\nengine           serpentine\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         25, 3, serpentine_shot, 600, 50, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models gun_woodland_crew\nownership        silvan\nrecruit_priority_offset   5\n"
+  },
+  "Lorien Serpentine": {
+   "before": "type             Lorien Serpentine\ndictionary       Lorien_Serpentine\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          noldor_gun_crew, 20, 6, 1\nofficer          lorien_captain_early_flag\nofficer          lorien_captain\nengine           serpentine\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         25, 3, serpentine_shot, 600, 50, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models noldor_gun_crew\nownership        galadhrim\nrecruit_priority_offset   5\n",
+   "after": "type             Lorien Serpentine\ndictionary       Lorien_Serpentine\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_lorien_crew, 20, 6, 1\nofficer          lorien_captain_early_flag\nofficer          lorien_captain\nengine           serpentine\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         25, 3, serpentine_shot, 600, 50, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models gun_lorien_crew\nownership        galadhrim\nrecruit_priority_offset   5\n"
+  },
+  "Lorien Rocket Launcher": {
+   "before": "type             Lorien Rocket Launcher\ndictionary       Lorien_Rocket_Launcher\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          noldor_gun_crew, 20, 6, 1\nofficer          lorien_captain_early_flag\nofficer          lorien_captain\nengine           rocket_launcher\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         65, 3, rocket, 250, 108, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models noldor_gun_crew\nownership        galadhrim\nrecruit_priority_offset   5\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n;;;;;;;;;; CANNONS ;;;;;;;;;;;\n;;;;;;;;;; END   ;;;;;;;;;;;\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n;;;;;;;;;; POLISH ;;;;;;;;;;;\n;;;;;;;;;; START   ;;;;;;;;;;;\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n",
+   "after": "type             Lorien Rocket Launcher\ndictionary       Lorien_Rocket_Launcher\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_lorien_crew, 20, 6, 1\nofficer          lorien_captain_early_flag\nofficer          lorien_captain\nengine           rocket_launcher\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         65, 3, rocket, 250, 108, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models gun_lorien_crew\nownership        galadhrim\nrecruit_priority_offset   5\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n;;;;;;;;;; CANNONS ;;;;;;;;;;;\n;;;;;;;;;; END   ;;;;;;;;;;;\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n;;;;;;;;;; POLISH ;;;;;;;;;;;\n;;;;;;;;;; START   ;;;;;;;;;;;\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n"
+  },
+  "Goblin Rocket Launcher": {
+   "before": "type             Goblin Rocket Launcher\ndictionary       Goblin_Rocket_Launcher\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          goblins_gun_crew, 20, 6, 1\nofficer          orcsmm_captain_early_flag\nofficer          orcsmm_captain_early_flag\nengine           rocket_launcher\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         65, 3, rocket, 250, 108, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models goblins_gun_crew\nownership        goblins\nrecruit_priority_offset   5\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n;;;;;;;;;; CANNONS ;;;;;;;;;;;\n;;;;;;;;;; END   ;;;;;;;;;;;\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n;;;;;;;;;; POLISH ;;;;;;;;;;;\n;;;;;;;;;; START   ;;;;;;;;;;;\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n",
+   "after": "type             Goblin Rocket Launcher\ndictionary       Goblin_Rocket_Launcher\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_moria_crew, 20, 6, 1\nofficer          orcsmm_captain_early_flag\nofficer          orcsmm_captain_early_flag\nengine           rocket_launcher\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         65, 3, rocket, 250, 108, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models gun_moria_crew\nownership        goblins\nrecruit_priority_offset   5\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n;;;;;;;;;; CANNONS ;;;;;;;;;;;\n;;;;;;;;;; END   ;;;;;;;;;;;\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n;;;;;;;;;; POLISH ;;;;;;;;;;;\n;;;;;;;;;; START   ;;;;;;;;;;;\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n"
+  },
+  "Isengard Mortar": {
+   "before": "type             Isengard Mortar\ndictionary       Isengard_Mortar\ncategory         siege\nclass            missile\nvoice_type       Light\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          yrch_gun_crew, 20, 6, 1\nofficer          isengard_captain_early_flag\nofficer          IS_captain\nengine           empire_mortar\nattributes       sea_faring, can_withdraw, artillery, mercenary_unit, stakes\nformation        1.5, 1.5, 3, 3, 1, square\nstat_health      1, 0\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1\nstat_pri_attr    no\nstat_sec         15, 5, mortar_shot, 300, 18, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, launching, area\nstat_pri_armour  4, 4, 2, leather\nstat_sec_armour  0, 0, flesh\nstat_heat        0\nstat_ground      0, -5, -5, -5\nstat_mental      7, normal, trained\nstat_charge_dist 30\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 2000, 400, 500, 0, 2000, 2, 1000\narmour_ug_levels 0\narmour_ug_models yrch_gun_crew\nownership        yrch\nrecruit_priority_offset   30\n",
+   "after": "type             Isengard Mortar\ndictionary       Isengard_Mortar\ncategory         siege\nclass            missile\nvoice_type       Light\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_isengard_crew, 20, 6, 1\nofficer          isengard_captain_early_flag\nofficer          IS_captain\nengine           empire_mortar\nattributes       sea_faring, can_withdraw, artillery, mercenary_unit, stakes\nformation        1.5, 1.5, 3, 3, 1, square\nstat_health      1, 0\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1\nstat_pri_attr    no\nstat_sec         15, 5, mortar_shot, 300, 18, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, launching, area\nstat_pri_armour  4, 4, 2, leather\nstat_sec_armour  0, 0, flesh\nstat_heat        0\nstat_ground      0, -5, -5, -5\nstat_mental      7, normal, trained\nstat_charge_dist 30\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 2000, 400, 500, 0, 2000, 2, 1000\narmour_ug_levels 0\narmour_ug_models gun_isengard_crew\nownership        yrch\nrecruit_priority_offset   30\n"
+  },
+  "NE Culverin": {
+   "before": "type             NE Culverin\ndictionary       NE_Culverin\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          isengard_monster_ribault_crew, 8, 1, 1\nengine           culverin\nattributes       sea_faring, hardy, can_withdraw, gunpowder_unit, cannon, artillery, explode\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      3, 0\nstat_pri         15, 12, no, 0, 0, melee, melee_blade, slashing, sword, 0, 1\nstat_pri_attr    no\nstat_sec         99, 3, monster_bombard_shot, 8, 2, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp, area, launching\nstat_pri_armour  6, 4, 0, leather\nstat_sec_armour  0, 0, flesh\nstat_heat        1\nstat_ground      0, 0, 0, 0\nstat_mental      15, normal, trained\nstat_charge_dist 10\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        3, 500, 120, 90, 70, 500, 4, 200\narmour_ug_levels 0\narmour_ug_models isengard_monster_ribault_crew\nownership        yrch\nrecruit_priority_offset   -100\n",
+   "after": "type             NE Culverin\ndictionary       NE_Culverin\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_isengard_crew_ribault, 8, 1, 1\nengine           culverin\nattributes       sea_faring, hardy, can_withdraw, gunpowder_unit, cannon, artillery, explode\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      3, 0\nstat_pri         15, 12, no, 0, 0, melee, melee_blade, slashing, sword, 0, 1\nstat_pri_attr    no\nstat_sec         99, 3, monster_bombard_shot, 8, 2, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp, area, launching\nstat_pri_armour  6, 4, 0, leather\nstat_sec_armour  0, 0, flesh\nstat_heat        1\nstat_ground      0, 0, 0, 0\nstat_mental      15, normal, trained\nstat_charge_dist 10\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        3, 500, 120, 90, 70, 500, 4, 200\narmour_ug_levels 0\narmour_ug_models gun_isengard_crew_ribault\nownership        yrch\nrecruit_priority_offset   -100\n"
+  },
+  "Rocket Launcher": {
+   "before": "type             Rocket Launcher\ndictionary       Rocket_Launcher\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          Mongol_Rocket_Launcher_Crew, 5, 2, 0.8\nofficer          isengard_captain_early_flag\nengine           rocket_launcher\nattributes       sea_faring, hardy, can_withdraw, gunpowder_unit, rocket, stakes, general_unit\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         7, 3, no, 0, 0, melee, artillery_gunpowder, piercing, sword, 25, 1\nstat_pri_attr    no\nstat_sec         65, 3, rocket, 250, 108, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, launching\nstat_pri_armour  4, 3, 0, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        1\nstat_ground      0, -1, 1, -1\nstat_mental      12, impetuous, trained\nstat_charge_dist 10\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        3, 800, 220, 65, 65, 680, 4, 100\narmour_ug_levels 0\narmour_ug_models Mongol_Rocket_Launcher_Crew\nownership        yrch\nrecruit_priority_offset   10\n",
+   "after": "type             Rocket Launcher\ndictionary       Rocket_Launcher\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_isengard_crew_monster_ribault, 5, 2, 0.8\nofficer          isengard_captain_early_flag\nengine           rocket_launcher\nattributes       sea_faring, hardy, can_withdraw, gunpowder_unit, rocket, stakes, general_unit\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         7, 3, no, 0, 0, melee, artillery_gunpowder, piercing, sword, 25, 1\nstat_pri_attr    no\nstat_sec         65, 3, rocket, 250, 108, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, launching\nstat_pri_armour  4, 3, 0, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        1\nstat_ground      0, -1, 1, -1\nstat_mental      12, impetuous, trained\nstat_charge_dist 10\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        3, 800, 220, 65, 65, 680, 4, 100\narmour_ug_levels 0\narmour_ug_models gun_isengard_crew_monster_ribault\nownership        yrch\nrecruit_priority_offset   10\n"
+  },
+  "Gondor Mortar": {
+   "before": "type             Gondor Mortar\ndictionary       Gondor_Mortar\ncategory         siege\nclass            missile\nvoice_type       Light\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gondor_gun_crew, 20, 6, 1\nofficer          banner_gondor\nofficer          gondor_banner_carrier\nofficer          gondor_officer\nengine           empire_mortar\nattributes       sea_faring, can_withdraw, artillery, mercenary_unit, stakes, legionary_name\nformation        1.5, 1.5, 3, 3, 1, square\nstat_health      1, 0\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1\nstat_pri_attr    no\nstat_sec         15, 5, mortar_shot, 300, 18, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, launching, area\nstat_pri_armour  4, 4, 2, leather\nstat_sec_armour  0, 0, flesh\nstat_heat        0\nstat_ground      0, -5, -5, -5\nstat_mental      7, normal, trained\nstat_charge_dist 30\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 2000, 400, 500, 0, 2000, 2, 1000\narmour_ug_levels 0\narmour_ug_models gondor_gun_crew\nownership        gondor\nrecruit_priority_offset   30\n",
+   "after": "type             Gondor Mortar\ndictionary       Gondor_Mortar\ncategory         siege\nclass            missile\nvoice_type       Light\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_gondor_crew, 20, 6, 1\nofficer          banner_gondor\nofficer          gondor_banner_carrier\nofficer          gondor_officer\nengine           empire_mortar\nattributes       sea_faring, can_withdraw, artillery, mercenary_unit, stakes, legionary_name\nformation        1.5, 1.5, 3, 3, 1, square\nstat_health      1, 0\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1\nstat_pri_attr    no\nstat_sec         15, 5, mortar_shot, 300, 18, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, launching, area\nstat_pri_armour  4, 4, 2, leather\nstat_sec_armour  0, 0, flesh\nstat_heat        0\nstat_ground      0, -5, -5, -5\nstat_mental      7, normal, trained\nstat_charge_dist 30\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 2000, 400, 500, 0, 2000, 2, 1000\narmour_ug_levels 0\narmour_ug_models gun_gondor_crew\nownership        gondor\nrecruit_priority_offset   30\n"
+  },
+  "Arnorian Mortar": {
+   "before": "type             Arnorian Mortar\ndictionary       Arnorian_Mortar\ncategory         siege\nclass            missile\nvoice_type       Light\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          arnor_gun_crew, 20, 6, 1\nofficer          banner_arnor\nofficer          arnor_captain_early_flag\nofficer          arnor_captain\nengine           empire_mortar\nattributes       sea_faring, can_withdraw, artillery, mercenary_unit, stakes, legionary_name\nformation        1.5, 1.5, 3, 3, 1, square\nstat_health      1, 0\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1\nstat_pri_attr    no\nstat_sec         15, 5, mortar_shot, 300, 18, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, launching, area\nstat_pri_armour  4, 4, 2, leather\nstat_sec_armour  0, 0, flesh\nstat_heat        0\nstat_ground      0, -5, -5, -5\nstat_mental      7, normal, trained\nstat_charge_dist 30\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 2000, 400, 500, 0, 2000, 2, 1000\narmour_ug_levels 0\narmour_ug_models arnor_gun_crew\nownership        arnor\nrecruit_priority_offset   30\n",
+   "after": "type             Arnorian Mortar\ndictionary       Arnorian_Mortar\ncategory         siege\nclass            missile\nvoice_type       Light\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_arthedain_crew, 20, 6, 1\nofficer          banner_arnor\nofficer          arnor_captain_early_flag\nofficer          arnor_captain\nengine           empire_mortar\nattributes       sea_faring, can_withdraw, artillery, mercenary_unit, stakes, legionary_name\nformation        1.5, 1.5, 3, 3, 1, square\nstat_health      1, 0\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1\nstat_pri_attr    no\nstat_sec         15, 5, mortar_shot, 300, 18, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, launching, area\nstat_pri_armour  4, 4, 2, leather\nstat_sec_armour  0, 0, flesh\nstat_heat        0\nstat_ground      0, -5, -5, -5\nstat_mental      7, normal, trained\nstat_charge_dist 30\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 2000, 400, 500, 0, 2000, 2, 1000\narmour_ug_levels 0\narmour_ug_models gun_arthedain_crew\nownership        arnor\nrecruit_priority_offset   30\n"
+  },
+  "Dol Amroth Mortar": {
+   "before": "type             Dol Amroth Mortar\ndictionary       Dol_Amroth_Mortar\ncategory         siege\nclass            missile\nvoice_type       Light\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          amroth_gun_crew, 20, 6, 1\nofficer          banner_amroth\nofficer          dol_amroth_banner_carrier\nofficer          dol_amroth_squire_officer\nengine           empire_mortar\nattributes       sea_faring, can_withdraw, artillery, mercenary_unit, stakes, legionary_name\nformation        1.5, 1.5, 3, 3, 1, square\nstat_health      1, 0\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1\nstat_pri_attr    no\nstat_sec         15, 5, mortar_shot, 300, 18, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, launching, area\nstat_pri_armour  4, 4, 2, leather\nstat_sec_armour  0, 0, flesh\nstat_heat        0\nstat_ground      0, -5, -5, -5\nstat_mental      7, normal, trained\nstat_charge_dist 30\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 2000, 400, 500, 0, 2000, 2, 1000\narmour_ug_levels 0\narmour_ug_models amroth_gun_crew\nownership        amroth\nrecruit_priority_offset   30\n",
+   "after": "type             Dol Amroth Mortar\ndictionary       Dol_Amroth_Mortar\ncategory         siege\nclass            missile\nvoice_type       Light\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_amroth_crew, 20, 6, 1\nofficer          banner_amroth\nofficer          dol_amroth_banner_carrier\nofficer          dol_amroth_squire_officer\nengine           empire_mortar\nattributes       sea_faring, can_withdraw, artillery, mercenary_unit, stakes, legionary_name\nformation        1.5, 1.5, 3, 3, 1, square\nstat_health      1, 0\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1\nstat_pri_attr    no\nstat_sec         15, 5, mortar_shot, 300, 18, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, launching, area\nstat_pri_armour  4, 4, 2, leather\nstat_sec_armour  0, 0, flesh\nstat_heat        0\nstat_ground      0, -5, -5, -5\nstat_mental      7, normal, trained\nstat_charge_dist 30\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 2000, 400, 500, 0, 2000, 2, 1000\narmour_ug_levels 0\narmour_ug_models gun_amroth_crew\nownership        amroth\nrecruit_priority_offset   30\n"
+  },
+  "Rohirrim Ribault": {
+   "before": "type             Rohirrim Ribault\ndictionary       Rohirrim_Ribault\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          rohan_gun_crew, 20, 6, 1\nofficer          banner_rohan\nofficer          rohan_captain\nofficer          rohan_captain_early_flag\nengine           monster_ribault\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         65, 3, ribault_shot, 150, 108, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models rohan_gun_crew\nownership        rohan\nrecruit_priority_offset   5\n",
+   "after": "type             Rohirrim Ribault\ndictionary       Rohirrim_Ribault\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_rohan_crew, 20, 6, 1\nofficer          banner_rohan\nofficer          rohan_captain\nofficer          rohan_captain_early_flag\nengine           monster_ribault\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         65, 3, ribault_shot, 150, 108, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models gun_rohan_crew\nownership        rohan\nrecruit_priority_offset   5\n"
+  },
+  "Dale Ribault": {
+   "before": "type             Dale Ribault\ndictionary       Dale_Ribault\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          dale_gun_crew, 20, 6, 1\nofficer          banner_dale\nofficer          dale_captain_early_flag\nofficer          dale_captain\nengine           monster_ribault\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         65, 3, ribault_shot, 150, 108, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models dale_gun_crew\nownership        dale\nrecruit_priority_offset   5\n",
+   "after": "type             Dale Ribault\ndictionary       Dale_Ribault\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_dale_crew, 20, 6, 1\nofficer          banner_dale\nofficer          dale_captain_early_flag\nofficer          dale_captain\nengine           monster_ribault\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         65, 3, ribault_shot, 150, 108, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models gun_dale_crew\nownership        dale\nrecruit_priority_offset   5\n"
+  },
+  "Eriador Ribault": {
+   "before": "type             Eriador Ribault\ndictionary       Eriador_Ribault\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          eriador_gun_crew, 20, 6, 1\nofficer          banner_eriador\nofficer          eriador_captain_early_flag\nofficer          eriador_captain\nengine           monster_ribault\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         65, 3, ribault_shot, 150, 108, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models eriador_gun_crew\nownership        eriador\nrecruit_priority_offset   5\n",
+   "after": "type             Eriador Ribault\ndictionary       Eriador_Ribault\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_eriador_crew, 20, 6, 1\nofficer          banner_eriador\nofficer          eriador_captain_early_flag\nofficer          eriador_captain\nengine           monster_ribault\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         65, 3, ribault_shot, 150, 108, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models gun_eriador_crew\nownership        eriador\nrecruit_priority_offset   5\n"
+  },
+  "Thorn Rocket Launcher": {
+   "before": "type             Thorn Rocket Launcher\ndictionary       Thorn_Rocket_Launcher\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          thorns_gun_crew, 20, 6, 1\nofficer          banner_thorns\nofficer          court_knights\nengine           rocket_launcher\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, legionary_name, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         65, 3, rocket, 250, 108, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models thorns_gun_crew\nownership        thorns\nrecruit_priority_offset   5\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n;;;;;;;;;; CANNONS ;;;;;;;;;;;\n;;;;;;;;;; END   ;;;;;;;;;;;\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n;;;;;;;;;; POLISH ;;;;;;;;;;;\n;;;;;;;;;; START   ;;;;;;;;;;;\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n",
+   "after": "type             Thorn Rocket Launcher\ndictionary       Thorn_Rocket_Launcher\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_dorwinion_crew, 20, 6, 1\nofficer          banner_thorns\nofficer          court_knights\nengine           rocket_launcher\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, legionary_name, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         65, 3, rocket, 250, 108, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models gun_dorwinion_crew\nownership        thorns\nrecruit_priority_offset   5\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n;;;;;;;;;; CANNONS ;;;;;;;;;;;\n;;;;;;;;;; END   ;;;;;;;;;;;\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n;;;;;;;;;; POLISH ;;;;;;;;;;;\n;;;;;;;;;; START   ;;;;;;;;;;;\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n"
+  },
+  "Thorn Serpentine": {
+   "before": "type             Thorn Serpentine\ndictionary       Thorn_Serpentine\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          thorns_gun_crew, 20, 6, 1\nofficer          banner_thorns\nofficer          court_knights\nengine           serpentine\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, legionary_name, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         25, 3, serpentine_shot, 600, 50, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models thorns_gun_crew\nownership        thorns\nrecruit_priority_offset   5\n",
+   "after": "type             Thorn Serpentine\ndictionary       Thorn_Serpentine\ncategory         siege\nclass            missile\nvoice_type       Heavy\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          gun_dorwinion_crew, 20, 6, 1\nofficer          banner_thorns\nofficer          court_knights\nengine           serpentine\nattributes       sea_faring, can_withdraw, cannon, artillery, mercenary_unit, legionary_name, stakes\nformation        1.5, 1.5, 3, 3, 3, square\nstat_health      1, 3\nstat_pri         25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1\nstat_pri_attr    no\nstat_sec         25, 3, serpentine_shot, 600, 50, siege_missile, artillery_gunpowder, blunt, none, 0, 1\nstat_sec_attr    ap, bp\nstat_pri_armour  4, 4, 2, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        5\nstat_ground      -1, -2, 0, -3\nstat_mental      13, disciplined, trained\nstat_charge_dist 6\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        2, 560, 180, 60, 140, 560, 1, 120\narmour_ug_levels 0\narmour_ug_models gun_dorwinion_crew\nownership        thorns\nrecruit_priority_offset   5\n"
+  }
+ },
+ "edb_lines": [
+  "        recruit_pool \"gun_gondor_cannon\"  1 0.1 1 0  requires factions { gondor, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_gondor_cannon\"  1 0.1 1 0  requires factions { gondor, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_gondor_rifle\"  1 0.12 2 0  requires factions { gondor, }",
+  "        recruit_pool \"gun_lebennin_cannon\"  1 0.1 1 0  requires factions { gondor, } and event_counter ESC_STANDING 1 and hidden_resource fief_lebennin",
+  "        recruit_pool \"gun_lebennin_cannon\"  1 0.1 1 0  requires factions { gondor, } and event_counter ESC_STANDING 1 and hidden_resource fief_lebennin",
+  "        recruit_pool \"gun_lebennin_arq\"  1 0.12 2 0  requires factions { gondor, } and hidden_resource fief_lebennin",
+  "        recruit_pool \"gun_lebennin_rifle\"  1 0.12 2 0  requires factions { gondor, } and hidden_resource fief_lebennin",
+  "        recruit_pool \"gun_lamedon_cannon\"  1 0.1 1 0  requires factions { gondor, } and event_counter ESC_STANDING 1 and hidden_resource fief_lamedon",
+  "        recruit_pool \"gun_lamedon_cannon\"  1 0.1 1 0  requires factions { gondor, } and event_counter ESC_STANDING 1 and hidden_resource fief_lamedon",
+  "        recruit_pool \"gun_lamedon_arq\"  1 0.12 2 0  requires factions { gondor, } and hidden_resource fief_lamedon",
+  "        recruit_pool \"gun_lamedon_rifle\"  1 0.12 2 0  requires factions { gondor, } and hidden_resource fief_lamedon",
+  "        recruit_pool \"gun_amroth_cannon\"  1 0.1 1 0  requires factions { amroth, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_amroth_cannon\"  1 0.1 1 0  requires factions { amroth, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_amroth_rifle\"  1 0.12 2 0  requires factions { amroth, }",
+  "        recruit_pool \"gun_arthedain_cannon\"  1 0.1 1 0  requires factions { arnor, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_arthedain_cannon\"  1 0.1 1 0  requires factions { arnor, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_arthedain_rifle\"  1 0.12 2 0  requires factions { arnor, }",
+  "        recruit_pool \"gun_cardolan_cannon\"  1 0.1 1 0  requires factions { eriador, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_cardolan_cannon\"  1 0.1 1 0  requires factions { eriador, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_cardolan_arq\"  1 0.12 2 0  requires factions { eriador, }",
+  "        recruit_pool \"gun_eriador_cannon\"  1 0.1 1 0  requires factions { eriador, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_eriador_cannon\"  1 0.1 1 0  requires factions { eriador, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_rohan_cannon\"  1 0.1 1 0  requires factions { rohan, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_rohan_cannon\"  1 0.1 1 0  requires factions { rohan, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_dale_cannon\"  1 0.1 1 0  requires factions { dale, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_dale_cannon\"  1 0.1 1 0  requires factions { dale, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_dorwinion_cannon\"  1 0.1 1 0  requires factions { thorns, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_dorwinion_cannon\"  1 0.1 1 0  requires factions { thorns, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_dorwinion_arq\"  1 0.12 2 0  requires factions { thorns, }",
+  "        recruit_pool \"gun_imladris_cannon\"  1 0.1 1 0  requires factions { eldar, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_imladris_cannon\"  1 0.1 1 0  requires factions { eldar, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_imladris_arq\"  1 0.12 2 0  requires factions { eldar, }",
+  "        recruit_pool \"gun_lorien_cannon\"  1 0.1 1 0  requires factions { galadhrim, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_lorien_cannon\"  1 0.1 1 0  requires factions { galadhrim, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_lorien_rifle\"  1 0.12 2 0  requires factions { galadhrim, }",
+  "        recruit_pool \"gun_woodland_cannon\"  1 0.1 1 0  requires factions { silvan, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_woodland_cannon\"  1 0.1 1 0  requires factions { silvan, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_woodland_arq\"  1 0.12 2 0  requires factions { silvan, }",
+  "        recruit_pool \"gun_anduin_cannon\"  1 0.1 1 0  requires factions { anduin, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_anduin_cannon\"  1 0.1 1 0  requires factions { anduin, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_anduin_arq\"  1 0.12 2 0  requires factions { anduin, }",
+  "        recruit_pool \"gun_rhun_cannon\"  1 0.1 1 0  requires factions { rhun, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_rhun_cannon\"  1 0.1 1 0  requires factions { rhun, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_rhun_arq\"  1 0.12 2 0  requires factions { rhun, }",
+  "        recruit_pool \"gun_rhun_rifle\"  1 0.12 2 0  requires factions { rhun, }",
+  "        recruit_pool \"gun_isengard_arq\"  1 0.12 2 0  requires factions { yrch, }",
+  "        recruit_pool \"gun_moria_cannon\"  1 0.1 1 0  requires factions { goblins, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_moria_cannon\"  1 0.1 1 0  requires factions { goblins, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_gundabad_cannon\"  1 0.1 1 0  requires factions { ondonti, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_gundabad_cannon\"  1 0.1 1 0  requires factions { ondonti, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_gundabad_arq\"  1 0.12 2 0  requires factions { ondonti, }",
+  "        recruit_pool \"gun_bluecrag_cannon\"  1 0.1 1 0  requires factions { scros, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_bluecrag_cannon\"  1 0.1 1 0  requires factions { scros, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_bluecrag_arq\"  1 0.12 2 0  requires factions { scros, }",
+  "        recruit_pool \"gun_noldor_cannon\"  1 0.1 1 0  requires factions { noldor, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_noldor_cannon\"  1 0.1 1 0  requires factions { noldor, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_noldor_arq\"  1 0.12 2 0  requires factions { noldor, }",
+  "        recruit_pool \"gun_noldor_rifle\"  1 0.12 2 0  requires factions { noldor, }",
+  "        recruit_pool \"gun_lindon_cannon\"  1 0.1 1 0  requires factions { lindon, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_lindon_cannon\"  1 0.1 1 0  requires factions { lindon, } and event_counter ESC_STANDING 1",
+  "        recruit_pool \"gun_lindon_arq\"  1 0.12 2 0  requires factions { lindon, }",
+  "        recruit_pool \"gun_lindon_rifle\"  1 0.12 2 0  requires factions { lindon, }"
+ ],
+ "hidden_resources": [
+  "fief_lamedon",
+  "fief_lebennin"
+ ],
+ "region_tags": {
+  "fief_lebennin": [
+   "Lossarnach_Province",
+   "West_Lebennin_Province",
+   "Fanuilond_Province",
+   "Anduin_Straits_Province",
+   "Brethil_Province",
+   "Lebennin_Province",
+   "Tolfalas_Province"
+  ],
+  "fief_lamedon": [
+   "Anfalas_Province",
+   "Ethring_Province",
+   "Lamedon_Province",
+   "Pinnath_Gelin_Province"
+  ]
+ },
+ "text_add": [
+  [
+   "gun_gondor_cannon",
+   "Gondor Cannon"
+  ],
+  [
+   "gun_gondor_cannon_descr",
+   "A heavy cannon that batters walls and ploughs through massed ranks. Crewed by Gondor gunners."
+  ],
+  [
+   "gun_gondor_cannon_descr_short",
+   "Cannon"
+  ],
+  [
+   "gun_gondor_rifle",
+   "Gondor Riflemen"
+  ],
+  [
+   "gun_gondor_rifle_descr",
+   "Men of Gondor armed with the rifle, fighting with the bayonet when the enemy closes."
+  ],
+  [
+   "gun_gondor_rifle_descr_short",
+   "Riflemen who fight with the bayonet."
+  ],
+  [
+   "gun_lebennin_cannon",
+   "Lebennin Cannon"
+  ],
+  [
+   "gun_lebennin_cannon_descr",
+   "A heavy cannon that batters walls and ploughs through massed ranks. Crewed by Lebennin gunners."
+  ],
+  [
+   "gun_lebennin_cannon_descr_short",
+   "Cannon"
+  ],
+  [
+   "gun_lebennin_arq",
+   "Lebennin Arquebusiers"
+  ],
+  [
+   "gun_lebennin_arq_descr",
+   "Men of Lebennin trained to the arquebus, keeping a sidearm for close work."
+  ],
+  [
+   "gun_lebennin_arq_descr_short",
+   "Arquebusiers with a sidearm."
+  ],
+  [
+   "gun_lebennin_rifle",
+   "Lebennin Riflemen"
+  ],
+  [
+   "gun_lebennin_rifle_descr",
+   "Men of Lebennin armed with the rifle, fighting with the bayonet when the enemy closes."
+  ],
+  [
+   "gun_lebennin_rifle_descr_short",
+   "Riflemen who fight with the bayonet."
+  ],
+  [
+   "gun_lamedon_cannon",
+   "Lamedon Cannon"
+  ],
+  [
+   "gun_lamedon_cannon_descr",
+   "A heavy cannon that batters walls and ploughs through massed ranks. Crewed by Lamedon & Anfalas gunners."
+  ],
+  [
+   "gun_lamedon_cannon_descr_short",
+   "Cannon"
+  ],
+  [
+   "gun_lamedon_arq",
+   "Lamedon Arquebusiers"
+  ],
+  [
+   "gun_lamedon_arq_descr",
+   "Men of Lamedon & Anfalas trained to the arquebus, keeping a sidearm for close work."
+  ],
+  [
+   "gun_lamedon_arq_descr_short",
+   "Arquebusiers with a sidearm."
+  ],
+  [
+   "gun_lamedon_rifle",
+   "Lamedon Riflemen"
+  ],
+  [
+   "gun_lamedon_rifle_descr",
+   "Men of Lamedon & Anfalas armed with the rifle, fighting with the bayonet when the enemy closes."
+  ],
+  [
+   "gun_lamedon_rifle_descr_short",
+   "Riflemen who fight with the bayonet."
+  ],
+  [
+   "gun_amroth_cannon",
+   "Dol Amroth Cannon"
+  ],
+  [
+   "gun_amroth_cannon_descr",
+   "A heavy cannon that batters walls and ploughs through massed ranks. Crewed by Dol Amroth gunners."
+  ],
+  [
+   "gun_amroth_cannon_descr_short",
+   "Cannon"
+  ],
+  [
+   "gun_amroth_rifle",
+   "Dol Amroth Riflemen"
+  ],
+  [
+   "gun_amroth_rifle_descr",
+   "Men of Dol Amroth armed with the rifle, fighting with the bayonet when the enemy closes."
+  ],
+  [
+   "gun_amroth_rifle_descr_short",
+   "Riflemen who fight with the bayonet."
+  ],
+  [
+   "gun_arthedain_cannon",
+   "Arthedain Cannon"
+  ],
+  [
+   "gun_arthedain_cannon_descr",
+   "A heavy cannon that batters walls and ploughs through massed ranks. Crewed by Arthedain gunners."
+  ],
+  [
+   "gun_arthedain_cannon_descr_short",
+   "Cannon"
+  ],
+  [
+   "gun_arthedain_rifle",
+   "Arthedain Riflemen"
+  ],
+  [
+   "gun_arthedain_rifle_descr",
+   "Men of Arthedain armed with the rifle, fighting with the bayonet when the enemy closes."
+  ],
+  [
+   "gun_arthedain_rifle_descr_short",
+   "Riflemen who fight with the bayonet."
+  ],
+  [
+   "gun_cardolan_cannon",
+   "Cardolan Cannon"
+  ],
+  [
+   "gun_cardolan_cannon_descr",
+   "A heavy cannon that batters walls and ploughs through massed ranks. Crewed by Cardolan gunners."
+  ],
+  [
+   "gun_cardolan_cannon_descr_short",
+   "Cannon"
+  ],
+  [
+   "gun_cardolan_arq",
+   "Cardolan Arquebusiers"
+  ],
+  [
+   "gun_cardolan_arq_descr",
+   "Men of Cardolan trained to the arquebus, keeping a sidearm for close work."
+  ],
+  [
+   "gun_cardolan_arq_descr_short",
+   "Arquebusiers with a sidearm."
+  ],
+  [
+   "gun_eriador_cannon",
+   "Eriador Cannon"
+  ],
+  [
+   "gun_eriador_cannon_descr",
+   "A heavy cannon that batters walls and ploughs through massed ranks. Crewed by Eriador gunners."
+  ],
+  [
+   "gun_eriador_cannon_descr_short",
+   "Cannon"
+  ],
+  [
+   "gun_rohan_cannon",
+   "Rohan Cannon"
+  ],
+  [
+   "gun_rohan_cannon_descr",
+   "A heavy cannon that batters walls and ploughs through massed ranks. Crewed by Rohan gunners."
+  ],
+  [
+   "gun_rohan_cannon_descr_short",
+   "Cannon"
+  ],
+  [
+   "gun_dale_cannon",
+   "Dale Cannon"
+  ],
+  [
+   "gun_dale_cannon_descr",
+   "A heavy cannon that batters walls and ploughs through massed ranks. Crewed by Dale gunners."
+  ],
+  [
+   "gun_dale_cannon_descr_short",
+   "Cannon"
+  ],
+  [
+   "gun_dorwinion_cannon",
+   "Dorwinion Cannon"
+  ],
+  [
+   "gun_dorwinion_cannon_descr",
+   "A heavy cannon that batters walls and ploughs through massed ranks. Crewed by Dorwinion gunners."
+  ],
+  [
+   "gun_dorwinion_cannon_descr_short",
+   "Cannon"
+  ],
+  [
+   "gun_dorwinion_arq",
+   "Dorwinion Arquebusiers"
+  ],
+  [
+   "gun_dorwinion_arq_descr",
+   "Men of Dorwinion trained to the arquebus, keeping a sidearm for close work."
+  ],
+  [
+   "gun_dorwinion_arq_descr_short",
+   "Arquebusiers with a sidearm."
+  ],
+  [
+   "gun_imladris_cannon",
+   "Imladris Cannon"
+  ],
+  [
+   "gun_imladris_cannon_descr",
+   "A heavy cannon that batters walls and ploughs through massed ranks. Crewed by Imladris gunners."
+  ],
+  [
+   "gun_imladris_cannon_descr_short",
+   "Cannon"
+  ],
+  [
+   "gun_imladris_arq",
+   "Imladris Arquebusiers"
+  ],
+  [
+   "gun_imladris_arq_descr",
+   "Elves of Imladris trained to the arquebus, keeping a sidearm for close work."
+  ],
+  [
+   "gun_imladris_arq_descr_short",
+   "Arquebusiers with a sidearm."
+  ],
+  [
+   "gun_lorien_cannon",
+   "Lorien Cannon"
+  ],
+  [
+   "gun_lorien_cannon_descr",
+   "A heavy cannon that batters walls and ploughs through massed ranks. Crewed by Lothlorien gunners."
+  ],
+  [
+   "gun_lorien_cannon_descr_short",
+   "Cannon"
+  ],
+  [
+   "gun_lorien_rifle",
+   "Lorien Riflemen"
+  ],
+  [
+   "gun_lorien_rifle_descr",
+   "Elves of Lothlorien armed with the rifle, fighting with the bayonet when the enemy closes."
+  ],
+  [
+   "gun_lorien_rifle_descr_short",
+   "Riflemen who fight with the bayonet."
+  ],
+  [
+   "gun_woodland_cannon",
+   "Woodland Cannon"
+  ],
+  [
+   "gun_woodland_cannon_descr",
+   "A heavy cannon that batters walls and ploughs through massed ranks. Crewed by Woodland Realm gunners."
+  ],
+  [
+   "gun_woodland_cannon_descr_short",
+   "Cannon"
+  ],
+  [
+   "gun_woodland_arq",
+   "Woodland Arquebusiers"
+  ],
+  [
+   "gun_woodland_arq_descr",
+   "Elves of Woodland Realm trained to the arquebus, keeping a sidearm for close work."
+  ],
+  [
+   "gun_woodland_arq_descr_short",
+   "Arquebusiers with a sidearm."
+  ],
+  [
+   "gun_anduin_cannon",
+   "Anduin Cannon"
+  ],
+  [
+   "gun_anduin_cannon_descr",
+   "A heavy cannon that batters walls and ploughs through massed ranks. Crewed by Anduin Vale gunners."
+  ],
+  [
+   "gun_anduin_cannon_descr_short",
+   "Cannon"
+  ],
+  [
+   "gun_anduin_arq",
+   "Anduin Arquebusiers"
+  ],
+  [
+   "gun_anduin_arq_descr",
+   "Men of Anduin Vale trained to the arquebus, keeping a sidearm for close work."
+  ],
+  [
+   "gun_anduin_arq_descr_short",
+   "Arquebusiers with a sidearm."
+  ],
+  [
+   "gun_rhun_cannon",
+   "Rhun Cannon"
+  ],
+  [
+   "gun_rhun_cannon_descr",
+   "A heavy cannon that batters walls and ploughs through massed ranks. Crewed by Rhun gunners."
+  ],
+  [
+   "gun_rhun_cannon_descr_short",
+   "Cannon"
+  ],
+  [
+   "gun_rhun_arq",
+   "Rhun Arquebusiers"
+  ],
+  [
+   "gun_rhun_arq_descr",
+   "Men of Rhun trained to the arquebus, keeping a sidearm for close work."
+  ],
+  [
+   "gun_rhun_arq_descr_short",
+   "Arquebusiers with a sidearm."
+  ],
+  [
+   "gun_rhun_rifle",
+   "Rhun Riflemen"
+  ],
+  [
+   "gun_rhun_rifle_descr",
+   "Men of Rhun armed with the rifle, fighting with the bayonet when the enemy closes."
+  ],
+  [
+   "gun_rhun_rifle_descr_short",
+   "Riflemen who fight with the bayonet."
+  ],
+  [
+   "gun_isengard_arq",
+   "Isengard Arquebusiers"
+  ],
+  [
+   "gun_isengard_arq_descr",
+   "Orcs of Isengard trained to the arquebus, keeping a sidearm for close work."
+  ],
+  [
+   "gun_isengard_arq_descr_short",
+   "Arquebusiers with a sidearm."
+  ],
+  [
+   "gun_moria_cannon",
+   "Moria Cannon"
+  ],
+  [
+   "gun_moria_cannon_descr",
+   "A heavy cannon that batters walls and ploughs through massed ranks. Crewed by Moria gunners."
+  ],
+  [
+   "gun_moria_cannon_descr_short",
+   "Cannon"
+  ],
+  [
+   "gun_gundabad_cannon",
+   "Gundabad Cannon"
+  ],
+  [
+   "gun_gundabad_cannon_descr",
+   "A heavy cannon that batters walls and ploughs through massed ranks. Crewed by Gundabad gunners."
+  ],
+  [
+   "gun_gundabad_cannon_descr_short",
+   "Cannon"
+  ],
+  [
+   "gun_gundabad_arq",
+   "Gundabad Arquebusiers"
+  ],
+  [
+   "gun_gundabad_arq_descr",
+   "Orcs of Gundabad trained to the arquebus, keeping a sidearm for close work."
+  ],
+  [
+   "gun_gundabad_arq_descr_short",
+   "Arquebusiers with a sidearm."
+  ],
+  [
+   "gun_bluecrag_cannon",
+   "Blue Crag Cannon"
+  ],
+  [
+   "gun_bluecrag_cannon_descr",
+   "A heavy cannon that batters walls and ploughs through massed ranks. Crewed by Blue-Crag gunners."
+  ],
+  [
+   "gun_bluecrag_cannon_descr_short",
+   "Cannon"
+  ],
+  [
+   "gun_bluecrag_arq",
+   "Blue Crag Arquebusiers"
+  ],
+  [
+   "gun_bluecrag_arq_descr",
+   "Orcs of Blue-Crag trained to the arquebus, keeping a sidearm for close work."
+  ],
+  [
+   "gun_bluecrag_arq_descr_short",
+   "Arquebusiers with a sidearm."
+  ],
+  [
+   "gun_noldor_cannon",
+   "Noldor Cannon"
+  ],
+  [
+   "gun_noldor_cannon_descr",
+   "A heavy cannon that batters walls and ploughs through massed ranks. Crewed by Noldor gunners."
+  ],
+  [
+   "gun_noldor_cannon_descr_short",
+   "Cannon"
+  ],
+  [
+   "gun_noldor_arq",
+   "Noldor Arquebusiers"
+  ],
+  [
+   "gun_noldor_arq_descr",
+   "Elves of Noldor trained to the arquebus, keeping a sidearm for close work."
+  ],
+  [
+   "gun_noldor_arq_descr_short",
+   "Arquebusiers with a sidearm."
+  ],
+  [
+   "gun_noldor_rifle",
+   "Noldor Riflemen"
+  ],
+  [
+   "gun_noldor_rifle_descr",
+   "Elves of Noldor armed with the rifle, fighting with the bayonet when the enemy closes."
+  ],
+  [
+   "gun_noldor_rifle_descr_short",
+   "Riflemen who fight with the bayonet."
+  ],
+  [
+   "gun_lindon_cannon",
+   "Lindon Cannon"
+  ],
+  [
+   "gun_lindon_cannon_descr",
+   "A heavy cannon that batters walls and ploughs through massed ranks. Crewed by Lindon gunners."
+  ],
+  [
+   "gun_lindon_cannon_descr_short",
+   "Cannon"
+  ],
+  [
+   "gun_lindon_arq",
+   "Lindon Arquebusiers"
+  ],
+  [
+   "gun_lindon_arq_descr",
+   "Elves of Lindon trained to the arquebus, keeping a sidearm for close work."
+  ],
+  [
+   "gun_lindon_arq_descr_short",
+   "Arquebusiers with a sidearm."
+  ],
+  [
+   "gun_lindon_rifle",
+   "Lindon Riflemen"
+  ],
+  [
+   "gun_lindon_rifle_descr",
+   "Elves of Lindon armed with the rifle, fighting with the bayonet when the enemy closes."
+  ],
+  [
+   "gun_lindon_rifle_descr_short",
+   "Riflemen who fight with the bayonet."
+  ]
+ ],
+ "text_old": {
+  "Eriador_Bandolet_Infantry": "Eriador Bandolet Infantry",
+  "Eriador_Bandolet_Infantry_descr": "Militia of Eriador armed with the short Polish bandolet, with a sword at the hip.",
+  "Rohan_Bandolet_Infantry": "Rohan Bandolet Infantry",
+  "Rohan_Bandolet_Infantry_descr": "Rohirrim on foot armed with the short Polish bandolet, with a sword at the hip.",
+  "Dale_Bandolet_Infantry": "Dale Bandolet Infantry",
+  "Dale_Bandolet_Infantry_descr": "Men of Dale armed with the short Polish bandolet, with a sword at the hip.",
+  "Lorien_Bandolet_Infantry": "Lorien Bandolet Infantry",
+  "Lorien_Bandolet_Infantry_descr": "Spearmen of Lorien re-armed with the short Polish bandolet and a sabre.",
+  "Goblin_Bandolet_Infantry": "Goblin Bandolet Infantry",
+  "Goblin_Bandolet_Infantry_descr": "Goblins armed with the short Polish bandolet, keeping their crude blades at hand."
+ },
+ "files_new": [
+  "ui/unit_info/amroth/gun_amroth_cannon_info.tga",
+  "ui/unit_info/amroth/gun_amroth_rifle_info.tga",
+  "ui/unit_info/anduin/gun_anduin_arq_info.tga",
+  "ui/unit_info/anduin/gun_anduin_cannon_info.tga",
+  "ui/unit_info/arnor/gun_arthedain_cannon_info.tga",
+  "ui/unit_info/arnor/gun_arthedain_rifle_info.tga",
+  "ui/unit_info/dale/gun_dale_cannon_info.tga",
+  "ui/unit_info/eldar/gun_imladris_arq_info.tga",
+  "ui/unit_info/eldar/gun_imladris_cannon_info.tga",
+  "ui/unit_info/noldor/gun_noldor_arq_info.tga",
+  "ui/unit_info/noldor/gun_noldor_cannon_info.tga",
+  "ui/unit_info/noldor/gun_noldor_rifle_info.tga",
+  "ui/unit_info/eriador/gun_cardolan_arq_info.tga",
+  "ui/unit_info/eriador/gun_cardolan_cannon_info.tga",
+  "ui/unit_info/eriador/gun_eriador_cannon_info.tga",
+  "ui/unit_info/goblins/gun_moria_cannon_info.tga",
+  "ui/unit_info/gondor/gun_gondor_cannon_info.tga",
+  "ui/unit_info/gondor/gun_gondor_rifle_info.tga",
+  "ui/unit_info/gondor/gun_lamedon_arq_info.tga",
+  "ui/unit_info/gondor/gun_lamedon_cannon_info.tga",
+  "ui/unit_info/gondor/gun_lamedon_rifle_info.tga",
+  "ui/unit_info/gondor/gun_lebennin_arq_info.tga",
+  "ui/unit_info/gondor/gun_lebennin_cannon_info.tga",
+  "ui/unit_info/gondor/gun_lebennin_rifle_info.tga",
+  "ui/unit_info/lindon/gun_lindon_arq_info.tga",
+  "ui/unit_info/lindon/gun_lindon_cannon_info.tga",
+  "ui/unit_info/lindon/gun_lindon_rifle_info.tga",
+  "ui/unit_info/galadhrim/gun_lorien_cannon_info.tga",
+  "ui/unit_info/galadhrim/gun_lorien_rifle_info.tga",
+  "ui/unit_info/ondonti/gun_gundabad_arq_info.tga",
+  "ui/unit_info/ondonti/gun_gundabad_cannon_info.tga",
+  "ui/unit_info/rhun/gun_rhun_arq_info.tga",
+  "ui/unit_info/rhun/gun_rhun_cannon_info.tga",
+  "ui/unit_info/rhun/gun_rhun_rifle_info.tga",
+  "ui/unit_info/rohan/gun_rohan_cannon_info.tga",
+  "ui/unit_info/scros/gun_bluecrag_arq_info.tga",
+  "ui/unit_info/scros/gun_bluecrag_cannon_info.tga",
+  "ui/unit_info/silvan/gun_woodland_arq_info.tga",
+  "ui/unit_info/silvan/gun_woodland_cannon_info.tga",
+  "ui/unit_info/thorns/gun_dorwinion_arq_info.tga",
+  "ui/unit_info/thorns/gun_dorwinion_cannon_info.tga",
+  "ui/unit_info/yrch/gun_isengard_arq_info.tga",
+  "ui/units/amroth/#gun_amroth_cannon.tga",
+  "ui/units/amroth/#gun_amroth_rifle.tga",
+  "ui/units/anduin/#gun_anduin_arq.tga",
+  "ui/units/anduin/#gun_anduin_cannon.tga",
+  "ui/units/arnor/#gun_arthedain_cannon.tga",
+  "ui/units/arnor/#gun_arthedain_rifle.tga",
+  "ui/units/dale/#gun_dale_cannon.tga",
+  "ui/units/eldar/#gun_imladris_arq.tga",
+  "ui/units/eldar/#gun_imladris_cannon.tga",
+  "ui/units/noldor/#gun_noldor_arq.tga",
+  "ui/units/noldor/#gun_noldor_cannon.tga",
+  "ui/units/noldor/#gun_noldor_rifle.tga",
+  "ui/units/eriador/#gun_cardolan_arq.tga",
+  "ui/units/eriador/#gun_cardolan_cannon.tga",
+  "ui/units/eriador/#gun_eriador_cannon.tga",
+  "ui/units/goblins/#gun_moria_cannon.tga",
+  "ui/units/gondor/#gun_gondor_cannon.tga",
+  "ui/units/gondor/#gun_gondor_rifle.tga",
+  "ui/units/gondor/#gun_lamedon_arq.tga",
+  "ui/units/gondor/#gun_lamedon_cannon.tga",
+  "ui/units/gondor/#gun_lamedon_rifle.tga",
+  "ui/units/gondor/#gun_lebennin_arq.tga",
+  "ui/units/gondor/#gun_lebennin_cannon.tga",
+  "ui/units/gondor/#gun_lebennin_rifle.tga",
+  "ui/units/lindon/#gun_lindon_arq.tga",
+  "ui/units/lindon/#gun_lindon_cannon.tga",
+  "ui/units/lindon/#gun_lindon_rifle.tga",
+  "ui/units/mercs/#gun_amroth_cannon.tga",
+  "ui/units/mercs/#gun_amroth_rifle.tga",
+  "ui/units/mercs/#gun_anduin_arq.tga",
+  "ui/units/mercs/#gun_anduin_cannon.tga",
+  "ui/units/mercs/#gun_arthedain_cannon.tga",
+  "ui/units/mercs/#gun_arthedain_rifle.tga",
+  "ui/units/mercs/#gun_bluecrag_arq.tga",
+  "ui/units/mercs/#gun_bluecrag_cannon.tga",
+  "ui/units/mercs/#gun_cardolan_arq.tga",
+  "ui/units/mercs/#gun_cardolan_cannon.tga",
+  "ui/units/mercs/#gun_dale_cannon.tga",
+  "ui/units/mercs/#gun_dorwinion_arq.tga",
+  "ui/units/mercs/#gun_dorwinion_cannon.tga",
+  "ui/units/mercs/#gun_eriador_cannon.tga",
+  "ui/units/mercs/#gun_gondor_cannon.tga",
+  "ui/units/mercs/#gun_gondor_rifle.tga",
+  "ui/units/mercs/#gun_gundabad_arq.tga",
+  "ui/units/mercs/#gun_gundabad_cannon.tga",
+  "ui/units/mercs/#gun_imladris_arq.tga",
+  "ui/units/mercs/#gun_imladris_cannon.tga",
+  "ui/units/mercs/#gun_isengard_arq.tga",
+  "ui/units/mercs/#gun_lamedon_arq.tga",
+  "ui/units/mercs/#gun_lamedon_cannon.tga",
+  "ui/units/mercs/#gun_lamedon_rifle.tga",
+  "ui/units/mercs/#gun_lebennin_arq.tga",
+  "ui/units/mercs/#gun_lebennin_cannon.tga",
+  "ui/units/mercs/#gun_lebennin_rifle.tga",
+  "ui/units/mercs/#gun_lindon_arq.tga",
+  "ui/units/mercs/#gun_lindon_cannon.tga",
+  "ui/units/mercs/#gun_lindon_rifle.tga",
+  "ui/units/mercs/#gun_lorien_cannon.tga",
+  "ui/units/mercs/#gun_lorien_rifle.tga",
+  "ui/units/mercs/#gun_moria_cannon.tga",
+  "ui/units/mercs/#gun_noldor_arq.tga",
+  "ui/units/mercs/#gun_noldor_cannon.tga",
+  "ui/units/mercs/#gun_noldor_rifle.tga",
+  "ui/units/mercs/#gun_rhun_arq.tga",
+  "ui/units/mercs/#gun_rhun_cannon.tga",
+  "ui/units/mercs/#gun_rhun_rifle.tga",
+  "ui/units/mercs/#gun_rohan_cannon.tga",
+  "ui/units/mercs/#gun_woodland_arq.tga",
+  "ui/units/mercs/#gun_woodland_cannon.tga",
+  "ui/units/galadhrim/#gun_lorien_cannon.tga",
+  "ui/units/galadhrim/#gun_lorien_rifle.tga",
+  "ui/units/ondonti/#gun_gundabad_arq.tga",
+  "ui/units/ondonti/#gun_gundabad_cannon.tga",
+  "ui/units/rhun/#gun_rhun_arq.tga",
+  "ui/units/rhun/#gun_rhun_cannon.tga",
+  "ui/units/rhun/#gun_rhun_rifle.tga",
+  "ui/units/rohan/#gun_rohan_cannon.tga",
+  "ui/units/scros/#gun_bluecrag_arq.tga",
+  "ui/units/scros/#gun_bluecrag_cannon.tga",
+  "ui/units/silvan/#gun_woodland_arq.tga",
+  "ui/units/silvan/#gun_woodland_cannon.tga",
+  "ui/units/thorns/#gun_dorwinion_arq.tga",
+  "ui/units/thorns/#gun_dorwinion_cannon.tga",
+  "ui/units/yrch/#gun_isengard_arq.tga",
+  "unit_models/_Units/me_guns/amroth_crew_lod0.mesh",
+  "unit_models/_Units/me_guns/anduin_crew_lod0.mesh",
+  "unit_models/_Units/me_guns/arthedain_crew_lod0.mesh",
+  "unit_models/_Units/me_guns/bluecrag_crew_lod0.mesh",
+  "unit_models/_Units/me_guns/cardolan_crew_lod0.mesh",
+  "unit_models/_Units/me_guns/dale_crew_lod0.mesh",
+  "unit_models/_Units/me_guns/dorwinion_crew_lod0.mesh",
+  "unit_models/_Units/me_guns/eriador_crew_lod0.mesh",
+  "unit_models/_Units/me_guns/gondor_crew_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_amroth_arq_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_amroth_arq_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_amroth_arq_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_amroth_rifle_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_amroth_rifle_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_amroth_rifle_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_anduin_arq_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_anduin_arq_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_anduin_arq_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_arthedain_arq_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_arthedain_arq_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_arthedain_arq_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_arthedain_rifle_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_arthedain_rifle_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_arthedain_rifle_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_bluecrag_arq_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_bluecrag_arq_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_bluecrag_arq_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_cardolan_arq_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_cardolan_arq_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_cardolan_arq_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_dale_arq_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_dale_arq_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_dale_arq_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_dorwinion_arq_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_dorwinion_arq_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_dorwinion_arq_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_dorwinion_rifle_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_dorwinion_rifle_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_dorwinion_rifle_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_eriador_arq_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_eriador_arq_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_eriador_arq_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_gondor_arq_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_gondor_arq_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_gondor_arq_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_gondor_rifle_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_gondor_rifle_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_gondor_rifle_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_gundabad_arq_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_gundabad_arq_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_gundabad_arq_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_imladris_arq_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_imladris_arq_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_imladris_arq_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_imladris_rifle_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_imladris_rifle_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_imladris_rifle_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_isengard_arq_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_isengard_arq_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_isengard_arq_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_isengard_rifle_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_isengard_rifle_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_isengard_rifle_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_lamedon_arq_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_lamedon_arq_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_lamedon_arq_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_lamedon_rifle_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_lamedon_rifle_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_lamedon_rifle_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_lebennin_arq_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_lebennin_arq_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_lebennin_arq_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_lebennin_rifle_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_lebennin_rifle_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_lebennin_rifle_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_lindon_arq_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_lindon_arq_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_lindon_arq_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_lindon_rifle_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_lindon_rifle_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_lindon_rifle_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_lorien_arq_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_lorien_arq_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_lorien_arq_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_lorien_rifle_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_lorien_rifle_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_lorien_rifle_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_mordor_arq_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_mordor_arq_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_mordor_arq_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_moria_arq_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_moria_arq_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_moria_arq_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_noldor_arq_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_noldor_arq_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_noldor_arq_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_noldor_rifle_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_noldor_rifle_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_noldor_rifle_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_rhun_arq_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_rhun_arq_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_rhun_arq_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_rhun_rifle_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_rhun_rifle_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_rhun_rifle_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_rohan_arq_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_rohan_arq_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_rohan_arq_lod0.mesh",
+  "unit_models/_Units/me_guns/gun_woodland_arq_att_diff.texture",
+  "unit_models/_Units/me_guns/gun_woodland_arq_att_norm.texture",
+  "unit_models/_Units/me_guns/gun_woodland_arq_lod0.mesh",
+  "unit_models/_Units/me_guns/gundabad_crew_lod0.mesh",
+  "unit_models/_Units/me_guns/imladris_crew_lod0.mesh",
+  "unit_models/_Units/me_guns/isengard_crew_lod0.mesh",
+  "unit_models/_Units/me_guns/lamedon_crew_lod0.mesh",
+  "unit_models/_Units/me_guns/lebennin_crew_lod0.mesh",
+  "unit_models/_Units/me_guns/lindon_crew_lod0.mesh",
+  "unit_models/_Units/me_guns/lorien_crew_lod0.mesh",
+  "unit_models/_Units/me_guns/mordor_crew_lod0.mesh",
+  "unit_models/_Units/me_guns/moria_crew_lod0.mesh",
+  "unit_models/_Units/me_guns/noldor_crew_lod0.mesh",
+  "unit_models/_Units/me_guns/rhun_crew_lod0.mesh",
+  "unit_models/_Units/me_guns/rohan_crew_lod0.mesh",
+  "unit_models/_Units/me_guns/woodland_crew_lod0.mesh"
+ ],
+ "files_overwritten": [
+  "ui/units/amroth/#Dol_Amroth_Arquebusiers.tga",
+  "ui/units/arnor/#Arnor_Arquebusiers.tga",
+  "ui/units/dale/#Dale_Bandolet_Infantry.tga",
+  "ui/units/eldar/#Eldar_Riflemen.tga",
+  "ui/units/eriador/#Eriador_Bandolet_Infantry.tga",
+  "ui/units/goblins/#Goblin_Bandolet_Infantry.tga",
+  "ui/units/gondor/#Gondor_Arquebusiers.tga",
+  "ui/units/mercs/#Arnor_Arquebusiers.tga",
+  "ui/units/mercs/#Dale_Bandolet_Infantry.tga",
+  "ui/units/mercs/#Dol_Amroth_Arquebusiers.tga",
+  "ui/units/mercs/#Eldar_Riflemen.tga",
+  "ui/units/mercs/#Eriador_Bandolet_Infantry.tga",
+  "ui/units/mercs/#Goblin_Bandolet_Infantry.tga",
+  "ui/units/mercs/#Gondor_Arquebusiers.tga",
+  "ui/units/mercs/#Lorien_Bandolet_Infantry.tga",
+  "ui/units/mercs/#Rohan_Bandolet_Infantry.tga",
+  "ui/units/mercs/#Thorn_Riflemen.tga",
+  "ui/units/mercs/#Uruk_Arquebusiers.tga",
+  "ui/units/mercs/#Yrch_Riflemen.tga",
+  "ui/units/galadhrim/#Lorien_Bandolet_Infantry.tga",
+  "ui/units/rohan/#Rohan_Bandolet_Infantry.tga",
+  "ui/units/thorns/#Thorn_Riflemen.tga",
+  "ui/units/uruks/#Uruk_Arquebusiers.tga",
+  "ui/units/yrch/#Yrch_Riflemen.tga",
+  "unit_models/_Units/me_dac/moria/textures/moria_new_att2.texture",
+  "unit_models/_Units/me_dac/moria/textures/moria_new_att2_norm.texture",
+  "unit_models/_Units/me_dac/moria/textures/moria_new_diff.texture",
+  "unit_models/_Units/me_dac/moria/textures/moria_new_diff_norm.texture",
+  "unit_sprites/me_dac/hre_goblin_orcs_sprite.spr",
+  "unit_sprites/me_dac/hre_goblin_orcs_sprite_000.texture"
+ ],
+ "sounds": {
+  "Handgunners": [
+   "gun_gondor_rifle",
+   "gun_lebennin_arq",
+   "gun_lebennin_rifle",
+   "gun_lamedon_arq",
+   "gun_lamedon_rifle",
+   "gun_amroth_rifle",
+   "gun_arthedain_rifle",
+   "gun_cardolan_arq",
+   "gun_dorwinion_arq",
+   "gun_imladris_arq",
+   "gun_lorien_rifle",
+   "gun_woodland_arq",
+   "gun_anduin_arq",
+   "gun_rhun_arq",
+   "gun_rhun_rifle",
+   "gun_isengard_arq",
+   "gun_gundabad_arq",
+   "gun_bluecrag_arq",
+   "gun_noldor_arq",
+   "gun_noldor_rifle",
+   "gun_lindon_arq",
+   "gun_lindon_rifle"
+  ],
+  "NE Cannon": [
+   "gun_gondor_cannon",
+   "gun_lebennin_cannon",
+   "gun_lamedon_cannon",
+   "gun_amroth_cannon",
+   "gun_arthedain_cannon",
+   "gun_cardolan_cannon",
+   "gun_eriador_cannon",
+   "gun_rohan_cannon",
+   "gun_dale_cannon",
+   "gun_dorwinion_cannon",
+   "gun_imladris_cannon",
+   "gun_lorien_cannon",
+   "gun_woodland_cannon",
+   "gun_anduin_cannon",
+   "gun_rhun_cannon",
+   "gun_moria_cannon",
+   "gun_gundabad_cannon",
+   "gun_bluecrag_cannon",
+   "gun_noldor_cannon",
+   "gun_lindon_cannon"
+  ]
+ },
+ "backup": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Medieval II Total War\\mods\\SS6.3\\data\\_backup_me_guns_2026-11-24"
+}

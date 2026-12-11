@@ -1,0 +1,8455 @@
+{
+ "gondor": [
+  {
+   "type": "gondor light swordsmen",
+   "name": "Gondor Levy Swordsmen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 9,
+    "chg": 0,
+    "arm": 6,
+    "dfn": 7,
+    "mor": 9
+   },
+   "cw_owned": false,
+   "dic": "gondor_light_swordsmen",
+   "tier": "militia"
+  },
+  {
+   "type": "Gondor Infantry",
+   "name": "Gondor Infantry",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 12,
+    "chg": 1,
+    "arm": 9,
+    "dfn": 11,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "Gondor_Infantry",
+   "tier": "militia"
+  },
+  {
+   "type": "Gondor Spearmen",
+   "name": "Gondor Spearmen",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 4,
+    "chg": 1,
+    "arm": 9,
+    "dfn": 10,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "Gondor_Spearmen",
+   "tier": "militia"
+  },
+  {
+   "type": "Gondor Pikemen",
+   "name": "Gondor Pikemen",
+   "role": "pike",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 10,
+    "chg": 3,
+    "arm": 10,
+    "dfn": 9,
+    "mor": 14
+   },
+   "cw_owned": false,
+   "dic": "Gondor_Pikemen",
+   "tier": "militia"
+  },
+  {
+   "type": "Kingsguard",
+   "name": "Citadel Guard",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 17,
+    "chg": 7,
+    "arm": 24,
+    "dfn": 9,
+    "mor": 23
+   },
+   "cw_owned": false,
+   "dic": "Kingsguard",
+   "tier": "prof"
+  },
+  {
+   "type": "Citadel Guard Archers",
+   "name": "Citadel Guard Archers",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 16,
+    "chg": 9,
+    "arm": 17,
+    "dfn": 16,
+    "mor": 22
+   },
+   "cw_owned": false,
+   "dic": "Citadel_Guard_Archers",
+   "tier": "prof"
+  },
+  {
+   "type": "Winged Swordsmen",
+   "name": "Winged Swordsmen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 21,
+    "chg": 19,
+    "arm": 18,
+    "dfn": 4,
+    "mor": 18
+   },
+   "cw_owned": false,
+   "dic": "Winged_Swordsmen",
+   "tier": "prof"
+  },
+  {
+   "type": "Fountain Guard",
+   "name": "Fountain Guard",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 23,
+    "chg": 6,
+    "arm": 25,
+    "dfn": 16,
+    "mor": 26
+   },
+   "cw_owned": false,
+   "dic": "Fountain_Guard",
+   "tier": "elite"
+  },
+  {
+   "type": "Minas Ithil Guardians",
+   "name": "Minas Ithil Guardians",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 26,
+    "chg": 6,
+    "arm": 28,
+    "dfn": 14,
+    "mor": 26
+   },
+   "cw_owned": false,
+   "dic": "Minas_Ithil_Guardians",
+   "tier": "elite"
+  },
+  {
+   "type": "Osgiliath Pikemen",
+   "name": "Guards of Osgiliath",
+   "role": "pike",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 23,
+    "chg": 6,
+    "arm": 25,
+    "dfn": 16,
+    "mor": 26
+   },
+   "cw_owned": false,
+   "dic": "Osgiliath_Pikemen",
+   "tier": "elite"
+  },
+  {
+   "type": "gondor yeomen archers",
+   "name": "Gondor Yeomen Archers",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 3,
+    "chg": 2,
+    "arm": 5,
+    "dfn": 2,
+    "mor": 3
+   },
+   "cw_owned": false,
+   "dic": "gondor_yeomen_archers",
+   "tier": "militia"
+  },
+  {
+   "type": "Blackroot Archers",
+   "name": "Blackroot Vale Archers",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 9,
+    "chg": 3,
+    "arm": 6,
+    "dfn": 9,
+    "mor": 12
+   },
+   "cw_owned": false,
+   "dic": "Blackroot_Archers",
+   "tier": "militia"
+  },
+  {
+   "type": "Gondor Archers",
+   "name": "Gondor Archers",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 9,
+    "chg": 3,
+    "arm": 12,
+    "dfn": 11,
+    "mor": 17
+   },
+   "cw_owned": false,
+   "dic": "Gondor_Archers",
+   "tier": "prof"
+  },
+  {
+   "type": "Ithilien Rangers",
+   "name": "Ithilien Rangers",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "slave",
+    "gondor"
+   ],
+   "stats": {
+    "atk": 11,
+    "chg": 4,
+    "arm": 8,
+    "dfn": 11,
+    "mor": 17
+   },
+   "cw_owned": false,
+   "dic": "Ithilien_Rangers",
+   "tier": "militia"
+  },
+  {
+   "type": "Master Rangers",
+   "name": "Master Rangers of Ithilien",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "slave",
+    "gondor"
+   ],
+   "stats": {
+    "atk": 12,
+    "chg": 5,
+    "arm": 9,
+    "dfn": 14,
+    "mor": 18
+   },
+   "cw_owned": false,
+   "dic": "master_rangers",
+   "tier": "prof"
+  },
+  {
+   "type": "Gondor Cavalry",
+   "name": "Gondor Cavalry",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 6,
+    "chg": 8,
+    "arm": 10,
+    "dfn": 9,
+    "mor": 18
+   },
+   "cw_owned": false,
+   "dic": "Gondor_Cavalry",
+   "tier": "militia"
+  },
+  {
+   "type": "Knights Minas Tirith",
+   "name": "Knights of Gondor",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 18,
+    "chg": 20,
+    "arm": 24,
+    "dfn": 15,
+    "mor": 32
+   },
+   "cw_owned": false,
+   "dic": "Knights_Minas_Tirith",
+   "tier": "elite"
+  },
+  {
+   "type": "Axethrowers",
+   "name": "Axethrowers",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "skirmish",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 16,
+    "chg": 0,
+    "arm": 23,
+    "dfn": 3,
+    "mor": 18
+   },
+   "cw_owned": false,
+   "dic": "Axethrowers",
+   "tier": "prof"
+  },
+  {
+   "type": "cog",
+   "name": "Númerrámar",
+   "role": "melee",
+   "cat": "ship",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "gondor",
+    "amroth"
+   ],
+   "stats": {
+    "atk": 5,
+    "chg": 0,
+    "arm": 0,
+    "dfn": 8,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "cog",
+   "tier": "militia"
+  },
+  {
+   "type": "holk",
+   "name": "Palarran",
+   "role": "melee",
+   "cat": "ship",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "gondor",
+    "amroth"
+   ],
+   "stats": {
+    "atk": 10,
+    "chg": 0,
+    "arm": 0,
+    "dfn": 12,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "holk",
+   "tier": "militia"
+  },
+  {
+   "type": "caravel",
+   "name": "Alcarondas",
+   "role": "melee",
+   "cat": "ship",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "gondor",
+    "amroth"
+   ],
+   "stats": {
+    "atk": 15,
+    "chg": 0,
+    "arm": 0,
+    "dfn": 15,
+    "mor": 8
+   },
+   "cw_owned": false,
+   "dic": "caravel",
+   "tier": "militia"
+  },
+  {
+   "type": "Gondor Ballista",
+   "name": "Ballista",
+   "role": "siege",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "gondor",
+    "adunaim",
+    "europa"
+   ],
+   "stats": {
+    "atk": 4,
+    "chg": 2,
+    "arm": 5,
+    "dfn": 7,
+    "mor": 10
+   },
+   "cw_owned": false,
+   "dic": "Gondor_Ballista",
+   "tier": "militia"
+  },
+  {
+   "type": "Gondor Catapult",
+   "name": "Catapult",
+   "role": "siege",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "gondor",
+    "adunaim",
+    "europa"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 4,
+    "arm": 13,
+    "dfn": 6,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "Gondor_Catapult",
+   "tier": "militia"
+  },
+  {
+   "type": "Gondor Trebuchet",
+   "name": "Trebuchet",
+   "role": "siege",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "gondor",
+    "adunaim",
+    "europa"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 4,
+    "arm": 12,
+    "dfn": 6,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "Gondor_Trebuchet",
+   "tier": "militia"
+  },
+  {
+   "type": "Marines",
+   "name": "Pelargir Marines",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "skirmish",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 22,
+    "chg": 11,
+    "arm": 17,
+    "dfn": 22,
+    "mor": 23
+   },
+   "cw_owned": false,
+   "dic": "Marines",
+   "tier": "elite"
+  },
+  {
+   "type": "Pelspears",
+   "name": "Lebennin Spearmen",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 16,
+    "chg": 10,
+    "arm": 13,
+    "dfn": 17,
+    "mor": 20
+   },
+   "cw_owned": false,
+   "dic": "Pelspears",
+   "tier": "prof"
+  },
+  {
+   "type": "Pelargir Archers",
+   "name": "Lebennin Archers",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 14,
+    "chg": 12,
+    "arm": 12,
+    "dfn": 8,
+    "mor": 17
+   },
+   "cw_owned": false,
+   "dic": "Pelargir_Archers",
+   "tier": "prof"
+  },
+  {
+   "type": "Pelswords",
+   "name": "Lebennin Swordsmen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 24,
+    "chg": 10,
+    "arm": 13,
+    "dfn": 17,
+    "mor": 20
+   },
+   "cw_owned": false,
+   "dic": "Pelswords",
+   "tier": "prof"
+  },
+  {
+   "type": "Kingsguard BG",
+   "name": "Boromir's regiment",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": true,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 17,
+    "chg": 7,
+    "arm": 24,
+    "dfn": 9,
+    "mor": 23
+   },
+   "cw_owned": false,
+   "dic": "Kingsguard_BG",
+   "tier": "prof"
+  },
+  {
+   "type": "Lossarnach Axeguards",
+   "name": "Axeguards of Lossarnach",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 25,
+    "chg": 20,
+    "arm": 17,
+    "dfn": 17,
+    "mor": 22
+   },
+   "cw_owned": false,
+   "dic": "lossarnach_axeguards",
+   "tier": "elite"
+  },
+  {
+   "type": "Lossarnach Nobles",
+   "name": "Lossarnach Nobles",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 26,
+    "chg": 29,
+    "arm": 15,
+    "dfn": 8,
+    "mor": 19
+   },
+   "cw_owned": false,
+   "dic": "lossarnach_nobles",
+   "tier": "elite"
+  },
+  {
+   "type": "Axemen of Lossarnach",
+   "name": "Axemen of Lossarnach",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 29,
+    "chg": 24,
+    "arm": 18,
+    "dfn": 13,
+    "mor": 23
+   },
+   "cw_owned": false,
+   "dic": "axemen_of_lossarnach",
+   "tier": "elite"
+  },
+  {
+   "type": "Riders of Lossarnach",
+   "name": "Riders of Lossarnach",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 14,
+    "chg": 20,
+    "arm": 15,
+    "dfn": 15,
+    "mor": 23
+   },
+   "cw_owned": false,
+   "dic": "riders_of_lossarnach",
+   "tier": "prof"
+  },
+  {
+   "type": "Gondor Arquebusiers",
+   "name": "Gondor Arquebusiers",
+   "role": "gun",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 0,
+    "arm": 10,
+    "dfn": 12,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "Gondor_Arquebusiers",
+   "tier": "militia"
+  },
+  {
+   "type": "Gondor Mortar",
+   "name": "Gondor Mortar",
+   "role": "gun",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "gondor"
+   ],
+   "stats": {
+    "atk": 25,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 7
+   },
+   "cw_owned": false,
+   "dic": "Gondor_Mortar",
+   "tier": "militia"
+  },
+  {
+   "type": "me_stewards_guards",
+   "name": "Steward's Guard",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "gondor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 25,
+    "chg": 20,
+    "arm": 17,
+    "dfn": 17,
+    "mor": 22
+   },
+   "cw_owned": false,
+   "dic": "me_stewards_guards",
+   "tier": "elite"
+  },
+  {
+   "type": "me_lamedon_clansmen",
+   "name": "Lamedon Clansmen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "gondor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 10,
+    "chg": 0,
+    "arm": 0,
+    "dfn": 10,
+    "mor": 10
+   },
+   "cw_owned": false,
+   "dic": "me_lamedon_clansmen",
+   "tier": "militia"
+  },
+  {
+   "type": "me_lebennin_marines",
+   "name": "Lebennin Marines",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "gondor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 4,
+    "chg": 1,
+    "arm": 9,
+    "dfn": 10,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "me_lebennin_guardsmen",
+   "tier": "militia"
+  },
+  {
+   "type": "me_territorial_cavalry",
+   "name": "Territorial Cavalry",
+   "role": "cav light",
+   "cat": "cavalry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "gondor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 11,
+    "arm": 7,
+    "dfn": 2,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "me_gondor_cavalry_militia",
+   "tier": "militia"
+  },
+  {
+   "type": "me_ringlo_pikemen",
+   "name": "Ringlo Pikemen",
+   "role": "pike",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "gondor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 4,
+    "chg": 1,
+    "arm": 9,
+    "dfn": 10,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "me_ringlo_pikemen",
+   "tier": "militia"
+  },
+  {
+   "type": "me_pinnath_gelin_footmen",
+   "name": "Pinnath Gelin Footmen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "gondor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 10,
+    "chg": 0,
+    "arm": 0,
+    "dfn": 10,
+    "mor": 10
+   },
+   "cw_owned": false,
+   "dic": "me_pinnath_gelin_footmen",
+   "tier": "militia"
+  },
+  {
+   "type": "me_pinnath_gelin_cavalry",
+   "name": "Pinnath Gelin Cavalry",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "gondor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 16,
+    "chg": 20,
+    "arm": 20,
+    "dfn": 15,
+    "mor": 28
+   },
+   "cw_owned": false,
+   "dic": "me_pinnath_cavalry",
+   "tier": "elite"
+  },
+  {
+   "type": "me_riders_of_the_green_hills",
+   "name": "Riders of the Green Hills",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "gondor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 12,
+    "chg": 8,
+    "arm": 17,
+    "dfn": 9,
+    "mor": 20
+   },
+   "cw_owned": false,
+   "dic": "me_green_hill_riders",
+   "tier": "prof"
+  },
+  {
+   "type": "me_lamedon_champions",
+   "name": "Lamedon Champions",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "gondor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 25,
+    "chg": 20,
+    "arm": 17,
+    "dfn": 17,
+    "mor": 22
+   },
+   "cw_owned": false,
+   "dic": "me_lamedon_champions",
+   "tier": "elite"
+  },
+  {
+   "type": "me_lossarnach_household_guard",
+   "name": "Lossarnach Household Guard",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "gondor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 25,
+    "chg": 20,
+    "arm": 17,
+    "dfn": 17,
+    "mor": 22
+   },
+   "cw_owned": false,
+   "dic": "me_lossarnach_household_guard",
+   "tier": "elite"
+  },
+  {
+   "type": "me_ringlo_house_guards",
+   "name": "Ringlo House Guards",
+   "role": "pike",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "gondor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 10,
+    "chg": 3,
+    "arm": 10,
+    "dfn": 9,
+    "mor": 14
+   },
+   "cw_owned": false,
+   "dic": "me_ringlo_guards",
+   "tier": "militia"
+  },
+  {
+   "type": "me_boromir_s_company",
+   "name": "Boromir's Company",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "gondor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 25,
+    "chg": 20,
+    "arm": 17,
+    "dfn": 17,
+    "mor": 22
+   },
+   "cw_owned": false,
+   "dic": "me_boromir_company",
+   "tier": "elite"
+  },
+  {
+   "type": "me_osgiliath_veterans",
+   "name": "Osgiliath Veterans",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "gondor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 12,
+    "chg": 5,
+    "arm": 12,
+    "dfn": 11,
+    "mor": 17
+   },
+   "cw_owned": false,
+   "dic": "me_osgiliath_veterans",
+   "tier": "prof"
+  }
+ ],
+ "amroth": [
+  {
+   "type": "cog",
+   "name": "Númerrámar",
+   "role": "melee",
+   "cat": "ship",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "gondor",
+    "amroth"
+   ],
+   "stats": {
+    "atk": 5,
+    "chg": 0,
+    "arm": 0,
+    "dfn": 8,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "cog",
+   "tier": "militia"
+  },
+  {
+   "type": "holk",
+   "name": "Palarran",
+   "role": "melee",
+   "cat": "ship",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "gondor",
+    "amroth"
+   ],
+   "stats": {
+    "atk": 10,
+    "chg": 0,
+    "arm": 0,
+    "dfn": 12,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "holk",
+   "tier": "militia"
+  },
+  {
+   "type": "caravel",
+   "name": "Alcarondas",
+   "role": "melee",
+   "cat": "ship",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "gondor",
+    "amroth"
+   ],
+   "stats": {
+    "atk": 15,
+    "chg": 0,
+    "arm": 0,
+    "dfn": 15,
+    "mor": 8
+   },
+   "cw_owned": false,
+   "dic": "caravel",
+   "tier": "militia"
+  },
+  {
+   "type": "dol amroth Ballista",
+   "name": "Ballista",
+   "role": "siege",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "amroth"
+   ],
+   "stats": {
+    "atk": 4,
+    "chg": 2,
+    "arm": 5,
+    "dfn": 7,
+    "mor": 10
+   },
+   "cw_owned": false,
+   "dic": "dol_amroth_ballista",
+   "tier": "militia"
+  },
+  {
+   "type": "dol amroth Catapult",
+   "name": "Catapult",
+   "role": "siege",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "amroth"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 4,
+    "arm": 13,
+    "dfn": 6,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "dol_amroth_Catapult",
+   "tier": "militia"
+  },
+  {
+   "type": "dol amroth Trebuchet",
+   "name": "Trebuchet",
+   "role": "siege",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "amroth"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 4,
+    "arm": 12,
+    "dfn": 6,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "dol_amroth_Trebuchet",
+   "tier": "militia"
+  },
+  {
+   "type": "Amrothian Guardsmen",
+   "name": "Dol Amroth Guardsmen",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "amroth"
+   ],
+   "stats": {
+    "atk": 9,
+    "chg": 0,
+    "arm": 6,
+    "dfn": 7,
+    "mor": 9
+   },
+   "cw_owned": false,
+   "dic": "Dol_Amroth_Guardsmen",
+   "tier": "militia"
+  },
+  {
+   "type": "Amrothian Archers",
+   "name": "Amrothian Archers",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "amroth"
+   ],
+   "stats": {
+    "atk": 17,
+    "chg": 10,
+    "arm": 7,
+    "dfn": 6,
+    "mor": 23
+   },
+   "cw_owned": false,
+   "dic": "Dol_Amroth_Archers",
+   "tier": "militia"
+  },
+  {
+   "type": "Sea-ward Footmen",
+   "name": "Dol Amroth Men at Arms",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "amroth"
+   ],
+   "stats": {
+    "atk": 17,
+    "chg": 8,
+    "arm": 17,
+    "dfn": 20,
+    "mor": 24
+   },
+   "cw_owned": false,
+   "dic": "Dol_Amroth_Men_at_arms",
+   "tier": "prof"
+  },
+  {
+   "type": "Amrothian Pikemen",
+   "name": "Dol Amroth Pikemen",
+   "role": "pike",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "amroth"
+   ],
+   "stats": {
+    "atk": 23,
+    "chg": 8,
+    "arm": 17,
+    "dfn": 13,
+    "mor": 23
+   },
+   "cw_owned": false,
+   "dic": "Dol_Amroth_Pikemen",
+   "tier": "prof"
+  },
+  {
+   "type": "Sea-ward Spearmen",
+   "name": "Sea-ward Spearmen",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "amroth"
+   ],
+   "stats": {
+    "atk": 17,
+    "chg": 8,
+    "arm": 17,
+    "dfn": 20,
+    "mor": 24
+   },
+   "cw_owned": false,
+   "dic": "Seaward_Spearmen",
+   "tier": "prof"
+  },
+  {
+   "type": "Tirith Aear Wardens",
+   "name": "Tirith Aear Wardens",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "amroth"
+   ],
+   "stats": {
+    "atk": 29,
+    "chg": 8,
+    "arm": 16,
+    "dfn": 24,
+    "mor": 24
+   },
+   "cw_owned": false,
+   "dic": "Tirith_Aear_Wardens",
+   "tier": "elite"
+  },
+  {
+   "type": "Haven Guard",
+   "name": "Haven Guard",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "amroth"
+   ],
+   "stats": {
+    "atk": 29,
+    "chg": 8,
+    "arm": 16,
+    "dfn": 24,
+    "mor": 24
+   },
+   "cw_owned": false,
+   "dic": "Haven_Guard",
+   "tier": "elite"
+  },
+  {
+   "type": "Talon Knights",
+   "name": "Talon Knights",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "amroth"
+   ],
+   "stats": {
+    "atk": 31,
+    "chg": 11,
+    "arm": 23,
+    "dfn": 21,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "Talon_Knights",
+   "tier": "elite"
+  },
+  {
+   "type": "Amrothian Squires",
+   "name": "Dol Amroth Squires",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "amroth"
+   ],
+   "stats": {
+    "atk": 12,
+    "chg": 19,
+    "arm": 12,
+    "dfn": 11,
+    "mor": 21
+   },
+   "cw_owned": false,
+   "dic": "Dol_Amroth_Squires",
+   "tier": "prof"
+  },
+  {
+   "type": "Sea-ward Lancers",
+   "name": "Sea-ward Lancers",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "amroth"
+   ],
+   "stats": {
+    "atk": 14,
+    "chg": 21,
+    "arm": 21,
+    "dfn": 11,
+    "mor": 28
+   },
+   "cw_owned": false,
+   "dic": "Lancers_of_Dor_en_Ernil",
+   "tier": "prof"
+  },
+  {
+   "type": "Tirith Aear Knights",
+   "name": "Knights of the Tirith Aear",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "amroth"
+   ],
+   "stats": {
+    "atk": 14,
+    "chg": 21,
+    "arm": 21,
+    "dfn": 11,
+    "mor": 28
+   },
+   "cw_owned": false,
+   "dic": "Tirith_Aear_Knights",
+   "tier": "prof"
+  },
+  {
+   "type": "Knights of the Silver Swan",
+   "name": "Knights of the Silver Swan",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "amroth"
+   ],
+   "stats": {
+    "atk": 19,
+    "chg": 23,
+    "arm": 22,
+    "dfn": 16,
+    "mor": 32
+   },
+   "cw_owned": false,
+   "dic": "Knights_of_the_Silver_Swan",
+   "tier": "elite"
+  },
+  {
+   "type": "White Knights",
+   "name": "Knights of Edhellond",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "amroth"
+   ],
+   "stats": {
+    "atk": 12,
+    "chg": 19,
+    "arm": 12,
+    "dfn": 11,
+    "mor": 21
+   },
+   "cw_owned": false,
+   "dic": "White_Knights",
+   "tier": "prof"
+  },
+  {
+   "type": "Coastal Wardens",
+   "name": "Coastal Wardens",
+   "role": "skirmisher",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "amroth"
+   ],
+   "stats": {
+    "atk": 17,
+    "chg": 8,
+    "arm": 14,
+    "dfn": 13,
+    "mor": 20
+   },
+   "cw_owned": false,
+   "dic": "Coastal_Wardens",
+   "tier": "militia"
+  },
+  {
+   "type": "Nimrodel Mariners",
+   "name": "Nimrodel Mariners",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "amroth"
+   ],
+   "stats": {
+    "atk": 17,
+    "chg": 8,
+    "arm": 14,
+    "dfn": 13,
+    "mor": 20
+   },
+   "cw_owned": false,
+   "dic": "Nimrodel_Rangers",
+   "tier": "militia"
+  },
+  {
+   "type": "Gondor Militia",
+   "name": "Gondor Militia",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "amroth"
+   ],
+   "stats": {
+    "atk": 9,
+    "chg": 0,
+    "arm": 6,
+    "dfn": 7,
+    "mor": 9
+   },
+   "cw_owned": false,
+   "dic": "Gondor_Militia",
+   "tier": "militia"
+  },
+  {
+   "type": "Gondor Cavalry Militia",
+   "name": "Gondor Cavalry Militia",
+   "role": "cav light",
+   "cat": "cavalry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "amroth"
+   ],
+   "stats": {
+    "atk": 6,
+    "chg": 8,
+    "arm": 10,
+    "dfn": 9,
+    "mor": 18
+   },
+   "cw_owned": false,
+   "dic": "Gondor_Cavalry_Militia",
+   "tier": "militia"
+  },
+  {
+   "type": "Dol Amroth Arquebusiers",
+   "name": "Dol Amroth Arquebusiers",
+   "role": "gun",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "amroth"
+   ],
+   "stats": {
+    "atk": 10,
+    "chg": 0,
+    "arm": 12,
+    "dfn": 15,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "Dol_Amroth_Arquebusiers",
+   "tier": "militia"
+  },
+  {
+   "type": "Dol Amroth Mortar",
+   "name": "Dol Amroth Mortar",
+   "role": "gun",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "amroth"
+   ],
+   "stats": {
+    "atk": 25,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 7
+   },
+   "cw_owned": false,
+   "dic": "Dol_Amroth_Mortar",
+   "tier": "militia"
+  }
+ ],
+ "rohan": [
+  {
+   "type": "militia",
+   "name": "Eorling Militia",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "rohan"
+   ],
+   "stats": {
+    "atk": 2,
+    "chg": 5,
+    "arm": 10,
+    "dfn": 3,
+    "mor": 14
+   },
+   "cw_owned": false,
+   "dic": "militia",
+   "tier": "militia"
+  },
+  {
+   "type": "Rohan Axemen",
+   "name": "Eorling Axemen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "rohan"
+   ],
+   "stats": {
+    "atk": 9,
+    "chg": 15,
+    "arm": 11,
+    "dfn": 3,
+    "mor": 14
+   },
+   "cw_owned": false,
+   "dic": "Rohan_Axemen",
+   "tier": "militia"
+  },
+  {
+   "type": "Dismounted Eored Lancers",
+   "name": "Eorling Spearmen",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "rohan"
+   ],
+   "stats": {
+    "atk": 18,
+    "chg": 10,
+    "arm": 23,
+    "dfn": 13,
+    "mor": 26
+   },
+   "cw_owned": false,
+   "dic": "Dismounted_Eored_Lancers",
+   "tier": "elite"
+  },
+  {
+   "type": "Special Axemen",
+   "name": "Riddermark Axemen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "rohan"
+   ],
+   "stats": {
+    "atk": 19,
+    "chg": 17,
+    "arm": 16,
+    "dfn": 1,
+    "mor": 19
+   },
+   "cw_owned": false,
+   "dic": "Special_Axemen",
+   "tier": "prof"
+  },
+  {
+   "type": "warriors",
+   "name": "Dismounted Éored Lancers",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "rohan"
+   ],
+   "stats": {
+    "atk": 6,
+    "chg": 7,
+    "arm": 14,
+    "dfn": 7,
+    "mor": 20
+   },
+   "cw_owned": false,
+   "dic": "warriors",
+   "tier": "militia"
+  },
+  {
+   "type": "Dismounted Royal Guard",
+   "name": "Dismounted Royal Guard",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "rohan"
+   ],
+   "stats": {
+    "atk": 14,
+    "chg": 15,
+    "arm": 23,
+    "dfn": 13,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "Dismounted_Royal_Guard",
+   "tier": "elite"
+  },
+  {
+   "type": "archers",
+   "name": "Eorling Archers",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "rohan"
+   ],
+   "stats": {
+    "atk": 3,
+    "chg": 8,
+    "arm": 9,
+    "dfn": 0,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "archers",
+   "tier": "militia"
+  },
+  {
+   "type": "rohirrim archers",
+   "name": "Helmingas",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "rohan"
+   ],
+   "stats": {
+    "atk": 11,
+    "chg": 12,
+    "arm": 18,
+    "dfn": 7,
+    "mor": 23
+   },
+   "cw_owned": false,
+   "dic": "rohirrim_archers",
+   "tier": "prof"
+  },
+  {
+   "type": "rohan scouts",
+   "name": "Scouts",
+   "role": "cav light",
+   "cat": "cavalry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "rohan"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 11,
+    "arm": 9,
+    "dfn": 2,
+    "mor": 9
+   },
+   "cw_owned": false,
+   "dic": "rohan_scouts",
+   "tier": "militia"
+  },
+  {
+   "type": "rohan rider",
+   "name": "Rohan Riders",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "rohan"
+   ],
+   "stats": {
+    "atk": 5,
+    "chg": 22,
+    "arm": 13,
+    "dfn": 3,
+    "mor": 22
+   },
+   "cw_owned": false,
+   "dic": "rohan_rider",
+   "tier": "prof"
+  },
+  {
+   "type": "Rohan Horsearchers",
+   "name": "Éored Horsearchers",
+   "role": "cav missile",
+   "cat": "cavalry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "rohan"
+   ],
+   "stats": {
+    "atk": 12,
+    "chg": 12,
+    "arm": 23,
+    "dfn": 8,
+    "mor": 28
+   },
+   "cw_owned": false,
+   "dic": "Rohan_Horsearchers",
+   "tier": "elite"
+  },
+  {
+   "type": "rohirrim",
+   "name": "Riddermark Skirmishers",
+   "role": "cav missile",
+   "cat": "cavalry",
+   "cls": "skirmish",
+   "general_unit": false,
+   "own": [
+    "rohan"
+   ],
+   "stats": {
+    "atk": 14,
+    "chg": 11,
+    "arm": 9,
+    "dfn": 15,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "rohirrim",
+   "tier": "prof"
+  },
+  {
+   "type": "eorlingas",
+   "name": "Éored Heavy Lancers",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "rohan"
+   ],
+   "stats": {
+    "atk": 2,
+    "chg": 25,
+    "arm": 17,
+    "dfn": 3,
+    "mor": 21
+   },
+   "cw_owned": false,
+   "dic": "eorlingas",
+   "tier": "prof"
+  },
+  {
+   "type": "Royal Guard",
+   "name": "Royal Guard",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "rohan"
+   ],
+   "stats": {
+    "atk": 12,
+    "chg": 30,
+    "arm": 22,
+    "dfn": 11,
+    "mor": 31
+   },
+   "cw_owned": false,
+   "dic": "Royal_Guard",
+   "tier": "elite"
+  },
+  {
+   "type": "longboat",
+   "name": "Longboat",
+   "role": "melee",
+   "cat": "ship",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "rohan"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 0,
+    "arm": 0,
+    "dfn": 5,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "longboat",
+   "tier": "militia"
+  },
+  {
+   "type": "dragon boat",
+   "name": "Dragon Boat",
+   "role": "melee",
+   "cat": "ship",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "rohan"
+   ],
+   "stats": {
+    "atk": 12,
+    "chg": 0,
+    "arm": 0,
+    "dfn": 10,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "dragon_boat",
+   "tier": "militia"
+  },
+  {
+   "type": "Rohan Ballista",
+   "name": "Ballista",
+   "role": "siege",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "rohan",
+    "thorns",
+    "dominion"
+   ],
+   "stats": {
+    "atk": 3,
+    "chg": 1,
+    "arm": 0,
+    "dfn": 4,
+    "mor": 9
+   },
+   "cw_owned": false,
+   "dic": "Rohan_Ballista",
+   "tier": "militia"
+  },
+  {
+   "type": "Rohan Catapult",
+   "name": "Catapult",
+   "role": "siege",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "rohan",
+    "thorns",
+    "dominion"
+   ],
+   "stats": {
+    "atk": 3,
+    "chg": 1,
+    "arm": 0,
+    "dfn": 4,
+    "mor": 9
+   },
+   "cw_owned": false,
+   "dic": "Rohan_Catapult",
+   "tier": "militia"
+  },
+  {
+   "type": "aum Rohan Royal Horsearcher",
+   "name": "Royal Kinsmen",
+   "role": "cav missile",
+   "cat": "cavalry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "rohan"
+   ],
+   "stats": {
+    "atk": 10,
+    "chg": 14,
+    "arm": 20,
+    "dfn": 5,
+    "mor": 26
+   },
+   "cw_owned": false,
+   "dic": "aum_Rohan_Royal_Horsearcher",
+   "tier": "prof"
+  },
+  {
+   "type": "aum Rohan Dismounted Royal Horsearcher",
+   "name": "Dismounted Royal Kinsmen",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "rohan"
+   ],
+   "stats": {
+    "atk": 10,
+    "chg": 14,
+    "arm": 20,
+    "dfn": 5,
+    "mor": 24
+   },
+   "cw_owned": false,
+   "dic": "aum_Rohan_Dismounted_Royal_Horsearcher",
+   "tier": "prof"
+  },
+  {
+   "type": "aum Rohan Mounted Axemen",
+   "name": "Riders of the Westfold",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "rohan"
+   ],
+   "stats": {
+    "atk": 14,
+    "chg": 16,
+    "arm": 12,
+    "dfn": 5,
+    "mor": 19
+   },
+   "cw_owned": false,
+   "dic": "aum_Rohan_Mounted_Axemen",
+   "tier": "prof"
+  },
+  {
+   "type": "Rohan Bandolet Infantry",
+   "name": "Rohan Bandolet Infantry",
+   "role": "gun",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "rohan"
+   ],
+   "stats": {
+    "atk": 6,
+    "chg": 0,
+    "arm": 8,
+    "dfn": 10,
+    "mor": 14
+   },
+   "cw_owned": false,
+   "dic": "Rohan_Bandolet_Infantry",
+   "tier": "militia"
+  },
+  {
+   "type": "Rohirrim Ribault",
+   "name": "Rohirrim Ribault",
+   "role": "gun",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "rohan"
+   ],
+   "stats": {
+    "atk": 25,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "Rohirrim_Ribault",
+   "tier": "militia"
+  },
+  {
+   "type": "me_peasant_militia",
+   "name": "Peasant Militia",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "rohan",
+    "slave"
+   ],
+   "stats": {
+    "atk": 10,
+    "chg": 0,
+    "arm": 0,
+    "dfn": 8,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "me_peasant_militia",
+   "tier": "militia"
+  },
+  {
+   "type": "me_rohirrim_archers",
+   "name": "Rohirrim Archers",
+   "role": "cav missile",
+   "cat": "cavalry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "rohan",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 11,
+    "arm": 9,
+    "dfn": 2,
+    "mor": 9
+   },
+   "cw_owned": false,
+   "dic": "me_rohirrim_archers",
+   "tier": "militia"
+  },
+  {
+   "type": "me_eored_swordsmen",
+   "name": "Éored Swordsmen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "rohan",
+    "slave"
+   ],
+   "stats": {
+    "atk": 14,
+    "chg": 16,
+    "arm": 14,
+    "dfn": 2,
+    "mor": 16
+   },
+   "cw_owned": false,
+   "dic": "me_eored_swordsmen",
+   "tier": "militia"
+  },
+  {
+   "type": "me_riddermark_cavalry",
+   "name": "Riddermark Cavalry",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "rohan",
+    "slave"
+   ],
+   "stats": {
+    "atk": 5,
+    "chg": 22,
+    "arm": 13,
+    "dfn": 3,
+    "mor": 21
+   },
+   "cw_owned": false,
+   "dic": "me_riddermark_cavalry",
+   "tier": "militia"
+  },
+  {
+   "type": "me_guard_of_the_golden_hall",
+   "name": "Guard of the Golden Hall",
+   "role": "skirmisher",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "rohan",
+    "slave"
+   ],
+   "stats": {
+    "atk": 11,
+    "chg": 12,
+    "arm": 18,
+    "dfn": 7,
+    "mor": 23
+   },
+   "cw_owned": false,
+   "dic": "me_meduseld",
+   "tier": "prof"
+  },
+  {
+   "type": "me_guard_of_the_caves",
+   "name": "Guard of the Caves",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "rohan",
+    "slave"
+   ],
+   "stats": {
+    "atk": 16,
+    "chg": 12,
+    "arm": 23,
+    "dfn": 13,
+    "mor": 26
+   },
+   "cw_owned": false,
+   "dic": "me_rohan_dwarves",
+   "tier": "elite"
+  },
+  {
+   "type": "me_royal_guard",
+   "name": "Mearas Horse Guards",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "rohan",
+    "slave"
+   ],
+   "stats": {
+    "atk": 12,
+    "chg": 30,
+    "arm": 22,
+    "dfn": 11,
+    "mor": 31
+   },
+   "cw_owned": false,
+   "dic": "me_royal_guard",
+   "tier": "elite"
+  },
+  {
+   "type": "me_the_red_shields_of_erkenbrand",
+   "name": "The Red Shields of Erkenbrand",
+   "role": "cav missile",
+   "cat": "cavalry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "rohan",
+    "slave"
+   ],
+   "stats": {
+    "atk": 12,
+    "chg": 12,
+    "arm": 20,
+    "dfn": 8,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "me_royal_lords",
+   "tier": "elite"
+  },
+  {
+   "type": "me_helm_s_hammers",
+   "name": "Helm's Hammers",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "rohan"
+   ],
+   "stats": {
+    "atk": 16,
+    "chg": 12,
+    "arm": 23,
+    "dfn": 13,
+    "mor": 26
+   },
+   "cw_owned": false,
+   "dic": "me_helmhammers",
+   "tier": "elite"
+  }
+ ],
+ "arnor": [
+  {
+   "type": "Arnor Militia",
+   "name": "Arnor Militia",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "arnor"
+   ],
+   "stats": {
+    "atk": 2,
+    "chg": 3,
+    "arm": 7,
+    "dfn": 5,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "Arnor_Militia",
+   "tier": "militia"
+  },
+  {
+   "type": "Arnorian Archers",
+   "name": "Arnorian Archers",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "arnor"
+   ],
+   "stats": {
+    "atk": 3,
+    "chg": 6,
+    "arm": 8,
+    "dfn": 5,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "Arnorian_Archers",
+   "tier": "militia"
+  },
+  {
+   "type": "Arnorian Heavy Archers",
+   "name": "Arnorian Heavy Archers",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "arnor"
+   ],
+   "stats": {
+    "atk": 14,
+    "chg": 12,
+    "arm": 18,
+    "dfn": 11,
+    "mor": 23
+   },
+   "cw_owned": false,
+   "dic": "Arnorian_Heavy_Archers",
+   "tier": "militia"
+  },
+  {
+   "type": "Dismounted Arnor MAA",
+   "name": "Arnor Men at Arms",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "arnor"
+   ],
+   "stats": {
+    "atk": 20,
+    "chg": 7,
+    "arm": 16,
+    "dfn": 16,
+    "mor": 24
+   },
+   "cw_owned": false,
+   "dic": "Dismounted_Arnor_MAA",
+   "tier": "militia"
+  },
+  {
+   "type": "Arnor Pikemen",
+   "name": "Arnor Pikemen",
+   "role": "pike",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "arnor"
+   ],
+   "stats": {
+    "atk": 19,
+    "chg": 8,
+    "arm": 19,
+    "dfn": 9,
+    "mor": 24
+   },
+   "cw_owned": false,
+   "dic": "Arnor_Pikemen",
+   "tier": "militia"
+  },
+  {
+   "type": "Dismounted Dunedain Knights",
+   "name": "Dismounted Eneidain Knights",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "arnor"
+   ],
+   "stats": {
+    "atk": 28,
+    "chg": 10,
+    "arm": 28,
+    "dfn": 16,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "Dismounted_Dunedain_Knights",
+   "tier": "prof"
+  },
+  {
+   "type": "Arnor Sergeants",
+   "name": "Arnor Sergeants",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "arnor"
+   ],
+   "stats": {
+    "atk": 14,
+    "chg": 15,
+    "arm": 17,
+    "dfn": 12,
+    "mor": 26
+   },
+   "cw_owned": false,
+   "dic": "Arnor_Sergeants",
+   "tier": "prof"
+  },
+  {
+   "type": "Arnor Knights",
+   "name": "Arnor Knights",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "arnor"
+   ],
+   "stats": {
+    "atk": 17,
+    "chg": 26,
+    "arm": 28,
+    "dfn": 13,
+    "mor": 32
+   },
+   "cw_owned": false,
+   "dic": "Arnor_Knights",
+   "tier": "elite"
+  },
+  {
+   "type": "Dunedain Knights2",
+   "name": "Knights of Annúminas",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "arnor"
+   ],
+   "stats": {
+    "atk": 17,
+    "chg": 25,
+    "arm": 28,
+    "dfn": 13,
+    "mor": 32
+   },
+   "cw_owned": false,
+   "dic": "Dunedain_Knights2",
+   "tier": "elite"
+  },
+  {
+   "type": "Arnor Ballista",
+   "name": "Ballista",
+   "role": "siege",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "arnor"
+   ],
+   "stats": {
+    "atk": 4,
+    "chg": 2,
+    "arm": 5,
+    "dfn": 7,
+    "mor": 10
+   },
+   "cw_owned": false,
+   "dic": "Arnor_Ballista",
+   "tier": "militia"
+  },
+  {
+   "type": "Arnor Catapult",
+   "name": "Catapult",
+   "role": "siege",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "arnor"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 4,
+    "arm": 13,
+    "dfn": 6,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "Arnor_Catapult",
+   "tier": "militia"
+  },
+  {
+   "type": "Arnor Trebuchet",
+   "name": "Trebuchet",
+   "role": "siege",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "arnor"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 4,
+    "arm": 12,
+    "dfn": 6,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "Arnor_Trebuchet",
+   "tier": "militia"
+  },
+  {
+   "type": "Troll Slayers",
+   "name": "Eneidain Elite Rangers",
+   "role": "monster",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "arnor"
+   ],
+   "stats": {
+    "atk": 15,
+    "chg": 13,
+    "arm": 15,
+    "dfn": 15,
+    "mor": 20
+   },
+   "cw_owned": false,
+   "dic": "Troll_Slayers",
+   "tier": "militia"
+  },
+  {
+   "type": "aum Arnor Heavy MAA",
+   "name": "Arnor Infantry",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "arnor"
+   ],
+   "stats": {
+    "atk": 25,
+    "chg": 6,
+    "arm": 28,
+    "dfn": 17,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "aum_Arnor_Heavy_MAA",
+   "tier": "prof"
+  },
+  {
+   "type": "aum Arnor Heavy Archers",
+   "name": "Hollow Steel Marksmen",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "arnor"
+   ],
+   "stats": {
+    "atk": 15,
+    "chg": 9,
+    "arm": 28,
+    "dfn": 11,
+    "mor": 26
+   },
+   "cw_owned": false,
+   "dic": "aum_Arnor_Heavy_Archers",
+   "tier": "prof"
+  },
+  {
+   "type": "aum Arnor MAA Spear",
+   "name": "Arnor Spearmen",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "arnor"
+   ],
+   "stats": {
+    "atk": 15,
+    "chg": 6,
+    "arm": 28,
+    "dfn": 16,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "aum_Arnor_MAA_Spear",
+   "tier": "prof"
+  },
+  {
+   "type": "aum Arnor Dismounted Knights",
+   "name": "Dismounted Arnor Knights",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "arnor"
+   ],
+   "stats": {
+    "atk": 28,
+    "chg": 11,
+    "arm": 28,
+    "dfn": 16,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "aum_Arnor_Dismounted_Knights",
+   "tier": "elite"
+  },
+  {
+   "type": "aum Arnor Dismounted Knights me",
+   "name": "Dismounted Arnor Knights (DaC)",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "arnor"
+   ],
+   "stats": {
+    "atk": 28,
+    "chg": 11,
+    "arm": 28,
+    "dfn": 16,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "aum_Arnor_Dismounted_Knights_me",
+   "tier": "elite"
+  },
+  {
+   "type": "Arnor Arquebusiers",
+   "name": "Arnor Arquebusiers",
+   "role": "gun",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "arnor"
+   ],
+   "stats": {
+    "atk": 9,
+    "chg": 0,
+    "arm": 13,
+    "dfn": 16,
+    "mor": 17
+   },
+   "cw_owned": false,
+   "dic": "Arnor_Arquebusiers",
+   "tier": "militia"
+  },
+  {
+   "type": "Arnorian Mortar",
+   "name": "Arnorian Mortar",
+   "role": "gun",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "arnor"
+   ],
+   "stats": {
+    "atk": 25,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 7
+   },
+   "cw_owned": false,
+   "dic": "Arnorian_Mortar",
+   "tier": "militia"
+  },
+  {
+   "type": "me_dunedain_volunteers",
+   "name": "Eneidain Volunteers",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "arnor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 20,
+    "chg": 7,
+    "arm": 16,
+    "dfn": 16,
+    "mor": 24
+   },
+   "cw_owned": false,
+   "dic": "me_dunedain_volunteers",
+   "tier": "militia"
+  },
+  {
+   "type": "me_sworn_spearmen",
+   "name": "Sworn Spearmen",
+   "role": "pike",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "arnor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 19,
+    "chg": 8,
+    "arm": 19,
+    "dfn": 9,
+    "mor": 24
+   },
+   "cw_owned": false,
+   "dic": "me_sworn_spearmen",
+   "tier": "militia"
+  },
+  {
+   "type": "me_sworn_defenders",
+   "name": "Sworn Defenders",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "arnor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 20,
+    "chg": 7,
+    "arm": 16,
+    "dfn": 16,
+    "mor": 24
+   },
+   "cw_owned": false,
+   "dic": "me_dismounted_arnor_maa",
+   "tier": "militia"
+  },
+  {
+   "type": "me_dunedain_scouts",
+   "name": "Eneidain Scouts",
+   "role": "cav missile",
+   "cat": "cavalry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "arnor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 14,
+    "chg": 15,
+    "arm": 17,
+    "dfn": 12,
+    "mor": 26
+   },
+   "cw_owned": false,
+   "dic": "me_dunedain_scouts",
+   "tier": "prof"
+  },
+  {
+   "type": "me_dunedain_armsmen",
+   "name": "Eneidain Armsmen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "arnor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 20,
+    "chg": 7,
+    "arm": 16,
+    "dfn": 16,
+    "mor": 24
+   },
+   "cw_owned": false,
+   "dic": "me_dunedain_armsmen",
+   "tier": "militia"
+  },
+  {
+   "type": "me_dunedain_blademasters",
+   "name": "Eneidain Blademasters",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "arnor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 28,
+    "chg": 10,
+    "arm": 28,
+    "dfn": 16,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "me_dunedain_blademasters",
+   "tier": "prof"
+  },
+  {
+   "type": "me_dunedain_axemen",
+   "name": "Eneidain Axemen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "arnor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 28,
+    "chg": 10,
+    "arm": 28,
+    "dfn": 16,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "me_dunedain_axemen",
+   "tier": "prof"
+  },
+  {
+   "type": "me_sons_of_numenor",
+   "name": "Sons of Númenor",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "arnor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 28,
+    "chg": 10,
+    "arm": 28,
+    "dfn": 16,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "me_sons_of_numenor",
+   "tier": "prof"
+  },
+  {
+   "type": "me_annuminas_gateguards",
+   "name": "Annúminas Gateguards",
+   "role": "pike",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "arnor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 15,
+    "chg": 6,
+    "arm": 28,
+    "dfn": 16,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "me_gateguards;AnnÃºminas",
+   "tier": "prof"
+  },
+  {
+   "type": "me_dunedain_steelbowmen",
+   "name": "Eneidain Steelbowmen",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "arnor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 12,
+    "chg": 7,
+    "arm": 20,
+    "dfn": 6,
+    "mor": 24
+   },
+   "cw_owned": false,
+   "dic": "me_dunedain_steelbowmen",
+   "tier": "militia"
+  },
+  {
+   "type": "me_arthedain_royal_guard",
+   "name": "Arthedain Royal Guard",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "arnor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 17,
+    "chg": 26,
+    "arm": 28,
+    "dfn": 13,
+    "mor": 32
+   },
+   "cw_owned": false,
+   "dic": "me_arthedain_royal_guard",
+   "tier": "elite"
+  }
+ ],
+ "eriador": [
+  {
+   "type": "Breeland Militia",
+   "name": "Breeland Militia",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "eriador"
+   ],
+   "stats": {
+    "atk": 1,
+    "chg": 2,
+    "arm": 5,
+    "dfn": 6,
+    "mor": 12
+   },
+   "cw_owned": false,
+   "dic": "Breeland_Militia",
+   "tier": "militia"
+  },
+  {
+   "type": "Lumbermen",
+   "name": "Lumbermen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "eriador"
+   ],
+   "stats": {
+    "atk": 13,
+    "chg": 10,
+    "arm": 3,
+    "dfn": 1,
+    "mor": 2
+   },
+   "cw_owned": false,
+   "dic": "Lumbermen",
+   "tier": "militia"
+  },
+  {
+   "type": "Greenway Sentries",
+   "name": "Greenway Guards",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "eriador"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 4,
+    "arm": 14,
+    "dfn": 13,
+    "mor": 18
+   },
+   "cw_owned": false,
+   "dic": "Greenway_Sentries",
+   "tier": "elite"
+  },
+  {
+   "type": "Merchant Militia",
+   "name": "Merchant Militia",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "eriador"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 5,
+    "arm": 12,
+    "dfn": 6,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "Merchant_Militia",
+   "tier": "prof"
+  },
+  {
+   "type": "BR Dunedain",
+   "name": "Eneidain Swords",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "eriador"
+   ],
+   "stats": {
+    "atk": 28,
+    "chg": 10,
+    "arm": 28,
+    "dfn": 16,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "BR_Dunedain",
+   "tier": "elite"
+  },
+  {
+   "type": "Bree Archer Militia",
+   "name": "Archer Militia",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "eriador"
+   ],
+   "stats": {
+    "atk": 1,
+    "chg": 4,
+    "arm": 5,
+    "dfn": 3,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "Bree_Archer_Militia",
+   "tier": "militia"
+  },
+  {
+   "type": "Woodland Hunters",
+   "name": "Sindar Hunters",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "eriador"
+   ],
+   "stats": {
+    "atk": 14,
+    "chg": 1,
+    "arm": 0,
+    "dfn": 4,
+    "mor": 18
+   },
+   "cw_owned": false,
+   "dic": "Woodland_Hunters",
+   "tier": "prof"
+  },
+  {
+   "type": "Dunedain Rangers",
+   "name": "Eneidain Rangers",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "eriador"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 4,
+    "arm": 8,
+    "dfn": 7,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "Dunedain_Rangers",
+   "tier": "prof"
+  },
+  {
+   "type": "Greenway Guards",
+   "name": "Greenway Sentries",
+   "role": "cav light",
+   "cat": "cavalry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "eriador"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 12,
+    "arm": 14,
+    "dfn": 8,
+    "mor": 22
+   },
+   "cw_owned": false,
+   "dic": "Greenway_Guards",
+   "tier": "elite"
+  },
+  {
+   "type": "Merchants",
+   "name": "Merchants",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "eriador"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 5,
+    "arm": 12,
+    "dfn": 6,
+    "mor": 19
+   },
+   "cw_owned": false,
+   "dic": "Merchants",
+   "tier": "elite"
+  },
+  {
+   "type": "Mounted Dunedain",
+   "name": "Mounted Battle Ready Eneidain",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "eriador"
+   ],
+   "stats": {
+    "atk": 18,
+    "chg": 27,
+    "arm": 24,
+    "dfn": 13,
+    "mor": 29
+   },
+   "cw_owned": false,
+   "dic": "Mounted_Dunedain",
+   "tier": "elite"
+  },
+  {
+   "type": "Arnor Militia me",
+   "name": "Eneidain Wardens",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "eriador"
+   ],
+   "stats": {
+    "atk": 2,
+    "chg": 3,
+    "arm": 7,
+    "dfn": 5,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "Arnor_Militia_me",
+   "tier": "militia"
+  },
+  {
+   "type": "Eriador Ballista",
+   "name": "Ballista",
+   "role": "siege",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "eriador"
+   ],
+   "stats": {
+    "atk": 3,
+    "chg": 1,
+    "arm": 1,
+    "dfn": 4,
+    "mor": 9
+   },
+   "cw_owned": false,
+   "dic": "Eriador_Ballista",
+   "tier": "militia"
+  },
+  {
+   "type": "Eriador Catapult",
+   "name": "Catapult",
+   "role": "siege",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "eriador"
+   ],
+   "stats": {
+    "atk": 3,
+    "chg": 1,
+    "arm": 1,
+    "dfn": 4,
+    "mor": 9
+   },
+   "cw_owned": false,
+   "dic": "Eriador_Catapult",
+   "tier": "militia"
+  },
+  {
+   "type": "Eriador Bandolet Infantry",
+   "name": "Eriador Bandolet Infantry",
+   "role": "gun",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "eriador"
+   ],
+   "stats": {
+    "atk": 5,
+    "chg": 0,
+    "arm": 6,
+    "dfn": 7,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "Eriador_Bandolet_Infantry",
+   "tier": "militia"
+  },
+  {
+   "type": "Eriador Ribault",
+   "name": "Eriador Ribault",
+   "role": "gun",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "eriador"
+   ],
+   "stats": {
+    "atk": 25,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "Eriador_Ribault",
+   "tier": "elite"
+  },
+  {
+   "type": "me_farmhand_pikemen",
+   "name": "Farmhand Pikemen",
+   "role": "pike",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "eriador",
+    "slave"
+   ],
+   "stats": {
+    "atk": 1,
+    "chg": 2,
+    "arm": 5,
+    "dfn": 6,
+    "mor": 12
+   },
+   "cw_owned": false,
+   "dic": "me_farmhand_pikemen",
+   "tier": "militia"
+  },
+  {
+   "type": "me_breeland_militia",
+   "name": "Eriador Militia",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "eriador",
+    "slave"
+   ],
+   "stats": {
+    "atk": 13,
+    "chg": 10,
+    "arm": 3,
+    "dfn": 1,
+    "mor": 2
+   },
+   "cw_owned": false,
+   "dic": "me_breeland_militia",
+   "tier": "militia"
+  },
+  {
+   "type": "me_ruffians",
+   "name": "Ruffians",
+   "role": "skirmisher",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "eriador",
+    "slave"
+   ],
+   "stats": {
+    "atk": 1,
+    "chg": 4,
+    "arm": 5,
+    "dfn": 3,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "me_ruffians;Ruffians",
+   "tier": "militia"
+  },
+  {
+   "type": "me_watchmen_swordguard",
+   "name": "Watchmen Swordguard",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "eriador",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 5,
+    "arm": 12,
+    "dfn": 6,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "me_watchmen_sword_regiment",
+   "tier": "prof"
+  },
+  {
+   "type": "me_watchmen_axeguard",
+   "name": "Watchmen Axeguard",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "eriador",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 5,
+    "arm": 12,
+    "dfn": 6,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "me_watchmen_axeguard_regiment",
+   "tier": "prof"
+  },
+  {
+   "type": "me_cardolan_men_at_arms",
+   "name": "Cardolan Men-at-Arms",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "eriador",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 5,
+    "arm": 12,
+    "dfn": 6,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "me_cardolan_swords;Cardolan",
+   "tier": "prof"
+  },
+  {
+   "type": "me_tharbad_tollkeepers",
+   "name": "Cardolan Spearmen",
+   "role": "pike",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "eriador",
+    "slave"
+   ],
+   "stats": {
+    "atk": 15,
+    "chg": 8,
+    "arm": 14,
+    "dfn": 9,
+    "mor": 18
+   },
+   "cw_owned": false,
+   "dic": "me_cardolan_spears;Breeland",
+   "tier": "elite"
+  },
+  {
+   "type": "me_watchmen_bowguard",
+   "name": "Watchmen Bowguard",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "eriador",
+    "slave"
+   ],
+   "stats": {
+    "atk": 1,
+    "chg": 4,
+    "arm": 5,
+    "dfn": 3,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "me_watchmen_longbow_regiment",
+   "tier": "militia"
+  },
+  {
+   "type": "me_merchant_infantry",
+   "name": "Merchant Infantry",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "eriador",
+    "slave"
+   ],
+   "stats": {
+    "atk": 28,
+    "chg": 10,
+    "arm": 28,
+    "dfn": 16,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "me_merchant_infantry",
+   "tier": "elite"
+  },
+  {
+   "type": "me_gate_keepers",
+   "name": "Gate Keepers",
+   "role": "crossbow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "eriador",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 4,
+    "arm": 8,
+    "dfn": 7,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "me_watchmen_elite_regiment",
+   "tier": "prof"
+  },
+  {
+   "type": "me_cardolan_sharpshooters",
+   "name": "Cardolan Sharpshooters",
+   "role": "crossbow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "eriador",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 4,
+    "arm": 8,
+    "dfn": 7,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "me_cardolan_sharpshooters",
+   "tier": "prof"
+  },
+  {
+   "type": "me_tharbad_warhammer",
+   "name": "Tharbad Warhammers",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "eriador",
+    "slave"
+   ],
+   "stats": {
+    "atk": 28,
+    "chg": 10,
+    "arm": 28,
+    "dfn": 16,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "me_tharbad_warhammer;Tharbad",
+   "tier": "elite"
+  }
+ ],
+ "dale": [
+  {
+   "type": "Watchmen",
+   "name": "Hearth Watchmen",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "dale"
+   ],
+   "stats": {
+    "atk": 2,
+    "chg": 1,
+    "arm": 3,
+    "dfn": 1,
+    "mor": 4
+   },
+   "cw_owned": false,
+   "dic": "Watchmen",
+   "tier": "militia"
+  },
+  {
+   "type": "Rivermen",
+   "name": "Rivermen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "skirmish",
+   "general_unit": false,
+   "own": [
+    "dale"
+   ],
+   "stats": {
+    "atk": 6,
+    "chg": 1,
+    "arm": 4,
+    "dfn": 5,
+    "mor": 6
+   },
+   "cw_owned": false,
+   "dic": "Rivermen",
+   "tier": "militia"
+  },
+  {
+   "type": "Dale Woodsmen",
+   "name": "Woodsmen",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "dale"
+   ],
+   "stats": {
+    "atk": 4,
+    "chg": 0,
+    "arm": 3,
+    "dfn": 4,
+    "mor": 5
+   },
+   "cw_owned": false,
+   "dic": "Dale_Woodsmen",
+   "tier": "militia"
+  },
+  {
+   "type": "Dalesmen",
+   "name": "Dalesmen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "dale"
+   ],
+   "stats": {
+    "atk": 12,
+    "chg": 11,
+    "arm": 5,
+    "dfn": 2,
+    "mor": 4
+   },
+   "cw_owned": false,
+   "dic": "Dalesmen",
+   "tier": "prof"
+  },
+  {
+   "type": "Swordsmen",
+   "name": "Dale Swordsmen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "dale"
+   ],
+   "stats": {
+    "atk": 17,
+    "chg": 7,
+    "arm": 14,
+    "dfn": 10,
+    "mor": 19
+   },
+   "cw_owned": false,
+   "dic": "Swordsmen",
+   "tier": "prof"
+  },
+  {
+   "type": "Rhovanion",
+   "name": "Rhovanion Gadrauhts",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "dale"
+   ],
+   "stats": {
+    "atk": 11,
+    "chg": 8,
+    "arm": 16,
+    "dfn": 15,
+    "mor": 24
+   },
+   "cw_owned": false,
+   "dic": "Rhovanion",
+   "tier": "elite"
+  },
+  {
+   "type": "Barding Hird",
+   "name": "Barding Hird",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "dale"
+   ],
+   "stats": {
+    "atk": 19,
+    "chg": 7,
+    "arm": 22,
+    "dfn": 7,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "Barding_Hird",
+   "tier": "elite"
+  },
+  {
+   "type": "Dale Swordmasters",
+   "name": "Dale Swordmasters",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "dale"
+   ],
+   "stats": {
+    "atk": 14,
+    "chg": 6,
+    "arm": 10,
+    "dfn": 7,
+    "mor": 18
+   },
+   "cw_owned": false,
+   "dic": "Dale_Swordmasters",
+   "tier": "prof"
+  },
+  {
+   "type": "Dismounted Earls",
+   "name": "Dismounted Earls",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "dale"
+   ],
+   "stats": {
+    "atk": 21,
+    "chg": 13,
+    "arm": 22,
+    "dfn": 10,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "Dismounted_Earls",
+   "tier": "elite"
+  },
+  {
+   "type": "Dale Longbowmen",
+   "name": "Longbowmen",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "dale"
+   ],
+   "stats": {
+    "atk": 6,
+    "chg": 0,
+    "arm": 2,
+    "dfn": 4,
+    "mor": 5
+   },
+   "cw_owned": false,
+   "dic": "Dale_Longbowmen",
+   "tier": "militia"
+  },
+  {
+   "type": "Bardian Archers2",
+   "name": "Bardian Marksmen",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "dale"
+   ],
+   "stats": {
+    "atk": 15,
+    "chg": 0,
+    "arm": 20,
+    "dfn": 8,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "Bardian_Archers2",
+   "tier": "elite"
+  },
+  {
+   "type": "Athala Rangers",
+   "name": "Athala Rangers",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "dale",
+    "thorns"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 5,
+    "arm": 8,
+    "dfn": 7,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "Athala_Rangers",
+   "tier": "prof"
+  },
+  {
+   "type": "Dale Yeomen",
+   "name": "Yeomen",
+   "role": "cav light",
+   "cat": "cavalry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "dale"
+   ],
+   "stats": {
+    "atk": 3,
+    "chg": 4,
+    "arm": 5,
+    "dfn": 1,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "Dale_Yeomen",
+   "tier": "militia"
+  },
+  {
+   "type": "Horseguards",
+   "name": "Aihwothiuda Horseguards",
+   "role": "cav missile",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "dale"
+   ],
+   "stats": {
+    "atk": 9,
+    "chg": 15,
+    "arm": 14,
+    "dfn": 5,
+    "mor": 17
+   },
+   "cw_owned": false,
+   "dic": "Horseguards",
+   "tier": "prof"
+  },
+  {
+   "type": "Earls",
+   "name": "Earls",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "dale"
+   ],
+   "stats": {
+    "atk": 21,
+    "chg": 13,
+    "arm": 22,
+    "dfn": 10,
+    "mor": 31
+   },
+   "cw_owned": false,
+   "dic": "Earls",
+   "tier": "elite"
+  },
+  {
+   "type": "Dale Ballista",
+   "name": "Ballista",
+   "role": "siege",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "dale"
+   ],
+   "stats": {
+    "atk": 3,
+    "chg": 1,
+    "arm": 2,
+    "dfn": 5,
+    "mor": 9
+   },
+   "cw_owned": false,
+   "dic": "Dale_Ballista",
+   "tier": "militia"
+  },
+  {
+   "type": "Dale Catapult",
+   "name": "Catapult",
+   "role": "siege",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "dale"
+   ],
+   "stats": {
+    "atk": 3,
+    "chg": 1,
+    "arm": 2,
+    "dfn": 5,
+    "mor": 9
+   },
+   "cw_owned": false,
+   "dic": "Dale_Catapult",
+   "tier": "militia"
+  },
+  {
+   "type": "Dale Cavalry",
+   "name": "Dale Cavalry",
+   "role": "cav light",
+   "cat": "cavalry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "slave",
+    "norgebor",
+    "dale"
+   ],
+   "stats": {
+    "atk": 4,
+    "chg": 8,
+    "arm": 4,
+    "dfn": 3,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "Dale_Cavalry",
+   "tier": "militia"
+  },
+  {
+   "type": "Dale Bandolet Infantry",
+   "name": "Dale Bandolet Infantry",
+   "role": "gun",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "dale"
+   ],
+   "stats": {
+    "atk": 6,
+    "chg": 0,
+    "arm": 8,
+    "dfn": 10,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "Dale_Bandolet_Infantry",
+   "tier": "prof"
+  },
+  {
+   "type": "Dale Ribault",
+   "name": "Dale Ribault",
+   "role": "gun",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "dale"
+   ],
+   "stats": {
+    "atk": 25,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "Dale_Ribault",
+   "tier": "prof"
+  },
+  {
+   "type": "me_northmen_militia",
+   "name": "Northman Militia",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "dale",
+    "slave"
+   ],
+   "stats": {
+    "atk": 6,
+    "chg": 1,
+    "arm": 4,
+    "dfn": 5,
+    "mor": 6
+   },
+   "cw_owned": false,
+   "dic": "me_northmen_militia",
+   "tier": "militia"
+  },
+  {
+   "type": "me_dalian_billmen",
+   "name": "Dalian Billmen",
+   "role": "polearm",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "dale",
+    "slave"
+   ],
+   "stats": {
+    "atk": 12,
+    "chg": 8,
+    "arm": 14,
+    "dfn": 8,
+    "mor": 16
+   },
+   "cw_owned": false,
+   "dic": "me_dalian_billmen",
+   "tier": "prof"
+  },
+  {
+   "type": "me_lake_town_pikemen",
+   "name": "Lake-town Pikemen",
+   "role": "pike",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "dale",
+    "slave"
+   ],
+   "stats": {
+    "atk": 15,
+    "chg": 8,
+    "arm": 14,
+    "dfn": 9,
+    "mor": 18
+   },
+   "cw_owned": false,
+   "dic": "me_laketown_pikemen",
+   "tier": "prof"
+  },
+  {
+   "type": "me_hearthguard",
+   "name": "Hearthguard",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "dale",
+    "slave"
+   ],
+   "stats": {
+    "atk": 15,
+    "chg": 0,
+    "arm": 20,
+    "dfn": 8,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "me_hearthguard",
+   "tier": "elite"
+  }
+ ],
+ "norgebor": [
+  {
+   "type": "Iron Guard",
+   "name": "Iron Guard",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "norgebor"
+   ],
+   "stats": {
+    "atk": 25,
+    "chg": 7,
+    "arm": 37,
+    "dfn": 17,
+    "mor": 26
+   },
+   "cw_owned": false,
+   "dic": "Iron_Guard",
+   "tier": "elite"
+  },
+  {
+   "type": "Dwarf Ballista",
+   "name": "Ballista",
+   "role": "siege",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "norgebor"
+   ],
+   "stats": {
+    "atk": 6,
+    "chg": 3,
+    "arm": 9,
+    "dfn": 6,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "Dwarf_Ballista",
+   "tier": "militia"
+  },
+  {
+   "type": "Dwarf Catapult",
+   "name": "Catapult",
+   "role": "siege",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "norgebor"
+   ],
+   "stats": {
+    "atk": 6,
+    "chg": 3,
+    "arm": 9,
+    "dfn": 6,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "Dwarf_Catapult",
+   "tier": "militia"
+  },
+  {
+   "type": "Durins Guard",
+   "name": "Durin's Guard",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": true,
+   "own": [
+    "norgebor"
+   ],
+   "stats": {
+    "atk": 41,
+    "chg": 32,
+    "arm": 37,
+    "dfn": 14,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "Durins_Guard",
+   "tier": "elite"
+  },
+  {
+   "type": "Erebor Infantry",
+   "name": "Norgebor Infantry",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "norgebor"
+   ],
+   "stats": {
+    "atk": 18,
+    "chg": 9,
+    "arm": 18,
+    "dfn": 4,
+    "mor": 12
+   },
+   "cw_owned": false,
+   "dic": "Erebor_Infantry",
+   "tier": "militia"
+  },
+  {
+   "type": "Kings Shields",
+   "name": "King's Shields",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "norgebor"
+   ],
+   "stats": {
+    "atk": 29,
+    "chg": 17,
+    "arm": 20,
+    "dfn": 4,
+    "mor": 18
+   },
+   "cw_owned": false,
+   "dic": "Kings_Shields",
+   "tier": "militia"
+  },
+  {
+   "type": "Kings Axes",
+   "name": "King's Axes",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "norgebor"
+   ],
+   "stats": {
+    "atk": 29,
+    "chg": 17,
+    "arm": 20,
+    "dfn": 4,
+    "mor": 18
+   },
+   "cw_owned": false,
+   "dic": "Kings_Axes",
+   "tier": "militia"
+  },
+  {
+   "type": "Kings Warriors",
+   "name": "King's Warriors",
+   "role": "skirmisher",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "norgebor"
+   ],
+   "stats": {
+    "atk": 29,
+    "chg": 0,
+    "arm": 37,
+    "dfn": 9,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "Kings_Warriors",
+   "tier": "prof"
+  },
+  {
+   "type": "Erebor Axethrowers",
+   "name": "Norgebor Axethrowers",
+   "role": "skirmisher",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "norgebor"
+   ],
+   "stats": {
+    "atk": 16,
+    "chg": 0,
+    "arm": 23,
+    "dfn": 3,
+    "mor": 18
+   },
+   "cw_owned": false,
+   "dic": "Erebor_Axethrowers",
+   "tier": "militia"
+  },
+  {
+   "type": "Axeguard of Erebor",
+   "name": "Axeguard of Norgebor",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "norgebor"
+   ],
+   "stats": {
+    "atk": 29,
+    "chg": 0,
+    "arm": 37,
+    "dfn": 9,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "Axeguard_of_Erebor",
+   "tier": "prof"
+  },
+  {
+   "type": "Iron Hills Mattocks",
+   "name": "Iron Hills Mattocks",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "norgebor"
+   ],
+   "stats": {
+    "atk": 18,
+    "chg": 9,
+    "arm": 18,
+    "dfn": 4,
+    "mor": 12
+   },
+   "cw_owned": false,
+   "dic": "Iron_Hills_Mattocks",
+   "tier": "militia"
+  },
+  {
+   "type": "Sons of the Fallen",
+   "name": "Sons of the Fallen",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "norgebor"
+   ],
+   "stats": {
+    "atk": 42,
+    "chg": 21,
+    "arm": 48,
+    "dfn": 6,
+    "mor": 28
+   },
+   "cw_owned": false,
+   "dic": "Dwarven_Fallen",
+   "tier": "elite"
+  },
+  {
+   "type": "Stonefoot Spearmen",
+   "name": "Stonefoot Spearmen",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "norgebor"
+   ],
+   "stats": {
+    "atk": 18,
+    "chg": 9,
+    "arm": 18,
+    "dfn": 4,
+    "mor": 12
+   },
+   "cw_owned": false,
+   "dic": "Stonefoot_Spearmen",
+   "tier": "militia"
+  },
+  {
+   "type": "Stiffbeard Archers",
+   "name": "Stiffbeard Archers",
+   "role": "skirmisher",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "norgebor"
+   ],
+   "stats": {
+    "atk": 16,
+    "chg": 0,
+    "arm": 23,
+    "dfn": 3,
+    "mor": 18
+   },
+   "cw_owned": false,
+   "dic": "Stiffbeard_Archers",
+   "tier": "militia"
+  },
+  {
+   "type": "Iron Fist Hammers",
+   "name": "Iron Fist Hammers",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "norgebor"
+   ],
+   "stats": {
+    "atk": 42,
+    "chg": 21,
+    "arm": 48,
+    "dfn": 6,
+    "mor": 28
+   },
+   "cw_owned": false,
+   "dic": "Iron_Fist_Hammers",
+   "tier": "elite"
+  },
+  {
+   "type": "Erebor Mortar",
+   "name": "Erebor Mortar",
+   "role": "gun",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "norgebor"
+   ],
+   "stats": {
+    "atk": 25,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 7
+   },
+   "cw_owned": false,
+   "dic": "Erebor_Mortar",
+   "tier": "militia"
+  },
+  {
+   "type": "me_blacklock_engineers",
+   "name": "Blacklock Engineers",
+   "role": "crossbow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "norgebor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 29,
+    "chg": 0,
+    "arm": 37,
+    "dfn": 9,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "me_blacklock_engineers",
+   "tier": "prof"
+  },
+  {
+   "type": "me_iron_pikemen",
+   "name": "Iron Pikemen",
+   "role": "pike",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "norgebor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 29,
+    "chg": 17,
+    "arm": 20,
+    "dfn": 4,
+    "mor": 18
+   },
+   "cw_owned": false,
+   "dic": "me_dwarven_pikemen",
+   "tier": "militia"
+  },
+  {
+   "type": "me_iron_crossbowmen",
+   "name": "Iron Crossbowmen",
+   "role": "crossbow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "norgebor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 29,
+    "chg": 0,
+    "arm": 37,
+    "dfn": 9,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "me_iron_crossbowmen",
+   "tier": "prof"
+  },
+  {
+   "type": "me_king_s_mounted_hammerguard",
+   "name": "King's War-goat Hammerguard",
+   "role": "cav special",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "norgebor"
+   ],
+   "stats": {
+    "atk": 24,
+    "chg": 16,
+    "arm": 15,
+    "dfn": 14,
+    "mor": 19
+   },
+   "cw_owned": false,
+   "dic": "me_iron_hammerguard",
+   "tier": "militia"
+  },
+  {
+   "type": "me_king_s_war_goat_spearguard",
+   "name": "King's War-goat Spearguard",
+   "role": "cav special",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "norgebor"
+   ],
+   "stats": {
+    "atk": 16,
+    "chg": 9,
+    "arm": 11,
+    "dfn": 7,
+    "mor": 14
+   },
+   "cw_owned": false,
+   "dic": "me_wargoat_spears",
+   "tier": "militia"
+  },
+  {
+   "type": "me_legionaries_of_erebor",
+   "name": "Legionaries of Erebor",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "norgebor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 41,
+    "chg": 21,
+    "arm": 37,
+    "dfn": 14,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "me_dwarves_elites",
+   "tier": "elite"
+  }
+ ],
+ "laconum": [
+  {
+   "type": "tdp_ferry",
+   "name": "Ferry",
+   "role": "melee",
+   "cat": "ship",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "rhun",
+    "gondor",
+    "rohan",
+    "papal_states",
+    "noldor",
+    "eldar",
+    "dale",
+    "undead",
+    "silvan",
+    "eriador",
+    "yrch",
+    "goblins",
+    "uruks",
+    "ondonti",
+    "commonwealth",
+    "arnor",
+    "norgebor",
+    "thorns",
+    "harad",
+    "alpenluin",
+    "amroth",
+    "europa",
+    "forest",
+    "dominion",
+    "adunaim",
+    "laconum",
+    "imperium",
+    "tanarukk",
+    "slave"
+   ],
+   "stats": {
+    "atk": 1,
+    "chg": 0,
+    "arm": 0,
+    "dfn": 1,
+    "mor": 11
+   },
+   "cw_owned": true,
+   "dic": "tdp_ferry",
+   "tier": "militia"
+  },
+  {
+   "type": "Khazad-dum Guardians",
+   "name": "Khazad-dûm Guardians",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "laconum"
+   ],
+   "stats": {
+    "atk": 42,
+    "chg": 21,
+    "arm": 48,
+    "dfn": 6,
+    "mor": 28
+   },
+   "cw_owned": false,
+   "dic": "Khazad_dum_Guardians",
+   "tier": "prof"
+  },
+  {
+   "type": "Hammers of Gundabad",
+   "name": "Hammers of Gundabad",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "laconum"
+   ],
+   "stats": {
+    "atk": 43,
+    "chg": 25,
+    "arm": 47,
+    "dfn": 4,
+    "mor": 28
+   },
+   "cw_owned": false,
+   "dic": "DC_Gundabad_Hammers",
+   "tier": "elite"
+  },
+  {
+   "type": "Balins Guard",
+   "name": "Balin's Guard",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "laconum"
+   ],
+   "stats": {
+    "atk": 41,
+    "chg": 32,
+    "arm": 37,
+    "dfn": 14,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "Balins_Guard",
+   "tier": "elite"
+  },
+  {
+   "type": "Zenith Guard",
+   "name": "Zenith Guard",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": true,
+   "own": [
+    "laconum"
+   ],
+   "stats": {
+    "atk": 41,
+    "chg": 32,
+    "arm": 37,
+    "dfn": 14,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "Zenith_Guard",
+   "tier": "elite"
+  },
+  {
+   "type": "Khazad Volunteers",
+   "name": "Khazad Volunteers",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "laconum"
+   ],
+   "stats": {
+    "atk": 18,
+    "chg": 9,
+    "arm": 18,
+    "dfn": 4,
+    "mor": 12
+   },
+   "cw_owned": false,
+   "dic": "Khazad_Volunteers",
+   "tier": "militia"
+  },
+  {
+   "type": "Khazad Sentries",
+   "name": "Khazad Sentries",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "laconum"
+   ],
+   "stats": {
+    "atk": 18,
+    "chg": 9,
+    "arm": 18,
+    "dfn": 4,
+    "mor": 12
+   },
+   "cw_owned": false,
+   "dic": "Khazad_Sentries",
+   "tier": "militia"
+  },
+  {
+   "type": "Hithaeglir Beast Hunters",
+   "name": "Hithaeglir Beast Hunters",
+   "role": "skirmisher",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "laconum"
+   ],
+   "stats": {
+    "atk": 16,
+    "chg": 0,
+    "arm": 23,
+    "dfn": 3,
+    "mor": 18
+   },
+   "cw_owned": false,
+   "dic": "Hithaeglir_Beasthunters",
+   "tier": "militia"
+  },
+  {
+   "type": "Legion Shieldguard",
+   "name": "Legion Shieldguard",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "laconum"
+   ],
+   "stats": {
+    "atk": 29,
+    "chg": 17,
+    "arm": 20,
+    "dfn": 4,
+    "mor": 18
+   },
+   "cw_owned": false,
+   "dic": "Legion_Shieldguard",
+   "tier": "prof"
+  },
+  {
+   "type": "Legion Deeping Guard",
+   "name": "Legion Deeping Guard",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "laconum"
+   ],
+   "stats": {
+    "atk": 29,
+    "chg": 17,
+    "arm": 20,
+    "dfn": 4,
+    "mor": 18
+   },
+   "cw_owned": false,
+   "dic": "Legion_Deeping_Guard",
+   "tier": "prof"
+  },
+  {
+   "type": "Legion Hammerguard",
+   "name": "Legion Hammerguard",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "laconum"
+   ],
+   "stats": {
+    "atk": 29,
+    "chg": 17,
+    "arm": 20,
+    "dfn": 4,
+    "mor": 18
+   },
+   "cw_owned": false,
+   "dic": "Legion_Hammerguard",
+   "tier": "prof"
+  },
+  {
+   "type": "Khazad-dum Reclaimers",
+   "name": "Khazad-dûm Reclaimers",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "laconum"
+   ],
+   "stats": {
+    "atk": 29,
+    "chg": 0,
+    "arm": 37,
+    "dfn": 9,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "Khazad_Reclaimers",
+   "tier": "prof"
+  },
+  {
+   "type": "First Legion",
+   "name": "First Legion",
+   "role": "pike",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "laconum"
+   ],
+   "stats": {
+    "atk": 42,
+    "chg": 21,
+    "arm": 48,
+    "dfn": 6,
+    "mor": 28
+   },
+   "cw_owned": false,
+   "dic": "First_Legion",
+   "tier": "prof"
+  },
+  {
+   "type": "Khazad-dum Mortar",
+   "name": "Khazad-dum Mortar",
+   "role": "gun",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "laconum"
+   ],
+   "stats": {
+    "atk": 25,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 7
+   },
+   "cw_owned": false,
+   "dic": "Khazad_dum_Mortar",
+   "tier": "militia"
+  },
+  {
+   "type": "me_legion_crossbows",
+   "name": "Legion Crossbows",
+   "role": "crossbow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "laconum",
+    "slave"
+   ],
+   "stats": {
+    "atk": 16,
+    "chg": 0,
+    "arm": 23,
+    "dfn": 3,
+    "mor": 18
+   },
+   "cw_owned": false,
+   "dic": "me_legion_crossbows",
+   "tier": "militia"
+  },
+  {
+   "type": "me_khazad_war_goat_spearguard",
+   "name": "Khazad War-Goat Spearguard",
+   "role": "cav special",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "laconum"
+   ],
+   "stats": {
+    "atk": 16,
+    "chg": 9,
+    "arm": 11,
+    "dfn": 7,
+    "mor": 14
+   },
+   "cw_owned": false,
+   "dic": "me_khazad_wargoats",
+   "tier": "militia"
+  },
+  {
+   "type": "me_dragonslayers",
+   "name": "Dragonslayers",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "laconum",
+    "slave"
+   ],
+   "stats": {
+    "atk": 41,
+    "chg": 32,
+    "arm": 37,
+    "dfn": 14,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "me_dragonslayers",
+   "tier": "elite"
+  }
+ ],
+ "thorns": [
+  {
+   "type": "Athala Rangers",
+   "name": "Athala Rangers",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "dale",
+    "thorns"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 5,
+    "arm": 8,
+    "dfn": 7,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "Athala_Rangers",
+   "tier": "militia"
+  },
+  {
+   "type": "Rohan Ballista",
+   "name": "Ballista",
+   "role": "siege",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "rohan",
+    "thorns",
+    "dominion"
+   ],
+   "stats": {
+    "atk": 3,
+    "chg": 1,
+    "arm": 0,
+    "dfn": 4,
+    "mor": 9
+   },
+   "cw_owned": false,
+   "dic": "Rohan_Ballista",
+   "tier": "militia"
+  },
+  {
+   "type": "Rohan Catapult",
+   "name": "Catapult",
+   "role": "siege",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "rohan",
+    "thorns",
+    "dominion"
+   ],
+   "stats": {
+    "atk": 3,
+    "chg": 1,
+    "arm": 0,
+    "dfn": 4,
+    "mor": 9
+   },
+   "cw_owned": false,
+   "dic": "Rohan_Catapult",
+   "tier": "militia"
+  },
+  {
+   "type": "tdp_ferry",
+   "name": "Ferry",
+   "role": "melee",
+   "cat": "ship",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "rhun",
+    "gondor",
+    "rohan",
+    "papal_states",
+    "noldor",
+    "eldar",
+    "dale",
+    "undead",
+    "silvan",
+    "eriador",
+    "yrch",
+    "goblins",
+    "uruks",
+    "ondonti",
+    "commonwealth",
+    "arnor",
+    "norgebor",
+    "thorns",
+    "harad",
+    "alpenluin",
+    "amroth",
+    "europa",
+    "forest",
+    "dominion",
+    "adunaim",
+    "laconum",
+    "imperium",
+    "tanarukk",
+    "slave"
+   ],
+   "stats": {
+    "atk": 1,
+    "chg": 0,
+    "arm": 0,
+    "dfn": 1,
+    "mor": 11
+   },
+   "cw_owned": true,
+   "dic": "tdp_ferry",
+   "tier": "militia"
+  },
+  {
+   "type": "Vineyard Levies",
+   "name": "Thornland Levies",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "thorns"
+   ],
+   "stats": {
+    "atk": 4,
+    "chg": 7,
+    "arm": 3,
+    "dfn": 3,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "Vineyard_Levies",
+   "tier": "militia"
+  },
+  {
+   "type": "Vineyard Bowmen",
+   "name": "Thornland Bowmen",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "thorns"
+   ],
+   "stats": {
+    "atk": 4,
+    "chg": 2,
+    "arm": 3,
+    "dfn": 1,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "Vineyard_Bowmen",
+   "tier": "militia"
+  },
+  {
+   "type": "Thorn Guard",
+   "name": "Thorn Guard",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "thorns"
+   ],
+   "stats": {
+    "atk": 6,
+    "chg": 6,
+    "arm": 7,
+    "dfn": 7,
+    "mor": 17
+   },
+   "cw_owned": false,
+   "dic": "Thorn_Guard",
+   "tier": "militia"
+  },
+  {
+   "type": "Thorn Bladesmen",
+   "name": "Thorn Bladesmen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "thorns"
+   ],
+   "stats": {
+    "atk": 12,
+    "chg": 7,
+    "arm": 7,
+    "dfn": 4,
+    "mor": 17
+   },
+   "cw_owned": false,
+   "dic": "Thorn_Bladesmen",
+   "tier": "militia"
+  },
+  {
+   "type": "Thorn Crossbowmen",
+   "name": "Thorn Crossbowmen",
+   "role": "crossbow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "thorns"
+   ],
+   "stats": {
+    "atk": 12,
+    "chg": 4,
+    "arm": 7,
+    "dfn": 3,
+    "mor": 16
+   },
+   "cw_owned": false,
+   "dic": "Thorn_Crossbowmen",
+   "tier": "militia"
+  },
+  {
+   "type": "Dorwinion Infantry",
+   "name": "Thornland Infantry",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "thorns"
+   ],
+   "stats": {
+    "atk": 10,
+    "chg": 11,
+    "arm": 10,
+    "dfn": 7,
+    "mor": 20
+   },
+   "cw_owned": false,
+   "dic": "Dorwinion_Infantry",
+   "tier": "prof"
+  },
+  {
+   "type": "Dorwinion Armsmen",
+   "name": "Thornland Spearmasters",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "thorns"
+   ],
+   "stats": {
+    "atk": 19,
+    "chg": 15,
+    "arm": 14,
+    "dfn": 6,
+    "mor": 21
+   },
+   "cw_owned": false,
+   "dic": "Dorwinion_Armsmen",
+   "tier": "prof"
+  },
+  {
+   "type": "Regent Spearguard",
+   "name": "Vintner Court Spearguard",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "thorns"
+   ],
+   "stats": {
+    "atk": 12,
+    "chg": 9,
+    "arm": 16,
+    "dfn": 9,
+    "mor": 22
+   },
+   "cw_owned": false,
+   "dic": "Regent_Spearguard",
+   "tier": "prof"
+  },
+  {
+   "type": "Regent Axeguard",
+   "name": "Vintner Court Axeguard",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "thorns"
+   ],
+   "stats": {
+    "atk": 17,
+    "chg": 13,
+    "arm": 16,
+    "dfn": 9,
+    "mor": 22
+   },
+   "cw_owned": false,
+   "dic": "Regent_Axeguard",
+   "tier": "elite"
+  },
+  {
+   "type": "Regent Bowguard",
+   "name": "Vintner Court Bowguard",
+   "role": "crossbow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "thorns"
+   ],
+   "stats": {
+    "atk": 21,
+    "chg": 6,
+    "arm": 16,
+    "dfn": 3,
+    "mor": 21
+   },
+   "cw_owned": false,
+   "dic": "Regent_Bowguard",
+   "tier": "prof"
+  },
+  {
+   "type": "Vintner-Court Knights",
+   "name": "Vintner Court Knights",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "thorns"
+   ],
+   "stats": {
+    "atk": 25,
+    "chg": 11,
+    "arm": 24,
+    "dfn": 9,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "Court_Knights",
+   "tier": "elite"
+  },
+  {
+   "type": "High Paladins",
+   "name": "Vintner Court High Paladins",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": true,
+   "own": [
+    "thorns"
+   ],
+   "stats": {
+    "atk": 29,
+    "chg": 17,
+    "arm": 24,
+    "dfn": 16,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "High_Paladins",
+   "tier": "elite"
+  },
+  {
+   "type": "Thorn Riders",
+   "name": "Thorn Riders",
+   "role": "cav light",
+   "cat": "cavalry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "thorns"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 11,
+    "arm": 7,
+    "dfn": 3,
+    "mor": 17
+   },
+   "cw_owned": false,
+   "dic": "Thorn_Riders",
+   "tier": "militia"
+  },
+  {
+   "type": "Thorn Patrolers",
+   "name": "Thorn Patrolers",
+   "role": "cav missile",
+   "cat": "cavalry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "thorns"
+   ],
+   "stats": {
+    "atk": 14,
+    "chg": 7,
+    "arm": 7,
+    "dfn": 3,
+    "mor": 16
+   },
+   "cw_owned": false,
+   "dic": "Thorn_Patrolers",
+   "tier": "militia"
+  },
+  {
+   "type": "Privateer Cavalry",
+   "name": "Thorn Privateers",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "thorns"
+   ],
+   "stats": {
+    "atk": 17,
+    "chg": 13,
+    "arm": 19,
+    "dfn": 6,
+    "mor": 21
+   },
+   "cw_owned": false,
+   "dic": "Privateer_Cavalry",
+   "tier": "prof"
+  },
+  {
+   "type": "Vintner-Court Paladins",
+   "name": "Vintner Court Paladins",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "thorns"
+   ],
+   "stats": {
+    "atk": 25,
+    "chg": 17,
+    "arm": 24,
+    "dfn": 9,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "Court_Paladins",
+   "tier": "elite"
+  },
+  {
+   "type": "Thorn Riflemen",
+   "name": "Thorn Riflemen",
+   "role": "gun",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "thorns"
+   ],
+   "stats": {
+    "atk": 23,
+    "chg": 0,
+    "arm": 10,
+    "dfn": 10,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "Thorn_Riflemen",
+   "tier": "prof"
+  },
+  {
+   "type": "Thorn Rocket Launcher",
+   "name": "Thorn Rocket Launcher",
+   "role": "gun",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "thorns"
+   ],
+   "stats": {
+    "atk": 25,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "Thorn_Rocket_Launcher",
+   "tier": "prof"
+  },
+  {
+   "type": "Thorn Serpentine",
+   "name": "Thorn Serpentine",
+   "role": "gun",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "thorns"
+   ],
+   "stats": {
+    "atk": 25,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "Thorn_Serpentine",
+   "tier": "prof"
+  },
+  {
+   "type": "me_lumbermen",
+   "name": "Lumbermen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "thorns",
+    "slave"
+   ],
+   "stats": {
+    "atk": 6,
+    "chg": 6,
+    "arm": 7,
+    "dfn": 7,
+    "mor": 17
+   },
+   "cw_owned": false,
+   "dic": "me_lumbermen",
+   "tier": "militia"
+  },
+  {
+   "type": "me_nandor_gladeguard",
+   "name": "Moriquendi Gladeguard",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "thorns",
+    "slave"
+   ],
+   "stats": {
+    "atk": 6,
+    "chg": 6,
+    "arm": 7,
+    "dfn": 7,
+    "mor": 17
+   },
+   "cw_owned": false,
+   "dic": "me_nandor_gladeguard",
+   "tier": "militia"
+  },
+  {
+   "type": "me_nandor_glade_riders",
+   "name": "Moriquendi Gladeriders",
+   "role": "cav light",
+   "cat": "cavalry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "thorns",
+    "slave"
+   ],
+   "stats": {
+    "atk": 21,
+    "chg": 15,
+    "arm": 22,
+    "dfn": 8,
+    "mor": 23
+   },
+   "cw_owned": false,
+   "dic": "me_nandor_glade_riders",
+   "tier": "elite"
+  },
+  {
+   "type": "me_elvellyn_infantry",
+   "name": "Moriquendi Infantry",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "thorns",
+    "slave"
+   ],
+   "stats": {
+    "atk": 12,
+    "chg": 7,
+    "arm": 7,
+    "dfn": 4,
+    "mor": 17
+   },
+   "cw_owned": false,
+   "dic": "me_dorwinion_armsmen",
+   "tier": "militia"
+  },
+  {
+   "type": "me_moriquendi_protectors",
+   "name": "Moriquendi Protectors",
+   "role": "pike",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "thorns",
+    "slave"
+   ],
+   "stats": {
+    "atk": 11,
+    "chg": 10,
+    "arm": 13,
+    "dfn": 8,
+    "mor": 21
+   },
+   "cw_owned": false,
+   "dic": "me_moriquendi_protectors",
+   "tier": "prof"
+  },
+  {
+   "type": "me_moriquendi_glademasters",
+   "name": "Moriquendi Glademasters",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "thorns",
+    "slave"
+   ],
+   "stats": {
+    "atk": 27,
+    "chg": 14,
+    "arm": 24,
+    "dfn": 12,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "me_avari_gladeguard",
+   "tier": "elite"
+  },
+  {
+   "type": "me_elvellyn_marksmen",
+   "name": "Moriquendi Marksmen",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "thorns",
+    "slave"
+   ],
+   "stats": {
+    "atk": 21,
+    "chg": 6,
+    "arm": 16,
+    "dfn": 3,
+    "mor": 21
+   },
+   "cw_owned": false,
+   "dic": "me_elvellyn_archers",
+   "tier": "prof"
+  },
+  {
+   "type": "me_moriquendi_sentinels",
+   "name": "Moriquendi Sentinels",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "thorns",
+    "slave"
+   ],
+   "stats": {
+    "atk": 12,
+    "chg": 7,
+    "arm": 20,
+    "dfn": 6,
+    "mor": 24
+   },
+   "cw_owned": false,
+   "dic": "me_moriquendi_sentinels",
+   "tier": "prof"
+  },
+  {
+   "type": "me_moriquendi_gladelords",
+   "name": "Moriquendi Gladelords",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "thorns",
+    "slave"
+   ],
+   "stats": {
+    "atk": 21,
+    "chg": 15,
+    "arm": 22,
+    "dfn": 8,
+    "mor": 23
+   },
+   "cw_owned": false,
+   "dic": "me_moriquendi_gladelords",
+   "tier": "elite"
+  },
+  {
+   "type": "me_moriquendi_stalkers",
+   "name": "Moriquendi Stalkers",
+   "role": "cav missile",
+   "cat": "cavalry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "thorns",
+    "slave"
+   ],
+   "stats": {
+    "atk": 21,
+    "chg": 15,
+    "arm": 22,
+    "dfn": 8,
+    "mor": 23
+   },
+   "cw_owned": false,
+   "dic": "me_avari_stalkers",
+   "tier": "elite"
+  },
+  {
+   "type": "me_elvellyn_hammerguard",
+   "name": "Moriquendi Hammerguard",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "thorns",
+    "slave"
+   ],
+   "stats": {
+    "atk": 27,
+    "chg": 14,
+    "arm": 24,
+    "dfn": 12,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "me_elvellyn_hammerguard",
+   "tier": "elite"
+  }
+ ],
+ "dunland": [
+  {
+   "type": "me_clan_axemen",
+   "name": "Clan Axemen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 1,
+    "arm": 3,
+    "dfn": 5,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "me_clan_axemen",
+   "tier": "militia"
+  },
+  {
+   "type": "me_clan_spearmen",
+   "name": "Clan Spearmen",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 2,
+    "chg": 4,
+    "arm": 4,
+    "dfn": 3,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "me_clan_spearmen",
+   "tier": "militia"
+  },
+  {
+   "type": "me_clan_hunters",
+   "name": "Clan Hunters",
+   "role": "skirmisher",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 4,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "me_clan_hunters",
+   "tier": "militia"
+  },
+  {
+   "type": "me_frekkalingir_hill_riders",
+   "name": "Frekkalingir Hill-Riders",
+   "role": "cav light",
+   "cat": "cavalry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 11,
+    "arm": 7,
+    "dfn": 2,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "me_dunland_horsemen",
+   "tier": "prof"
+  },
+  {
+   "type": "me_dunhird_berserkers",
+   "name": "Dunhird Berserkers",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 1,
+    "arm": 3,
+    "dfn": 5,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "me_dunlending_bersekers",
+   "tier": "militia"
+  },
+  {
+   "type": "me_dunlending_longspears",
+   "name": "Dunlending Longspears",
+   "role": "pike",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 2,
+    "chg": 4,
+    "arm": 4,
+    "dfn": 3,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "me_dunland_pikemen",
+   "tier": "militia"
+  },
+  {
+   "type": "me_dunlending_raiders",
+   "name": "Dunlending Raiders",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 1,
+    "arm": 3,
+    "dfn": 5,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "me_dunlending_raiders",
+   "tier": "militia"
+  },
+  {
+   "type": "me_druedain_hunters",
+   "name": "Drúedain Hunters",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 4,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "me_druadan_archers",
+   "tier": "militia"
+  },
+  {
+   "type": "me_frekkalingir_harriers",
+   "name": "Frekkalingir Harriers",
+   "role": "cav light",
+   "cat": "cavalry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 5,
+    "chg": 8,
+    "arm": 6,
+    "dfn": 5,
+    "mor": 12
+   },
+   "cw_owned": false,
+   "dic": "me_mounted_warband",
+   "tier": "prof"
+  },
+  {
+   "type": "me_warband_host",
+   "name": "Warband Host",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 10,
+    "chg": 9,
+    "arm": 14,
+    "dfn": 7,
+    "mor": 20
+   },
+   "cw_owned": false,
+   "dic": "me_dunlending_warband",
+   "tier": "prof"
+  },
+  {
+   "type": "me_warband_blades",
+   "name": "Warband Blades",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 11,
+    "chg": 9,
+    "arm": 9,
+    "dfn": 3,
+    "mor": 14
+   },
+   "cw_owned": false,
+   "dic": "me_wulfs_swordsmen",
+   "tier": "prof"
+  },
+  {
+   "type": "me_dunhird_warriors",
+   "name": "Dunhird Warriors",
+   "role": "skirmisher",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 4,
+    "arm": 8,
+    "dfn": 7,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "me_dunhird_champions",
+   "tier": "prof"
+  },
+  {
+   "type": "me_dunhird_slayers",
+   "name": "Dunhird Slayers",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 4,
+    "arm": 8,
+    "dfn": 7,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "me_beast_slayers",
+   "tier": "prof"
+  },
+  {
+   "type": "me_warband_sentries",
+   "name": "Warband Sentries",
+   "role": "crossbow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 21,
+    "chg": 6,
+    "arm": 16,
+    "dfn": 3,
+    "mor": 21
+   },
+   "cw_owned": false,
+   "dic": "me_dunland_crossbowmen",
+   "tier": "elite"
+  },
+  {
+   "type": "me_frekkalingir_stalwarts",
+   "name": "Frekkalingir Stalwarts",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": true,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 18,
+    "chg": 15,
+    "arm": 22,
+    "dfn": 10,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "me_isenmach_raiders",
+   "tier": "elite"
+  },
+  {
+   "type": "me_wulfguard_axemen",
+   "name": "Wulfguard Axemen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 21,
+    "chg": 10,
+    "arm": 22,
+    "dfn": 10,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "me_isenmach_axemen",
+   "tier": "elite"
+  },
+  {
+   "type": "me_wulfguard_pikes",
+   "name": "Wulfguard Pikes",
+   "role": "pike",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 16,
+    "chg": 12,
+    "arm": 16,
+    "dfn": 13,
+    "mor": 23
+   },
+   "cw_owned": false,
+   "dic": "me_wulfs_pikes",
+   "tier": "elite"
+  },
+  {
+   "type": "me_isen_enforcers",
+   "name": "Isen Enforcers",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 21,
+    "chg": 10,
+    "arm": 22,
+    "dfn": 10,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "me_isen_enforcers",
+   "tier": "elite"
+  },
+  {
+   "type": "me_isen_sentries",
+   "name": "Isen Sentries",
+   "role": "crossbow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 12,
+    "chg": 7,
+    "arm": 20,
+    "dfn": 6,
+    "mor": 24
+   },
+   "cw_owned": false,
+   "dic": "me_isen_sentries",
+   "tier": "elite"
+  },
+  {
+   "type": "me_heralds_of_the_twofold_king",
+   "name": "Heralds of the Twofold King",
+   "role": "cav missile",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 12,
+    "chg": 12,
+    "arm": 20,
+    "dfn": 8,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "me_wulfs_champions",
+   "tier": "elite"
+  },
+  {
+   "type": "me_saralainn_mercenaries",
+   "name": "Saralainn Mercenaries",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 11,
+    "chg": 9,
+    "arm": 9,
+    "dfn": 3,
+    "mor": 14
+   },
+   "cw_owned": false,
+   "dic": "me_saralainn_mercenaries",
+   "tier": "prof"
+  },
+  {
+   "type": "me_faolan_borderguard",
+   "name": "Faolan Borderguards",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 2,
+    "chg": 4,
+    "arm": 4,
+    "dfn": 3,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "me_faolan_borderguard",
+   "tier": "militia"
+  },
+  {
+   "type": "me_mordag_fishermen",
+   "name": "Mordag Fishermen",
+   "role": "skirmisher",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 4,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "me_mordag_fishermen",
+   "tier": "militia"
+  },
+  {
+   "type": "me_mochaini_touta",
+   "name": "Mocháini Touta",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 1,
+    "arm": 3,
+    "dfn": 5,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "me_mochaini_touta",
+   "tier": "militia"
+  },
+  {
+   "type": "me_keefei_huntsmen",
+   "name": "Keefei Huntsmen",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 4,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "me_keefei_huntsmen",
+   "tier": "militia"
+  },
+  {
+   "type": "me_liadan_billmen",
+   "name": "Liadan Billmen",
+   "role": "polearm",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 2,
+    "chg": 4,
+    "arm": 4,
+    "dfn": 3,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "me_liadan_billmen",
+   "tier": "militia"
+  },
+  {
+   "type": "me_faolan_warriors",
+   "name": "Faolan Warriors",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 11,
+    "chg": 9,
+    "arm": 9,
+    "dfn": 3,
+    "mor": 14
+   },
+   "cw_owned": false,
+   "dic": "me_faolan_warriors",
+   "tier": "prof"
+  },
+  {
+   "type": "me_mordag_skirmishers",
+   "name": "Mordag Skirmishers",
+   "role": "skirmisher",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 4,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "me_mordag_skirmishers",
+   "tier": "militia"
+  },
+  {
+   "type": "me_fylani_herders",
+   "name": "Fylani Herders",
+   "role": "cav missile",
+   "cat": "cavalry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 11,
+    "arm": 7,
+    "dfn": 2,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "me_fylani_herders",
+   "tier": "prof"
+  },
+  {
+   "type": "me_liadan_spearmen",
+   "name": "Liadan Spearmen",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 10,
+    "chg": 9,
+    "arm": 14,
+    "dfn": 7,
+    "mor": 20
+   },
+   "cw_owned": false,
+   "dic": "me_liadan_spearmen",
+   "tier": "prof"
+  },
+  {
+   "type": "me_dubhshith_elders",
+   "name": "Dubhsìthe Elders",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 21,
+    "chg": 10,
+    "arm": 22,
+    "dfn": 10,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "me_dubhshith_elders",
+   "tier": "elite"
+  },
+  {
+   "type": "me_mochaini_ambaxtoi",
+   "name": "Mocháini Ambaxtoi",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 11,
+    "chg": 9,
+    "arm": 9,
+    "dfn": 3,
+    "mor": 14
+   },
+   "cw_owned": false,
+   "dic": "me_mochaini_ambaxtoi",
+   "tier": "prof"
+  },
+  {
+   "type": "me_fylani_war_wagons",
+   "name": "Fylani War Wagons",
+   "role": "cav special",
+   "cat": "cavalry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 5,
+    "chg": 22,
+    "arm": 13,
+    "dfn": 3,
+    "mor": 21
+   },
+   "cw_owned": false,
+   "dic": "me_war_wagons",
+   "tier": "prof"
+  },
+  {
+   "type": "me_enedwaith_guardsmen",
+   "name": "Enedwaith Guardsmen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 21,
+    "chg": 10,
+    "arm": 22,
+    "dfn": 10,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "me_enedwaith_guardsmen",
+   "tier": "elite"
+  },
+  {
+   "type": "me_tir_croicoill_cosantoiri",
+   "name": "Tír Croícoille Cosantóirí",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 21,
+    "chg": 10,
+    "arm": 22,
+    "dfn": 10,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "me_tir_croicoill_cosantoiri",
+   "tier": "elite"
+  },
+  {
+   "type": "me_enedwaith_marksmen",
+   "name": "Enedwaith Marksmen",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 12,
+    "chg": 7,
+    "arm": 20,
+    "dfn": 6,
+    "mor": 24
+   },
+   "cw_owned": false,
+   "dic": "me_enedwaith_marksmen",
+   "tier": "elite"
+  },
+  {
+   "type": "me_dubhshith_foresters",
+   "name": "Dubhsìthe Foresters",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 4,
+    "arm": 8,
+    "dfn": 7,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "me_dubhshith_foresters",
+   "tier": "prof"
+  },
+  {
+   "type": "me_enedwaith_cavalry",
+   "name": "Enedwaith Cavalry",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "dunland",
+    "slave"
+   ],
+   "stats": {
+    "atk": 18,
+    "chg": 15,
+    "arm": 22,
+    "dfn": 10,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "me_enedwaith_cavalry",
+   "tier": "elite"
+  }
+ ],
+ "eldar": [
+  {
+   "type": "rivendell spearmen",
+   "name": "Noldor Guardians",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "eldar"
+   ],
+   "stats": {
+    "atk": 16,
+    "chg": 6,
+    "arm": 23,
+    "dfn": 10,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "rivendell_spearmen",
+   "tier": "prof"
+  },
+  {
+   "type": "Elf Archer2",
+   "name": "Light Archers",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "eldar"
+   ],
+   "stats": {
+    "atk": 7,
+    "chg": 1,
+    "arm": 6,
+    "dfn": 3,
+    "mor": 6
+   },
+   "cw_owned": false,
+   "dic": "Elf_Archer2",
+   "tier": "militia"
+  },
+  {
+   "type": "Homeguard Warriors",
+   "name": "Nórëtirno Warriors",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "eldar"
+   ],
+   "stats": {
+    "atk": 34,
+    "chg": 9,
+    "arm": 34,
+    "dfn": 15,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "Homeguard_Warriors",
+   "tier": "elite"
+  },
+  {
+   "type": "Elf Archer3",
+   "name": "Eldar Archers",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "eldar"
+   ],
+   "stats": {
+    "atk": 18,
+    "chg": 6,
+    "arm": 35,
+    "dfn": 9,
+    "mor": 26
+   },
+   "cw_owned": false,
+   "dic": "Elf_Archer3",
+   "tier": "prof"
+  },
+  {
+   "type": "High Sword",
+   "name": "Light Swordsmen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "eldar"
+   ],
+   "stats": {
+    "atk": 14,
+    "chg": 2,
+    "arm": 9,
+    "dfn": 7,
+    "mor": 9
+   },
+   "cw_owned": false,
+   "dic": "High_Sword",
+   "tier": "militia"
+  },
+  {
+   "type": "Lindon Longspears",
+   "name": "Lindon Longspears",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "eldar"
+   ],
+   "stats": {
+    "atk": 11,
+    "chg": 2,
+    "arm": 6,
+    "dfn": 2,
+    "mor": 6
+   },
+   "cw_owned": false,
+   "dic": "Lindon_Longspears",
+   "tier": "militia"
+  },
+  {
+   "type": "Elf Spear",
+   "name": "Eldar Spearmen",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "eldar"
+   ],
+   "stats": {
+    "atk": 18,
+    "chg": 4,
+    "arm": 35,
+    "dfn": 16,
+    "mor": 28
+   },
+   "cw_owned": false,
+   "dic": "Elf_Spear",
+   "tier": "prof"
+  },
+  {
+   "type": "Elf Sword",
+   "name": "Eldar Swordsmen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "eldar"
+   ],
+   "stats": {
+    "atk": 36,
+    "chg": 4,
+    "arm": 36,
+    "dfn": 20,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "Elf_Sword",
+   "tier": "elite"
+  },
+  {
+   "type": "Elf Nobel",
+   "name": "Nobles of Mithlond",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "eldar"
+   ],
+   "stats": {
+    "atk": 28,
+    "chg": 7,
+    "arm": 26,
+    "dfn": 14,
+    "mor": 23
+   },
+   "cw_owned": false,
+   "dic": "Elf_Nobel",
+   "tier": "prof"
+  },
+  {
+   "type": "Elven Smiths",
+   "name": "Smiths of Eregion",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "eldar"
+   ],
+   "stats": {
+    "atk": 23,
+    "chg": 7,
+    "arm": 40,
+    "dfn": 8,
+    "mor": 26
+   },
+   "cw_owned": false,
+   "dic": "Elven_Smiths",
+   "tier": "prof"
+  },
+  {
+   "type": "Imladris Riders",
+   "name": "Imladris Riders",
+   "role": "cav missile",
+   "cat": "cavalry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "eldar"
+   ],
+   "stats": {
+    "atk": 13,
+    "chg": 9,
+    "arm": 13,
+    "dfn": 5,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "Imladris_Riders",
+   "tier": "militia"
+  },
+  {
+   "type": "Homeguard Cavalry",
+   "name": "Nórëtirno Cavalry",
+   "role": "cav missile",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "eldar"
+   ],
+   "stats": {
+    "atk": 20,
+    "chg": 19,
+    "arm": 35,
+    "dfn": 8,
+    "mor": 31
+   },
+   "cw_owned": false,
+   "dic": "Homeguard_Cavalry",
+   "tier": "elite"
+  },
+  {
+   "type": "Eldar Cavalry",
+   "name": "Eldar Lancers",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "eldar"
+   ],
+   "stats": {
+    "atk": 20,
+    "chg": 19,
+    "arm": 35,
+    "dfn": 12,
+    "mor": 33
+   },
+   "cw_owned": false,
+   "dic": "Eldar_Cavalry",
+   "tier": "elite"
+  },
+  {
+   "type": "dromon",
+   "name": "Númerrámar",
+   "role": "melee",
+   "cat": "ship",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "eldar"
+   ],
+   "stats": {
+    "atk": 7,
+    "chg": 0,
+    "arm": 0,
+    "dfn": 9,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "dromon",
+   "tier": "militia"
+  },
+  {
+   "type": "High Elves Ballista",
+   "name": "Ballista",
+   "role": "siege",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "eldar"
+   ],
+   "stats": {
+    "atk": 9,
+    "chg": 4,
+    "arm": 0,
+    "dfn": 12,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "High_Elves_Ballista",
+   "tier": "militia"
+  },
+  {
+   "type": "High Elves Catapult",
+   "name": "Catapult",
+   "role": "siege",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "eldar"
+   ],
+   "stats": {
+    "atk": 9,
+    "chg": 4,
+    "arm": 0,
+    "dfn": 12,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "High_Elves_Catapult",
+   "tier": "militia"
+  },
+  {
+   "type": "aum Eldar Shieldsword",
+   "name": "Eldar Shieldbearers",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "eldar"
+   ],
+   "stats": {
+    "atk": 32,
+    "chg": 4,
+    "arm": 34,
+    "dfn": 20,
+    "mor": 28
+   },
+   "cw_owned": false,
+   "dic": "aum_Eldar_Shieldsword",
+   "tier": "elite"
+  },
+  {
+   "type": "Eldar Riflemen",
+   "name": "Eldar Riflemen",
+   "role": "gun",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "eldar"
+   ],
+   "stats": {
+    "atk": 31,
+    "chg": 0,
+    "arm": 18,
+    "dfn": 18,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "Eldar_Riflemen",
+   "tier": "prof"
+  },
+  {
+   "type": "Eldar Serpentine",
+   "name": "Eldar Serpentine",
+   "role": "gun",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "eldar"
+   ],
+   "stats": {
+    "atk": 25,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "Eldar_Serpentine",
+   "tier": "militia"
+  },
+  {
+   "type": "me_mounted_quendi",
+   "name": "Mounted Quendi",
+   "role": "cav light",
+   "cat": "cavalry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "eldar",
+    "slave"
+   ],
+   "stats": {
+    "atk": 5,
+    "chg": 0,
+    "arm": 9,
+    "dfn": 6,
+    "mor": 12
+   },
+   "cw_owned": false,
+   "dic": "me_rivendell_riders;Mounted",
+   "tier": "militia"
+  },
+  {
+   "type": "me_amanyar_pikes",
+   "name": "Amanyar Pikes",
+   "role": "pike",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "eldar",
+    "slave"
+   ],
+   "stats": {
+    "atk": 11,
+    "chg": 2,
+    "arm": 6,
+    "dfn": 2,
+    "mor": 6
+   },
+   "cw_owned": false,
+   "dic": "me_amanyar_pikes",
+   "tier": "militia"
+  },
+  {
+   "type": "me_amanyar_riders",
+   "name": "Amanyar Riders",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "eldar",
+    "slave"
+   ],
+   "stats": {
+    "atk": 10,
+    "chg": 16,
+    "arm": 12,
+    "dfn": 9,
+    "mor": 21
+   },
+   "cw_owned": false,
+   "dic": "me_amanyar_riders",
+   "tier": "militia"
+  },
+  {
+   "type": "me_noldorin_veterans",
+   "name": "Ñoldor Veterans",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "eldar",
+    "slave"
+   ],
+   "stats": {
+    "atk": 32,
+    "chg": 4,
+    "arm": 36,
+    "dfn": 20,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "me_noldorin_veterans",
+   "tier": "elite"
+  },
+  {
+   "type": "me_noldorin_archers",
+   "name": "Ñoldor Archers",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "eldar",
+    "slave"
+   ],
+   "stats": {
+    "atk": 18,
+    "chg": 6,
+    "arm": 35,
+    "dfn": 9,
+    "mor": 26
+   },
+   "cw_owned": false,
+   "dic": "me_noldorin_archers",
+   "tier": "prof"
+  },
+  {
+   "type": "me_elderinwe_tirno",
+   "name": "Eldarinwë Tirno",
+   "role": "pike",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "eldar",
+    "slave"
+   ],
+   "stats": {
+    "atk": 16,
+    "chg": 6,
+    "arm": 23,
+    "dfn": 10,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "me_elderinwe_tirno",
+   "tier": "prof"
+  }
+ ],
+ "noldor": [
+  {
+   "type": "Lorien Archer",
+   "name": "Noldor Archers",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "noldor"
+   ],
+   "stats": {
+    "atk": 3,
+    "chg": 1,
+    "arm": 7,
+    "dfn": 2,
+    "mor": 8
+   },
+   "cw_owned": false,
+   "dic": "Lorien_Archer",
+   "tier": "militia"
+  },
+  {
+   "type": "Lorien Spear",
+   "name": "Noldor Spearmen",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "noldor"
+   ],
+   "stats": {
+    "atk": 3,
+    "chg": 2,
+    "arm": 7,
+    "dfn": 1,
+    "mor": 9
+   },
+   "cw_owned": false,
+   "dic": "Lorien_Spear",
+   "tier": "militia"
+  },
+  {
+   "type": "Lothlorien Ranger",
+   "name": "Rangers of Lothlórien",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "noldor"
+   ],
+   "stats": {
+    "atk": 7,
+    "chg": 1,
+    "arm": 8,
+    "dfn": 2,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "Lothlorien_Ranger",
+   "tier": "prof"
+  },
+  {
+   "type": "Lorien Infantry",
+   "name": "Noldor Sentinels",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "noldor"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 2,
+    "arm": 7,
+    "dfn": 1,
+    "mor": 9
+   },
+   "cw_owned": false,
+   "dic": "Lorien_Infantry",
+   "tier": "militia"
+  },
+  {
+   "type": "Silvan Heavy Swordsmen",
+   "name": "Galadhrim Axemen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "noldor"
+   ],
+   "stats": {
+    "atk": 31,
+    "chg": 2,
+    "arm": 30,
+    "dfn": 16,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "Silvan_Heavy_Swordsmen",
+   "tier": "elite"
+  },
+  {
+   "type": "Beorning",
+   "name": "Beornings",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "slave",
+    "dale",
+    "rohan",
+    "silvan",
+    "noldor"
+   ],
+   "stats": {
+    "atk": 19,
+    "chg": 10,
+    "arm": 8,
+    "dfn": 1,
+    "mor": 7
+   },
+   "cw_owned": false,
+   "dic": "Beorning",
+   "tier": "prof"
+  },
+  {
+   "type": "Elf Archer1",
+   "name": "Haldir's regiment",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": true,
+   "own": [
+    "noldor"
+   ],
+   "stats": {
+    "atk": 14,
+    "chg": 3,
+    "arm": 24,
+    "dfn": 5,
+    "mor": 23
+   },
+   "cw_owned": false,
+   "dic": "Elf_Archer1",
+   "tier": "prof"
+  },
+  {
+   "type": "Lorien Bandolet Infantry",
+   "name": "Lorien Bandolet Infantry",
+   "role": "gun",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "noldor"
+   ],
+   "stats": {
+    "atk": 10,
+    "chg": 0,
+    "arm": 6,
+    "dfn": 7,
+    "mor": 10
+   },
+   "cw_owned": false,
+   "dic": "Lorien_Bandolet_Infantry",
+   "tier": "prof"
+  },
+  {
+   "type": "Lorien Serpentine",
+   "name": "Lorien Serpentine",
+   "role": "gun",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "noldor"
+   ],
+   "stats": {
+    "atk": 25,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "Lorien_Serpentine",
+   "tier": "prof"
+  },
+  {
+   "type": "Lorien Rocket Launcher",
+   "name": "Lorien Rocket Launcher",
+   "role": "gun",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "noldor"
+   ],
+   "stats": {
+    "atk": 25,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "Lorien_Rocket_Launcher",
+   "tier": "prof"
+  },
+  {
+   "type": "me_lorien_warders",
+   "name": "Lórien Warders",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "noldor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 3,
+    "chg": 2,
+    "arm": 7,
+    "dfn": 1,
+    "mor": 9
+   },
+   "cw_owned": false,
+   "dic": "me_lorien_warders",
+   "tier": "militia"
+  },
+  {
+   "type": "me_lorien_sentries",
+   "name": "Lórien Sentries",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "noldor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 2,
+    "arm": 7,
+    "dfn": 1,
+    "mor": 9
+   },
+   "cw_owned": false,
+   "dic": "me_lorien_sentries",
+   "tier": "militia"
+  },
+  {
+   "type": "me_gurdhinen",
+   "name": "Gûrdhínen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "noldor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 2,
+    "arm": 7,
+    "dfn": 1,
+    "mor": 9
+   },
+   "cw_owned": false,
+   "dic": "me_gurdhinen",
+   "tier": "militia"
+  },
+  {
+   "type": "me_lorien_scouts",
+   "name": "Lórien Scouts",
+   "role": "cav light",
+   "cat": "cavalry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "noldor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 5,
+    "chg": 0,
+    "arm": 9,
+    "dfn": 6,
+    "mor": 12
+   },
+   "cw_owned": false,
+   "dic": "me_lorien_scouts",
+   "tier": "prof"
+  },
+  {
+   "type": "me_sentinels_of_cerin_amroth",
+   "name": "Sentinels of Cerin Amroth",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "noldor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 2,
+    "arm": 7,
+    "dfn": 1,
+    "mor": 9
+   },
+   "cw_owned": false,
+   "dic": "me_sentinels_of_cerin_amroth",
+   "tier": "militia"
+  },
+  {
+   "type": "me_yavannas_chosen",
+   "name": "Yavanna's Chosen",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "noldor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 3,
+    "chg": 2,
+    "arm": 7,
+    "dfn": 1,
+    "mor": 9
+   },
+   "cw_owned": false,
+   "dic": "me_yavannas_chosen",
+   "tier": "militia"
+  },
+  {
+   "type": "me_hitherbin",
+   "name": "Hîtherbin",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "noldor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 10,
+    "chg": 16,
+    "arm": 12,
+    "dfn": 9,
+    "mor": 21
+   },
+   "cw_owned": false,
+   "dic": "me_lorien_lancers",
+   "tier": "prof"
+  },
+  {
+   "type": "me_galadhrim_guards",
+   "name": "Galadhrim Guards",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "noldor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 28,
+    "chg": 7,
+    "arm": 26,
+    "dfn": 14,
+    "mor": 23
+   },
+   "cw_owned": false,
+   "dic": "me_galadhrim_guards",
+   "tier": "elite"
+  },
+  {
+   "type": "me_galadhrim_swordsmen",
+   "name": "Galadhrim Swordsmen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "noldor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 31,
+    "chg": 2,
+    "arm": 30,
+    "dfn": 16,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "me_galadhrim_swordsmen",
+   "tier": "elite"
+  },
+  {
+   "type": "me_galadhrim_cavalry",
+   "name": "Galadhrim Mounted Company",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "noldor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 20,
+    "chg": 19,
+    "arm": 35,
+    "dfn": 12,
+    "mor": 33
+   },
+   "cw_owned": false,
+   "dic": "me_galadhrim_cavalry",
+   "tier": "elite"
+  },
+  {
+   "type": "me_galadhrim_horsearcher",
+   "name": "Galadhrim Mounted Archers",
+   "role": "cav missile",
+   "cat": "cavalry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "noldor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 13,
+    "chg": 9,
+    "arm": 13,
+    "dfn": 5,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "me_galadhrim_horsearcher",
+   "tier": "prof"
+  },
+  {
+   "type": "me_galadhrim_pikes",
+   "name": "Guardians of Caras Galadhon",
+   "role": "pike",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "noldor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 16,
+    "chg": 6,
+    "arm": 23,
+    "dfn": 10,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "me_galadhrim_pikes",
+   "tier": "elite"
+  },
+  {
+   "type": "me_berio_i_ngelaidh",
+   "name": "Berio I Ngelaidh",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "noldor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 14,
+    "chg": 3,
+    "arm": 24,
+    "dfn": 5,
+    "mor": 23
+   },
+   "cw_owned": false,
+   "dic": "me_berio_i_ngelaidh",
+   "tier": "prof"
+  },
+  {
+   "type": "me_gurveleg",
+   "name": "Gûrveleg",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "noldor",
+    "slave"
+   ],
+   "stats": {
+    "atk": 14,
+    "chg": 3,
+    "arm": 24,
+    "dfn": 5,
+    "mor": 23
+   },
+   "cw_owned": false,
+   "dic": "me_gurveleg",
+   "tier": "prof"
+  }
+ ],
+ "silvan": [
+  {
+   "type": "Silvan Axemen",
+   "name": "Knights of Erynnor",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "silvan"
+   ],
+   "stats": {
+    "atk": 34,
+    "chg": 20,
+    "arm": 30,
+    "dfn": 7,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "Silvan_Axemen",
+   "tier": "elite"
+  },
+  {
+   "type": "Silvan Archer",
+   "name": "Sindar Archers",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "silvan"
+   ],
+   "stats": {
+    "atk": 5,
+    "chg": 0,
+    "arm": 7,
+    "dfn": 2,
+    "mor": 9
+   },
+   "cw_owned": false,
+   "dic": "Silvan_Archer",
+   "tier": "militia"
+  },
+  {
+   "type": "Mirkwood Forest Wardens",
+   "name": "Sentries of Erynnor",
+   "role": "skirmisher",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "silvan"
+   ],
+   "stats": {
+    "atk": 14,
+    "chg": 0,
+    "arm": 10,
+    "dfn": 8,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "Mirkwood_Forest_Wardens",
+   "tier": "prof"
+  },
+  {
+   "type": "Mirkwood Rangers",
+   "name": "Sindar Rangers",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "silvan"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 0,
+    "arm": 10,
+    "dfn": 0,
+    "mor": 12
+   },
+   "cw_owned": false,
+   "dic": "Mirkwood_Rangers",
+   "tier": "militia"
+  },
+  {
+   "type": "Mirkwood Stalkers",
+   "name": "Sindar Axemen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "silvan"
+   ],
+   "stats": {
+    "atk": 12,
+    "chg": 5,
+    "arm": 7,
+    "dfn": 3,
+    "mor": 10
+   },
+   "cw_owned": false,
+   "dic": "Mirkwood_Stalkers",
+   "tier": "militia"
+  },
+  {
+   "type": "Mirkwood Nobles",
+   "name": "Sindar Nobles",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "silvan"
+   ],
+   "stats": {
+    "atk": 15,
+    "chg": 0,
+    "arm": 17,
+    "dfn": 2,
+    "mor": 21
+   },
+   "cw_owned": false,
+   "dic": "Mirkwood_Nobles",
+   "tier": "prof"
+  },
+  {
+   "type": "Silvan Spear",
+   "name": "Sindar Spearmen",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "silvan"
+   ],
+   "stats": {
+    "atk": 5,
+    "chg": 1,
+    "arm": 9,
+    "dfn": 4,
+    "mor": 1
+   },
+   "cw_owned": false,
+   "dic": "Silvan_Spear",
+   "tier": "militia"
+  },
+  {
+   "type": "Silvan Sword",
+   "name": "Wardens of Erynnor",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "silvan"
+   ],
+   "stats": {
+    "atk": 11,
+    "chg": 1,
+    "arm": 9,
+    "dfn": 4,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "Silvan_Sword",
+   "tier": "militia"
+  },
+  {
+   "type": "Silvan Horsearchers",
+   "name": "Erynnor Horsearchers",
+   "role": "cav missile",
+   "cat": "cavalry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "silvan"
+   ],
+   "stats": {
+    "atk": 5,
+    "chg": 0,
+    "arm": 9,
+    "dfn": 6,
+    "mor": 12
+   },
+   "cw_owned": false,
+   "dic": "Silvan_Horsearchers",
+   "tier": "militia"
+  },
+  {
+   "type": "Galadhrim Heavy Swordsmen",
+   "name": "Erynnor Guard Swordsmen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "silvan"
+   ],
+   "stats": {
+    "atk": 27,
+    "chg": 1,
+    "arm": 25,
+    "dfn": 13,
+    "mor": 24
+   },
+   "cw_owned": false,
+   "dic": "Galadhrim_Heavy_Swordsmen",
+   "tier": "elite"
+  },
+  {
+   "type": "Galadhrim Heavy Spearmen",
+   "name": "Erynnor Guard Spearmen",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "silvan"
+   ],
+   "stats": {
+    "atk": 16,
+    "chg": 2,
+    "arm": 25,
+    "dfn": 13,
+    "mor": 26
+   },
+   "cw_owned": false,
+   "dic": "Galadhrim_Heavy_Spearmen",
+   "tier": "prof"
+  },
+  {
+   "type": "Galadhrim Heavy Archers",
+   "name": "Erynnor Guard Archers",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "silvan"
+   ],
+   "stats": {
+    "atk": 16,
+    "chg": 4,
+    "arm": 25,
+    "dfn": 8,
+    "mor": 24
+   },
+   "cw_owned": false,
+   "dic": "Galadhrim_Heavy_Archers",
+   "tier": "prof"
+  },
+  {
+   "type": "Elves Ballista",
+   "name": "Ballista",
+   "role": "siege",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "silvan"
+   ],
+   "stats": {
+    "atk": 9,
+    "chg": 4,
+    "arm": 0,
+    "dfn": 12,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "Elves_Ballista",
+   "tier": "prof"
+  },
+  {
+   "type": "Elves Catapult",
+   "name": "Catapult",
+   "role": "siege",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "silvan"
+   ],
+   "stats": {
+    "atk": 9,
+    "chg": 4,
+    "arm": 0,
+    "dfn": 12,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "Elves_Catapult",
+   "tier": "prof"
+  },
+  {
+   "type": "Erynnor Riflemen",
+   "name": "Erynnor Riflemen",
+   "role": "gun",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "silvan"
+   ],
+   "stats": {
+    "atk": 27,
+    "chg": 0,
+    "arm": 9,
+    "dfn": 9,
+    "mor": 18
+   },
+   "cw_owned": false,
+   "dic": "Erynnor_Riflemen",
+   "tier": "prof"
+  },
+  {
+   "type": "Woodland Serpentine",
+   "name": "Woodland Serpentine",
+   "role": "gun",
+   "cat": "siege",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "silvan"
+   ],
+   "stats": {
+    "atk": 25,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 13
+   },
+   "cw_owned": false,
+   "dic": "Woodland_Serpentine",
+   "tier": "prof"
+  },
+  {
+   "type": "me_elder_council",
+   "name": "Elder Council",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "silvan",
+    "slave"
+   ],
+   "stats": {
+    "atk": 16,
+    "chg": 6,
+    "arm": 23,
+    "dfn": 10,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "me_elder_council",
+   "tier": "prof"
+  },
+  {
+   "type": "me_elven_bow_stagriders",
+   "name": "Hunters of Oromë",
+   "role": "cav special",
+   "cat": "cavalry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "silvan",
+    "slave"
+   ],
+   "stats": {
+    "atk": 16,
+    "chg": 9,
+    "arm": 11,
+    "dfn": 7,
+    "mor": 14
+   },
+   "cw_owned": false,
+   "dic": "me_silvan_horsearchers",
+   "tier": "prof"
+  },
+  {
+   "type": "me_elvenkings_axeguard",
+   "name": "Nandor Axeguard",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "silvan",
+    "slave"
+   ],
+   "stats": {
+    "atk": 30,
+    "chg": 10,
+    "arm": 28,
+    "dfn": 10,
+    "mor": 24
+   },
+   "cw_owned": false,
+   "dic": "me_elvenkings_axeguard",
+   "tier": "elite"
+  },
+  {
+   "type": "me_elvenking_s_zweiguard",
+   "name": "Nandor Zweiguard",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "silvan",
+    "slave"
+   ],
+   "stats": {
+    "atk": 30,
+    "chg": 10,
+    "arm": 28,
+    "dfn": 10,
+    "mor": 24
+   },
+   "cw_owned": false,
+   "dic": "me_hir_e_lang",
+   "tier": "elite"
+  },
+  {
+   "type": "me_hin_e_daur",
+   "name": "Hin e-Daur",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "silvan",
+    "slave"
+   ],
+   "stats": {
+    "atk": 15,
+    "chg": 0,
+    "arm": 17,
+    "dfn": 2,
+    "mor": 21
+   },
+   "cw_owned": false,
+   "dic": "me_hin_e_daur",
+   "tier": "prof"
+  },
+  {
+   "type": "me_heavy_spear_stagriders",
+   "name": "Nandor Stagriders",
+   "role": "cav special",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "silvan",
+    "slave"
+   ],
+   "stats": {
+    "atk": 20,
+    "chg": 19,
+    "arm": 35,
+    "dfn": 12,
+    "mor": 33
+   },
+   "cw_owned": false,
+   "dic": "me_woodland_horsemen",
+   "tier": "elite"
+  }
+ ],
+ "anduin": [
+  {
+   "type": "me_beorning_axemen",
+   "name": "Beorning Woodcutters",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "anduin",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 1,
+    "arm": 3,
+    "dfn": 5,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "me_beorning_warriors",
+   "tier": "militia"
+  },
+  {
+   "type": "me_vale_archers",
+   "name": "Vale Archers",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "anduin",
+    "slave"
+   ],
+   "stats": {
+    "atk": 4,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "me_stoor_hunters",
+   "tier": "militia"
+  },
+  {
+   "type": "me_beekeepers",
+   "name": "Beorning Beekeepers",
+   "role": "skirmisher",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "anduin",
+    "slave"
+   ],
+   "stats": {
+    "atk": 4,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "me_beorning_bees",
+   "tier": "militia"
+  },
+  {
+   "type": "me_woodman_warriors",
+   "name": "Woodman Warriors",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "anduin",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 1,
+    "arm": 3,
+    "dfn": 5,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "me_woodmen_warriors",
+   "tier": "militia"
+  },
+  {
+   "type": "me_woodman_defenders",
+   "name": "Woodman Defenders",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "anduin",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 1,
+    "arm": 3,
+    "dfn": 5,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "me_beorning_shieldbearers",
+   "tier": "militia"
+  },
+  {
+   "type": "me_woodman_hunters",
+   "name": "Woodman Hunters",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "anduin",
+    "slave"
+   ],
+   "stats": {
+    "atk": 4,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "me_woodmen_trackers",
+   "tier": "militia"
+  },
+  {
+   "type": "me_beorning_defenders",
+   "name": "Beorning Defenders",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "anduin",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 1,
+    "arm": 3,
+    "dfn": 5,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "me_vale_defenders",
+   "tier": "militia"
+  },
+  {
+   "type": "me_beorning_spearmen",
+   "name": "Beorning Shieldbearers",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "spearmen",
+   "general_unit": false,
+   "own": [
+    "anduin",
+    "slave"
+   ],
+   "stats": {
+    "atk": 10,
+    "chg": 9,
+    "arm": 14,
+    "dfn": 7,
+    "mor": 20
+   },
+   "cw_owned": false,
+   "dic": "me_eotheod_footmen",
+   "tier": "elite"
+  },
+  {
+   "type": "me_woodman_wardens",
+   "name": "Woodman Wardens",
+   "role": "skirmisher",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "anduin",
+    "slave"
+   ],
+   "stats": {
+    "atk": 4,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "me_woodmen_wardens",
+   "tier": "militia"
+  },
+  {
+   "type": "me_woodman_trackers",
+   "name": "Woodman Trackers",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "anduin",
+    "slave"
+   ],
+   "stats": {
+    "atk": 4,
+    "chg": 3,
+    "arm": 4,
+    "dfn": 4,
+    "mor": 11
+   },
+   "cw_owned": false,
+   "dic": "me_eotheod_longbowmen",
+   "tier": "militia"
+  },
+  {
+   "type": "me_eotheod_cavalry",
+   "name": "Éothéod Cavalry",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "anduin",
+    "slave"
+   ],
+   "stats": {
+    "atk": 5,
+    "chg": 22,
+    "arm": 13,
+    "dfn": 3,
+    "mor": 21
+   },
+   "cw_owned": false,
+   "dic": "me_eotheod_cavalry",
+   "tier": "elite"
+  },
+  {
+   "type": "me_eotheod_horsemen",
+   "name": "Éothéod Horsemen",
+   "role": "cav missile",
+   "cat": "cavalry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "anduin",
+    "slave"
+   ],
+   "stats": {
+    "atk": 14,
+    "chg": 7,
+    "arm": 7,
+    "dfn": 3,
+    "mor": 16
+   },
+   "cw_owned": false,
+   "dic": "me_beorning_riders",
+   "tier": "prof"
+  },
+  {
+   "type": "me_eotheod_archers",
+   "name": "Éothéod Archers",
+   "role": "cav missile",
+   "cat": "cavalry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "anduin",
+    "slave"
+   ],
+   "stats": {
+    "atk": 14,
+    "chg": 7,
+    "arm": 7,
+    "dfn": 3,
+    "mor": 16
+   },
+   "cw_owned": false,
+   "dic": "me_eotheod_horse_archers",
+   "tier": "prof"
+  },
+  {
+   "type": "me_framsguard_dismounted_axemen",
+   "name": "Framsguard Axemen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "anduin",
+    "slave"
+   ],
+   "stats": {
+    "atk": 21,
+    "chg": 10,
+    "arm": 22,
+    "dfn": 10,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "me_framsguard_axemen",
+   "tier": "elite"
+  },
+  {
+   "type": "me_framsguard_dismounted_spearmen",
+   "name": "Framsguard Spearmen",
+   "role": "spear",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "anduin",
+    "slave"
+   ],
+   "stats": {
+    "atk": 16,
+    "chg": 12,
+    "arm": 16,
+    "dfn": 13,
+    "mor": 23
+   },
+   "cw_owned": false,
+   "dic": "me_framsguard_spearmen",
+   "tier": "elite"
+  },
+  {
+   "type": "me_greenwood_watchers",
+   "name": "Greenwood Watchers",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "light",
+   "general_unit": false,
+   "own": [
+    "anduin",
+    "slave"
+   ],
+   "stats": {
+    "atk": 11,
+    "chg": 9,
+    "arm": 9,
+    "dfn": 3,
+    "mor": 14
+   },
+   "cw_owned": false,
+   "dic": "me_wd_assassin",
+   "tier": "prof"
+  },
+  {
+   "type": "me_woodland_realm_axemen",
+   "name": "Woodland Realm Axemen",
+   "role": "melee",
+   "cat": "infantry",
+   "cls": "heavy",
+   "general_unit": true,
+   "own": [
+    "anduin",
+    "slave"
+   ],
+   "stats": {
+    "atk": 21,
+    "chg": 10,
+    "arm": 22,
+    "dfn": 10,
+    "mor": 25
+   },
+   "cw_owned": false,
+   "dic": "me_woodland_realm_axemen",
+   "tier": "elite"
+  },
+  {
+   "type": "me_greenwood_foresters",
+   "name": "Greenwood Foresters",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "anduin",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 4,
+    "arm": 8,
+    "dfn": 7,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "me_greenwood_foresters",
+   "tier": "prof"
+  },
+  {
+   "type": "me_silvan_marchwardens",
+   "name": "Silvan Marchwardens",
+   "role": "bow",
+   "cat": "infantry",
+   "cls": "missile",
+   "general_unit": false,
+   "own": [
+    "anduin",
+    "slave"
+   ],
+   "stats": {
+    "atk": 8,
+    "chg": 4,
+    "arm": 8,
+    "dfn": 7,
+    "mor": 15
+   },
+   "cw_owned": false,
+   "dic": "me_silvan_marchwardens",
+   "tier": "prof"
+  },
+  {
+   "type": "me_framsguard",
+   "name": "Framsguard",
+   "role": "cav heavy",
+   "cat": "cavalry",
+   "cls": "heavy",
+   "general_unit": false,
+   "own": [
+    "anduin",
+    "slave"
+   ],
+   "stats": {
+    "atk": 18,
+    "chg": 15,
+    "arm": 22,
+    "dfn": 10,
+    "mor": 27
+   },
+   "cw_owned": false,
+   "dic": "me_framsguard",
+   "tier": "elite"
+  }
+ ]
+}

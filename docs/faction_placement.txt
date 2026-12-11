@@ -1,0 +1,54 @@
+venice - Rhun - true
+-> Baku, Yerevan, Tabriz, Alamut
+sicily - Gondor - true
+-> Magdeburg, Nuremburg, Frankfurt, Cologne, Groningen
+milan - Rohan - true
+-> Kiev, Bryansk, Pereyaslavl
+papal_states - Mordor (Dark Lord of Mordor) - true (only 2 units, thin roster)   [2026-12-04: removed from the map; this file predates the id rename: noldor = Galadhrim (now galadhrim), eregion = Noldor (now noldor)]
+-> Syracuse
+denmark - Lothlorien - changed (saxons -> denmark)
+-> Cordoba, Toledo, Salamance, Seville
+egypt - High Elves - true
+-> Paris, Caen, Rennes, Angers
+scotland - Dale - true
+-> Novgorod, Pskov, Polotsk
+cumans - Dunland - changed (dunland -> cumans)
+-> Galway, Dublin for now
+mongols - Wood Elves - true
+-> Nothingham, York
+turks - Eriador - true
+-> Tbilisi, Kutaisi, Yerevan, Trebizond
+france - Isengard - true
+-> Oporto, Lisbon, Silves
+hre - Misty Mountains - true
+-> Yelabuga, Khazan, Khlynov
+england - Mordor - true
+-> Inverness, Aberdeen
+portugal - Angmar - true
+-> Gorgan, Damghan, Mashhad
+poland - Empire placeholder (Warhammer Empire units, display name Rzeczpospolita) - true
+-> Thorn only
+byzantium - Arnor - true
+-> Rome, Ancona, Bologna, Pisa
+moors - Dwarves - true
+-> Bergen, Eikundarsund
+spain - Harad - true
+-> Basra, Baghdad, Ahvaz
+hungary - Palantiri / Oathbreakers (special faction, 4 units) - true
+-> delete those units from EDU, we dont need them
+-> give them access to that fallback skeleton
+timurids - Fellowship of the Ring (Gondor units) - true
+-> delete those units from EDU, we dont need them
+-> give them access to that fallback skeleton
+
+slave - Bandits / rebels - true
+-> everything not specified otherwise becomes a rebels/slave
+
+russia - None - false (handle exists in Third Age but owns no units)
+aragon - None - false
+lithuania - None - false
+kievan_rus - None - false
+teutonic_order - None - false (handle exists in Third Age but owns no units)
+norway - None - false (handle exists in Third Age but owns no units)
+jerusalem - None - false
+kwarezm - None - false

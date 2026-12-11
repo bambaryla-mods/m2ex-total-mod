@@ -1,0 +1,24 @@
+type, attack, charge, armour, skill, shield, morale, discipline, training 
+british swordsmen of empire, 14.0, 0.0, 7.0, 9.0, 8, 12, normal, trained
+polish swordsmen of empire, 13.0, 3.0, 5.0, 9.0, 7, 12, normal, trained
+roman swordsmen of empire, 13.0, 1.0, 6.0, 8.0, 11, 14, normal, trained
+swordsmen of empire, 10.0, 3.0, 7.0, 7.0, 5, 11, normal, trained
+kataphracts, 23.0, 17.0, 28.0, 16.0, 45, 30, disciplined, highly_trained
+heavy hussars lance, 18.0, 45.0, 18.0, 14.0, 46, 26, disciplined, highly_trained
+heavy hussars sabre, 32.0, 19.0, 18.0, 20.0, 47, 26, disciplined, highly_trained
+desert spearmen, 4.0, 0.0, 5.0, 4.0, 6, 10, impetuous, untrained
+uruk-hai infantry, 23.0, 8.0, 24.0, 20.0, 19, 18, disciplined, highly_trained
+gondor infantry, 17.0, 4.0, 12.0, 15.0, 15, 18, normal, trained
+dol amroth infantry, 20.0, 6.0, 12.0, 17.0, 17, 22, disciplined, highly_trained
+breeland militia, 4.0, 2, 6.0, 7.0, 6, 11, impetuous, untrained
+mordor uruks, 14.0, 7.0, 8.0, 11.0, 8, 13, disciplined, highly_trained
+moria archers, 7.0, 10.0, 19.0, 2.0, 1, 12, disciplined, highly_trained
+iron guard, 32.0, 26.0, 39.0, 11.0, 12, 23, disciplined, highly_trained
+eldar spearmen, 14.0, 4.0, 33.0, 14.0, 18, 26, disciplined, highly_trained
+vampire skeleton spears, 2.0, 1.0, 2.0, 3.0, 5, 24, impetuous, untrained
+vampire skeleton khorne, 23.0, 22.0, 23.0, 0.0, 1, 32, disciplined, highly_trained
+chaos warriors of nurgle, 35.0, 27.0, 40.0, 12.0, 17, 32, disciplined, highly_trained
+carlsson inf, 16.0, 6.0, 11.0, 13.0, 10, 17, disciplined, highly_trained
+carlsson cav, 20.0, 11.0, 13.0, 12.0, 19, 21, disciplined, highly_trained
+dunlending pikemen, 8.0, 5.0, 10.0, 4.0, 4, 12, normal, trained
+rhudaur nobles, 14.0, 11.0, 11.0, 15.0, 14, 16, normal, trained

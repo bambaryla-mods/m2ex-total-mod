@@ -1,0 +1,26 @@
+{
+ "Tenochtitlan_Province": {
+  "level": "large_city",
+  "pop": 22000
+ },
+ "Bacata_Province": {
+  "level": "city",
+  "pop": 11000
+ },
+ "Fortaleza_Province": {
+  "level": "town",
+  "pop": 2500
+ },
+ "Quito_Province": {
+  "level": "large_town",
+  "pop": 4500
+ },
+ "Cajamarca_Province": {
+  "level": "large_town",
+  "pop": 4000
+ },
+ "Tamtoc_Province": {
+  "level": "large_town",
+  "pop": 4500
+ }
+}

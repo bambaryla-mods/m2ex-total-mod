@@ -1,0 +1,4 @@
+value,infantry,cavalry,from_infantry,from_cavalry,note
+none,0,0,0,0,no shield
+small,3,3,1,1,buckler / round target (vanilla 3)
+large,6,4,5,4,heater / kite / tower (vanilla 6 foot / 4 mounted); from_* = today's shield number from which a shield counts as large

@@ -1,0 +1,116 @@
+# Whitelist: ignore everything, then let in scripts, tools and text docs only.
+# Models, textures, sounds, pictures, game data and saves come from other mods
+# and stay out of the repository.
+
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/default.cfg
+!/Stainless Steel 6.3.bat
+
+# --- M2EX plugin (Quirrel) and Lua plugin ---
+!/script/
+/script/usedev.tmp
+!/youneuoy_data/
+/youneuoy_data/*
+!/youneuoy_data/plugins/
+/youneuoy_data/plugins/*
+!/youneuoy_data/plugins/lua/
+/youneuoy_data/plugins/lua/*
+!/youneuoy_data/plugins/lua/*.lua
+
+# --- Python tools ---
+!/_session_tools/
+/_session_tools/_backup_*/
+/_session_tools/_stage_*/
+/_session_tools/_src_edu/
+/_session_tools/snap_*/
+/_session_tools/esrgan/
+/_session_tools/vanilla_reference/
+/_session_tools/fixtures/
+/_session_tools/map_layers/
+/_session_tools/unit_cards/_icon_cache/
+/_session_tools/unit_cards/_stage/
+/_session_tools/unit_cards/_work/
+/_session_tools/**/me_stage/
+/_session_tools/**/_stage*/
+/_session_tools/**/*_stage/
+/_session_tools/unit_models/flag_sources/
+/_session_tools/stat_generator/out/
+/_session_tools/stat_generator/baseline*.json
+/_session_tools/stat_generator/written.json
+/_session_tools/terminology/converted_data_files.txt
+/_session_tools/**/_cache*
+/_session_tools/**/*_cache.json
+/_session_tools/**/log_*.txt
+/_session_tools/**/*baseline*.txt
+/_session_tools/**/*.img
+/_session_tools/**/*.svg
+
+# --- Docs (text only; generated M2EX API docs are left out, regenerate them) ---
+!/docs/
+/docs/m2ex_api_*/
+/docs/previews/
+/docs/castle_sites_preview/
+/docs/superpowers/
+
+# --- Claude Code skills that document the tool workflows ---
+!/.claude/
+/.claude/*
+!/.claude/skills/
+
+# --- GitHub Pages site and workflow ---
+!/site/
+!/.github/
+# built by site/build_catalog.py in the Pages workflow
+/site/modules.html
+/site/catalog.html
+
+# --- Never commit these, wherever they are ---
+__pycache__/
+*.pyc
+*.log
+*.log.txt
+*.bak
+*.bak_*
+*.tmp
+*.stackdump
+_backup*/
+*_backup*/
+
+# Binary and asset formats (imported from other mods or generated)
+*.tga
+*.dds
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.psd
+*.bmp
+*.texture
+*.mesh
+*.cas
+*.spr
+*.glb
+*.modeldb
+*.attsetdb
+*.animinstances
+*.evt
+*.wav
+*.mp3
+*.bik
+*.rwm
+*.npy
+*.npz
+*.exe
+*.dll
+*.zip
+*.7z
+*.pack
+*.idx
+*.dat
+*.db
+*.bin
+*.sav

@@ -1,0 +1,409 @@
+{
+ "_doc": "Southern Arabia (2026-11-13): provinces on the new green coast, rebels. Made by hand (tile centres).",
+ "reach": 32,
+ "cand_boxes": [
+  [
+   1100,
+   1432,
+   628,
+   716
+  ]
+ ],
+ "seam_boxes": [],
+ "new": [
+  {
+   "sett": "Zabid",
+   "prov": "Zabid_Province",
+   "disp": "Tihama",
+   "centre": [
+    1121,
+    670
+   ],
+   "rad": 10,
+   "kind": "town",
+   "level": "town",
+   "pop": 1800,
+   "template": "Mecca",
+   "res": [
+    "cotton",
+    "dyes"
+   ],
+   "port": true,
+   "clear": true,
+   "seed": [
+    1121,
+    670
+   ],
+   "colour": [
+    141,
+    215,
+    88
+   ],
+   "port_tile": [
+    1119,
+    674
+   ],
+   "res_tiles": [
+    [
+     "cotton",
+     1127,
+     215
+    ],
+    [
+     "dyes",
+     1118,
+     213
+    ]
+   ],
+   "tiles": 456,
+   "main_donor": [
+    128,
+    128,
+    192
+   ]
+  },
+  {
+   "sett": "Sanaa",
+   "prov": "Sanaa_Province",
+   "disp": "Yemen",
+   "centre": [
+    1150,
+    668
+   ],
+   "rad": 10,
+   "kind": "castle",
+   "level": "town",
+   "pop": 1800,
+   "template": "Mecca",
+   "res": [
+    "silver",
+    "grain"
+   ],
+   "port": false,
+   "clear": true,
+   "reach": 17,
+   "seed": [
+    1150,
+    667
+   ],
+   "colour": [
+    206,
+    46,
+    124
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "silver",
+     1151,
+     212
+    ],
+    [
+     "grain",
+     1149,
+     226
+    ]
+   ],
+   "tiles": 834,
+   "main_donor": [
+    128,
+    128,
+    192
+   ]
+  },
+  {
+   "sett": "Aden",
+   "prov": "Aden_Province",
+   "disp": "Aden",
+   "centre": [
+    1165,
+    694
+   ],
+   "rad": 10,
+   "kind": "town",
+   "level": "town",
+   "pop": 1800,
+   "template": "Mecca",
+   "res": [
+    "spices",
+    "fish"
+   ],
+   "port": true,
+   "clear": true,
+   "seed": [
+    1165,
+    694
+   ],
+   "colour": [
+    189,
+    211,
+    145
+   ],
+   "port_tile": [
+    1167,
+    704
+   ],
+   "res_tiles": [
+    [
+     "spices",
+     1160,
+     186
+    ],
+    [
+     "fish",
+     1174,
+     190
+    ]
+   ],
+   "tiles": 1473,
+   "main_donor": [
+    128,
+    128,
+    192
+   ]
+  },
+  {
+   "sett": "Shibam",
+   "prov": "Shibam_Province",
+   "disp": "Hadramaut",
+   "centre": [
+    1212,
+    676
+   ],
+   "rad": 10,
+   "kind": "town",
+   "level": "town",
+   "pop": 1800,
+   "template": "Mecca",
+   "res": [
+    "camels",
+    "grain"
+   ],
+   "port": false,
+   "clear": true,
+   "seed": [
+    1212,
+    676
+   ],
+   "colour": [
+    143,
+    216,
+    160
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "camels",
+     1211,
+     213
+    ],
+    [
+     "grain",
+     1216,
+     207
+    ]
+   ],
+   "tiles": 1094,
+   "main_donor": [
+    128,
+    128,
+    192
+   ]
+  },
+  {
+   "sett": "Shihr",
+   "prov": "Shihr_Province",
+   "disp": "Shihr",
+   "centre": [
+    1240,
+    686
+   ],
+   "rad": 10,
+   "kind": "town",
+   "level": "village",
+   "pop": 700,
+   "template": "Mecca",
+   "res": [
+    "fish",
+    "spices"
+   ],
+   "port": true,
+   "clear": true,
+   "seed": [
+    1234,
+    680
+   ],
+   "colour": [
+    211,
+    57,
+    55
+   ],
+   "port_tile": [
+    1236,
+    681
+   ],
+   "res_tiles": [
+    [
+     "fish",
+     1240,
+     208
+    ],
+    [
+     "spices",
+     1237,
+     215
+    ]
+   ],
+   "tiles": 1474,
+   "main_donor": [
+    128,
+    128,
+    192
+   ]
+  },
+  {
+   "sett": "Qishn",
+   "prov": "Qishn_Province",
+   "disp": "Mahra",
+   "centre": [
+    1288,
+    692
+   ],
+   "rad": 10,
+   "kind": "castle",
+   "level": "village",
+   "pop": 700,
+   "template": "Sharjah",
+   "res": [
+    "camels"
+   ],
+   "port": false,
+   "clear": true,
+   "seed": [
+    1288,
+    692
+   ],
+   "colour": [
+    81,
+    31,
+    114
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "camels",
+     1280,
+     199
+    ]
+   ],
+   "tiles": 1597,
+   "main_donor": [
+    16,
+    96,
+    31
+   ]
+  },
+  {
+   "sett": "Zafar",
+   "prov": "Zafar_Province",
+   "disp": "Dhofar",
+   "centre": [
+    1338,
+    688
+   ],
+   "rad": 10,
+   "kind": "town",
+   "level": "town",
+   "pop": 1800,
+   "template": "Sharjah",
+   "res": [
+    "spices",
+    "fish"
+   ],
+   "port": true,
+   "clear": true,
+   "seed": [
+    1338,
+    688
+   ],
+   "colour": [
+    204,
+    183,
+    111
+   ],
+   "port_tile": [
+    1335,
+    688
+   ],
+   "res_tiles": [
+    [
+     "spices",
+     1345,
+     205
+    ],
+    [
+     "fish",
+     1340,
+     190
+    ]
+   ],
+   "tiles": 1551,
+   "main_donor": [
+    16,
+    96,
+    31
+   ]
+  },
+  {
+   "sett": "Sur",
+   "prov": "Sur_Province",
+   "disp": "Ja'alan",
+   "centre": [
+    1405,
+    672
+   ],
+   "rad": 10,
+   "kind": "town",
+   "level": "village",
+   "pop": 700,
+   "template": "Sharjah",
+   "res": [
+    "fish",
+    "camels"
+   ],
+   "port": true,
+   "clear": true,
+   "seed": [
+    1403,
+    672
+   ],
+   "colour": [
+    116,
+    214,
+    66
+   ],
+   "port_tile": [
+    1405,
+    672
+   ],
+   "res_tiles": [
+    [
+     "fish",
+     1396,
+     218
+    ],
+    [
+     "camels",
+     1401,
+     220
+    ]
+   ],
+   "tiles": 958,
+   "main_donor": [
+    16,
+    96,
+    31
+   ]
+  }
+ ]
+}

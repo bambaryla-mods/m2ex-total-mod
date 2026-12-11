@@ -1,0 +1,9 @@
+value,attack,charge,armour,skill,morale,missile,note
+none,0,0,0,0,0,0,cloth or bare
+leather,0,0,1,0,0,0,padded / gambeson / fur
+chainmail,0,0,3,0,0,0,mail shirt
+scaled,0,0,4,0,0,0,mail + surcoat / scale / brigandine / crude orc plates
+lamellar,0,0,5,0,0,0,coat of plates / breastplate without limb plates / segmentata
+halfplate,0,0,6,0,0,0,breastplate + arm plates
+plate,0,0,7,0,0,0,full plate
+advplate,0,0,8,0,0,0,ornate / elven / chaos plate

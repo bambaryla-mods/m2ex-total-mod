@@ -1,0 +1,95 @@
+type,attack,charge,armour,skill,shield,morale
+sword,2,-2,0,1,0,0
+2hsword,3,-3,0,2,0,0
+axe,3,3,0,0,0,0
+2haxe,5,5,0,-1,0,0
+hammer,3,2,0,-1,0,0
+2hhammer,4,3,0,-2,0,0
+spear,-2,-2,0,1,0,0
+pike,2,-2,0,-1,0,0
+lance,-2,4,0,0,0,0
+h-spear,-2,2,0,-1,0,0
+bow,-2,0,0,0,0,0
+crossbow,2,0,0,0,0,0
+gun,3,0,0,0,0,0
+javelin,2,0,0,1,1,0
+throwaxe,4,0,0,0,0,0
+bayonet,2,1,0,1,0,0
+shield,0,0,0,1,1,1
+big shield,0,0,0,1,2,2
+no armour,0,0,-2,1,0,-2
+half armour,0,0,0,0,0,-1
+light armour,0,0,1,1,0,1
+heavy armour,0,0,2,0,0,2
+superheavy armour,0,0,3,-1,0,3
+uniform,0,0,-1,1,0,2
+helmet,0,1,1,0,0,1
+full helmet,0,0,2,-1,0,2
+horse,0,0,0,0,3,2
+heavy horse,0,0,0,0,5,4
+armoured horse,0,0,0,0,7,6
+drafted,0,-1,1,-1,0,-3
+rushed,0,1,0,-1,0,-1
+volunteer,3,-1,1,-1,0,1
+mercenary,4,-1,2,2,1,2
+professional,5,1,3,3,1,4
+slave,-2,-2,-2,-2,-2,-2
+peasant,-1,-2,-1,-2,-2,-1
+citizen,-1,-2,0,-2,0,0
+bravo,0,0,0,2,0,1
+sellsword,2,0,2,1,1,2
+soldier,3,1,3,1,3,3
+noble,3,3,2,1,1,4
+grasslands,2,0,0,1,0,0
+hills,1,1,1,0,0,0
+mountains,3,0,2,-2,0,0
+riverside,2,0,0,2,-1,0
+rural,3,0,0,0,0,0
+steppes,2,2,-2,0,1,0
+coast,2,0,-1,2,0,0
+desert,1,1,1,0,0,0
+polish,4,2,-1,1,0,2
+british,3,-1,1,1,0,2
+roman,2,-2,2,0,3,4
+burgher,1,1,1,-1,0,1
+dunedain,3,-1,2,2,0,2
+dol amroth,4,0,2,2,0,3
+lossarnach,3,2,2,2,0,3
+pelargir,3,1,2,3,1,2
+northmen,-1,1,3,-2,0,3
+rohan,-1,3,3,-2,0,3
+dalesmen,0,1,2,-2,2,3
+eriador,1,0,2,1,1,2
+arnor,2,0,2,1,0,4
+mordor orcs,2,1,0,-1,-1,-2
+gundabad orcs,-1,-1,2,0,1,-2
+goblins,1,2,0,-1,-1,0
+uruk,3,2,0,0,0,0
+uruk-hai,5,4,3,3,2,2
+snaga,-1,-2,-1,-2,-2,-2
+harad,2,-1,1,-1,1,2
+harad tribesmen,1,1,0,1,1,1
+umbar,2,2,0,1,0,1
+rhudaur,2,2,2,2,2,2
+rhun tribesmen,1,1,1,2,1,-1
+rhun legion,3,2,3,2,2,3
+high,5,-2,5,-1,2,4
+woodland,4,-3,4,-2,1,3
+lorien,3,-4,3,-3,0,2
+dwarf,3,-3,6,0,3,4
+chaos,5,3,5,4,0,10
+skeleton,-1,-2,-1,-2,0,20
+dunlending,2,1,2,1,0,2
+no,-2,-2,-2,-2,-2,-2
+militia,-2,-2,-1,-1,-1,0
+watchman,-1,-1,0,0,0,1
+guard,1,1,1,1,1,2
+varangian,3,1,3,2,3,3
+recruit,-1,-1,-1,-1,-1,1
+soldier,0,0,0,0,0,2
+veteran,2,1,1,2,1,3
+praetorian,3,2,2,3,2,4
+page,0,1,-1,-1,-2,1
+squire,2,2,0,0,-1,2
+knight,4,4,2,1,0,3
+elite,6,7,4,3,0,4

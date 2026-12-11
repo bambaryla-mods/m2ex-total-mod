@@ -1,0 +1,29 @@
+Gondor - Dunedain - French Elves - Hannover, Paris, Rome, Constantinople - 50
+Arnor - Dunedain - Harad - Rome, Jerusalem, Constantinople, Marrakesh - 50
+Dol Amroth - Dunedain - Dominion of the North - Constantinople, Ankara, Buda, Astrakhan, Jerusalem - 50
+Ar Adunaim - Dunedain - Tanarukk - Rome, Constantinople, Hannover, Marrakesh, Jerusalem - 75
+Commonwealth - Polish - Imperium of Man - Krakow, Paris, Rome, Hannover, Kiev, Astrakhan - 100
+French Elves - Elves - Gondor - Paris, London, Madrid, Toledo, Marrakesh, Hannover, Milan - 40
+Spanish Elves - Elves - Yrch - Toledo, Paris, Marrakesh, Oporto, Bordeaux - 40
+English Elves - Elves - Uruks - London, Edinburgh, Dublin, Paris, Toledo - 40
+Norgebor - Dwarves - Tsardom of Thorns - Oslo, Bergen, Novgorod, Riga - 25
+Lacum-um - Dwarves - Dale - Athens, Sparta, Constainople, Rhodes, [Romanian Capital] - 25
+Dawi - Dwarves - French Elves - Paris, Bordeaux, Rennes, [starting regions] - 25
+Svartalfar - Dwarves - Poland - Plock, Krakow, Oslo, Athens - 40
+Dale - Northmen - Arnor - Constantinople, [starting regions], Kiev, Astrakhan, Yerevan - 40
+Rohan - Northmen - Ondonti - Kiev, Zhytomyr, Astrakhan - 50
+Eriador - Northmen - Rhun - [Rhun Capital], Yerevan, Astrakhan, Tbilisi
+Tsardom of Thorns - Northmen - Rohan - Turku, Novgorod, Kiev, Zhytomyr, Krakow - 50
+Dominion of the North - Northmen - Arnor, Eriador - Constainople, Astrakhan, Kiev, Yerevan
+Ondonti - Orcs - Rhun - Astrakhan, Yerevan, [Rhun Capital], [Own capital] - 50
+Uruks - Orcs - English Elves - London, Edinburgh, Dublin, Toledo
+Yrch - Orcs - Spanish Elves - London, Toledo, Paris - 50
+Goblins - Orcs - Harad - Jerusalem - 50
+Tanarukk - Orcs - Poland - Krakow - 10
+Hell Host - - Poland - Krakow - 150
+Forest Hordes - - Poland - Krakow - 150
+Undead - - Poland - Krakow - 150
+Imperium of Man - - Europa Individa - Paris, Rome, Hannover - 75
+Europa Individa - - Imperium of Man - Paris, Rome, Hannover - 75
+Harad - - Goblins - Jerusalem - 100
+Rhun - - Ondonti - Jerusalem, Baghdad - 50

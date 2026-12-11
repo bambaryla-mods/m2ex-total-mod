@@ -1,0 +1,69 @@
+{
+ "new": [
+  {
+   "sett": "Hamar",
+   "prov": "Hamar_Province",
+   "disp": "Hedmark",
+   "kind": "castle",
+   "port": false,
+   "pop": 500,
+   "centre": [
+    321.5,
+    3.5
+   ],
+   "rad": 3.5,
+   "share": 0.5,
+   "_seed": [
+    3,
+    322
+   ],
+   "colour": [
+    76,
+    210,
+    136
+   ],
+   "seed": [
+    322,
+    3
+   ],
+   "main_donor": [
+    255,
+    180,
+    190
+   ],
+   "tiles": 867
+  },
+  {
+   "sett": "Elverum",
+   "prov": "Elverum_Province",
+   "disp": "Osterdalen",
+   "kind": "castle",
+   "port": false,
+   "pop": 500,
+   "centre": [
+    347.5,
+    3.5
+   ],
+   "rad": 3.5,
+   "_seed": [
+    1,
+    349
+   ],
+   "colour": [
+    200,
+    67,
+    113
+   ],
+   "seed": [
+    349,
+    1
+   ],
+   "main_donor": [
+    0,
+    255,
+    128
+   ],
+   "tiles": 564
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "gondor": [
+  "gun_gondor_cannon",
+  "Gondor Arquebusiers",
+  "gun_gondor_rifle"
+ ],
+ "lebennin": [
+  "gun_lebennin_cannon",
+  "gun_lebennin_arq",
+  "gun_lebennin_rifle"
+ ],
+ "lamedon": [
+  "gun_lamedon_cannon",
+  "gun_lamedon_arq",
+  "gun_lamedon_rifle"
+ ],
+ "amroth": [
+  "gun_amroth_cannon",
+  "Dol Amroth Arquebusiers",
+  "gun_amroth_rifle"
+ ],
+ "arthedain": [
+  "gun_arthedain_cannon",
+  "Arnor Arquebusiers",
+  "gun_arthedain_rifle"
+ ],
+ "cardolan": [
+  "gun_cardolan_cannon",
+  "gun_cardolan_arq"
+ ],
+ "eriador": [
+  "gun_eriador_cannon",
+  "Eriador Bandolet Infantry"
+ ],
+ "rohan": [
+  "gun_rohan_cannon",
+  "Rohan Bandolet Infantry"
+ ],
+ "dale": [
+  "gun_dale_cannon",
+  "Dale Bandolet Infantry"
+ ],
+ "dorwinion": [
+  "gun_dorwinion_cannon",
+  "gun_dorwinion_arq",
+  "Thorn Riflemen"
+ ],
+ "imladris": [
+  "gun_imladris_cannon",
+  "gun_imladris_arq",
+  "Eldar Riflemen"
+ ],
+ "lorien": [
+  "gun_lorien_cannon",
+  "Lorien Bandolet Infantry",
+  "gun_lorien_rifle"
+ ],
+ "woodland": [
+  "gun_woodland_cannon",
+  "gun_woodland_arq"
+ ],
+ "anduin": [
+  "gun_anduin_cannon",
+  "gun_anduin_arq"
+ ],
+ "rhun": [
+  "gun_rhun_cannon",
+  "gun_rhun_arq",
+  "gun_rhun_rifle"
+ ],
+ "mordor": [
+  "Mordor Cannon",
+  "Uruk Arquebusiers"
+ ],
+ "isengard": [
+  "Isengard Cannon",
+  "gun_isengard_arq",
+  "Yrch Riflemen"
+ ],
+ "moria": [
+  "gun_moria_cannon",
+  "Goblin Bandolet Infantry"
+ ],
+ "gundabad": [
+  "gun_gundabad_cannon",
+  "gun_gundabad_arq"
+ ],
+ "bluecrag": [
+  "gun_bluecrag_cannon",
+  "gun_bluecrag_arq"
+ ],
+ "noldor": [
+  "gun_noldor_cannon",
+  "gun_noldor_arq",
+  "gun_noldor_rifle"
+ ],
+ "lindon": [
+  "gun_lindon_cannon",
+  "gun_lindon_arq",
+  "gun_lindon_rifle"
+ ]
+}

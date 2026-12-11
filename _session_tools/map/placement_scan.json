@@ -1,0 +1,10298 @@
+[
+ {
+  "sett": "Bergen",
+  "prov": "Bergen_Province",
+  "imp": 3,
+  "now": [
+   632,
+   787
+  ],
+  "want": [
+   635,
+   788
+  ],
+  "off": 3,
+  "deg": 14.6,
+  "under": [
+   [
+    "Stavanger",
+    20,
+    2
+   ],
+   [
+    "Eikundarsund",
+    28,
+    1
+   ],
+   [
+    "Oslo",
+    41,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Eikundarsund",
+   26
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "norgebor"
+ },
+ {
+  "sett": "Eikundarsund",
+  "prov": "Eikundarsund_Province",
+  "imp": 1,
+  "now": [
+   640,
+   763
+  ],
+  "want": [
+   642,
+   758
+  ],
+  "off": 5,
+  "deg": 14.4,
+  "under": [
+   [
+    "Stavanger",
+    3,
+    2
+   ],
+   [
+    "Bergen",
+    23,
+    3
+   ],
+   [
+    "Tonsberg",
+    35,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Bergen",
+   31
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "norgebor"
+ },
+ {
+  "sett": "Oslo",
+  "prov": "Oslo_Province",
+  "imp": 3,
+  "now": [
+   708,
+   777
+  ],
+  "want": [
+   712,
+   781
+  ],
+  "off": 6,
+  "deg": 14.7,
+  "under": [
+   [
+    "Tonsberg",
+    5,
+    2
+   ],
+   [
+    "Hamar",
+    18,
+    1
+   ],
+   [
+    "Elverum",
+    20,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Hamar",
+   18
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Hamar",
+  "prov": "Hamar_Province",
+  "imp": 1,
+  "now": [
+   722,
+   797
+  ],
+  "want": [
+   715,
+   792
+  ],
+  "off": 8,
+  "deg": 14.5,
+  "under": [
+   [
+    "Elverum",
+    3,
+    1
+   ],
+   [
+    "Oslo",
+    18,
+    3
+   ],
+   [
+    "Tonsberg",
+    28,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Oslo",
+   17
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "forest"
+ },
+ {
+  "sett": "Elverum",
+  "prov": "Elverum_Province",
+  "imp": 1,
+  "now": [
+   749,
+   799
+  ],
+  "want": [
+   724,
+   795
+  ],
+  "off": 25,
+  "deg": 14.6,
+  "under": [
+   [
+    "Hamar",
+    16,
+    1
+   ],
+   [
+    "Oslo",
+    25,
+    3
+   ],
+   [
+    "Vasteras",
+    32,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Hamar",
+   3
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "slave"
+ },
+ {
+  "sett": "Uppsala",
+  "prov": "Uppsala_Province",
+  "imp": 3,
+  "now": [
+   814,
+   783
+  ],
+  "want": [
+   810,
+   779
+  ],
+  "off": 6,
+  "deg": 14.4,
+  "under": [
+   [
+    "Stockholm",
+    12,
+    4
+   ],
+   [
+    "Vasteras",
+    12,
+    2
+   ],
+   [
+    "Kastelholm",
+    15,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Nykoeping",
+   18
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "forest"
+ },
+ {
+  "sett": "Nykoeping",
+  "prov": "Nykoeping_Province",
+  "imp": 2,
+  "now": [
+   802,
+   763
+  ],
+  "want": [
+   800,
+   763
+  ],
+  "off": 2,
+  "deg": 14.5,
+  "under": [
+   [
+    "Stockholm",
+    11,
+    4
+   ],
+   [
+    "Linkoping",
+    12,
+    2
+   ],
+   [
+    "Vasteras",
+    14,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Uppsala",
+   24
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Skara",
+  "prov": "Skara_Province",
+  "imp": 1,
+  "now": [
+   748,
+   755
+  ],
+  "want": [
+   749,
+   758
+  ],
+  "off": 4,
+  "deg": 14.5,
+  "under": [
+   [
+    "Linkoping",
+    18,
+    2
+   ],
+   [
+    "Tonsberg",
+    28,
+    2
+   ],
+   [
+    "Nykoeping",
+    29,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Lund",
+   40
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "forest"
+ },
+ {
+  "sett": "Visby",
+  "prov": "Visby_Province",
+  "imp": 2,
+  "now": [
+   820,
+   745
+  ],
+  "want": [
+   818,
+   747
+  ],
+  "off": 3,
+  "deg": 14.5,
+  "under": [
+   [
+    "Kalmar",
+    20,
+    2
+   ],
+   [
+    "Nykoeping",
+    22,
+    2
+   ],
+   [
+    "Linkoping",
+    26,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Nykoeping",
+   22
+  ],
+  "real_on_land": false,
+  "level": "town",
+  "owner": "tanarukk"
+ },
+ {
+  "sett": "Kalmar",
+  "prov": "Kalmar_Province",
+  "imp": 2,
+  "now": [
+   786,
+   731
+  ],
+  "want": [
+   790,
+   733
+  ],
+  "off": 4,
+  "deg": 14.4,
+  "under": [
+   [
+    "Visby",
+    24,
+    2
+   ],
+   [
+    "Lund",
+    26,
+    2
+   ],
+   [
+    "Linkoping",
+    27,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Nykoeping",
+   33
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "tanarukk"
+ },
+ {
+  "sett": "Lund",
+  "prov": "Lund_Province",
+  "imp": 2,
+  "now": [
+   744,
+   719
+  ],
+  "want": [
+   743,
+   718
+  ],
+  "off": 1,
+  "deg": 14.4,
+  "under": [
+   [
+    "Roskilde",
+    9,
+    3
+   ],
+   [
+    "Stralsund",
+    21,
+    2
+   ],
+   [
+    "Odense",
+    24,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Roskilde",
+   15
+  ],
+  "real_on_land": false,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Roskilde",
+  "prov": "Roskilde_Province",
+  "imp": 3,
+  "now": [
+   728,
+   717
+  ],
+  "want": [
+   728,
+   718
+  ],
+  "off": 1,
+  "deg": 14.4,
+  "under": [
+   [
+    "Lund",
+    9,
+    2
+   ],
+   [
+    "Odense",
+    14,
+    2
+   ],
+   [
+    "Arhus",
+    18,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Lund",
+   16
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Arhus",
+  "prov": "Arhus_Province",
+  "imp": 2,
+  "now": [
+   700,
+   725
+  ],
+  "want": [
+   701,
+   725
+  ],
+  "off": 1,
+  "deg": 14.4,
+  "under": [
+   [
+    "Viborg",
+    7,
+    2
+   ],
+   [
+    "Odense",
+    11,
+    2
+   ],
+   [
+    "Ribe",
+    16,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Roskilde",
+   28
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Kastelholm",
+  "prov": "Aland_Province",
+  "imp": 1,
+  "now": [
+   838,
+   791
+  ],
+  "want": [
+   845,
+   784
+  ],
+  "off": 10,
+  "deg": 14.4,
+  "under": [
+   [
+    "Uppsala",
+    18,
+    3
+   ],
+   [
+    "Turku",
+    20,
+    2
+   ],
+   [
+    "Stockholm",
+    22,
+    4
+   ]
+  ],
+  "nearest_to_real": [
+   "Uppsala",
+   31
+  ],
+  "real_on_land": true,
+  "level": "?",
+  "owner": "?"
+ },
+ {
+  "sett": "Turku",
+  "prov": "Turku_Province",
+  "imp": 2,
+  "now": [
+   880,
+   785
+  ],
+  "want": [
+   876,
+   788
+  ],
+  "off": 5,
+  "deg": 14.5,
+  "under": [
+   [
+    "Kastelholm",
+    19,
+    1
+   ],
+   [
+    "Reval",
+    20,
+    3
+   ],
+   [
+    "Pernau",
+    30,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Reval",
+   38
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "dale"
+ },
+ {
+  "sett": "Reval",
+  "prov": "Reval_Province",
+  "imp": 3,
+  "now": [
+   910,
+   771
+  ],
+  "want": [
+   913,
+   773
+  ],
+  "off": 3,
+  "deg": 14.4,
+  "under": [
+   [
+    "Pernau",
+    14,
+    1
+   ],
+   [
+    "Dorpat",
+    21,
+    3
+   ],
+   [
+    "Turku",
+    23,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Turku",
+   35
+  ],
+  "real_on_land": false,
+  "level": "town",
+  "owner": "dale"
+ },
+ {
+  "sett": "Riga",
+  "prov": "Riga_Province",
+  "imp": 4,
+  "now": [
+   900,
+   735
+  ],
+  "want": [
+   901,
+   737
+  ],
+  "off": 2,
+  "deg": 14.4,
+  "under": [
+   [
+    "Mitau",
+    3,
+    2
+   ],
+   [
+    "Curland",
+    16,
+    1
+   ],
+   [
+    "Pernau",
+    23,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Curland",
+   34
+  ],
+  "real_on_land": false,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Curland",
+  "prov": "Curland_Province",
+  "imp": 1,
+  "now": [
+   868,
+   743
+  ],
+  "want": [
+   870,
+   737
+  ],
+  "off": 7,
+  "deg": 14.4,
+  "under": [
+   [
+    "Mitau",
+    18,
+    2
+   ],
+   [
+    "Riga",
+    19,
+    4
+   ],
+   [
+    "Memel",
+    25,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Riga",
+   30
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "tanarukk"
+ },
+ {
+  "sett": "Korela",
+  "prov": "Korela_Province",
+  "imp": 1,
+  "now": [
+   1070,
+   791
+  ],
+  "want": [
+   990,
+   793
+  ],
+  "off": 80,
+  "deg": 14.3,
+  "under": [
+   [
+    "Olonets",
+    18,
+    1
+   ],
+   [
+    "Beloozero",
+    20,
+    1
+   ],
+   [
+    "Ladoga",
+    27,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Novgorod",
+   38
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Novgorod",
+  "prov": "Novgorod_Province",
+  "imp": 5,
+  "now": [
+   1006,
+   759
+  ],
+  "want": [
+   1005,
+   757
+  ],
+  "off": 2,
+  "deg": 14.3,
+  "under": [
+   [
+    "Ladoga",
+    21,
+    2
+   ],
+   [
+    "Pskov",
+    25,
+    3
+   ],
+   [
+    "Narva",
+    25,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Smolensk",
+   45
+  ],
+  "real_on_land": true,
+  "level": "city",
+  "owner": "dale"
+ },
+ {
+  "sett": "Pskov",
+  "prov": "Pskov_Province",
+  "imp": 3,
+  "now": [
+   960,
+   745
+  ],
+  "want": [
+   963,
+   749
+  ],
+  "off": 5,
+  "deg": 14.4,
+  "under": [
+   [
+    "Izborsk",
+    3,
+    1
+   ],
+   [
+    "Dorpat",
+    16,
+    3
+   ],
+   [
+    "Velikiye Luki",
+    25,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Polotsk",
+   31
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "dale"
+ },
+ {
+  "sett": "Polotsk",
+  "prov": "Polotsk_Province",
+  "imp": 3,
+  "now": [
+   968,
+   719
+  ],
+  "want": [
+   969,
+   715
+  ],
+  "off": 4,
+  "deg": 14.5,
+  "under": [
+   [
+    "Vitebsk",
+    15,
+    3
+   ],
+   [
+    "Velikiye Luki",
+    17,
+    1
+   ],
+   [
+    "Orsha",
+    23,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Vitebsk",
+   29
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Smolensk",
+  "prov": "Smolensk_Province",
+  "imp": 4,
+  "now": [
+   1012,
+   713
+  ],
+  "want": [
+   1017,
+   704
+  ],
+  "off": 10,
+  "deg": 14.5,
+  "under": [
+   [
+    "Vitebsk",
+    13,
+    3
+   ],
+   [
+    "Toropets",
+    16,
+    1
+   ],
+   [
+    "Orsha",
+    17,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Chernigov",
+   34
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Moscow",
+  "prov": "Moscow_Province",
+  "imp": 5,
+  "now": [
+   1100,
+   719
+  ],
+  "want": [
+   1100,
+   715
+  ],
+  "off": 4,
+  "deg": 14.8,
+  "under": [
+   [
+    "Tver",
+    19,
+    3
+   ],
+   [
+    "Rostov",
+    23,
+    2
+   ],
+   [
+    "Vladimir",
+    23,
+    4
+   ]
+  ],
+  "nearest_to_real": [
+   "Ryazan",
+   33
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Yaroslavl",
+  "prov": "Yaroslavl_Province",
+  "imp": 3,
+  "now": [
+   1130,
+   741
+  ],
+  "want": [
+   1131,
+   745
+  ],
+  "off": 4,
+  "deg": 14.7,
+  "under": [
+   [
+    "Rostov",
+    4,
+    2
+   ],
+   [
+    "Kostroma",
+    11,
+    1
+   ],
+   [
+    "Suzdal",
+    15,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Moscow",
+   40
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Ryazan",
+  "prov": "Ryazan_Province",
+  "imp": 3,
+  "now": [
+   1126,
+   695
+  ],
+  "want": [
+   1134,
+   699
+  ],
+  "off": 9,
+  "deg": 15.0,
+  "under": [
+   [
+    "Tula",
+    14,
+    1
+   ],
+   [
+    "Moscow",
+    25,
+    5
+   ],
+   [
+    "Kaluga",
+    26,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Moscow",
+   39
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Murom",
+  "prov": "Murom_Province",
+  "imp": 2,
+  "now": [
+   1180,
+   711
+  ],
+  "want": [
+   1163,
+   713
+  ],
+  "off": 17,
+  "deg": 14.9,
+  "under": [
+   [
+    "Nizhny Novgorod",
+    15,
+    3
+   ],
+   [
+    "Vladimir",
+    25,
+    4
+   ],
+   [
+    "Suzdal",
+    27,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Ustyug",
+   39
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Kholmogory",
+  "prov": "Kholmogory_Province",
+  "imp": 1,
+  "now": [
+   1120,
+   785
+  ],
+  "want": [
+   1084,
+   778
+  ],
+  "off": 37,
+  "deg": 12.8,
+  "under": [
+   [
+    "Pinega",
+    22,
+    1
+   ],
+   [
+    "Arkhangelsk",
+    34,
+    1
+   ],
+   [
+    "Ustyug",
+    68,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Korela",
+   19
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Ustyug",
+  "prov": "Ustyug_Province",
+  "imp": 2,
+  "now": [
+   1178,
+   749
+  ],
+  "want": [
+   1206,
+   767
+  ],
+  "off": 34,
+  "deg": 12.4,
+  "under": [
+   [
+    "Kostroma",
+    23,
+    1
+   ],
+   [
+    "Vologda",
+    25,
+    2
+   ],
+   [
+    "Yaroslavl",
+    30,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Murom",
+   62
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Khlynov",
+  "prov": "Khlynov_Province",
+  "imp": 2,
+  "now": [
+   1272,
+   757
+  ],
+  "want": [
+   1256,
+   746
+  ],
+  "off": 20,
+  "deg": 13.5,
+  "under": [
+   [
+    "Vyatka",
+    15,
+    2
+   ],
+   [
+    "Ustyug",
+    38,
+    2
+   ],
+   [
+    "Solikamsk",
+    39,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Kazan",
+   26
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "thorns"
+ },
+ {
+  "sett": "Perm",
+  "prov": "Perm_Province",
+  "imp": 2,
+  "now": [
+   1354,
+   767
+  ],
+  "want": [
+   1398,
+   766
+  ],
+  "off": 44,
+  "deg": 16.9,
+  "under": [
+   [
+    "Solikamsk",
+    32,
+    1
+   ],
+   [
+    "Vyatka",
+    38,
+    2
+   ],
+   [
+    "Khlynov",
+    38,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Ufa",
+   47
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Kazan",
+  "prov": "Kazan_Province",
+  "imp": 4,
+  "now": [
+   1264,
+   721
+  ],
+  "want": [
+   1270,
+   718
+  ],
+  "off": 7,
+  "deg": 15.1,
+  "under": [
+   [
+    "Cheboksary",
+    13,
+    1
+   ],
+   [
+    "Bulgar",
+    16,
+    3
+   ],
+   [
+    "Simbirsk",
+    26,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Khlynov",
+   39
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "thorns"
+ },
+ {
+  "sett": "Bulgar",
+  "prov": "Bulgar_Province",
+  "imp": 3,
+  "now": [
+   1238,
+   667
+  ],
+  "want": [
+   1269,
+   706
+  ],
+  "off": 50,
+  "deg": 15.1,
+  "under": [
+   [
+    "Saratov",
+    16,
+    1
+   ],
+   [
+    "Ukek",
+    19,
+    1
+   ],
+   [
+    "Penza",
+    19,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Kazan",
+   16
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "thorns"
+ },
+ {
+  "sett": "Yelabuga",
+  "prov": "Yelabuga_Province",
+  "imp": 1,
+  "now": [
+   1320,
+   719
+  ],
+  "want": [
+   1307,
+   719
+  ],
+  "off": 13,
+  "deg": 15.3,
+  "under": [
+   [
+    "Ufa",
+    30,
+    2
+   ],
+   [
+    "Kazan",
+    33,
+    4
+   ],
+   [
+    "Bulgar",
+    35,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Kazan",
+   43
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "thorns"
+ },
+ {
+  "sett": "Ufa",
+  "prov": "Ufa_Province",
+  "imp": 2,
+  "now": [
+   1392,
+   719
+  ],
+  "want": [
+   1360,
+   710
+  ],
+  "off": 33,
+  "deg": 14.8,
+  "under": [
+   [
+    "Perm",
+    47,
+    2
+   ],
+   [
+    "Yelabuga",
+    55,
+    1
+   ],
+   [
+    "Orenburg",
+    56,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Yelabuga",
+   41
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Bryansk",
+  "prov": "Bryansk_Province",
+  "imp": 2,
+  "now": [
+   1052,
+   683
+  ],
+  "want": [
+   1052,
+   681
+  ],
+  "off": 2,
+  "deg": 14.7,
+  "under": [
+   [
+    "Starodub",
+    18,
+    1
+   ],
+   [
+    "Novgorod-Seversky",
+    22,
+    2
+   ],
+   [
+    "Kaluga",
+    23,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Chernigov",
+   32
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "rohan"
+ },
+ {
+  "sett": "Kursk",
+  "prov": "Kursk_Province",
+  "imp": 2,
+  "now": [
+   1082,
+   658
+  ],
+  "want": [
+   1079,
+   659
+  ],
+  "off": 3,
+  "deg": 14.6,
+  "under": [
+   [
+    "Belgorod",
+    16,
+    1
+   ],
+   [
+    "Putyvl",
+    23,
+    1
+   ],
+   [
+    "Yelets",
+    23,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Bryansk",
+   36
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "rohan"
+ },
+ {
+  "sett": "Yelets",
+  "prov": "Yelets_Province",
+  "imp": 1,
+  "now": [
+   1121,
+   656
+  ],
+  "want": [
+   1113,
+   671
+  ],
+  "off": 17,
+  "deg": 14.6,
+  "under": [
+   [
+    "Voronezh",
+    2,
+    1
+   ],
+   [
+    "Kursk",
+    26,
+    2
+   ],
+   [
+    "Belgorod",
+    26,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Ryazan",
+   27
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "forest"
+ },
+ {
+  "sett": "Serdobinskaya",
+  "prov": "Serdobinskaya_Province",
+  "imp": 1,
+  "now": [
+   1164,
+   651
+  ],
+  "want": [
+   1199,
+   667
+  ],
+  "off": 39,
+  "deg": 14.4,
+  "under": [
+   [
+    "Tambov",
+    20,
+    1
+   ],
+   [
+    "Voronezh",
+    24,
+    1
+   ],
+   [
+    "Yelets",
+    35,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Bulgar",
+   39
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Chernigov",
+  "prov": "Chernigov_Province",
+  "imp": 4,
+  "now": [
+   1022,
+   671
+  ],
+  "want": [
+   1006,
+   658
+  ],
+  "off": 21,
+  "deg": 14.5,
+  "under": [
+   [
+    "Starodub",
+    4,
+    1
+   ],
+   [
+    "Novgorod-Seversky",
+    10,
+    2
+   ],
+   [
+    "Gomel",
+    12,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Kiev",
+   19
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "rohan"
+ },
+ {
+  "sett": "Kiev",
+  "prov": "Kiev_Province",
+  "imp": 5,
+  "now": [
+   994,
+   643
+  ],
+  "want": [
+   995,
+   643
+  ],
+  "off": 1,
+  "deg": 14.5,
+  "under": [
+   [
+    "Pereyaslav",
+    11,
+    3
+   ],
+   [
+    "Kanev",
+    14,
+    1
+   ],
+   [
+    "Zhytomyr",
+    17,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Zhytomyr",
+   31
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "rohan"
+ },
+ {
+  "sett": "Pereyaslav",
+  "prov": "Pereyaslav_Province",
+  "imp": 2,
+  "now": [
+   1052,
+   629
+  ],
+  "want": [
+   1057,
+   628
+  ],
+  "off": 5,
+  "deg": 14.5,
+  "under": [
+   [
+    "Lubny",
+    13,
+    1
+   ],
+   [
+    "Kharkiv",
+    20,
+    2
+   ],
+   [
+    "Poltava",
+    20,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Poltava",
+   37
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "rohan"
+ },
+ {
+  "sett": "Poltava",
+  "prov": "Poltava_Province",
+  "imp": 3,
+  "now": [
+   1094,
+   624
+  ],
+  "want": [
+   1078,
+   635
+  ],
+  "off": 19,
+  "deg": 14.4,
+  "under": [
+   [
+    "Izium",
+    1,
+    1
+   ],
+   [
+    "Kharkiv",
+    15,
+    2
+   ],
+   [
+    "Belgorod",
+    21,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Kursk",
+   23
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "rohan"
+ },
+ {
+  "sett": "Zhytomyr",
+  "prov": "Zhytomyr_Province",
+  "imp": 2,
+  "now": [
+   964,
+   641
+  ],
+  "want": [
+   968,
+   640
+  ],
+  "off": 5,
+  "deg": 14.5,
+  "under": [
+   [
+    "Vinnytsia",
+    16,
+    1
+   ],
+   [
+    "Kiev",
+    20,
+    5
+   ],
+   [
+    "Bratslav",
+    22,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Kiev",
+   26
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Izium",
+  "prov": "Izium_Province",
+  "imp": 1,
+  "now": [
+   1135,
+   620
+  ],
+  "want": [
+   1097,
+   622
+  ],
+  "off": 38,
+  "deg": 14.4,
+  "under": [
+   [
+    "Luhansk",
+    10,
+    1
+   ],
+   [
+    "Sarkel",
+    29,
+    2
+   ],
+   [
+    "Tana",
+    30,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Poltava",
+   3
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "rohan"
+ },
+ {
+  "sett": "Bratslav",
+  "prov": "Bratslav_Province",
+  "imp": 1,
+  "now": [
+   984,
+   610
+  ],
+  "want": [
+   972,
+   620
+  ],
+  "off": 16,
+  "deg": 14.4,
+  "under": [
+   [
+    "Vinnytsia",
+    20,
+    1
+   ],
+   [
+    "Iasi",
+    25,
+    2
+   ],
+   [
+    "Ochakiv",
+    27,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Zhytomyr",
+   22
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "rohan"
+ },
+ {
+  "sett": "Oleshe",
+  "prov": "Oleshe_Province",
+  "imp": 1,
+  "now": [
+   1028,
+   591
+  ],
+  "want": [
+   1032,
+   587
+  ],
+  "off": 6,
+  "deg": 14.3,
+  "under": [
+   [
+    "Kherson",
+    4,
+    1
+   ],
+   [
+    "Ochakiv",
+    13,
+    1
+   ],
+   [
+    "Akkerman",
+    26,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Caffa",
+   34
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "rohan"
+ },
+ {
+  "sett": "Akkerman",
+  "prov": "Akkerman_Province",
+  "imp": 2,
+  "now": [
+   994,
+   585
+  ],
+  "want": [
+   991,
+   582
+  ],
+  "off": 4,
+  "deg": 14.3,
+  "under": [
+   [
+    "Ochakiv",
+    10,
+    1
+   ],
+   [
+    "Chilia",
+    19,
+    1
+   ],
+   [
+    "Kherson",
+    21,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Bratslav",
+   29
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "rohan"
+ },
+ {
+  "sett": "Caffa",
+  "prov": "Caffa_Province",
+  "imp": 4,
+  "now": [
+   1058,
+   565
+  ],
+  "want": [
+   1064,
+   565
+  ],
+  "off": 6,
+  "deg": 14.4,
+  "under": [
+   [
+    "Soldaia",
+    3,
+    1
+   ],
+   [
+    "Chersonesos",
+    16,
+    2
+   ],
+   [
+    "Kerch",
+    16,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Tmutarakan",
+   28
+  ],
+  "real_on_land": false,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Azaq",
+  "prov": "Azaq_Province",
+  "imp": 2,
+  "now": [
+   1122,
+   595
+  ],
+  "want": [
+   1128,
+   592
+  ],
+  "off": 6,
+  "deg": 14.2,
+  "under": [
+   [
+    "Tana",
+    5,
+    2
+   ],
+   [
+    "Luhansk",
+    18,
+    1
+   ],
+   [
+    "Sarkel",
+    30,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Izium",
+   29
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Tmutarakan",
+  "prov": "Tmutarakan_Province",
+  "imp": 2,
+  "now": [
+   1092,
+   567
+  ],
+  "want": [
+   1083,
+   568
+  ],
+  "off": 9,
+  "deg": 14.4,
+  "under": [
+   [
+    "Anapa",
+    4,
+    1
+   ],
+   [
+    "Matrega",
+    6,
+    1
+   ],
+   [
+    "Novorossiysk",
+    7,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Caffa",
+   25
+  ],
+  "real_on_land": false,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Sarkel",
+  "prov": "Sarkel_Province",
+  "imp": 2,
+  "now": [
+   1182,
+   601
+  ],
+  "want": [
+   1161,
+   602
+  ],
+  "off": 21,
+  "deg": 13.7,
+  "under": [
+   [
+    "Sarai",
+    32,
+    3
+   ],
+   [
+    "Tana",
+    39,
+    2
+   ],
+   [
+    "Azaq",
+    39,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Izium",
+   32
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Astrakhan",
+  "prov": "Astrakhan_Province",
+  "imp": 3,
+  "now": [
+   1246,
+   581
+  ],
+  "want": [
+   1243,
+   585
+  ],
+  "off": 5,
+  "deg": 13.3,
+  "under": [
+   [
+    "Sarai",
+    26,
+    3
+   ],
+   [
+    "Saraychik",
+    36,
+    2
+   ],
+   [
+    "Guryev",
+    36,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Saraychik",
+   45
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Maghas",
+  "prov": "Maghas_Province",
+  "imp": 1,
+  "now": [
+   1183,
+   554
+  ],
+  "want": [
+   1198,
+   540
+  ],
+  "off": 21,
+  "deg": 14.1,
+  "under": [
+   [
+    "Mozdok",
+    12,
+    1
+   ],
+   [
+    "Vladikavkaz",
+    20,
+    1
+   ],
+   [
+    "Stavropol",
+    21,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Tbilisi",
+   19
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "slave"
+ },
+ {
+  "sett": "Derbent",
+  "prov": "Derbent_Province",
+  "imp": 3,
+  "now": [
+   1238,
+   535
+  ],
+  "want": [
+   1249,
+   523
+  ],
+  "off": 16,
+  "deg": 14.2,
+  "under": [
+   [
+    "Tarki",
+    1,
+    1
+   ],
+   [
+    "Maghas",
+    29,
+    1
+   ],
+   [
+    "Vladikavkaz",
+    30,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Ardabil",
+   30
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Jaiksk",
+  "prov": "Jaiksk_Province",
+  "imp": 1,
+  "now": [
+   1306,
+   639
+  ],
+  "want": [
+   1296,
+   655
+  ],
+  "off": 19,
+  "deg": 14.5,
+  "under": [
+   [
+    "Uralsk",
+    18,
+    1
+   ],
+   [
+    "Orenburg",
+    37,
+    1
+   ],
+   [
+    "Saraychik",
+    38,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Saraychik",
+   53
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Saraychik",
+  "prov": "Saraychik_Province",
+  "imp": 2,
+  "now": [
+   1284,
+   603
+  ],
+  "want": [
+   1298,
+   599
+  ],
+  "off": 15,
+  "deg": 13.4,
+  "under": [
+   [
+    "Guryev",
+    16,
+    1
+   ],
+   [
+    "Astrakhan",
+    30,
+    3
+   ],
+   [
+    "Sarai",
+    31,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Aral",
+   30
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Embi",
+  "prov": "Embi_Province",
+  "imp": 1,
+  "now": [
+   1390,
+   621
+  ],
+  "want": [
+   1403,
+   645
+  ],
+  "off": 27,
+  "deg": 15.0,
+  "under": [
+   [
+    "Guryev",
+    59,
+    1
+   ],
+   [
+    "Saraychik",
+    63,
+    2
+   ],
+   [
+    "Orenburg",
+    74,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Turgay",
+   42
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "slave"
+ },
+ {
+  "sett": "Gniezno",
+  "prov": "Gniezno_Province",
+  "imp": 3,
+  "now": [
+   798,
+   673
+  ],
+  "want": [
+   806,
+   673
+  ],
+  "off": 8,
+  "deg": 14.4,
+  "under": [
+   [
+    "Poznan",
+    2,
+    4
+   ],
+   [
+    "Kalisz",
+    15,
+    2
+   ],
+   [
+    "Thorn",
+    16,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Thorn",
+   17
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Wroclaw",
+  "prov": "Wroclaw_Province",
+  "imp": 4,
+  "now": [
+   786,
+   657
+  ],
+  "want": [
+   799,
+   653
+  ],
+  "off": 13,
+  "deg": 14.4,
+  "under": [
+   [
+    "Legnica",
+    3,
+    2
+   ],
+   [
+    "Poznan",
+    16,
+    4
+   ],
+   [
+    "Kalisz",
+    18,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Bratislava",
+   19
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Krakow",
+  "prov": "Krakow_Province",
+  "imp": 5,
+  "now": [
+   834,
+   641
+  ],
+  "want": [
+   841,
+   638
+  ],
+  "off": 8,
+  "deg": 14.5,
+  "under": [
+   [
+    "Opole",
+    15,
+    2
+   ],
+   [
+    "Sieradz",
+    20,
+    2
+   ],
+   [
+    "Lodz",
+    21,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Kassa",
+   28
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Plock",
+  "prov": "Plock_Province",
+  "imp": 5,
+  "now": [
+   852,
+   673
+  ],
+  "want": [
+   856,
+   669
+  ],
+  "off": 6,
+  "deg": 14.5,
+  "under": [
+   [
+    "Lodz",
+    16,
+    1
+   ],
+   [
+    "Radom",
+    17,
+    1
+   ],
+   [
+    "Thorn",
+    20,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Lviv",
+   28
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Lodz",
+  "prov": "Lodz_Province",
+  "imp": 1,
+  "now": [
+   818,
+   659
+  ],
+  "want": [
+   833,
+   662
+  ],
+  "off": 16,
+  "deg": 14.4,
+  "under": [
+   [
+    "Sieradz",
+    3,
+    2
+   ],
+   [
+    "Kalisz",
+    4,
+    2
+   ],
+   [
+    "Opole",
+    13,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Krakow",
+   21
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Gdansk",
+  "prov": "Gdansk_Province",
+  "imp": 4,
+  "now": [
+   816,
+   703
+  ],
+  "want": [
+   821,
+   699
+  ],
+  "off": 7,
+  "deg": 14.4,
+  "under": [
+   [
+    "Elblag",
+    11,
+    2
+   ],
+   [
+    "Palanga",
+    19,
+    4
+   ],
+   [
+    "Thorn",
+    23,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Thorn",
+   18
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "commonwealth"
+ },
+ {
+  "sett": "Thorn",
+  "prov": "Thorn_Province",
+  "imp": 3,
+  "now": [
+   822,
+   681
+  ],
+  "want": [
+   820,
+   680
+  ],
+  "off": 2,
+  "deg": 14.4,
+  "under": [
+   [
+    "Plock",
+    11,
+    3
+   ],
+   [
+    "Gniezno",
+    12,
+    3
+   ],
+   [
+    "Elblag",
+    17,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Lodz",
+   21
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "commonwealth"
+ },
+ {
+  "sett": "Palanga",
+  "prov": "Palanga_Province",
+  "imp": 4,
+  "now": [
+   848,
+   703
+  ],
+  "want": [
+   848,
+   705
+  ],
+  "off": 2,
+  "deg": 14.4,
+  "under": [
+   [
+    "Elblag",
+    11,
+    2
+   ],
+   [
+    "Gdansk",
+    16,
+    4
+   ],
+   [
+    "Memel",
+    17,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Vilnius2",
+   20
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Stettin",
+  "prov": "Stettin_Province",
+  "imp": 3,
+  "now": [
+   762,
+   685
+  ],
+  "want": [
+   762,
+   686
+  ],
+  "off": 1,
+  "deg": 14.3,
+  "under": [
+   [
+    "Kolobrzeg",
+    14,
+    1
+   ],
+   [
+    "Berlin",
+    16,
+    2
+   ],
+   [
+    "Stralsund",
+    18,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Lubeck",
+   33
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "forest"
+ },
+ {
+  "sett": "Vilnius",
+  "prov": "Vilnius_Province",
+  "imp": 5,
+  "now": [
+   920,
+   703
+  ],
+  "want": [
+   917,
+   705
+  ],
+  "off": 3,
+  "deg": 14.5,
+  "under": [
+   [
+    "Trakai",
+    5,
+    2
+   ],
+   [
+    "Kaunas",
+    14,
+    3
+   ],
+   [
+    "Hrodna",
+    19,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Hrodna",
+   28
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Vilnius2",
+  "prov": "Vilnius2_Province",
+  "imp": 1,
+  "now": [
+   866,
+   695
+  ],
+  "want": [
+   883,
+   696
+  ],
+  "off": 17,
+  "deg": 14.5,
+  "under": [
+   [
+    "Palanga",
+    14,
+    4
+   ],
+   [
+    "Hrodna",
+    19,
+    2
+   ],
+   [
+    "Elblag",
+    20,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Hrodna",
+   13
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Hrodna",
+  "prov": "Hrodna_Province",
+  "imp": 2,
+  "now": [
+   894,
+   689
+  ],
+  "want": [
+   897,
+   690
+  ],
+  "off": 3,
+  "deg": 14.5,
+  "under": [
+   [
+    "Vilnius2",
+    9,
+    1
+   ],
+   [
+    "Trakai",
+    19,
+    2
+   ],
+   [
+    "Kaunas",
+    19,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Vilnius",
+   27
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Mensk",
+  "prov": "Mensk_Province",
+  "imp": 2,
+  "now": [
+   904,
+   662
+  ],
+  "want": [
+   894,
+   667
+  ],
+  "off": 11,
+  "deg": 14.5,
+  "under": [
+   [
+    "Volodymyr",
+    13,
+    3
+   ],
+   [
+    "Lutsk",
+    17,
+    2
+   ],
+   [
+    "Pinsk",
+    17,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Hrodna",
+   22
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Vitebsk",
+  "prov": "Vitebsk_Province",
+  "imp": 3,
+  "now": [
+   950,
+   693
+  ],
+  "want": [
+   951,
+   693
+  ],
+  "off": 1,
+  "deg": 14.5,
+  "under": [
+   [
+    "Vilnius",
+    22,
+    5
+   ],
+   [
+    "Trakai",
+    24,
+    2
+   ],
+   [
+    "Mogilev",
+    24,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Polotsk",
+   31
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "forest"
+ },
+ {
+  "sett": "Lviv",
+  "prov": "Lviv_Province",
+  "imp": 3,
+  "now": [
+   870,
+   645
+  ],
+  "want": [
+   867,
+   647
+  ],
+  "off": 4,
+  "deg": 14.5,
+  "under": [
+   [
+    "Lublin",
+    12,
+    3
+   ],
+   [
+    "Przemysl",
+    13,
+    2
+   ],
+   [
+    "Radom",
+    15,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Plock",
+   30
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Halych",
+  "prov": "Halych_Province",
+  "imp": 4,
+  "now": [
+   906,
+   637
+  ],
+  "want": [
+   900,
+   635
+  ],
+  "off": 6,
+  "deg": 14.5,
+  "under": [
+   [
+    "Volodymyr",
+    12,
+    3
+   ],
+   [
+    "Lutsk",
+    14,
+    2
+   ],
+   [
+    "Przemysl",
+    16,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Mensk",
+   28
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Prague",
+  "prov": "Prague_Province",
+  "imp": 5,
+  "now": [
+   762,
+   637
+  ],
+  "want": [
+   761,
+   637
+  ],
+  "off": 1,
+  "deg": 14.3,
+  "under": [
+   [
+    "Kutna Hora",
+    7,
+    2
+   ],
+   [
+    "Pilsen",
+    11,
+    1
+   ],
+   [
+    "Dresden",
+    16,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Bratislava",
+   27
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Bratislava",
+  "prov": "Bratislava_Province",
+  "imp": 3,
+  "now": [
+   788,
+   637
+  ],
+  "want": [
+   801,
+   610
+  ],
+  "off": 30,
+  "deg": 14.4,
+  "under": [
+   [
+    "Kutna Hora",
+    10,
+    2
+   ],
+   [
+    "Olomouc",
+    11,
+    2
+   ],
+   [
+    "Brno",
+    12,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Vienna",
+   13
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Sopron",
+  "prov": "Sopron_Province",
+  "imp": 1,
+  "now": [
+   802,
+   591
+  ],
+  "want": [
+   793,
+   603
+  ],
+  "off": 15,
+  "deg": 14.4,
+  "under": [
+   [
+    "Szekesfehervar",
+    13,
+    3
+   ],
+   [
+    "Pecs",
+    15,
+    2
+   ],
+   [
+    "Graz",
+    17,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Vienna",
+   14
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Esztergom",
+  "prov": "Esztergom_Province",
+  "imp": 4,
+  "now": [
+   826,
+   607
+  ],
+  "want": [
+   824,
+   605
+  ],
+  "off": 3,
+  "deg": 14.4,
+  "under": [
+   [
+    "Pest",
+    6,
+    3
+   ],
+   [
+    "Nitra",
+    9,
+    2
+   ],
+   [
+    "Szekesfehervar",
+    12,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Munkacs",
+   19
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Kassa",
+  "prov": "Kassa_Province",
+  "imp": 2,
+  "now": [
+   860,
+   617
+  ],
+  "want": [
+   861,
+   619
+  ],
+  "off": 2,
+  "deg": 14.5,
+  "under": [
+   [
+    "Eger",
+    13,
+    1
+   ],
+   [
+    "Munkacs",
+    15,
+    1
+   ],
+   [
+    "Debrecen",
+    16,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Lviv",
+   28
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Munkacs",
+  "prov": "Munkacs_Province",
+  "imp": 1,
+  "now": [
+   814,
+   621
+  ],
+  "want": [
+   882,
+   614
+  ],
+  "off": 69,
+  "deg": 14.5,
+  "under": [
+   [
+    "Trencin",
+    0,
+    1
+   ],
+   [
+    "Nitra",
+    9,
+    2
+   ],
+   [
+    "Olomouc",
+    13,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Kassa",
+   22
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Varad",
+  "prov": "Varad_Province",
+  "imp": 2,
+  "now": [
+   872,
+   591
+  ],
+  "want": [
+   871,
+   595
+  ],
+  "off": 4,
+  "deg": 14.5,
+  "under": [
+   [
+    "Debrecen",
+    11,
+    1
+   ],
+   [
+    "Kolozsvar",
+    16,
+    2
+   ],
+   [
+    "Temesvar",
+    17,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Kassa",
+   24
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Szeged",
+  "prov": "Szeged_Province",
+  "imp": 2,
+  "now": [
+   838,
+   577
+  ],
+  "want": [
+   846,
+   583
+  ],
+  "off": 10,
+  "deg": 14.4,
+  "under": [
+   [
+    "Pecs",
+    14,
+    2
+   ],
+   [
+    "Temesvar",
+    16,
+    2
+   ],
+   [
+    "Belgrade",
+    17,
+    4
+   ]
+  ],
+  "nearest_to_real": [
+   "Belgrade",
+   22
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Brasov",
+  "prov": "Brasov_Province",
+  "imp": 2,
+  "now": [
+   924,
+   577
+  ],
+  "want": [
+   925,
+   574
+  ],
+  "off": 3,
+  "deg": 14.4,
+  "under": [
+   [
+    "Targoviste",
+    13,
+    3
+   ],
+   [
+    "Sibiu",
+    14,
+    2
+   ],
+   [
+    "Gyulafehervar",
+    20,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Targoviste",
+   15
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Targoviste",
+  "prov": "Targoviste_Province",
+  "imp": 3,
+  "now": [
+   932,
+   561
+  ],
+  "want": [
+   922,
+   564
+  ],
+  "off": 11,
+  "deg": 14.4,
+  "under": [
+   [
+    "Brasov",
+    15,
+    2
+   ],
+   [
+    "Tarnovo",
+    24,
+    4
+   ],
+   [
+    "Sibiu",
+    26,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Brasov",
+   13
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Baia",
+  "prov": "Baia_Province",
+  "imp": 2,
+  "now": [
+   954,
+   599
+  ],
+  "want": [
+   933,
+   600
+  ],
+  "off": 21,
+  "deg": 14.4,
+  "under": [
+   [
+    "Iasi",
+    3,
+    2
+   ],
+   [
+    "Suceava",
+    15,
+    3
+   ],
+   [
+    "Kamianets",
+    22,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Brasov",
+   25
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "forest"
+ },
+ {
+  "sett": "Zagreb",
+  "prov": "Zagreb_Province",
+  "imp": 3,
+  "now": [
+   782,
+   577
+  ],
+  "want": [
+   786,
+   576
+  ],
+  "off": 4,
+  "deg": 14.4,
+  "under": [
+   [
+    "Ljubljana",
+    12,
+    1
+   ],
+   [
+    "Graz",
+    18,
+    2
+   ],
+   [
+    "Trieste",
+    20,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Sopron",
+   22
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Zara",
+  "prov": "Zara_Province",
+  "imp": 3,
+  "now": [
+   786,
+   545
+  ],
+  "want": [
+   775,
+   552
+  ],
+  "off": 13,
+  "deg": 14.4,
+  "under": [
+   [
+    "Sibenik",
+    2,
+    1
+   ],
+   [
+    "Split",
+    5,
+    2
+   ],
+   [
+    "Bobovac",
+    24,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Aquileia",
+   24
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Ragusa",
+  "prov": "Ragusa_Province",
+  "imp": 3,
+  "now": [
+   810,
+   535
+  ],
+  "want": [
+   817,
+   531
+  ],
+  "off": 8,
+  "deg": 14.5,
+  "under": [
+   [
+    "Split",
+    15,
+    2
+   ],
+   [
+    "Kotor",
+    15,
+    1
+   ],
+   [
+    "Sarajevo",
+    16,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Bobovac",
+   27
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Bobovac",
+  "prov": "Bobovac_Province",
+  "imp": 1,
+  "now": [
+   813,
+   557
+  ],
+  "want": [
+   818,
+   552
+  ],
+  "off": 7,
+  "deg": 14.4,
+  "under": [
+   [
+    "Sarajevo",
+    11,
+    1
+   ],
+   [
+    "Split",
+    20,
+    2
+   ],
+   [
+    "Sibenik",
+    23,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Ragusa",
+   19
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "slave"
+ },
+ {
+  "sett": "Belgrade",
+  "prov": "Belgrade_Province",
+  "imp": 4,
+  "now": [
+   854,
+   563
+  ],
+  "want": [
+   850,
+   563
+  ],
+  "off": 4,
+  "deg": 14.4,
+  "under": [
+   [
+    "Temesvar",
+    14,
+    2
+   ],
+   [
+    "Szeged",
+    21,
+    2
+   ],
+   [
+    "Nis",
+    25,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Szeged",
+   19
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Vidin",
+  "prov": "Vidin_Province",
+  "imp": 2,
+  "now": [
+   890,
+   557
+  ],
+  "want": [
+   885,
+   550
+  ],
+  "off": 8,
+  "deg": 14.4,
+  "under": [
+   [
+    "Nis",
+    21,
+    2
+   ],
+   [
+    "Sibiu",
+    22,
+    2
+   ],
+   [
+    "Gyulafehervar",
+    24,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Sofia",
+   19
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Sofia",
+  "prov": "Sofia_Province",
+  "imp": 3,
+  "now": [
+   896,
+   535
+  ],
+  "want": [
+   891,
+   532
+  ],
+  "off": 6,
+  "deg": 14.5,
+  "under": [
+   [
+    "Plovdiv",
+    16,
+    2
+   ],
+   [
+    "Vidin",
+    17,
+    2
+   ],
+   [
+    "Nis",
+    19,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Vidin",
+   25
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Nis",
+  "prov": "Nis_Province",
+  "imp": 2,
+  "now": [
+   860,
+   535
+  ],
+  "want": [
+   872,
+   541
+  ],
+  "off": 13,
+  "deg": 14.5,
+  "under": [
+   [
+    "Prizren",
+    11,
+    2
+   ],
+   [
+    "Scopia",
+    14,
+    3
+   ],
+   [
+    "Sofia",
+    24,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Scopia",
+   19
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Scopia",
+  "prov": "Scopia_Province",
+  "imp": 3,
+  "now": [
+   866,
+   523
+  ],
+  "want": [
+   865,
+   521
+  ],
+  "off": 2,
+  "deg": 14.5,
+  "under": [
+   [
+    "Prizren",
+    9,
+    2
+   ],
+   [
+    "Ohrid",
+    16,
+    2
+   ],
+   [
+    "Nis",
+    18,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Nis",
+   14
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "laconum"
+ },
+ {
+  "sett": "Durazzo",
+  "prov": "Durazzo_Province",
+  "imp": 3,
+  "now": [
+   842,
+   511
+  ],
+  "want": [
+   836,
+   511
+  ],
+  "off": 6,
+  "deg": 14.6,
+  "under": [
+   [
+    "Ohrid",
+    10,
+    2
+   ],
+   [
+    "Prizren",
+    16,
+    2
+   ],
+   [
+    "Scopia",
+    20,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Scopia",
+   32
+  ],
+  "real_on_land": false,
+  "level": "town",
+  "owner": "laconum"
+ },
+ {
+  "sett": "Arta",
+  "prov": "Arta_Province",
+  "imp": 2,
+  "now": [
+   858,
+   477
+  ],
+  "want": [
+   858,
+   479
+  ],
+  "off": 2,
+  "deg": 14.6,
+  "under": [
+   [
+    "Ioannina",
+    10,
+    2
+   ],
+   [
+    "Patras",
+    14,
+    1
+   ],
+   [
+    "Larissa",
+    18,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Corinth",
+   32
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Thessalonica",
+  "prov": "Thessalonica_Province",
+  "imp": 5,
+  "now": [
+   884,
+   503
+  ],
+  "want": [
+   886,
+   501
+  ],
+  "off": 3,
+  "deg": 14.6,
+  "under": [
+   [
+    "Larissa",
+    17,
+    2
+   ],
+   [
+    "Ohrid",
+    23,
+    2
+   ],
+   [
+    "Scopia",
+    23,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Scopia",
+   30
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "laconum"
+ },
+ {
+  "sett": "Athens",
+  "prov": "Athens_Province",
+  "imp": 4,
+  "now": [
+   898,
+   463
+  ],
+  "want": [
+   896,
+   462
+  ],
+  "off": 2,
+  "deg": 14.6,
+  "under": [
+   [
+    "Corinth",
+    11,
+    3
+   ],
+   [
+    "Nafplio",
+    14,
+    1
+   ],
+   [
+    "Mistra",
+    22,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Corinth",
+   22
+  ],
+  "real_on_land": false,
+  "level": "large_town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Corinth",
+  "prov": "Corinth_Province",
+  "imp": 3,
+  "now": [
+   876,
+   453
+  ],
+  "want": [
+   886,
+   461
+  ],
+  "off": 13,
+  "deg": 14.5,
+  "under": [
+   [
+    "Mistra",
+    5,
+    2
+   ],
+   [
+    "Nafplio",
+    7,
+    1
+   ],
+   [
+    "Patras",
+    14,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Athens",
+   13
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Iraklion",
+  "prov": "Iraklion_Province",
+  "imp": 3,
+  "now": [
+   916,
+   423
+  ],
+  "want": [
+   917,
+   424
+  ],
+  "off": 1,
+  "deg": 14.4,
+  "under": [
+   [
+    "Chania",
+    12,
+    1
+   ],
+   [
+    "Mistra",
+    40,
+    2
+   ],
+   [
+    "Rhodes",
+    41,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Rhodes",
+   44
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Rhodes",
+  "prov": "Rhodes_Province",
+  "imp": 3,
+  "now": [
+   958,
+   439
+  ],
+  "want": [
+   961,
+   440
+  ],
+  "off": 3,
+  "deg": 14.4,
+  "under": [
+   [
+    "Ephesus",
+    24,
+    1
+   ],
+   [
+    "Smyrna",
+    31,
+    4
+   ],
+   [
+    "Antalya",
+    32,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Smyrna",
+   24
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Adrianople",
+  "prov": "Adrianople_Province",
+  "imp": 4,
+  "now": [
+   938,
+   517
+  ],
+  "want": [
+   938,
+   517
+  ],
+  "off": 0,
+  "deg": 14.5,
+  "under": [
+   [
+    "Rodosto",
+    15,
+    1
+   ],
+   [
+    "Gallipoli",
+    19,
+    2
+   ],
+   [
+    "Plovdiv",
+    21,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Canakkale",
+   24
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "amroth"
+ },
+ {
+  "sett": "Rodosto",
+  "prov": "Rodosto_Province",
+  "imp": 1,
+  "now": [
+   950,
+   539
+  ],
+  "want": [
+   951,
+   506
+  ],
+  "off": 33,
+  "deg": 14.5,
+  "under": [
+   [
+    "Varna",
+    5,
+    2
+   ],
+   [
+    "Tarnovo",
+    19,
+    4
+   ],
+   [
+    "Adrianople",
+    24,
+    4
+   ]
+  ],
+  "nearest_to_real": [
+   "Adrianople",
+   17
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Constantinople",
+  "prov": "Constantinople_Province",
+  "imp": 5,
+  "now": [
+   968,
+   509
+  ],
+  "want": [
+   972,
+   506
+  ],
+  "off": 5,
+  "deg": 14.5,
+  "under": [
+   [
+    "Rodosto",
+    13,
+    1
+   ],
+   [
+    "Bursa",
+    15,
+    4
+   ],
+   [
+    "Nicaea",
+    16,
+    4
+   ]
+  ],
+  "nearest_to_real": [
+   "Nicaea",
+   12
+  ],
+  "real_on_land": true,
+  "level": "large_city",
+  "owner": "amroth"
+ },
+ {
+  "sett": "Nicaea",
+  "prov": "Nicaea_Province",
+  "imp": 4,
+  "now": [
+   982,
+   499
+  ],
+  "want": [
+   982,
+   498
+  ],
+  "off": 1,
+  "deg": 14.4,
+  "under": [
+   [
+    "Bursa",
+    8,
+    4
+   ],
+   [
+    "Constantinople",
+    11,
+    5
+   ],
+   [
+    "Kutahya",
+    16,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Constantinople",
+   18
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "amroth"
+ },
+ {
+  "sett": "Canakkale",
+  "prov": "Canakkale_Province",
+  "imp": 1,
+  "now": [
+   936,
+   493
+  ],
+  "want": [
+   935,
+   494
+  ],
+  "off": 1,
+  "deg": 14.5,
+  "under": [
+   [
+    "Gallipoli",
+    5,
+    2
+   ],
+   [
+    "Rodosto",
+    17,
+    1
+   ],
+   [
+    "Adrianople",
+    23,
+    4
+   ]
+  ],
+  "nearest_to_real": [
+   "Adrianople",
+   23
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "amroth"
+ },
+ {
+  "sett": "Smyrna",
+  "prov": "Smyrna_Province",
+  "imp": 4,
+  "now": [
+   950,
+   461
+  ],
+  "want": [
+   945,
+   469
+  ],
+  "off": 9,
+  "deg": 14.5,
+  "under": [
+   [
+    "Ephesus",
+    2,
+    1
+   ],
+   [
+    "Rhodes",
+    23,
+    3
+   ],
+   [
+    "Isparta",
+    35,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Canakkale",
+   26
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Isparta",
+  "prov": "Isparta_Province",
+  "imp": 1,
+  "now": [
+   988,
+   457
+  ],
+  "want": [
+   994,
+   459
+  ],
+  "off": 7,
+  "deg": 14.4,
+  "under": [
+   [
+    "Antalya",
+    12,
+    2
+   ],
+   [
+    "Alanya",
+    26,
+    1
+   ],
+   [
+    "Kutahya",
+    26,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Iconium",
+   26
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Iconium",
+  "prov": "Iconium_Province",
+  "imp": 4,
+  "now": [
+   1020,
+   461
+  ],
+  "want": [
+   1022,
+   461
+  ],
+  "off": 2,
+  "deg": 14.4,
+  "under": [
+   [
+    "Alanya",
+    19,
+    1
+   ],
+   [
+    "Isparta",
+    21,
+    1
+   ],
+   [
+    "Antalya",
+    23,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Ankara",
+   26
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Ankara",
+  "prov": "Ankara_Province",
+  "imp": 3,
+  "now": [
+   1026,
+   487
+  ],
+  "want": [
+   1027,
+   491
+  ],
+  "off": 4,
+  "deg": 14.4,
+  "under": [
+   [
+    "Iconium",
+    26,
+    4
+   ],
+   [
+    "Kastamonu",
+    27,
+    2
+   ],
+   [
+    "Heraclea",
+    28,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Heraclea",
+   26
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Heraclea",
+  "prov": "Heraclea_Province",
+  "imp": 1,
+  "now": [
+   1007,
+   509
+  ],
+  "want": [
+   1006,
+   511
+  ],
+  "off": 2,
+  "deg": 14.4,
+  "under": [
+   [
+    "Nicaea",
+    22,
+    4
+   ],
+   [
+    "Ankara",
+    23,
+    3
+   ],
+   [
+    "Kastamonu",
+    25,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Nicaea",
+   27
+  ],
+  "real_on_land": false,
+  "level": "village",
+  "owner": "forest"
+ },
+ {
+  "sett": "Sinop",
+  "prov": "Sinop_Province",
+  "imp": 2,
+  "now": [
+   1058,
+   521
+  ],
+  "want": [
+   1059,
+   522
+  ],
+  "off": 2,
+  "deg": 14.4,
+  "under": [
+   [
+    "Kastamonu",
+    16,
+    2
+   ],
+   [
+    "Samsun",
+    17,
+    1
+   ],
+   [
+    "Amasya",
+    21,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Amasya",
+   28
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Samsun",
+  "prov": "Samsun_Province",
+  "imp": 1,
+  "now": [
+   1092,
+   507
+  ],
+  "want": [
+   1076,
+   511
+  ],
+  "off": 16,
+  "deg": 14.4,
+  "under": [
+   [
+    "Amasya",
+    18,
+    2
+   ],
+   [
+    "Sivas",
+    19,
+    3
+   ],
+   [
+    "Trebizond",
+    25,
+    4
+   ]
+  ],
+  "nearest_to_real": [
+   "Sinop",
+   21
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "forest"
+ },
+ {
+  "sett": "Amasya",
+  "prov": "Amasya_Province",
+  "imp": 2,
+  "now": [
+   1060,
+   494
+  ],
+  "want": [
+   1069,
+   502
+  ],
+  "off": 12,
+  "deg": 14.4,
+  "under": [
+   [
+    "Caesarea",
+    20,
+    3
+   ],
+   [
+    "Sivas",
+    21,
+    3
+   ],
+   [
+    "Samsun",
+    21,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Sinop",
+   22
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "slave"
+ },
+ {
+  "sett": "Trebizond",
+  "prov": "Trebizond_Province",
+  "imp": 4,
+  "now": [
+   1124,
+   507
+  ],
+  "want": [
+   1126,
+   508
+  ],
+  "off": 2,
+  "deg": 14.4,
+  "under": [
+   [
+    "Erzurum",
+    24,
+    3
+   ],
+   [
+    "Batumi",
+    25,
+    1
+   ],
+   [
+    "Sivas",
+    33,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Malatya",
+   25
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "eriador"
+ },
+ {
+  "sett": "Caesarea",
+  "prov": "Caesarea_Province",
+  "imp": 3,
+  "now": [
+   1066,
+   475
+  ],
+  "want": [
+   1065,
+   474
+  ],
+  "off": 2,
+  "deg": 14.4,
+  "under": [
+   [
+    "Sis",
+    20,
+    2
+   ],
+   [
+    "Sivas",
+    21,
+    3
+   ],
+   [
+    "Adana",
+    26,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Amasya",
+   21
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Malatya",
+  "prov": "Malatya_Province",
+  "imp": 2,
+  "now": [
+   1108,
+   491
+  ],
+  "want": [
+   1106,
+   469
+  ],
+  "off": 22,
+  "deg": 14.4,
+  "under": [
+   [
+    "Sivas",
+    17,
+    3
+   ],
+   [
+    "Trebizond",
+    21,
+    4
+   ],
+   [
+    "Erzurum",
+    30,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Edessa",
+   17
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Adana",
+  "prov": "Adana_Province",
+  "imp": 2,
+  "now": [
+   1064,
+   449
+  ],
+  "want": [
+   1063,
+   449
+  ],
+  "off": 1,
+  "deg": 14.5,
+  "under": [
+   [
+    "Tarsus",
+    6,
+    2
+   ],
+   [
+    "Sis",
+    8,
+    2
+   ],
+   [
+    "Antioch",
+    14,
+    5
+   ]
+  ],
+  "nearest_to_real": [
+   "Antioch",
+   18
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "forest"
+ },
+ {
+  "sett": "Bitlis",
+  "prov": "Bitlis_Province",
+  "imp": 1,
+  "now": [
+   1164,
+   481
+  ],
+  "want": [
+   1160,
+   471
+  ],
+  "off": 11,
+  "deg": 14.3,
+  "under": [
+   [
+    "Van",
+    14,
+    2
+   ],
+   [
+    "Erzurum",
+    17,
+    3
+   ],
+   [
+    "Kars",
+    23,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Diyarbakir",
+   31
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Yerevan",
+  "prov": "Yerevan_Province",
+  "imp": 3,
+  "now": [
+   1200,
+   495
+  ],
+  "want": [
+   1192,
+   500
+  ],
+  "off": 9,
+  "deg": 14.2,
+  "under": [
+   [
+    "Ganja",
+    19,
+    2
+   ],
+   [
+    "Ani",
+    19,
+    3
+   ],
+   [
+    "Kars",
+    24,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Tbilisi",
+   23
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "eriador"
+ },
+ {
+  "sett": "Kutaisi",
+  "prov": "Kutaisi_Province",
+  "imp": 3,
+  "now": [
+   1158,
+   523
+  ],
+  "want": [
+   1169,
+   528
+  ],
+  "off": 12,
+  "deg": 14.2,
+  "under": [
+   [
+    "Batumi",
+    5,
+    1
+   ],
+   [
+    "Kars",
+    23,
+    2
+   ],
+   [
+    "Ani",
+    27,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Maghas",
+   30
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "eriador"
+ },
+ {
+  "sett": "Tbilisi",
+  "prov": "Tbilisi_Province",
+  "imp": 4,
+  "now": [
+   1202,
+   521
+  ],
+  "want": [
+   1195,
+   520
+  ],
+  "off": 7,
+  "deg": 14.2,
+  "under": [
+   [
+    "Ganja",
+    19,
+    2
+   ],
+   [
+    "Vladikavkaz",
+    19,
+    1
+   ],
+   [
+    "Maghas",
+    21,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Yerevan",
+   26
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "eriador"
+ },
+ {
+  "sett": "Baku",
+  "prov": "Baku_Province",
+  "imp": 2,
+  "now": [
+   1272,
+   499
+  ],
+  "want": [
+   1265,
+   509
+  ],
+  "off": 12,
+  "deg": 13.8,
+  "under": [
+   [
+    "Shirvan",
+    16,
+    1
+   ],
+   [
+    "Shamakhi",
+    23,
+    2
+   ],
+   [
+    "Derbent",
+    40,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Ardabil",
+   26
+  ],
+  "real_on_land": false,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Diyarbakir",
+  "prov": "Diyarbakir_Province",
+  "imp": 3,
+  "now": [
+   1130,
+   463
+  ],
+  "want": [
+   1134,
+   464
+  ],
+  "off": 4,
+  "deg": 14.4,
+  "under": [
+   [
+    "Mardin",
+    12,
+    2
+   ],
+   [
+    "Edessa",
+    16,
+    3
+   ],
+   [
+    "Harran",
+    18,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Edessa",
+   25
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Edessa",
+  "prov": "Edessa_Province",
+  "imp": 3,
+  "now": [
+   1112,
+   453
+  ],
+  "want": [
+   1113,
+   452
+  ],
+  "off": 1,
+  "deg": 14.4,
+  "under": [
+   [
+    "Harran",
+    6,
+    2
+   ],
+   [
+    "Malatya",
+    17,
+    2
+   ],
+   [
+    "Raqqa",
+    18,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Diyarbakir",
+   20
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Antioch",
+  "prov": "Antioch_Province",
+  "imp": 5,
+  "now": [
+   1076,
+   437
+  ],
+  "want": [
+   1075,
+   438
+  ],
+  "off": 1,
+  "deg": 14.4,
+  "under": [
+   [
+    "Latakia",
+    10,
+    2
+   ],
+   [
+    "Aleppo",
+    11,
+    5
+   ],
+   [
+    "Hama",
+    16,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Adana",
+   16
+  ],
+  "real_on_land": true,
+  "level": "city",
+  "owner": "undead"
+ },
+ {
+  "sett": "Aleppo",
+  "prov": "Aleppo_Province",
+  "imp": 5,
+  "now": [
+   1094,
+   443
+  ],
+  "want": [
+   1090,
+   438
+  ],
+  "off": 7,
+  "deg": 14.4,
+  "under": [
+   [
+    "Antioch",
+    16,
+    5
+   ],
+   [
+    "Edessa",
+    18,
+    3
+   ],
+   [
+    "Harran",
+    18,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Antioch",
+   14
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "undead"
+ },
+ {
+  "sett": "Tortosa",
+  "prov": "Tortosa_Province",
+  "imp": 2,
+  "now": [
+   1072,
+   419
+  ],
+  "want": [
+   1072,
+   419
+  ],
+  "off": 0,
+  "deg": 14.5,
+  "under": [
+   [
+    "Tripoli (Lebanon)",
+    7,
+    3
+   ],
+   [
+    "Latakia",
+    9,
+    2
+   ],
+   [
+    "Homs",
+    10,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Antioch",
+   19
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Damascus",
+  "prov": "Damascus_Province",
+  "imp": 5,
+  "now": [
+   1086,
+   405
+  ],
+  "want": [
+   1078,
+   399
+  ],
+  "off": 10,
+  "deg": 14.5,
+  "under": [
+   [
+    "Homs",
+    12,
+    3
+   ],
+   [
+    "Tripoli (Lebanon)",
+    15,
+    3
+   ],
+   [
+    "Beirut",
+    16,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Acre",
+   18
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Acre",
+  "prov": "Acre_Province",
+  "imp": 4,
+  "now": [
+   1062,
+   391
+  ],
+  "want": [
+   1061,
+   390
+  ],
+  "off": 2,
+  "deg": 14.6,
+  "under": [
+   [
+    "Tyre",
+    4,
+    2
+   ],
+   [
+    "Tiberias",
+    5,
+    1
+   ],
+   [
+    "Beirut",
+    14,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Jerusalem",
+   17
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "imperium"
+ },
+ {
+  "sett": "Jerusalem",
+  "prov": "Jerusalem_Province",
+  "imp": 5,
+  "now": [
+   1060,
+   373
+  ],
+  "want": [
+   1063,
+   373
+  ],
+  "off": 4,
+  "deg": 14.6,
+  "under": [
+   [
+    "Hebron",
+    4,
+    1
+   ],
+   [
+    "Ascalon",
+    5,
+    2
+   ],
+   [
+    "Gaza",
+    7,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Acre",
+   18
+  ],
+  "real_on_land": true,
+  "level": "large_city",
+  "owner": "imperium"
+ },
+ {
+  "sett": "Gaza",
+  "prov": "Gaza_Province",
+  "imp": 2,
+  "now": [
+   1046,
+   363
+  ],
+  "want": [
+   1052,
+   370
+  ],
+  "off": 9,
+  "deg": 14.5,
+  "under": [
+   [
+    "Ascalon",
+    11,
+    2
+   ],
+   [
+    "Hebron",
+    15,
+    1
+   ],
+   [
+    "Jerusalem",
+    18,
+    5
+   ]
+  ],
+  "nearest_to_real": [
+   "Jerusalem",
+   9
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "imperium"
+ },
+ {
+  "sett": "Kerak",
+  "prov": "Kerak_Province",
+  "imp": 2,
+  "now": [
+   1074,
+   359
+  ],
+  "want": [
+   1069,
+   366
+  ],
+  "off": 8,
+  "deg": 14.3,
+  "under": [
+   [
+    "Petra",
+    9,
+    1
+   ],
+   [
+    "Hebron",
+    17,
+    1
+   ],
+   [
+    "Amman",
+    18,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Jerusalem",
+   12
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Al_Aqaba",
+  "prov": "Al_Aqaba_Province",
+  "imp": 1,
+  "now": [
+   1062,
+   343
+  ],
+  "want": [
+   1057,
+   341
+  ],
+  "off": 6,
+  "deg": 14.1,
+  "under": [
+   [
+    "Petra",
+    10,
+    1
+   ],
+   [
+    "Kerak",
+    22,
+    2
+   ],
+   [
+    "Hebron",
+    27,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Gaza",
+   24
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Nicosia",
+  "prov": "Nicosia_Province",
+  "imp": 3,
+  "now": [
+   1036,
+   423
+  ],
+  "want": [
+   1035,
+   422
+  ],
+  "off": 1,
+  "deg": 14.5,
+  "under": [
+   [
+    "Alanya",
+    26,
+    1
+   ],
+   [
+    "Latakia",
+    28,
+    2
+   ],
+   [
+    "Tortosa",
+    29,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Tortosa",
+   37
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Qarisiya",
+  "prov": "Qarisiya_Province",
+  "imp": 1,
+  "now": [
+   1144,
+   419
+  ],
+  "want": [
+   1137,
+   425
+  ],
+  "off": 9,
+  "deg": 14.3,
+  "under": [
+   [
+    "Rahba",
+    7,
+    1
+   ],
+   [
+    "Anah",
+    13,
+    1
+   ],
+   [
+    "Hit",
+    27,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Edessa",
+   38
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "undead"
+ },
+ {
+  "sett": "Mosul",
+  "prov": "Mosul_Province",
+  "imp": 4,
+  "now": [
+   1174,
+   441
+  ],
+  "want": [
+   1176,
+   442
+  ],
+  "off": 2,
+  "deg": 14.4,
+  "under": [
+   [
+    "Erbil",
+    12,
+    2
+   ],
+   [
+    "Kirkuk",
+    20,
+    1
+   ],
+   [
+    "Takrit",
+    25,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Qarisiya",
+   40
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Baghdad",
+  "prov": "Baghdad_Province",
+  "imp": 5,
+  "now": [
+   1192,
+   401
+  ],
+  "want": [
+   1192,
+   396
+  ],
+  "off": 5,
+  "deg": 14.4,
+  "under": [
+   [
+    "Samarra",
+    10,
+    2
+   ],
+   [
+    "Takrit",
+    16,
+    2
+   ],
+   [
+    "Hit",
+    19,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Kermanshah",
+   44
+  ],
+  "real_on_land": true,
+  "level": "city",
+  "owner": "undead"
+ },
+ {
+  "sett": "Basra",
+  "prov": "Basra_Province",
+  "imp": 4,
+  "now": [
+   1240,
+   355
+  ],
+  "want": [
+   1243,
+   359
+  ],
+  "off": 5,
+  "deg": 14.7,
+  "under": [
+   [
+    "Wasit",
+    36,
+    2
+   ],
+   [
+    "Kufa",
+    48,
+    3
+   ],
+   [
+    "Baghdad",
+    61,
+    5
+   ]
+  ],
+  "nearest_to_real": [
+   "Ahvaz",
+   28
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Tayma",
+  "prov": "Tayma_Province",
+  "imp": 1,
+  "now": [
+   1100,
+   313
+  ],
+  "want": [
+   1107,
+   316
+  ],
+  "off": 8,
+  "deg": 14.0,
+  "under": [
+   [
+    "Khaybar",
+    29,
+    1
+   ],
+   [
+    "Dumat al-Jandal",
+    40,
+    1
+   ],
+   [
+    "Medina",
+    46,
+    5
+   ]
+  ],
+  "nearest_to_real": [
+   "Medina",
+   46
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Medina",
+  "prov": "Medina_Province",
+  "imp": 5,
+  "now": [
+   1118,
+   271
+  ],
+  "want": [
+   1117,
+   275
+  ],
+  "off": 4,
+  "deg": 13.2,
+  "under": [
+   [
+    "Yanbu",
+    20,
+    1
+   ],
+   [
+    "Khaybar",
+    21,
+    1
+   ],
+   [
+    "Jeddah",
+    36,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Mecca",
+   38
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Mecca",
+  "prov": "Mecca_Province",
+  "imp": 5,
+  "now": [
+   1120,
+   237
+  ],
+  "want": [
+   1110,
+   255
+  ],
+  "off": 21,
+  "deg": 10.2,
+  "under": [
+   [
+    "Sadah",
+    26,
+    1
+   ],
+   [
+    "Najran",
+    28,
+    1
+   ],
+   [
+    "Taif",
+    33,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Medina",
+   18
+  ],
+  "real_on_land": false,
+  "level": "large_town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Al-Mu'miniya",
+  "prov": "Al-Mu'miniya_Province",
+  "imp": 2,
+  "now": [
+   1270,
+   283
+  ],
+  "want": [
+   1269,
+   297
+  ],
+  "off": 14,
+  "deg": 12.7,
+  "under": [
+   [
+    "Hajar (Hofuf)",
+    16,
+    2
+   ],
+   [
+    "Qatif",
+    32,
+    1
+   ],
+   [
+    "Sharjah",
+    69,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Shiraz",
+   63
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Sharjah",
+  "prov": "Sharjah_Province",
+  "imp": 1,
+  "now": [
+   1354,
+   283
+  ],
+  "want": [
+   1346,
+   255
+  ],
+  "off": 29,
+  "deg": 10.8,
+  "under": [
+   [
+    "Hormuz",
+    28,
+    2
+   ],
+   [
+    "Sohar",
+    58,
+    2
+   ],
+   [
+    "Muscat",
+    68,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Zafar",
+   57
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Zabid",
+  "prov": "Zabid_Province",
+  "imp": 2,
+  "now": [
+   1121,
+   216
+  ],
+  "want": [
+   1138,
+   210
+  ],
+  "off": 18,
+  "deg": 12.1,
+  "under": [
+   [
+    "Mocha",
+    19,
+    1
+   ],
+   [
+    "Taizz",
+    25,
+    1
+   ],
+   [
+    "Sanaa",
+    26,
+    4
+   ]
+  ],
+  "nearest_to_real": [
+   "Sanaa",
+   15
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "harad"
+ },
+ {
+  "sett": "Sanaa",
+  "prov": "Sanaa_Province",
+  "imp": 4,
+  "now": [
+   1150,
+   219
+  ],
+  "want": [
+   1131,
+   223
+  ],
+  "off": 20,
+  "deg": 15.8,
+  "under": [
+   [
+    "Taizz",
+    32,
+    1
+   ],
+   [
+    "Zabid",
+    33,
+    2
+   ],
+   [
+    "Sadah",
+    34,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Zabid",
+   12
+  ],
+  "real_on_land": false,
+  "level": "town",
+  "owner": "harad"
+ },
+ {
+  "sett": "Aden",
+  "prov": "Aden_Province",
+  "imp": 3,
+  "now": [
+   1165,
+   192
+  ],
+  "want": [
+   1133,
+   207
+  ],
+  "off": 35,
+  "deg": 14.8,
+  "under": [
+   [
+    "Mukalla",
+    58,
+    1
+   ],
+   [
+    "Shihr",
+    63,
+    1
+   ],
+   [
+    "Taizz",
+    77,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Zabid",
+   15
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "harad"
+ },
+ {
+  "sett": "Shibam",
+  "prov": "Shibam_Province",
+  "imp": 2,
+  "now": [
+   1212,
+   210
+  ],
+  "want": [
+   1229,
+   211
+  ],
+  "off": 17,
+  "deg": 13.4,
+  "under": [
+   [
+    "Mukalla",
+    22,
+    1
+   ],
+   [
+    "Shihr",
+    26,
+    1
+   ],
+   [
+    "Sanaa",
+    46,
+    4
+   ]
+  ],
+  "nearest_to_real": [
+   "Shihr",
+   7
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "harad"
+ },
+ {
+  "sett": "Shihr",
+  "prov": "Shihr_Province",
+  "imp": 1,
+  "now": [
+   1234,
+   206
+  ],
+  "want": [
+   1248,
+   195
+  ],
+  "off": 18,
+  "deg": 17.7,
+  "under": [
+   [
+    "Shibam",
+    12,
+    2
+   ],
+   [
+    "Mukalla",
+    22,
+    1
+   ],
+   [
+    "Qishn",
+    41,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Shibam",
+   40
+  ],
+  "real_on_land": false,
+  "level": "village",
+  "owner": "harad"
+ },
+ {
+  "sett": "Qishn",
+  "prov": "Qishn_Province",
+  "imp": 1,
+  "now": [
+   1288,
+   194
+  ],
+  "want": [
+   1281,
+   200
+  ],
+  "off": 9,
+  "deg": 12.7,
+  "under": [
+   [
+    "Shihr",
+    32,
+    1
+   ],
+   [
+    "Mukalla",
+    38,
+    1
+   ],
+   [
+    "Zafar",
+    41,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Shihr",
+   48
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "harad"
+ },
+ {
+  "sett": "Zafar",
+  "prov": "Zafar_Province",
+  "imp": 2,
+  "now": [
+   1338,
+   198
+  ],
+  "want": [
+   1326,
+   197
+  ],
+  "off": 12,
+  "deg": 16.6,
+  "under": [
+   [
+    "Qishn",
+    60,
+    1
+   ],
+   [
+    "Shihr",
+    95,
+    1
+   ],
+   [
+    "Nizwa",
+    99,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Qishn",
+   38
+  ],
+  "real_on_land": false,
+  "level": "town",
+  "owner": "harad"
+ },
+ {
+  "sett": "Sur",
+  "prov": "Sur_Province",
+  "imp": 2,
+  "now": [
+   1403,
+   214
+  ],
+  "want": [
+   1414,
+   255
+  ],
+  "off": 42,
+  "deg": 12.3,
+  "under": [
+   [
+    "Nizwa",
+    55,
+    1
+   ],
+   [
+    "Zafar",
+    56,
+    2
+   ],
+   [
+    "Muscat",
+    62,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Kech",
+   46
+  ],
+  "real_on_land": false,
+  "level": "village",
+  "owner": "harad"
+ },
+ {
+  "sett": "Cairo",
+  "prov": "Cairo_Province",
+  "imp": 5,
+  "now": [
+   1004,
+   347
+  ],
+  "want": [
+   1005,
+   348
+  ],
+  "off": 2,
+  "deg": 14.4,
+  "under": [
+   [
+    "Fustat",
+    1,
+    2
+   ],
+   [
+    "Faiyum",
+    10,
+    1
+   ],
+   [
+    "Damietta",
+    23,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Damietta",
+   22
+  ],
+  "real_on_land": true,
+  "level": "city",
+  "owner": "undead"
+ },
+ {
+  "sett": "Alexandria",
+  "prov": "Alexandria_Province",
+  "imp": 5,
+  "now": [
+   988,
+   363
+  ],
+  "want": [
+   985,
+   365
+  ],
+  "off": 4,
+  "deg": 14.5,
+  "under": [
+   [
+    "Rosetta",
+    6,
+    1
+   ],
+   [
+    "Cairo",
+    20,
+    5
+   ],
+   [
+    "Fustat",
+    21,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Cairo",
+   26
+  ],
+  "real_on_land": false,
+  "level": "large_town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Damietta",
+  "prov": "Damietta_Province",
+  "imp": 3,
+  "now": [
+   1012,
+   369
+  ],
+  "want": [
+   1013,
+   368
+  ],
+  "off": 2,
+  "deg": 14.5,
+  "under": [
+   [
+    "Rosetta",
+    16,
+    1
+   ],
+   [
+    "Cairo",
+    22,
+    5
+   ],
+   [
+    "Alexandria",
+    23,
+    5
+   ]
+  ],
+  "nearest_to_real": [
+   "Cairo",
+   23
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Luxor",
+  "prov": "Luxor_Province",
+  "imp": 2,
+  "now": [
+   1024,
+   287
+  ],
+  "want": [
+   1021,
+   288
+  ],
+  "off": 3,
+  "deg": 13.9,
+  "under": [
+   [
+    "Qus",
+    4,
+    1
+   ],
+   [
+    "Aswan",
+    21,
+    2
+   ],
+   [
+    "Asyut",
+    30,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Cairo",
+   61
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Tobruk",
+  "prov": "Tobruk_Province",
+  "imp": 1,
+  "now": [
+   937,
+   369
+  ],
+  "want": [
+   901,
+   376
+  ],
+  "off": 37,
+  "deg": 14.3,
+  "under": [
+   [
+    "Alexandria",
+    42,
+    5
+   ],
+   [
+    "Rosetta",
+    48,
+    1
+   ],
+   [
+    "Derna",
+    50,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Iraklion",
+   49
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "undead"
+ },
+ {
+  "sett": "Benghazi",
+  "prov": "Benghazi_Province",
+  "imp": 2,
+  "now": [
+   846,
+   377
+  ],
+  "want": [
+   863,
+   373
+  ],
+  "off": 17,
+  "deg": 15.2,
+  "under": [
+   [
+    "Barca",
+    25,
+    1
+   ],
+   [
+    "Ajdabiya",
+    29,
+    1
+   ],
+   [
+    "Sirte",
+    35,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Sirte",
+   52
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "undead"
+ },
+ {
+  "sett": "Sirte",
+  "prov": "Sirte_Province",
+  "imp": 1,
+  "now": [
+   812,
+   361
+  ],
+  "want": [
+   796,
+   364
+  ],
+  "off": 17,
+  "deg": 14.4,
+  "under": [
+   [
+    "Ajdabiya",
+    31,
+    1
+   ],
+   [
+    "Benghazi",
+    33,
+    2
+   ],
+   [
+    "Barca",
+    45,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Benghazi",
+   52
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "undead"
+ },
+ {
+  "sett": "Tripoli",
+  "prov": "Tripoli_Province",
+  "imp": 4,
+  "now": [
+   746,
+   389
+  ],
+  "want": [
+   751,
+   385
+  ],
+  "off": 6,
+  "deg": 15.1,
+  "under": [
+   [
+    "Leptis",
+    19,
+    1
+   ],
+   [
+    "Sfax",
+    36,
+    1
+   ],
+   [
+    "Gabes",
+    37,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Al-Mahdiya",
+   53
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Al-Mahdiya",
+  "prov": "Al-Mahdiya_Province",
+  "imp": 3,
+  "now": [
+   710,
+   419
+  ],
+  "want": [
+   714,
+   426
+  ],
+  "off": 8,
+  "deg": 14.5,
+  "under": [
+   [
+    "Sfax",
+    4,
+    1
+   ],
+   [
+    "Sousse",
+    12,
+    1
+   ],
+   [
+    "Kairouan",
+    13,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Tunis",
+   20
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Tunis",
+  "prov": "Tunis_Province",
+  "imp": 5,
+  "now": [
+   702,
+   443
+  ],
+  "want": [
+   700,
+   445
+  ],
+  "off": 2,
+  "deg": 14.6,
+  "under": [
+   [
+    "Bizerte",
+    10,
+    1
+   ],
+   [
+    "Sousse",
+    13,
+    1
+   ],
+   [
+    "Kairouan",
+    15,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Al-Mahdiya",
+   28
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Beleb_el_Anab",
+  "prov": "Beleb_el_Anab_Province",
+  "imp": 2,
+  "now": [
+   662,
+   449
+  ],
+  "want": [
+   667,
+   446
+  ],
+  "off": 6,
+  "deg": 14.5,
+  "under": [
+   [
+    "Constantine",
+    14,
+    2
+   ],
+   [
+    "Bejaia",
+    27,
+    2
+   ],
+   [
+    "Bizerte",
+    29,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Tunis",
+   35
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "undead"
+ },
+ {
+  "sett": "Algiers",
+  "prov": "Algiers_Province",
+  "imp": 4,
+  "now": [
+   600,
+   445
+  ],
+  "want": [
+   599,
+   445
+  ],
+  "off": 1,
+  "deg": 14.4,
+  "under": [
+   [
+    "Bejaia",
+    23,
+    2
+   ],
+   [
+    "Constantine",
+    41,
+    2
+   ],
+   [
+    "Palma",
+    41,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Palma",
+   40
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Oran",
+  "prov": "Oran_Province",
+  "imp": 3,
+  "now": [
+   548,
+   429
+  ],
+  "want": [
+   546,
+   431
+  ],
+  "off": 3,
+  "deg": 14.3,
+  "under": [
+   [
+    "Tlemcen",
+    14,
+    3
+   ],
+   [
+    "Melilla",
+    29,
+    1
+   ],
+   [
+    "Almeria",
+    29,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Murcia",
+   33
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Melilla",
+  "prov": "Melilla_Province",
+  "imp": 1,
+  "now": [
+   512,
+   423
+  ],
+  "want": [
+   513,
+   426
+  ],
+  "off": 3,
+  "deg": 14.3,
+  "under": [
+   [
+    "Taza",
+    17,
+    1
+   ],
+   [
+    "Tlemcen",
+    20,
+    3
+   ],
+   [
+    "Almeria",
+    26,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Granada",
+   24
+  ],
+  "real_on_land": false,
+  "level": "town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Fes",
+  "prov": "Fes_Province",
+  "imp": 5,
+  "now": [
+   482,
+   415
+  ],
+  "want": [
+   482,
+   407
+  ],
+  "off": 8,
+  "deg": 14.4,
+  "under": [
+   [
+    "Meknes",
+    12,
+    2
+   ],
+   [
+    "Taza",
+    13,
+    1
+   ],
+   [
+    "Ceuta",
+    19,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Cadiz",
+   32
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Marrakesh",
+  "prov": "Marrakesh_Province",
+  "imp": 5,
+  "now": [
+   434,
+   377
+  ],
+  "want": [
+   440,
+   384
+  ],
+  "off": 9,
+  "deg": 13.4,
+  "under": [
+   [
+    "Aghmat",
+    8,
+    1
+   ],
+   [
+    "Agadir",
+    16,
+    1
+   ],
+   [
+    "Rabat",
+    44,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Fes",
+   52
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "undead"
+ },
+ {
+  "sett": "Lisbon",
+  "prov": "Lisbon_Province",
+  "imp": 5,
+  "now": [
+   422,
+   475
+  ],
+  "want": [
+   426,
+   475
+  ],
+  "off": 4,
+  "deg": 14.4,
+  "under": [
+   [
+    "Evora",
+    17,
+    1
+   ],
+   [
+    "Coimbra",
+    24,
+    3
+   ],
+   [
+    "Silves",
+    24,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Silves",
+   25
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "noldor"
+ },
+ {
+  "sett": "Silves",
+  "prov": "Silves_Province",
+  "imp": 2,
+  "now": [
+   438,
+   453
+  ],
+  "want": [
+   432,
+   454
+  ],
+  "off": 6,
+  "deg": 14.5,
+  "under": [
+   [
+    "Evora",
+    21,
+    1
+   ],
+   [
+    "Cadiz",
+    22,
+    2
+   ],
+   [
+    "Seville",
+    24,
+    5
+   ]
+  ],
+  "nearest_to_real": [
+   "Lisbon",
+   23
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "noldor"
+ },
+ {
+  "sett": "Oporto",
+  "prov": "Oporto_Province",
+  "imp": 3,
+  "now": [
+   432,
+   511
+  ],
+  "want": [
+   431,
+   510
+  ],
+  "off": 2,
+  "deg": 14.5,
+  "under": [
+   [
+    "Braga",
+    4,
+    2
+   ],
+   [
+    "Coimbra",
+    15,
+    3
+   ],
+   [
+    "Santiago",
+    24,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Braga",
+   24
+  ],
+  "real_on_land": false,
+  "level": "town",
+  "owner": "noldor"
+ },
+ {
+  "sett": "Braga",
+  "prov": "Braga_Province",
+  "imp": 2,
+  "now": [
+   434,
+   533
+  ],
+  "want": [
+   434,
+   516
+  ],
+  "off": 17,
+  "deg": 14.4,
+  "under": [
+   [
+    "Santiago",
+    2,
+    3
+   ],
+   [
+    "Oporto",
+    23,
+    3
+   ],
+   [
+    "Oviedo",
+    28,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Oporto",
+   5
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "noldor"
+ },
+ {
+  "sett": "Leon",
+  "prov": "Leon_Province",
+  "imp": 4,
+  "now": [
+   474,
+   529
+  ],
+  "want": [
+   475,
+   530
+  ],
+  "off": 2,
+  "deg": 14.4,
+  "under": [
+   [
+    "Oviedo",
+    12,
+    2
+   ],
+   [
+    "Valladolid",
+    16,
+    2
+   ],
+   [
+    "Burgos",
+    21,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Salamanca",
+   23
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Salamanca",
+  "prov": "Salamanca_Province",
+  "imp": 2,
+  "now": [
+   474,
+   507
+  ],
+  "want": [
+   474,
+   507
+  ],
+  "off": 1,
+  "deg": 14.5,
+  "under": [
+   [
+    "Avila",
+    12,
+    1
+   ],
+   [
+    "Valladolid",
+    14,
+    2
+   ],
+   [
+    "Segovia",
+    17,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Leon",
+   22
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "arnor"
+ },
+ {
+  "sett": "Toledo",
+  "prov": "Toledo_Province",
+  "imp": 5,
+  "now": [
+   498,
+   493
+  ],
+  "want": [
+   498,
+   490
+  ],
+  "off": 3,
+  "deg": 14.5,
+  "under": [
+   [
+    "Madrid",
+    6,
+    3
+   ],
+   [
+    "Avila",
+    11,
+    1
+   ],
+   [
+    "Segovia",
+    13,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Madrid",
+   19
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "arnor"
+ },
+ {
+  "sett": "Madrid",
+  "prov": "Madrid_Province",
+  "imp": 3,
+  "now": [
+   514,
+   501
+  ],
+  "want": [
+   502,
+   498
+  ],
+  "off": 12,
+  "deg": 14.5,
+  "under": [
+   [
+    "Cuenca",
+    11,
+    1
+   ],
+   [
+    "Segovia",
+    14,
+    1
+   ],
+   [
+    "Toledo",
+    16,
+    5
+   ]
+  ],
+  "nearest_to_real": [
+   "Toledo",
+   7
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Burgos",
+  "prov": "Burgos_Province",
+  "imp": 3,
+  "now": [
+   502,
+   525
+  ],
+  "want": [
+   503,
+   526
+  ],
+  "off": 1,
+  "deg": 14.4,
+  "under": [
+   [
+    "Valladolid",
+    14,
+    2
+   ],
+   [
+    "Segovia",
+    20,
+    1
+   ],
+   [
+    "Leon",
+    20,
+    4
+   ]
+  ],
+  "nearest_to_real": [
+   "Madrid",
+   27
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Pamplona",
+  "prov": "Pamplona_Province",
+  "imp": 3,
+  "now": [
+   532,
+   531
+  ],
+  "want": [
+   533,
+   532
+  ],
+  "off": 2,
+  "deg": 14.4,
+  "under": [
+   [
+    "Bayonne",
+    11,
+    1
+   ],
+   [
+    "Huesca",
+    16,
+    1
+   ],
+   [
+    "Zaragoza",
+    17,
+    4
+   ]
+  ],
+  "nearest_to_real": [
+   "Zaragoza",
+   27
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Zaragoza",
+  "prov": "Zaragoza_Province",
+  "imp": 4,
+  "now": [
+   556,
+   519
+  ],
+  "want": [
+   543,
+   516
+  ],
+  "off": 13,
+  "deg": 14.4,
+  "under": [
+   [
+    "Huesca",
+    6,
+    1
+   ],
+   [
+    "Lleida",
+    8,
+    1
+   ],
+   [
+    "Tortosa (Spain)",
+    16,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Pamplona",
+   19
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Barcelona",
+  "prov": "Barcelona_Province",
+  "imp": 5,
+  "now": [
+   592,
+   517
+  ],
+  "want": [
+   588,
+   512
+  ],
+  "off": 7,
+  "deg": 14.4,
+  "under": [
+   [
+    "Girona",
+    5,
+    1
+   ],
+   [
+    "Lleida",
+    20,
+    1
+   ],
+   [
+    "Carcassonne",
+    21,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Palma",
+   28
+  ],
+  "real_on_land": false,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Valencia",
+  "prov": "Valencia_Province",
+  "imp": 4,
+  "now": [
+   548,
+   487
+  ],
+  "want": [
+   551,
+   484
+  ],
+  "off": 4,
+  "deg": 14.5,
+  "under": [
+   [
+    "Albacete",
+    17,
+    1
+   ],
+   [
+    "Cuenca",
+    18,
+    1
+   ],
+   [
+    "Tortosa (Spain)",
+    21,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Murcia",
+   24
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Palma",
+  "prov": "Palma_Province",
+  "imp": 2,
+  "now": [
+   596,
+   485
+  ],
+  "want": [
+   594,
+   486
+  ],
+  "off": 2,
+  "deg": 14.4,
+  "under": [
+   [
+    "Barcelona",
+    28,
+    5
+   ],
+   [
+    "Tortosa (Spain)",
+    31,
+    1
+   ],
+   [
+    "Valencia",
+    35,
+    4
+   ]
+  ],
+  "nearest_to_real": [
+   "Barcelona",
+   31
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Murcia",
+  "prov": "Murcia_Province",
+  "imp": 2,
+  "now": [
+   540,
+   463
+  ],
+  "want": [
+   540,
+   463
+  ],
+  "off": 0,
+  "deg": 14.5,
+  "under": [
+   [
+    "Cartagena",
+    6,
+    1
+   ],
+   [
+    "Albacete",
+    17,
+    1
+   ],
+   [
+    "Almeria",
+    23,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Valencia",
+   25
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Granada",
+  "prov": "Granada_Province",
+  "imp": 5,
+  "now": [
+   508,
+   449
+  ],
+  "want": [
+   504,
+   452
+  ],
+  "off": 5,
+  "deg": 14.5,
+  "under": [
+   [
+    "Almeria",
+    10,
+    2
+   ],
+   [
+    "Jaen",
+    12,
+    1
+   ],
+   [
+    "Malaga",
+    14,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Cordoba",
+   21
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Cordoba",
+  "prov": "Cordoba_Province",
+  "imp": 5,
+  "now": [
+   484,
+   459
+  ],
+  "want": [
+   488,
+   462
+  ],
+  "off": 5,
+  "deg": 14.4,
+  "under": [
+   [
+    "Seville",
+    11,
+    5
+   ],
+   [
+    "Jaen",
+    14,
+    1
+   ],
+   [
+    "Malaga",
+    15,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Granada",
+   24
+  ],
+  "real_on_land": true,
+  "level": "city",
+  "owner": "arnor"
+ },
+ {
+  "sett": "Seville",
+  "prov": "Seville_Province",
+  "imp": 5,
+  "now": [
+   460,
+   477
+  ],
+  "want": [
+   470,
+   455
+  ],
+  "off": 24,
+  "deg": 14.5,
+  "under": [
+   [
+    "Badajoz",
+    3,
+    2
+   ],
+   [
+    "Merida",
+    4,
+    1
+   ],
+   [
+    "Evora",
+    15,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Cordoba",
+   15
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "arnor"
+ },
+ {
+  "sett": "Cadiz",
+  "prov": "Cadiz_Province",
+  "imp": 2,
+  "now": [
+   475,
+   438
+  ],
+  "want": [
+   465,
+   443
+  ],
+  "off": 12,
+  "deg": 14.5,
+  "under": [
+   [
+    "Ceuta",
+    5,
+    2
+   ],
+   [
+    "Tangier",
+    7,
+    2
+   ],
+   [
+    "Malaga",
+    15,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Cordoba",
+   25
+  ],
+  "real_on_land": false,
+  "level": "village",
+  "owner": "slave"
+ },
+ {
+  "sett": "Paris",
+  "prov": "Paris_Province",
+  "imp": 5,
+  "now": [
+   586,
+   619
+  ],
+  "want": [
+   589,
+   619
+  ],
+  "off": 3,
+  "deg": 14.3,
+  "under": [
+   [
+    "Rouen",
+    12,
+    3
+   ],
+   [
+    "Orleans",
+    14,
+    3
+   ],
+   [
+    "Amiens",
+    15,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Orleans",
+   18
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "eldar"
+ },
+ {
+  "sett": "Rheims",
+  "prov": "Rheims_Province",
+  "imp": 3,
+  "now": [
+   610,
+   627
+  ],
+  "want": [
+   613,
+   625
+  ],
+  "off": 4,
+  "deg": 14.4,
+  "under": [
+   [
+    "Amiens",
+    16,
+    2
+   ],
+   [
+    "Paris",
+    16,
+    5
+   ],
+   [
+    "Troyes",
+    16,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Metz",
+   25
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Orleans",
+  "prov": "Orleans_Province",
+  "imp": 3,
+  "now": [
+   588,
+   601
+  ],
+  "want": [
+   583,
+   605
+  ],
+  "off": 6,
+  "deg": 14.3,
+  "under": [
+   [
+    "Bourges",
+    8,
+    2
+   ],
+   [
+    "Tours",
+    15,
+    2
+   ],
+   [
+    "Paris",
+    18,
+    5
+   ]
+  ],
+  "nearest_to_real": [
+   "Paris",
+   14
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Metz",
+  "prov": "Metz_Province",
+  "imp": 3,
+  "now": [
+   638,
+   625
+  ],
+  "want": [
+   644,
+   623
+  ],
+  "off": 6,
+  "deg": 14.4,
+  "under": [
+   [
+    "Trier",
+    11,
+    2
+   ],
+   [
+    "Rheims",
+    16,
+    3
+   ],
+   [
+    "Liege",
+    20,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Mainz",
+   19
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Troyes",
+  "prov": "Troyes_Province",
+  "imp": 2,
+  "now": [
+   613,
+   599
+  ],
+  "want": [
+   614,
+   611
+  ],
+  "off": 12,
+  "deg": 14.3,
+  "under": [
+   [
+    "Dijon",
+    11,
+    3
+   ],
+   [
+    "Bourges",
+    16,
+    2
+   ],
+   [
+    "Orleans",
+    21,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Rheims",
+   16
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "forest"
+ },
+ {
+  "sett": "Dijon",
+  "prov": "Dijon_Province",
+  "imp": 3,
+  "now": [
+   632,
+   595
+  ],
+  "want": [
+   628,
+   597
+  ],
+  "off": 5,
+  "deg": 14.3,
+  "under": [
+   [
+    "Geneva",
+    16,
+    2
+   ],
+   [
+    "Troyes",
+    20,
+    2
+   ],
+   [
+    "Lyon",
+    21,
+    4
+   ]
+  ],
+  "nearest_to_real": [
+   "Troyes",
+   15
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Lyon",
+  "prov": "Lyon_Province",
+  "imp": 4,
+  "now": [
+   628,
+   573
+  ],
+  "want": [
+   626,
+   575
+  ],
+  "off": 3,
+  "deg": 14.3,
+  "under": [
+   [
+    "Grenoble",
+    10,
+    1
+   ],
+   [
+    "Geneva",
+    14,
+    2
+   ],
+   [
+    "Clermont",
+    19,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Dijon",
+   21
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Clermont",
+  "prov": "Clermont_Province",
+  "imp": 2,
+  "now": [
+   596,
+   577
+  ],
+  "want": [
+   601,
+   575
+  ],
+  "off": 6,
+  "deg": 14.3,
+  "under": [
+   [
+    "Limoges",
+    15,
+    2
+   ],
+   [
+    "Bourges",
+    16,
+    2
+   ],
+   [
+    "Lyon",
+    21,
+    4
+   ]
+  ],
+  "nearest_to_real": [
+   "Lyon",
+   27
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Marseille",
+  "prov": "Marseille_Province",
+  "imp": 4,
+  "now": [
+   634,
+   541
+  ],
+  "want": [
+   634,
+   539
+  ],
+  "off": 2,
+  "deg": 14.3,
+  "under": [
+   [
+    "Avignon",
+    10,
+    3
+   ],
+   [
+    "Montpellier",
+    16,
+    2
+   ],
+   [
+    "Nice",
+    20,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Lyon",
+   34
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Toulouse",
+  "prov": "Toulouse_Province",
+  "imp": 4,
+  "now": [
+   584,
+   543
+  ],
+  "want": [
+   577,
+   544
+  ],
+  "off": 7,
+  "deg": 14.3,
+  "under": [
+   [
+    "Carcassonne",
+    7,
+    1
+   ],
+   [
+    "Narbonne",
+    12,
+    2
+   ],
+   [
+    "Montpellier",
+    20,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Poitiers",
+   27
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Bordeaux",
+  "prov": "Bordeaux_Province",
+  "imp": 4,
+  "now": [
+   548,
+   561
+  ],
+  "want": [
+   548,
+   561
+  ],
+  "off": 0,
+  "deg": 14.3,
+  "under": [
+   [
+    "Bayonne",
+    21,
+    1
+   ],
+   [
+    "Limoges",
+    23,
+    2
+   ],
+   [
+    "Poitiers",
+    27,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Poitiers",
+   23
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Poitiers",
+  "prov": "Poitiers_Province",
+  "imp": 2,
+  "now": [
+   569,
+   570
+  ],
+  "want": [
+   561,
+   586
+  ],
+  "off": 18,
+  "deg": 14.3,
+  "under": [
+   [
+    "Limoges",
+    7,
+    2
+   ],
+   [
+    "Bordeaux",
+    17,
+    4
+   ],
+   [
+    "Clermont",
+    23,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Angers",
+   14
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "forest"
+ },
+ {
+  "sett": "Angers",
+  "prov": "Angers_Province",
+  "imp": 2,
+  "now": [
+   550,
+   595
+  ],
+  "want": [
+   548,
+   599
+  ],
+  "off": 5,
+  "deg": 14.4,
+  "under": [
+   [
+    "Tours",
+    11,
+    2
+   ],
+   [
+    "Nantes",
+    11,
+    2
+   ],
+   [
+    "Poitiers",
+    11,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Rennes",
+   20
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "eldar"
+ },
+ {
+  "sett": "Rennes",
+  "prov": "Rennes_Province",
+  "imp": 3,
+  "now": [
+   530,
+   607
+  ],
+  "want": [
+   532,
+   608
+  ],
+  "off": 2,
+  "deg": 14.3,
+  "under": [
+   [
+    "Nantes",
+    12,
+    2
+   ],
+   [
+    "Angers",
+    15,
+    2
+   ],
+   [
+    "Caen",
+    21,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Angers",
+   22
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "eldar"
+ },
+ {
+  "sett": "Caen",
+  "prov": "Caen_Province",
+  "imp": 2,
+  "now": [
+   552,
+   623
+  ],
+  "want": [
+   550,
+   623
+  ],
+  "off": 2,
+  "deg": 14.4,
+  "under": [
+   [
+    "Rouen",
+    13,
+    3
+   ],
+   [
+    "Rennes",
+    20,
+    3
+   ],
+   [
+    "Angers",
+    25,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Rennes",
+   26
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "eldar"
+ },
+ {
+  "sett": "Bruges",
+  "prov": "Bruges_Province",
+  "imp": 4,
+  "now": [
+   596,
+   649
+  ],
+  "want": [
+   601,
+   653
+  ],
+  "off": 7,
+  "deg": 14.4,
+  "under": [
+   [
+    "Ghent",
+    8,
+    3
+   ],
+   [
+    "Calais",
+    9,
+    2
+   ],
+   [
+    "Antwerp",
+    15,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Antwerp",
+   15
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Antwerp",
+  "prov": "Antwerp_Province",
+  "imp": 3,
+  "now": [
+   616,
+   655
+  ],
+  "want": [
+   618,
+   653
+  ],
+  "off": 3,
+  "deg": 14.3,
+  "under": [
+   [
+    "Ghent",
+    7,
+    3
+   ],
+   [
+    "Bruges",
+    10,
+    4
+   ],
+   [
+    "Utrecht",
+    13,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Bruges",
+   22
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Groningen",
+  "prov": "Groningen_Province",
+  "imp": 2,
+  "now": [
+   640,
+   681
+  ],
+  "want": [
+   649,
+   682
+  ],
+  "off": 9,
+  "deg": 14.4,
+  "under": [
+   [
+    "Utrecht",
+    17,
+    2
+   ],
+   [
+    "Munster",
+    22,
+    2
+   ],
+   [
+    "Bremen",
+    25,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Cologne",
+   31
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "europa"
+ },
+ {
+  "sett": "Cologne",
+  "prov": "Cologne_Province",
+  "imp": 5,
+  "now": [
+   658,
+   653
+  ],
+  "want": [
+   654,
+   649
+  ],
+  "off": 6,
+  "deg": 14.3,
+  "under": [
+   [
+    "Munster",
+    11,
+    2
+   ],
+   [
+    "Aachen",
+    12,
+    3
+   ],
+   [
+    "Paderborn",
+    15,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Mainz",
+   22
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Munster",
+  "prov": "Munster_Province",
+  "imp": 2,
+  "now": [
+   676,
+   667
+  ],
+  "want": [
+   663,
+   664
+  ],
+  "off": 13,
+  "deg": 14.3,
+  "under": [
+   [
+    "Paderborn",
+    7,
+    1
+   ],
+   [
+    "Hannover",
+    11,
+    2
+   ],
+   [
+    "Bremen",
+    13,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Cologne",
+   12
+  ],
+  "real_on_land": true,
+  "level": "city",
+  "owner": "europa"
+ },
+ {
+  "sett": "Hannover",
+  "prov": "Hannover_Province",
+  "imp": 2,
+  "now": [
+   704,
+   649
+  ],
+  "want": [
+   693,
+   670
+  ],
+  "off": 24,
+  "deg": 14.3,
+  "under": [
+   [
+    "Erfurt",
+    5,
+    2
+   ],
+   [
+    "Goslar",
+    14,
+    2
+   ],
+   [
+    "Wurzburg",
+    17,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Hamburg",
+   15
+  ],
+  "real_on_land": true,
+  "level": "city",
+  "owner": "forest"
+ },
+ {
+  "sett": "Hamburg",
+  "prov": "Hamburg_Province",
+  "imp": 4,
+  "now": [
+   692,
+   685
+  ],
+  "want": [
+   698,
+   687
+  ],
+  "off": 6,
+  "deg": 14.3,
+  "under": [
+   [
+    "Bremen",
+    8,
+    3
+   ],
+   [
+    "Lubeck",
+    11,
+    4
+   ],
+   [
+    "Hannover",
+    15,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Munster",
+   30
+  ],
+  "real_on_land": true,
+  "level": "city",
+  "owner": "europa"
+ },
+ {
+  "sett": "Lubeck",
+  "prov": "Lubeck_Province",
+  "imp": 4,
+  "now": [
+   729,
+   689
+  ],
+  "want": [
+   707,
+   692
+  ],
+  "off": 22,
+  "deg": 14.4,
+  "under": [
+   [
+    "Rostock",
+    6,
+    2
+   ],
+   [
+    "Stralsund",
+    12,
+    2
+   ],
+   [
+    "Brandenburg",
+    18,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Hamburg",
+   17
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "forest"
+ },
+ {
+  "sett": "Magdeburg",
+  "prov": "Magdeburg_Province",
+  "imp": 3,
+  "now": [
+   724,
+   661
+  ],
+  "want": [
+   720,
+   667
+  ],
+  "off": 7,
+  "deg": 14.3,
+  "under": [
+   [
+    "Leipzig",
+    7,
+    2
+   ],
+   [
+    "Brandenburg",
+    12,
+    2
+   ],
+   [
+    "Erfurt",
+    13,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Lubeck",
+   24
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Frankfurt",
+  "prov": "Frankfurt_Province",
+  "imp": 3,
+  "now": [
+   680,
+   637
+  ],
+  "want": [
+   679,
+   638
+  ],
+  "off": 1,
+  "deg": 14.3,
+  "under": [
+   [
+    "Mainz",
+    5,
+    3
+   ],
+   [
+    "Worms",
+    7,
+    2
+   ],
+   [
+    "Speyer",
+    11,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Mainz",
+   19
+  ],
+  "real_on_land": true,
+  "level": "city",
+  "owner": "forest"
+ },
+ {
+  "sett": "Mainz",
+  "prov": "Mainz_Province",
+  "imp": 3,
+  "now": [
+   662,
+   629
+  ],
+  "want": [
+   673,
+   636
+  ],
+  "off": 13,
+  "deg": 14.3,
+  "under": [
+   [
+    "Trier",
+    8,
+    2
+   ],
+   [
+    "Worms",
+    8,
+    2
+   ],
+   [
+    "Speyer",
+    9,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Frankfurt",
+   7
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Nuremburg",
+  "prov": "Nuremburg_Province",
+  "imp": 3,
+  "now": [
+   712,
+   629
+  ],
+  "want": [
+   714,
+   628
+  ],
+  "off": 2,
+  "deg": 14.3,
+  "under": [
+   [
+    "Wurzburg",
+    10,
+    2
+   ],
+   [
+    "Regensburg",
+    13,
+    3
+   ],
+   [
+    "Staufen",
+    16,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Munich",
+   19
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Regensburg",
+  "prov": "Regensburg_Province",
+  "imp": 3,
+  "now": [
+   734,
+   623
+  ],
+  "want": [
+   728,
+   622
+  ],
+  "off": 6,
+  "deg": 14.3,
+  "under": [
+   [
+    "Passau",
+    11,
+    1
+   ],
+   [
+    "Pilsen",
+    12,
+    1
+   ],
+   [
+    "Nuremburg",
+    15,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Nuremburg",
+   17
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "forest"
+ },
+ {
+  "sett": "Augsburg",
+  "prov": "Augsburg_Province",
+  "imp": 3,
+  "now": [
+   694,
+   609
+  ],
+  "want": [
+   712,
+   613
+  ],
+  "off": 18,
+  "deg": 14.3,
+  "under": [
+   [
+    "Ulm",
+    5,
+    2
+   ],
+   [
+    "Konstanz",
+    8,
+    2
+   ],
+   [
+    "Staufen",
+    9,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Munich",
+   4
+  ],
+  "real_on_land": true,
+  "level": "city",
+  "owner": "forest"
+ },
+ {
+  "sett": "Munich",
+  "prov": "Munich_Province",
+  "imp": 3,
+  "now": [
+   714,
+   609
+  ],
+  "want": [
+   722,
+   609
+  ],
+  "off": 8,
+  "deg": 14.4,
+  "under": [
+   [
+    "Augsburg",
+    4,
+    3
+   ],
+   [
+    "Ulm",
+    11,
+    2
+   ],
+   [
+    "Innsbruck",
+    13,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Innsbruck",
+   14
+  ],
+  "real_on_land": true,
+  "level": "city",
+  "owner": "forest"
+ },
+ {
+  "sett": "Staufen",
+  "prov": "Staufen_Province",
+  "imp": 1,
+  "now": [
+   666,
+   607
+  ],
+  "want": [
+   694,
+   618
+  ],
+  "off": 30,
+  "deg": 14.3,
+  "under": [
+   [
+    "Basel",
+    6,
+    2
+   ],
+   [
+    "Strasbourg",
+    8,
+    3
+   ],
+   [
+    "Zurich",
+    12,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Konstanz",
+   7
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Konstanz",
+  "prov": "Konstanz_Province",
+  "imp": 2,
+  "now": [
+   687,
+   617
+  ],
+  "want": [
+   687,
+   602
+  ],
+  "off": 15,
+  "deg": 14.3,
+  "under": [
+   [
+    "Staufen",
+    5,
+    1
+   ],
+   [
+    "Ulm",
+    9,
+    2
+   ],
+   [
+    "Speyer",
+    12,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Augsburg",
+   10
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "forest"
+ },
+ {
+  "sett": "Bern",
+  "prov": "Bern_Province",
+  "imp": 2,
+  "now": [
+   666,
+   591
+  ],
+  "want": [
+   663,
+   592
+  ],
+  "off": 4,
+  "deg": 14.3,
+  "under": [
+   [
+    "Basel",
+    10,
+    2
+   ],
+   [
+    "Zurich",
+    11,
+    2
+   ],
+   [
+    "Geneva",
+    18,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Staufen",
+   15
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Innsbruck",
+  "prov": "Innsbruck_Province",
+  "imp": 2,
+  "now": [
+   720,
+   595
+  ],
+  "want": [
+   719,
+   597
+  ],
+  "off": 2,
+  "deg": 14.4,
+  "under": [
+   [
+    "Munich",
+    14,
+    3
+   ],
+   [
+    "Salzburg",
+    18,
+    3
+   ],
+   [
+    "Augsburg",
+    19,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Munich",
+   13
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Salzburg",
+  "prov": "Salzburg_Province",
+  "imp": 3,
+  "now": [
+   742,
+   609
+  ],
+  "want": [
+   742,
+   604
+  ],
+  "off": 5,
+  "deg": 14.4,
+  "under": [
+   [
+    "Passau",
+    8,
+    1
+   ],
+   [
+    "Linz",
+    12,
+    2
+   ],
+   [
+    "Munich",
+    14,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Regensburg",
+   20
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Linz",
+  "prov": "Linz_Province",
+  "imp": 2,
+  "now": [
+   766,
+   601
+  ],
+  "want": [
+   760,
+   612
+  ],
+  "off": 13,
+  "deg": 14.4,
+  "under": [
+   [
+    "Graz",
+    10,
+    2
+   ],
+   [
+    "Salzburg",
+    17,
+    3
+   ],
+   [
+    "Sopron",
+    19,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Salzburg",
+   18
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Vienna",
+  "prov": "Vienna_Province",
+  "imp": 5,
+  "now": [
+   790,
+   617
+  ],
+  "want": [
+   790,
+   611
+  ],
+  "off": 6,
+  "deg": 14.4,
+  "under": [
+   [
+    "Brno",
+    8,
+    2
+   ],
+   [
+    "Bratislava",
+    10,
+    3
+   ],
+   [
+    "Sopron",
+    14,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Sopron",
+   23
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Milan",
+  "prov": "Milan_Province",
+  "imp": 5,
+  "now": [
+   688,
+   575
+  ],
+  "want": [
+   688,
+   570
+  ],
+  "off": 5,
+  "deg": 14.4,
+  "under": [
+   [
+    "Pavia",
+    9,
+    2
+   ],
+   [
+    "Turin",
+    18,
+    2
+   ],
+   [
+    "Verona",
+    19,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Genoa",
+   14
+  ],
+  "real_on_land": true,
+  "level": "city",
+  "owner": "forest"
+ },
+ {
+  "sett": "Venice",
+  "prov": "Venice_Province",
+  "imp": 5,
+  "now": [
+   736,
+   571
+  ],
+  "want": [
+   733,
+   570
+  ],
+  "off": 3,
+  "deg": 14.4,
+  "under": [
+   [
+    "Padua",
+    7,
+    2
+   ],
+   [
+    "Aquileia",
+    10,
+    2
+   ],
+   [
+    "Trieste",
+    13,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Bologna",
+   19
+  ],
+  "real_on_land": true,
+  "level": "city",
+  "owner": "forest"
+ },
+ {
+  "sett": "Aquileia",
+  "prov": "Aquileia_Province",
+  "imp": 2,
+  "now": [
+   755,
+   564
+  ],
+  "want": [
+   748,
+   576
+  ],
+  "off": 13,
+  "deg": 14.4,
+  "under": [
+   [
+    "Trieste",
+    10,
+    1
+   ],
+   [
+    "Venice",
+    17,
+    5
+   ],
+   [
+    "Ljubljana",
+    17,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Venice",
+   13
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Genoa",
+  "prov": "Genoa_Province",
+  "imp": 5,
+  "now": [
+   684,
+   557
+  ],
+  "want": [
+   685,
+   555
+  ],
+  "off": 2,
+  "deg": 14.4,
+  "under": [
+   [
+    "Pavia",
+    10,
+    2
+   ],
+   [
+    "Milan",
+    14,
+    5
+   ],
+   [
+    "Turin",
+    14,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Milan",
+   20
+  ],
+  "real_on_land": true,
+  "level": "city",
+  "owner": "slave"
+ },
+ {
+  "sett": "Bologna",
+  "prov": "Bologna_Province",
+  "imp": 4,
+  "now": [
+   722,
+   555
+  ],
+  "want": [
+   719,
+   557
+  ],
+  "off": 3,
+  "deg": 14.4,
+  "under": [
+   [
+    "Ferrara",
+    7,
+    2
+   ],
+   [
+    "Ravenna",
+    7,
+    2
+   ],
+   [
+    "Florence",
+    9,
+    5
+   ]
+  ],
+  "nearest_to_real": [
+   "Florence",
+   10
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "gondor"
+ },
+ {
+  "sett": "Pisa",
+  "prov": "Pisa_Province",
+  "imp": 3,
+  "now": [
+   706,
+   545
+  ],
+  "want": [
+   706,
+   546
+  ],
+  "off": 1,
+  "deg": 14.4,
+  "under": [
+   [
+    "Florence",
+    9,
+    5
+   ],
+   [
+    "Siena",
+    11,
+    2
+   ],
+   [
+    "Bologna",
+    15,
+    4
+   ]
+  ],
+  "nearest_to_real": [
+   "Florence",
+   13
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "gondor"
+ },
+ {
+  "sett": "Florence",
+  "prov": "Florence_Province",
+  "imp": 5,
+  "now": [
+   719,
+   547
+  ],
+  "want": [
+   719,
+   546
+  ],
+  "off": 1,
+  "deg": 14.4,
+  "under": [
+   [
+    "Siena",
+    7,
+    2
+   ],
+   [
+    "Pisa",
+    9,
+    3
+   ],
+   [
+    "Bologna",
+    10,
+    4
+   ]
+  ],
+  "nearest_to_real": [
+   "Bologna",
+   9
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "gondor"
+ },
+ {
+  "sett": "Ancona",
+  "prov": "Ancona_Province",
+  "imp": 2,
+  "now": [
+   748,
+   543
+  ],
+  "want": [
+   751,
+   544
+  ],
+  "off": 4,
+  "deg": 14.4,
+  "under": [
+   [
+    "Rimini",
+    11,
+    2
+   ],
+   [
+    "Perugia",
+    11,
+    1
+   ],
+   [
+    "Spoleto",
+    13,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Aquileia",
+   20
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "gondor"
+ },
+ {
+  "sett": "Rimini",
+  "prov": "Rimini_Province",
+  "imp": 2,
+  "now": [
+   762,
+   525
+  ],
+  "want": [
+   749,
+   526
+  ],
+  "off": 13,
+  "deg": 14.5,
+  "under": [
+   [
+    "Pescara",
+    3,
+    1
+   ],
+   [
+    "L'Aquila",
+    10,
+    1
+   ],
+   [
+    "Benevento",
+    18,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Rome",
+   14
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Rome",
+  "prov": "Rome_Province",
+  "imp": 5,
+  "now": [
+   738,
+   517
+  ],
+  "want": [
+   736,
+   519
+  ],
+  "off": 3,
+  "deg": 14.5,
+  "under": [
+   [
+    "L'Aquila",
+    12,
+    1
+   ],
+   [
+    "Rimini",
+    12,
+    2
+   ],
+   [
+    "Spoleto",
+    14,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Rimini",
+   26
+  ],
+  "real_on_land": true,
+  "level": "city",
+  "owner": "gondor"
+ },
+ {
+  "sett": "Naples",
+  "prov": "Naples_Province",
+  "imp": 5,
+  "now": [
+   764,
+   503
+  ],
+  "want": [
+   762,
+   504
+  ],
+  "off": 3,
+  "deg": 14.6,
+  "under": [
+   [
+    "Amalfi",
+    3,
+    2
+   ],
+   [
+    "Salerno",
+    4,
+    2
+   ],
+   [
+    "Benevento",
+    6,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Rimini",
+   21
+  ],
+  "real_on_land": false,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Foggia",
+  "prov": "Foggia_Province",
+  "imp": 2,
+  "now": [
+   784,
+   518
+  ],
+  "want": [
+   780,
+   513
+  ],
+  "off": 7,
+  "deg": 14.6,
+  "under": [
+   [
+    "Benevento",
+    15,
+    2
+   ],
+   [
+    "Bari",
+    15,
+    3
+   ],
+   [
+    "Pescara",
+    20,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Naples",
+   19
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Bari",
+  "prov": "Bari_Province",
+  "imp": 3,
+  "now": [
+   800,
+   505
+  ],
+  "want": [
+   799,
+   508
+  ],
+  "off": 3,
+  "deg": 14.6,
+  "under": [
+   [
+    "Taranto",
+    7,
+    2
+   ],
+   [
+    "Brindisi",
+    12,
+    2
+   ],
+   [
+    "Foggia",
+    17,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Foggia",
+   18
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Messina",
+  "prov": "Messina_Province",
+  "imp": 2,
+  "now": [
+   794,
+   477
+  ],
+  "want": [
+   781,
+   463
+  ],
+  "off": 19,
+  "deg": 14.6,
+  "under": [
+   [
+    "Cosenza",
+    5,
+    1
+   ],
+   [
+    "Reggio",
+    17,
+    2
+   ],
+   [
+    "Taranto",
+    22,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Syracuse",
+   15
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Palermo",
+  "prov": "Palermo_Province",
+  "imp": 4,
+  "now": [
+   748,
+   461
+  ],
+  "want": [
+   747,
+   464
+  ],
+  "off": 3,
+  "deg": 14.6,
+  "under": [
+   [
+    "Agrigento",
+    9,
+    1
+   ],
+   [
+    "Catania",
+    20,
+    2
+   ],
+   [
+    "Syracuse",
+    25,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Syracuse",
+   28
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Syracuse",
+  "prov": "Syracuse_Province",
+  "imp": 3,
+  "now": [
+   772,
+   451
+  ],
+  "want": [
+   776,
+   448
+  ],
+  "off": 5,
+  "deg": 14.6,
+  "under": [
+   [
+    "Catania",
+    3,
+    2
+   ],
+   [
+    "Reggio",
+    14,
+    2
+   ],
+   [
+    "Messina",
+    14,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Palermo",
+   31
+  ],
+  "real_on_land": false,
+  "level": "town",
+  "owner": "papal_states"
+ },
+ {
+  "sett": "Bastia",
+  "prov": "Bastia_Province",
+  "imp": 1,
+  "now": [
+   690,
+   529
+  ],
+  "want": [
+   693,
+   531
+  ],
+  "off": 3,
+  "deg": 14.4,
+  "under": [
+   [
+    "Ajaccio",
+    11,
+    1
+   ],
+   [
+    "Pisa",
+    21,
+    3
+   ],
+   [
+    "Siena",
+    25,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Ajaccio",
+   15
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Ajaccio",
+  "prov": "Ajaccio_Province",
+  "imp": 1,
+  "now": [
+   682,
+   521
+  ],
+  "want": [
+   682,
+   519
+  ],
+  "off": 2,
+  "deg": 14.4,
+  "under": [
+   [
+    "Bastia",
+    12,
+    1
+   ],
+   [
+    "Sassari",
+    19,
+    1
+   ],
+   [
+    "Nice",
+    29,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Bastia",
+   12
+  ],
+  "real_on_land": false,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Sassari",
+  "prov": "Sassari_Province",
+  "imp": 1,
+  "now": [
+   682,
+   501
+  ],
+  "want": [
+   679,
+   502
+  ],
+  "off": 3,
+  "deg": 14.4,
+  "under": [
+   [
+    "Ajaccio",
+    19,
+    1
+   ],
+   [
+    "Cagliari",
+    21,
+    2
+   ],
+   [
+    "Bastia",
+    31,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Ajaccio",
+   19
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Cagliari",
+  "prov": "Cagliari_Province",
+  "imp": 2,
+  "now": [
+   684,
+   483
+  ],
+  "want": [
+   687,
+   480
+  ],
+  "off": 5,
+  "deg": 14.5,
+  "under": [
+   [
+    "Sassari",
+    19,
+    1
+   ],
+   [
+    "Bizerte",
+    34,
+    1
+   ],
+   [
+    "Ajaccio",
+    36,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Sassari",
+   22
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "London",
+  "prov": "London_Province",
+  "imp": 5,
+  "now": [
+   560,
+   659
+  ],
+  "want": [
+   553,
+   657
+  ],
+  "off": 7,
+  "deg": 14.4,
+  "under": [
+   [
+    "Canterbury",
+    8,
+    3
+   ],
+   [
+    "Oxford",
+    15,
+    2
+   ],
+   [
+    "Norwich",
+    16,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Winchester",
+   18
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Winchester",
+  "prov": "Winchester_Province",
+  "imp": 3,
+  "now": [
+   536,
+   651
+  ],
+  "want": [
+   537,
+   650
+  ],
+  "off": 1,
+  "deg": 14.4,
+  "under": [
+   [
+    "Oxford",
+    9,
+    2
+   ],
+   [
+    "Bristol",
+    12,
+    3
+   ],
+   [
+    "London",
+    13,
+    5
+   ]
+  ],
+  "nearest_to_real": [
+   "Chester",
+   24
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Exeter",
+  "prov": "Exeter_Province",
+  "imp": 2,
+  "now": [
+   504,
+   647
+  ],
+  "want": [
+   505,
+   646
+  ],
+  "off": 1,
+  "deg": 14.5,
+  "under": [
+   [
+    "Cardiff",
+    10,
+    1
+   ],
+   [
+    "Bristol",
+    13,
+    3
+   ],
+   [
+    "Winchester",
+    21,
+    3
+   ]
+  ],
+  "nearest_to_real": [
+   "Chester",
+   29
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Norwich",
+  "prov": "Norwich_Province",
+  "imp": 3,
+  "now": [
+   574,
+   674
+  ],
+  "want": [
+   574,
+   673
+  ],
+  "off": 1,
+  "deg": 14.4,
+  "under": [
+   [
+    "Lincoln",
+    18,
+    2
+   ],
+   [
+    "Canterbury",
+    20,
+    3
+   ],
+   [
+    "London",
+    21,
+    5
+   ]
+  ],
+  "nearest_to_real": [
+   "London",
+   20
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "forest"
+ },
+ {
+  "sett": "Nottingham",
+  "prov": "Nottingham_Province",
+  "imp": 2,
+  "now": [
+   538,
+   677
+  ],
+  "want": [
+   539,
+   678
+  ],
+  "off": 2,
+  "deg": 14.4,
+  "under": [
+   [
+    "Lincoln",
+    8,
+    2
+   ],
+   [
+    "Worcester",
+    13,
+    1
+   ],
+   [
+    "Shrewsbury",
+    13,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "York",
+   17
+  ],
+  "real_on_land": true,
+  "level": "large_town",
+  "owner": "silvan"
+ },
+ {
+  "sett": "Chester",
+  "prov": "Chester_Province",
+  "imp": 2,
+  "now": [
+   522,
+   669
+  ],
+  "want": [
+   514,
+   682
+  ],
+  "off": 15,
+  "deg": 14.4,
+  "under": [
+   [
+    "Worcester",
+    2,
+    1
+   ],
+   [
+    "Shrewsbury",
+    7,
+    1
+   ],
+   [
+    "Oxford",
+    12,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Carlisle",
+   8
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Caernarvon",
+  "prov": "Caernarvon_Province",
+  "imp": 2,
+  "now": [
+   494,
+   679
+  ],
+  "want": [
+   494,
+   681
+  ],
+  "off": 2,
+  "deg": 14.5,
+  "under": [
+   [
+    "Chester",
+    12,
+    2
+   ],
+   [
+    "Shrewsbury",
+    14,
+    1
+   ],
+   [
+    "Wicklow",
+    15,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Skye",
+   16
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "York",
+  "prov": "York_Province",
+  "imp": 4,
+  "now": [
+   540,
+   695
+  ],
+  "want": [
+   540,
+   692
+  ],
+  "off": 3,
+  "deg": 14.4,
+  "under": [
+   [
+    "Durham",
+    10,
+    2
+   ],
+   [
+    "Newcastle",
+    12,
+    2
+   ],
+   [
+    "Lincoln",
+    14,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Nottingham",
+   15
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "silvan"
+ },
+ {
+  "sett": "Carlisle",
+  "prov": "Carlisle_Province",
+  "imp": 2,
+  "now": [
+   518,
+   689
+  ],
+  "want": [
+   514,
+   706
+  ],
+  "off": 18,
+  "deg": 14.4,
+  "under": [
+   [
+    "Chester",
+    8,
+    2
+   ],
+   [
+    "York",
+    14,
+    4
+   ],
+   [
+    "Shrewsbury",
+    14,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Edinburgh",
+   15
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Edinburgh",
+  "prov": "Edinburgh_Province",
+  "imp": 4,
+  "now": [
+   518,
+   721
+  ],
+  "want": [
+   510,
+   722
+  ],
+  "off": 8,
+  "deg": 14.4,
+  "under": [
+   [
+    "Perth",
+    10,
+    2
+   ],
+   [
+    "Stirling",
+    11,
+    2
+   ],
+   [
+    "Glasgow",
+    13,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Argyll",
+   17
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Aberdeen",
+  "prov": "Aberdeen_Province",
+  "imp": 2,
+  "now": [
+   524,
+   739
+  ],
+  "want": [
+   528,
+   738
+  ],
+  "off": 4,
+  "deg": 14.3,
+  "under": [
+   [
+    "Perth",
+    14,
+    2
+   ],
+   [
+    "Inverness",
+    15,
+    2
+   ],
+   [
+    "Edinburgh",
+    19,
+    4
+   ]
+  ],
+  "nearest_to_real": [
+   "Edinburgh",
+   20
+  ],
+  "real_on_land": false,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Inverness",
+  "prov": "Inverness_Province",
+  "imp": 2,
+  "now": [
+   498,
+   741
+  ],
+  "want": [
+   497,
+   743
+  ],
+  "off": 2,
+  "deg": 14.4,
+  "under": [
+   [
+    "Perth",
+    15,
+    2
+   ],
+   [
+    "Skye",
+    16,
+    1
+   ],
+   [
+    "Argyll",
+    16,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Aberdeen",
+   27
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Argyll",
+  "prov": "Argyll_Province",
+  "imp": 1,
+  "now": [
+   498,
+   709
+  ],
+  "want": [
+   479,
+   729
+  ],
+  "off": 28,
+  "deg": 14.3,
+  "under": [
+   [
+    "Carlisle",
+    10,
+    2
+   ],
+   [
+    "Glasgow",
+    11,
+    1
+   ],
+   [
+    "Edinburgh",
+    15,
+    4
+   ]
+  ],
+  "nearest_to_real": [
+   "Inverness",
+   22
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Skye",
+  "prov": "Skye_Province",
+  "imp": 1,
+  "now": [
+   490,
+   696
+  ],
+  "want": [
+   470,
+   741
+  ],
+  "off": 50,
+  "deg": 14.3,
+  "under": [
+   [
+    "Carrickfergus",
+    12,
+    1
+   ],
+   [
+    "Caernarvon",
+    16,
+    2
+   ],
+   [
+    "Drogheda",
+    16,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Inverness",
+   28
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "slave"
+ },
+ {
+  "sett": "Dublin",
+  "prov": "Dublin_Province",
+  "imp": 4,
+  "now": [
+   462,
+   691
+  ],
+  "want": [
+   465,
+   682
+  ],
+  "off": 10,
+  "deg": 14.5,
+  "under": [
+   [
+    "Drogheda",
+    4,
+    1
+   ],
+   [
+    "Armagh",
+    6,
+    1
+   ],
+   [
+    "Carrickfergus",
+    12,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Wicklow",
+   13
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Wicklow",
+  "prov": "Wicklow_Province",
+  "imp": 1,
+  "now": [
+   456,
+   673
+  ],
+  "want": [
+   469,
+   679
+  ],
+  "off": 14,
+  "deg": 14.4,
+  "under": [
+   [
+    "Kilkenny",
+    3,
+    1
+   ],
+   [
+    "Waterford",
+    4,
+    2
+   ],
+   [
+    "Dublin",
+    13,
+    4
+   ]
+  ],
+  "nearest_to_real": [
+   "Dublin",
+   14
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Carrickfergus",
+  "prov": "Carrickfergus_Province",
+  "imp": 1,
+  "now": [
+   470,
+   706
+  ],
+  "want": [
+   473,
+   701
+  ],
+  "off": 6,
+  "deg": 14.3,
+  "under": [
+   [
+    "Armagh",
+    11,
+    1
+   ],
+   [
+    "Glasgow",
+    19,
+    1
+   ],
+   [
+    "Drogheda",
+    19,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Dublin",
+   15
+  ],
+  "real_on_land": true,
+  "level": "village",
+  "owner": "forest"
+ },
+ {
+  "sett": "Sligo",
+  "prov": "Sligo_Province",
+  "imp": 1,
+  "now": [
+   442,
+   699
+  ],
+  "want": [
+   430,
+   697
+  ],
+  "off": 13,
+  "deg": 14.7,
+  "under": [
+   [
+    "Armagh",
+    9,
+    1
+   ],
+   [
+    "Athlone",
+    15,
+    1
+   ],
+   [
+    "Drogheda",
+    16,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Galway",
+   16
+  ],
+  "real_on_land": false,
+  "level": "village",
+  "owner": "forest"
+ },
+ {
+  "sett": "Galway",
+  "prov": "Galway_Province",
+  "imp": 2,
+  "now": [
+   418,
+   685
+  ],
+  "want": [
+   426,
+   681
+  ],
+  "off": 9,
+  "deg": 14.3,
+  "under": [
+   [
+    "Mayo",
+    5,
+    1
+   ],
+   [
+    "Sligo",
+    14,
+    1
+   ],
+   [
+    "Athlone",
+    15,
+    1
+   ]
+  ],
+  "nearest_to_real": [
+   "Mayo",
+   12
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ },
+ {
+  "sett": "Mayo",
+  "prov": "Mayo_Province",
+  "imp": 1,
+  "now": [
+   424,
+   669
+  ],
+  "want": [
+   419,
+   693
+  ],
+  "off": 25,
+  "deg": 14.6,
+  "under": [
+   [
+    "Cork",
+    5,
+    2
+   ],
+   [
+    "Limerick",
+    8,
+    2
+   ],
+   [
+    "Waterford",
+    16,
+    2
+   ]
+  ],
+  "nearest_to_real": [
+   "Galway",
+   8
+  ],
+  "real_on_land": true,
+  "level": "town",
+  "owner": "forest"
+ }
+]

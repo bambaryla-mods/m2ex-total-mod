@@ -1,0 +1,28 @@
+word,kind,note
+pony,light,first matching word wins (top to bottom)
+light,light,
+skeleton,horse,
+chariot,beast,
+elephant,beast,
+spider,beast,
+mumak,beast,
+rhinox,beast,
+gorgoroth,beast,
+ox_,beast,ox_mount / ox_platform
+centigor,beast,
+barded,barded,
+armoured,barded,
+armored,barded,
+barding,barded,
+champion,barded,
+knights,barded,before wolf: "imperial wolf knights" ride barded horses
+warg,warg,
+wolf,warg,
+caragor,warg,
+boar,boar,
+camel,camel,
+goat,goat,
+mailed,heavy,
+heavy,heavy,
+horse,horse,"rg medium horse lancer ..." = horse
+mount,horse,

@@ -1,0 +1,158 @@
+"""Forest Hordes terrain beasts (user 2026-12-03): Armored Trolls replace the Bestigors in SNOWY regions, Daedroths in
+COASTAL and SWAMPY ones. Ledger .superpowers/sdd/2026-12-03-batch2/progress.md.
+  snow  = share of permafrost (unused2) or alpine climate in the province >= COLD_MIN (the Draugr rule)
+  shore = not snow, and the settlement <= COAST_MAX tiles from the sea (province_terrain.json, the rehome rule) or
+          swamp ground share >= SWAMP_MIN
+Writes: hidden resources bm_snow / bm_shore (EDB declaration + descr_regions resource lines, NEW CAMPAIGN needed),
+every Bestigor Herd recruit_pool line gated `not` both and followed by a troll / daedroth twin, and
+script/ss63/beast_terrain_data.nut (province + settlement -> "snow"/"shore") for the garrison spawners (castles.nut,
+start_garrisons.nut via beast_terrain.nut).
+usage: python beast_terrain.py [--apply] | --remove        backup: data/_backup_beast_terrain_2026-12-03"""
+import os, re, sys, json, shutil
+import numpy as np
+from PIL import Image
+HERE = os.path.dirname(os.path.abspath(__file__))
+MOD = os.path.dirname(HERE)
+SD = os.path.join(MOD, "data")
+BASE = os.path.join(SD, "world", "maps", "base")
+REGIONS = os.path.join(BASE, "descr_regions.txt")
+EDB = os.path.join(SD, "export_descr_buildings.txt")
+NUT = os.path.join(MOD, "script", "ss63", "beast_terrain_data.nut")
+BK = os.path.join(SD, "_backup_beast_terrain_2026-12-03")
+COLD_MIN, SWAMP_MIN, COAST_MAX = 0.30, 0.10, 4.0
+RES = {"snow": "bm_snow", "shore": "bm_shore"}
+UNIT = {"snow": "tw_armored_trolls", "shore": "tw_daedroths"}
+BEST = "Bestigor Herd"
+GATE = " and not hidden_resource bm_snow and not hidden_resource bm_shore"
+rd = lambda p: open(p, encoding="latin-1", newline="").read()
+
+
+def region_blocks():
+    """[(province, settlement, colour, resource line index in the file's line list)]"""
+    lines = rd(REGIONS).split("\n")
+    out, cur = [], None
+    for i, l in enumerate(lines):
+        s = l.rstrip("\r")
+        if not s.strip() or s.lstrip().startswith(";"):
+            continue
+        if not s[0].isspace():
+            cur = {"name": s.strip(), "body": []}
+            out.append(cur)
+            continue
+        if cur is not None:
+            v = s.strip().split(";")[0].strip()
+            if not v.startswith("legion"):
+                cur["body"].append((i, v))
+    res = []
+    for r in out:
+        b = r["body"]
+        if len(b) >= 6 and re.fullmatch(r"\d+\s+\d+\s+\d+", b[3][1]):
+            res.append((r["name"], b[0][1], tuple(map(int, b[3][1].split())), b[4][0]))
+    return lines, res
+
+
+def classify():
+    reg = np.array(Image.open(os.path.join(BASE, "map_regions.tga")).convert("RGB"))
+    TH, TW = reg.shape[:2]
+    gro = np.array(Image.open(os.path.join(BASE, "map_ground_types.tga")).convert("RGB"))[1::2, 1::2][:TH, :TW]
+    cli = np.array(Image.open(os.path.join(BASE, "map_climates.tga")).convert("RGB"))[1::2, 1::2][:TH, :TW]
+    eq = lambda a, c: (a == np.array(c, dtype=a.dtype)).all(-1)
+    cold = eq(cli, (255, 242, 0)) | eq(cli, (57, 181, 74))
+    swamp = eq(gro, (0, 255, 128))
+    T = json.load(open(os.path.join(HERE, "province_terrain.json")))
+    _lines, R = region_blocks()
+    out = {}
+    for prov, sett, col, _ri in R:
+        mask = eq(reg, col)
+        if not mask.any():
+            continue
+        c, w = float(cold[mask].mean()), float(swamp[mask].mean())
+        coast = T.get(prov, {}).get("coast", 99.0)
+        kind = "snow" if c >= COLD_MIN else ("shore" if coast <= COAST_MAX or w >= SWAMP_MIN else None)
+        if kind:
+            out[prov] = {"settlement": sett, "kind": kind, "cold": round(c, 3), "swamp": round(w, 3), "coast": coast}
+    return out
+
+
+def edb_text(edb, C):
+    m = re.search(r"(?m)^hidden_resources[^\r\n]*", edb)
+    decl = m.group(0)
+    for r in RES.values():
+        if not re.search(rf"\b{r}\b", decl):
+            decl = decl.rstrip() + " " + r
+    edb = edb[:m.start()] + decl + edb[m.end():]
+    out = []
+    for l in edb.split("\n"):
+        if re.search(rf'recruit_pool\s+"{BEST}"', l) and "hidden_resource bm_snow" not in l:
+            body = l.rstrip("\r")
+            cr = "\r" if l.endswith("\r") else ""
+            out.append(body + GATE + cr)
+            for kind, unit in UNIT.items():
+                out.append(body.replace(f'"{BEST}"', f'"{unit}"') + f" and hidden_resource {RES[kind]}" + cr)
+        else:
+            out.append(l)
+    return "\n".join(out)
+
+
+def regions_text(C):
+    lines, R = region_blocks()
+    for prov, _s, _c, ri in R:
+        v = lines[ri].rstrip("\r")
+        cr = "\r" if lines[ri].endswith("\r") else ""
+        items = [x.strip() for x in v.split(",") if x.strip() and x.strip() not in RES.values()]
+        if prov in C:
+            items.append(RES[C[prov]["kind"]])
+        ind = v[:len(v) - len(v.lstrip())]
+        lines[ri] = ind + ", ".join(items) + cr
+    return "\n".join(lines)
+
+
+def nut_text(C):
+    L = ["// GENERATED by _session_tools/beast_terrain.py - do not edit. Forest Hordes terrain beasts (user 2026-12-03):",
+         "// province / settlement -> \"snow\" (Armored Trolls replace Bestigors) or \"shore\" (Daedroths).",
+         "return {", "  prov = {"]
+    L += [f'    "{p}" : "{v["kind"]}"' for p, v in sorted(C.items())]
+    L += ["  }", "  sett = {"]
+    L += [f'    "{v["settlement"]}" : "{v["kind"]}"' for p, v in sorted(C.items())]
+    L += ["  }", "}", ""]
+    return "\n".join(L)
+
+
+def main():
+    C = classify()
+    n = {k: sum(1 for v in C.values() if v["kind"] == k) for k in RES}
+    print(f"{len(C)} provinces classified: {n}")
+    if "--apply" not in sys.argv:
+        for p, v in list(sorted(C.items()))[:12]:
+            print(" ", p, v)
+        return
+    os.makedirs(BK, exist_ok=True)
+    for p in (EDB, REGIONS):
+        dst = os.path.join(BK, os.path.basename(p))
+        if not os.path.exists(dst):
+            shutil.copy2(p, dst)
+    edb = rd(EDB)
+    new_edb, new_reg = edb_text(edb, C), regions_text(C)   # compute BEFORE open "w" (it truncates first)
+    open(EDB, "w", encoding="latin-1", newline="").write(new_edb)
+    open(REGIONS, "w", encoding="latin-1", newline="").write(new_reg)
+    open(NUT, "w", encoding="utf-8", newline="\n").write(nut_text(C))
+    print("applied")
+
+
+def remove():
+    edb = rd(EDB)
+    edb = "\n".join(l for l in edb.split("\n")
+                    if not any(f'recruit_pool "{u}"' in l for u in UNIT.values())).replace(GATE, "")
+    m = re.search(r"(?m)^hidden_resources[^\r\n]*", edb)
+    decl = re.sub(r" (bm_snow|bm_shore)\b", "", m.group(0))
+    edb = edb[:m.start()] + decl + edb[m.end():]
+    open(EDB, "w", encoding="latin-1", newline="").write(edb)
+    new_reg = regions_text({})                              # compute BEFORE open "w" (it truncates first)
+    open(REGIONS, "w", encoding="latin-1", newline="").write(new_reg)
+    if os.path.exists(NUT):
+        os.remove(NUT)
+    print("removed")
+
+
+if __name__ == "__main__":
+    remove() if "--remove" in sys.argv else main()

@@ -1,0 +1,8 @@
+{
+  "_doc": "2026-11-15: Imperium of Man moved from Judea (eaten by the undead on turn 1) to Cuba + Bahamas; Judea back to the undead",
+  "owners": {
+    "Havana": "imperium", "Cubanacan": "imperium", "Camaguey": "imperium", "Santiago_de_Cuba": "imperium", "Nassau": "imperium",
+    "Jerusalem": "undead", "Acre": "undead", "Gaza": "undead"
+  },
+  "relocate": { "imperium": ["Havana", "Santiago_de_Cuba", "Camaguey"] }
+}

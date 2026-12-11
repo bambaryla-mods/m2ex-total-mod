@@ -1,0 +1,7 @@
+word,attack,charge,note
+elephant,12,10,"the animal's own attack (secondary slot of weapon type none on a beast mount); first matching mount word wins. Vanilla Elephants trample 10/9; Mumakil bigger"
+gorgoroth,11,9,Uruk Great Beasts
+chariot,8,12,scythed chariots: the scythes hit on the charge
+ox_,8,9,oxen platforms
+spider,7,5,great spiders (no rider weapon)
+default,10,9,vanilla Elephants

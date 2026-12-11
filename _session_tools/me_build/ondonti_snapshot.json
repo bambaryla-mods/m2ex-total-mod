@@ -1,0 +1,83 @@
+{
+ "melee|militia": {
+  "atk": 2,
+  "chg": 0,
+  "arm": 3,
+  "dfn": 2,
+  "mor": 4,
+  "men": 80,
+  "cost": 200
+ },
+ "spear|militia": {
+  "atk": 1,
+  "chg": 0,
+  "arm": 4,
+  "dfn": 3,
+  "mor": 2,
+  "men": 80,
+  "cost": 200
+ },
+ "melee|prof": {
+  "atk": 11,
+  "chg": 3,
+  "arm": 18,
+  "dfn": 4,
+  "mor": 8,
+  "men": 72,
+  "cost": 288
+ },
+ "polearm|prof": {
+  "atk": 8,
+  "chg": 2,
+  "arm": 13,
+  "dfn": 1,
+  "mor": 7,
+  "men": 75,
+  "cost": 200
+ },
+ "bow|militia": {
+  "atk": 3,
+  "chg": 1,
+  "arm": 6,
+  "dfn": 2,
+  "mor": 2,
+  "men": 75,
+  "cost": 200
+ },
+ "monster|elite": {
+  "atk": 39,
+  "chg": 10,
+  "arm": 9,
+  "dfn": 22,
+  "mor": 18,
+  "men": 4,
+  "cost": 1300
+ },
+ "melee|elite": {
+  "atk": 20,
+  "chg": 15,
+  "arm": 19,
+  "dfn": 8,
+  "mor": 18,
+  "men": 12,
+  "cost": 1162
+ },
+ "gun|militia": {
+  "atk": 6,
+  "chg": 0,
+  "arm": 6,
+  "dfn": 7,
+  "mor": 7,
+  "men": 0,
+  "cost": 190
+ },
+ "gun|prof": {
+  "atk": 25,
+  "chg": 3,
+  "arm": 4,
+  "dfn": 4,
+  "mor": 13,
+  "men": 20,
+  "cost": 560
+ }
+}

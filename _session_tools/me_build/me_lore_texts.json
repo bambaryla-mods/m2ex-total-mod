@@ -1,0 +1,79 @@
+{
+ "historic_events.txt": {
+  "ARNOR_REGENT_EVENT_BODY": "The ruler of Arnor is dead and a regent now holds the throne. Arnor's ambitions will have to wait for a ruler of the blood, and its neighbours, from the Noldor to Gondor, breathe a little easier.",
+  "NOLDOR_KING_EVENT_BODY": "The ruler of the Noldor is dead, and the heir has taken up the rule of the Elves of Portugal. The pact with Arnor still stands, though there are those in both realms who wonder for how long.",
+  "NOLDOR_KING_EVENT_TITLE": "The Ruler of the Noldor Is Dead!",
+  "NOLDOR_REGENT_EVENT_BODY": "The ruler of the Noldor is dead and a regent now governs. Arnor has sent polite condolences and is quietly counting its garrisons near the border.",
+  "ADUNAIM_KING_EVENT_BODY": "The ruler of the Adunaim is dead, and the heir has taken the throne. Among the Adunaim the tall Men rule and everyone else obeys, and the new ruler means to keep it that way across all of Afrimerica.",
+  "ADUNAIM_REGENT_EVENT_BODY": "The ruler of the Adunaim is dead and a regent now rules. The subject peoples of Afrimerica are watching for weakness, and the regent knows it.",
+  "ESC_ADUNAIM_BODY": "The fleets of the Adunaim have left the rivers of the Amazon. Word of the Eneidain has finally reached them: tall Men of their own kind, in the old world, who build where they could rule. The Adunaim mean to teach them the difference. Their drilled legions are bound for the coast of North Africa, and Gondor, Arnor and Dol Amroth will feel the tide first.",
+  "ESC_IMPERIUM_BODY": "A second expeditionary force of the Imperium of Man has appeared in Judea, as suddenly as the first came to the Cuban peninsula, and its commanders are just as sure that home lies over the sea. They march out of Jerusalem, Acre and Gaza in perfect order, to cleanse the deserts of the dead and to make every people within reach kneel to the Emperor.",
+  "ESC_HELLHOST_BODY": "The pit beneath Pernambuco has opened all the way. The Hell Host slept there for an age, and the bloodshed of this world has woken it. It marches out of Olinda and Natal with no promise but destruction. It is a long road to the old world, and it means to walk all of it.",
+  "ESC_TANARUKK_BODY": "The Tanarukk of the Baltic isles have bred faster than their islands can feed. Kalmar, Visby and Curland empty their pens onto the mainland: huge, strong, numerous and hungry for battle for its own sake. The quiet on the Baltic shore is over."
+ },
+ "export_units.txt": {
+  "Dorwinion_Infantry_descr": "Morale: Good\\nMorale Response: Good\\nMovement Speed: 105%\\nTerrain bonus: Forest, Snow\\nTerrain malus: Barren\\n\\nThe Vintner houses keep sworn companies of their own to guard their estates, river convoys and caravans. Many of them take in Elven exiles: Elves who would not go home after the Elven War, drifted east across a continent of Men and found that the Tsardom pays well and asks few questions. Elf and Man march side by side in these companies, in good mail with spear and shield, and the Elves set a pace the Men have learned to keep. \\n\\nREQUIRES THORNS HOMELANDS",
+  "Dorwinion_Infantry_descr_short": "A sworn company of Men and Elven exiles with spears, shields and mail. \\n\\nREQUIRES THORNS HOMELANDS",
+  "Dorwinion_Armsmen_descr": "Morale: Good\\nMorale Response: Good\\nMovement Speed: 105%\\nTerrain bonus: Forest, Snow\\nTerrain malus: Barren\\n\\nThe border between the Tsardom and the steppe is too long for the heavy Thorn regiments to patrol, and every summer raiding parties slip through it to burn the estates. The Vintner houses answered with the Swordmasters: lightly armoured men who can run raiders down over long distances and still fight when they catch them. Their teachers were Elven exiles, masters of the blade who passed their craft to the Men they serve beside. They fight with two-handed swords and are deadly against anything lightly armoured. \\n\\nREQUIRES THORNS HOMELANDS",
+  "High_Paladins_descr": "Morale: Excellent\\nMorale Response: Good\\nMovement Speed: 105%\\nGeneral's Unit\\nTerrain bonus: Forest, Snow\\nTerrain malus: Barren\\n\\nThe High Paladins are the Tsar's own companions: Men of the great houses and a few Elven exiles of proven loyalty, hand-picked by the throne and counted the first sons of the Tsardom. They have fought the Ondonti at both Gates for decades, and some of the Elves for far longer than that. In gilded armour and with heavy two-handed swords they stand beside the Tsar's generals to the end.",
+  "Lorien_Archer": "Noldor Archers",
+  "Lorien_Spear": "Noldor Spearmen",
+  "Lorien_Infantry": "Noldor Sentinels",
+  "Galadhrim_Lancers": "Noldor Lancers",
+  "rivendell_spearmen": "Noldor Guardians",
+  "me_noldorin_veterans": "Ñoldor Veterans",
+  "me_noldorin_archers": "Ñoldor Archers"
+ },
+ "expanded.txt": {
+  "THORNS_STRENGTH": " Well-Rounded Faction\\n Elven Exile Mercenaries\\n Very Versatile Roster\\n Strong Economy"
+ },
+ "export_vnvs.txt": {
+  "Despises_Denmark": "Dislikes the Noldor",
+  "Despises_Denmark_desc": "Happy to fight the Noldor any day of the week.",
+  "Despises_Denmark_effects_desc": "+1 Command when fighting against the Noldor",
+  "Fears_Denmark": "Fears the Noldor",
+  "Fears_Denmark_desc": "The Noldor are masters of arts he cannot hope to match. He fears them for it.",
+  "Fears_Denmark_effects_desc": "-1 Morale for all troops on the battlefield, -2 Command when fighting against the Noldor",
+  "Hates_Denmark": "Hates the Noldor",
+  "Hates_Denmark_desc": "The Noldor's fine armour and finer pride burn in his memory.",
+  "Hates_Denmark_effects_desc": "+1 Morale for all troops on the battlefield, +2 Command when fighting against the Noldor",
+  "Loathes_Denmark": "Loathes the Noldor",
+  "Loathes_Denmark_desc": "The Noldor's fine armour and finer pride burn in his memory. Hatred has become an obsession.",
+  "Loathes_Denmark_effects_desc": "+3 Command when fighting against the Noldor",
+  "Terrified_of_Denmark": "Terrified of the Noldor",
+  "Terrified_of_Denmark_desc": "The Noldor are masters of arts he cannot hope to match. He fears them for it. He can barely look at them.",
+  "Terrified_of_Denmark_effects_desc": "-1 Morale for all troops on the battlefield, -3 Command when fighting against the Noldor",
+  "VendettaDenmark": "Vendetta against the Noldor",
+  "VendettaDenmark_desc": "The proud Noldor wronged his family. A vendetta is all that is left.",
+  "VendettaDenmark_effects_desc": "+1 Command when fighting against the Noldor",
+  "Nervous_Near_Denmark": "Wary of the Noldor",
+  "Nervous_Near_Denmark_desc": "Quietly finds the Noldor dangerous in ways he doubts he can deal with.",
+  "Nervous_Near_Denmark_effects_desc": "-1 Command when fighting against the Noldor",
+  "Blood_Noldor": "\tOf Noldor Blood",
+  "Blood_Noldor_desc": "\tDescended from the royal line of the Noldor."
+ },
+ "export_ancillaries.txt": {
+  "crown_noldor": "\tHigh King of the Noldor",
+  "crown_noldor_desc": "\tEntitled as High King of the Noldor, holding all of Iberia.",
+  "lorien_blade": "\tNoldor Blade",
+  "lorien_blade_desc": "\tA symbol of a victory against the armies of the Noldor.\\n",
+  "arrows_lorien": "\tArrows of the Noldor",
+  "shield_lorien_elves": "\tNoldor Shield",
+  "shield_lorien_elves_desc": "\tA symbol of a victory against the armies of the Noldor.\\n",
+  "lorien_armour": "\tNoldor Armour",
+  "lorien_armour_desc": "\tA symbol of a clear victory against the armies of the Noldor.\\n",
+  "banner_lorien": "\tBanner of the Noldor",
+  "banner_lorien_desc": "\tA symbol of a crushing victory against the armies of the Noldor.\\n"
+ },
+ "campaign_descriptions.txt": {
+  "IMPERIAL_CAMPAIGN_NOLDOR_TITLE": "The Noldor",
+  "IMPERIAL_CAMPAIGN_NOLDOR_DESCR": "After the Elven War ended in an uneasy truce, the Elves split. The Noldor came to terms with Arnor, the most ambitious of the Eneidain realms, and built their own realm on the Atlantic coast of Portugal: Lisbon, Oporto, Braga and Silves.\\n\\nThe pact with Arnor has held so far, but both peoples have their eyes on the same peninsula. Inland lies Arnor, to the north-east the Eldar of France, and across the sea the Sindar, who despise the Eldar for their weakness and think no better of Elves who made peace with Men.\\n\\nHold all of Iberia and the Noldor will form a Union. Join it with the lands of the Eldar or the Sindar and it becomes an Elven Confederation; unite all three and the Elves stand together again as the Elven Grand Confederation.",
+  "IMPERIAL_CAMPAIGN_ELDAR_DESCR": "The Eldar are the core of the Elven people. A phase-shift brought the Elves to Numerica long ago, and when the Yrch drove them out they sailed east and landed on the Atlantic coast of Europe, straight into a war with the Eneidain that neither side understood. It lasted decades and ended in a slaughter, and when the dead rose from that last battlefield, Elves and Men fought them side by side.\\n\\nThe Eldar stayed in France, in Paris, Caen, Rennes and Angers, mourning their lost honour and the chaos that has come over their kind. The Sindar in Britain think them weak, and the Noldor in Portugal have made their own pact with Arnor. Europa covets Paris, and across the ocean the Yrch have not forgotten the taste of Elven flesh.\\n\\nHold all of France and the Eldar will form a Union. Join it with the lands of the Noldor or the Sindar and it becomes an Elven Confederation; unite all three and the Elves stand together again as the Elven Grand Confederation.",
+  "IMPERIAL_CAMPAIGN_ARNOR_DESCR": "Arnor is the Eneidain realm of Iberia, built on the ruins of the western provinces of the Empire. Its rulers saw the collapse of the Empire as their chance, and they have never hidden that they mean to be the ones who put it back together, on their own terms.\\n\\nArnor starts from Toledo, Cordoba, Salamanca and Seville. The Noldor hold Portugal by an old pact with Arnor, and that pact is all that keeps either side from claiming the whole peninsula. Beyond the Pyrenees lie the Eldar; across the sea lie Gondor's Italy and, to the south, lands nobody in Europe knows much about.\\n\\nHold all of Iberia and Arnor will be named a Kingdom. Add the heartland of Gondor or Dol Amroth and it becomes a High Kingdom; hold all three and the Eneidain Empire is reborn under Arnor's banner.",
+  "IMPERIAL_CAMPAIGN_SILVAN_DESCR": "The Sindar are the Elves who would not forgive. When the Elven War ended in a truce, they withdrew to the British Isles, holding that the Eldar leadership had lacked the will to finish off the Men. They hold York and Nottingham, and in their eyes the war is only paused.\\n\\nThe Isles are not as safe as they look. A land bridge joins Ireland to Numerica, and on the far side of it the Uruks are gathering, with the Sindar as their first target. Behind the Uruks come the Yrch, who drove the Elves out of Numerica in the first place.\\n\\nHold all of Britain and the Sindar will form a Union. Join it with the lands of the Eldar or the Noldor and it becomes an Elven Confederation; unite all three and the Elves stand together again as the Elven Grand Confederation.",
+  "IMPERIAL_CAMPAIGN_ONDONTI_DESCR": "The Ondonti are Orcs, dropped by a phase-shift onto the lands beyond the Urals, right on top of the Northmen who lived there. They massacred and enslaved them, and one clan of the Northmen, the Rhudaur, broke and now serves them. Among Orcs the Ondonti are on the weaker side, and among the least cruel: they kill and enslave, but rarely for cruelty's own sake.\\n\\nThe Ondonti hold the steppe and the forest from the Tobol to the Irtysh. To the west, the Tsardom of Thorns guards the passes of the Urals. To the south lies Rhûn, which threw back the one attack the Ondonti dared and has watched them warily ever since.\\n\\nThe Ondonti are ranked by strength alone: five provinces make them Hordes, ten a Host and thirty the Legions of the Ondonti.",
+  "IMPERIAL_CAMPAIGN_ADUNAIM_DESCR": "The Adunaim are almost Eneidain: the same kind of people, from a different world. On the Earth they came from, the tall Men were conquerors and oppressors, not builders. A phase-shift brought them to Afrimerica, the southern continent that is half our Africa and half South America, and they have been expanding across it ever since, outward from the rivers of the Amazon.\\n\\nEurope knows nothing of the Adunaim, and they do not yet know that the Eneidain exist. When they find out, they will want to subjugate them. Somewhere in the far reaches of the same continent, something else is waking that even the Adunaim have not yet met.\\n\\nConquer the heartland of any Eneidain realm and the Adunaim will be named a High Kingdom; take all three and the Eneidain Empire is theirs. A realm of thirty provinces would make them the Dominion of Adunaim.",
+  "IMPERIAL_CAMPAIGN_HELL_DESCR": "The Hell Host is a power no other people in this world can match or explain. Its troops seem endless, and every one of them is either a crazed maniac or a literal demon. Where it came from is not known. No one has asked it and lived to tell the tale.\\n\\nFor a long time the Host lay dormant in the far reaches of Afrimerica, at Olinda and Natal. The endless bloodshed of this world has woken its appetite. Even the Adunaim, who are spreading across the same continent, have not met it yet.\\n\\nThe Hell Host has no ranks to climb.",
+  "IMPERIAL_CAMPAIGN_IMPERIUM_DESCR": "What this world sees of the Imperium of Man is only an expeditionary force. A phase-shift carried it to the Cuban peninsula, to La Habana and the lands around it, at about the same moment the Tanarukk arrived on the Baltic. It has not noticed. Its commanders believe their home provinces lie just across the sea, and they act accordingly.\\n\\nThe Imperium holds its Emperor to be the lord of all, and it expects every people it meets to accept that. Few will. The undead are strong across Numerica, the Uruks and the Yrch hold its eastern woods and its heart, and nobody has yet told the Imperium where it really is.\\n\\nThe Imperium has no ranks to climb. It is the Imperium of Man from the first day, and it answers only to the Emperor."
+ }
+}

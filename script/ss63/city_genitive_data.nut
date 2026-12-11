@@ -1,0 +1,35 @@
+// Polish town name (realm_data.polishNames values, what city_names shows while the Commonwealth holds the town) ->
+// genitive, for battle honours: "3. Brygada Toruńska spod Torunia" (honours.nut). Hand-written 2026-11-19; add a line
+// here when realm_data gets a new Polish name. A town not listed (any foreign-held town, shown under its own name)
+// gets the honour as " (Name)" instead.
+return {
+    "Toruń" : "Torunia"
+    "Grodno" : "Grodna"
+    "Brześć" : "Brześcia"
+    "Kraków" : "Krakowa"
+    "Sieradz" : "Sieradza"
+    "Warszawa" : "Warszawy"
+    "Wrocław" : "Wrocławia"
+    "Sandomierz" : "Sandomierza"
+    "Lwów" : "Lwowa"
+    "Żytomierz" : "Żytomierza"
+    "Kijów" : "Kijowa"
+    "Suwałki" : "Suwałk"
+    "Wilno" : "Wilna"
+    "Królewiec" : "Królewca"
+    "Połock" : "Połocka"
+    "Ryga" : "Rygi"
+    "Smoleńsk" : "Smoleńska"
+    "Koszyce" : "Koszyc"
+    "Nitra" : "Nitry"
+    "Ostrzyhom" : "Ostrzyhomia"
+    "Praga" : "Pragi"
+    "Gdańsk" : "Gdańska"
+    "Mińsk" : "Mińska"
+    "Bracław" : "Bracławia"
+    "Białogród" : "Białogrodu"
+    "Czernihów" : "Czernihowa"
+    "Połtawa" : "Połtawy"
+    "Izium" : "Izium"
+    "Brno" : "Brna"
+}

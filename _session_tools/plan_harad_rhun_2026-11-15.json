@@ -1,0 +1,214 @@
+{
+ "Aden_Province": {
+  "level": "large_city",
+  "pop": 20000,
+  "extra": [
+   "temple_southmen southmen_temple"
+  ]
+ },
+ "Sanaa_Province": {
+  "level": "city",
+  "pop": 12000,
+  "extra": [
+   "temple_southmen_castle c_southmen_altar"
+  ]
+ },
+ "Zabid_Province": {
+  "level": "city",
+  "pop": 10000,
+  "extra": [
+   "temple_southmen southmen_temple"
+  ]
+ },
+ "Zafar_Province": {
+  "level": "large_town",
+  "pop": 5500,
+  "extra": [
+   "temple_southmen southmen_temple"
+  ]
+ },
+ "Shibam_Province": {
+  "level": "large_town",
+  "pop": 5000,
+  "extra": [
+   "temple_southmen southmen_temple"
+  ]
+ },
+ "Shihr_Province": {
+  "level": "town",
+  "pop": 2200,
+  "extra": [
+   "temple_southmen southmen_temple"
+  ]
+ },
+ "Sur_Province": {
+  "level": "town",
+  "pop": 2200,
+  "extra": [
+   "temple_southmen southmen_temple"
+  ]
+ },
+ "Qishn_Province": {
+  "level": "town",
+  "pop": 1800,
+  "extra": [
+   "temple_southmen_castle c_southmen_altar"
+  ]
+ },
+ "Samarkand_Province": {
+  "level": "large_city",
+  "pop": 17000,
+  "extra": [
+   "temple_perkunas perkunas_temple",
+   "temple_perkunas_castle c_perkunas_altar"
+  ]
+ },
+ "Bukhara_Province": {
+  "level": "city",
+  "pop": 12000,
+  "extra": [
+   "temple_perkunas perkunas_temple",
+   "temple_perkunas_castle c_perkunas_altar"
+  ]
+ },
+ "Urgench_Province": {
+  "level": "city",
+  "pop": 9000,
+  "extra": [
+   "temple_perkunas perkunas_temple",
+   "temple_perkunas_castle c_perkunas_altar"
+  ]
+ },
+ "Khiva_Province": {
+  "level": "large_town",
+  "pop": 5000,
+  "extra": [
+   "temple_perkunas perkunas_temple",
+   "temple_perkunas_castle c_perkunas_altar"
+  ]
+ },
+ "Tashkent_Province": {
+  "level": "large_town",
+  "pop": 4500,
+  "extra": [
+   "temple_perkunas perkunas_temple",
+   "temple_perkunas_castle c_perkunas_altar"
+  ]
+ },
+ "Balkh_Province": {
+  "level": "large_town",
+  "pop": 4500,
+  "extra": [
+   "temple_perkunas perkunas_temple",
+   "temple_perkunas_castle c_perkunas_altar"
+  ]
+ },
+ "Konjikala_Province": {
+  "level": "large_town",
+  "pop": 3000,
+  "extra": [
+   "temple_perkunas perkunas_temple",
+   "temple_perkunas_castle c_perkunas_altar"
+  ]
+ },
+ "Khujand_Province": {
+  "level": "town",
+  "extra": [
+   "temple_perkunas perkunas_temple",
+   "temple_perkunas_castle c_perkunas_altar"
+  ]
+ },
+ "Almaliq_Province": {
+  "level": "town",
+  "extra": [
+   "temple_perkunas perkunas_temple",
+   "temple_perkunas_castle c_perkunas_altar"
+  ]
+ },
+ "Aral_Province": {
+  "level": "town",
+  "extra": [
+   "temple_perkunas perkunas_temple",
+   "temple_perkunas_castle c_perkunas_altar"
+  ]
+ },
+ "Dehistan_Province": {
+  "level": "town",
+  "extra": [
+   "temple_perkunas perkunas_temple",
+   "temple_perkunas_castle c_perkunas_altar"
+  ]
+ },
+ "Sygnak_Province": {
+  "level": "town",
+  "extra": [
+   "temple_perkunas perkunas_temple",
+   "temple_perkunas_castle c_perkunas_altar"
+  ]
+ },
+ "Osh_Province": {
+  "level": "town",
+  "extra": [
+   "temple_perkunas perkunas_temple",
+   "temple_perkunas_castle c_perkunas_altar"
+  ]
+ },
+ "Nasaf_Province": {
+  "level": "town",
+  "extra": [
+   "temple_perkunas perkunas_temple",
+   "temple_perkunas_castle c_perkunas_altar"
+  ]
+ },
+ "Kayalyk_Province": {
+  "level": "town",
+  "extra": [
+   "temple_perkunas perkunas_temple",
+   "temple_perkunas_castle c_perkunas_altar"
+  ]
+ },
+ "Otrar_Province": {
+  "level": "town",
+  "extra": [
+   "temple_perkunas perkunas_temple",
+   "temple_perkunas_castle c_perkunas_altar"
+  ]
+ },
+ "Taraz_Province": {
+  "level": "town",
+  "extra": [
+   "temple_perkunas perkunas_temple",
+   "temple_perkunas_castle c_perkunas_altar"
+  ]
+ },
+ "Balasagun_Province": {
+  "level": "town",
+  "extra": [
+   "temple_perkunas perkunas_temple",
+   "temple_perkunas_castle c_perkunas_altar"
+  ]
+ },
+ "Akhsikath_Province": {
+  "level": "town",
+  "extra": [
+   "temple_perkunas perkunas_temple",
+   "temple_perkunas_castle c_perkunas_altar"
+  ]
+ },
+ "Cuivienen_Province": {
+  "level": "town",
+  "pop": 1500,
+  "extra": [
+   "temple_perkunas perkunas_temple",
+   "temple_perkunas_castle c_perkunas_altar"
+  ]
+ },
+ "Yangikent_Province": {
+  "level": "town",
+  "pop": 1500,
+  "extra": [
+   "temple_perkunas perkunas_temple",
+   "temple_perkunas_castle c_perkunas_altar"
+  ]
+ }
+}

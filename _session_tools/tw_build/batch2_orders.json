@@ -1,0 +1,26 @@
+{
+ "conv": [
+  "oc_hospitaller_spear",
+  "oc_hospitaller_sword",
+  "oc_hospitaller_lcav",
+  "oc_santiago_xbow",
+  "oc_santiago_xbow_1",
+  "oc_santiago_xbow_2",
+  "oc_santiago_twoh",
+  "oc_santiago_twoh_1",
+  "oc_santiago_twoh_2",
+  "oc_santiago_halb",
+  "oc_santiago_halb_1",
+  "oc_santiago_halb_2"
+ ],
+ "officers": [
+  "tsd_hosp_kn0",
+  "ofc_hospitaller",
+  "gen_hospitaller",
+  "bearer_hosp_hospitallers",
+  "tsd_teut_kn0",
+  "ofc_teutonic",
+  "gen_teutonic",
+  "bearer_teut_teutonic"
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "Nobles on foot (Polonus nobles vs Gondor infantry)": {
+  "units": [
+   "Polonus Nobles",
+   "Gondor Infantry",
+   "Eldar Foot Nobles",
+   "Dwarven Noblemen",
+   "Mercenary Dismounted Knights",
+   "Dale Professional Swordsmen"
+  ],
+  "judgement": "Holds: Polonus Nobles and Gondor Infantry land together (power 28 vs 30, 570 vs 630); elves fewer and sharper, dwarves tougher. Off: Dale Professional Swordsmen (power 12) are picked as leather/half soldiers, so they sit with militia."
+ },
+ "Levies": {
+  "units": [
+   "Sejm Levy Infantry",
+   "Eneidain Foot Soldiers (Levy)",
+   "Peasants",
+   "Goatmen Herd",
+   "Balchoth Tribesmen",
+   "Uruk Snaga Raiders",
+   "Undead Warriors"
+  ],
+  "judgement": "Holds: levies are weak everywhere (power 2-12, morale 1). Undead Warriors are no levy on these numbers (armour 10, morale 17, 1660): their tags say armoured soldiers."
+ },
+ "Militia line": {
+  "units": [
+   "Pospolite Ruszenie with Halberds",
+   "Gondor Levy Swordsmen",
+   "Eorling Militia",
+   "Middenland Halberdiers",
+   "Dwarven Halberdmen",
+   "Sindar Spearmen",
+   "Haradrim Spearmen",
+   "Undead Spears"
+  ],
+  "judgement": "Holds: power 18-23 for real militia, elves the same per man in a third of the men. Weak ends: Eorling Militia and Haradrim Spearmen (power 9-10) and Undead Spears (9, but morale 14 and 125 men)."
+ },
+ "Professional line": {
+  "units": [
+   "Uruks",
+   "Gondor Spearmen",
+   "Eorling Spearmen",
+   "Rhûn Clan Warriors",
+   "Norgebor Infantry",
+   "Eldar Spearmen",
+   "Mercenary Halberdiers",
+   "Hell Marauders",
+   "Goat Raider Herd"
+  ],
+  "judgement": "Holds: Uruks, Gondor and Eorling Spearmen 28-31. Low: Rhun Clan Warriors 14 and Mercenary Halberdiers 19 (light armour tags)."
+ },
+ "Elite foot": {
+  "units": [
+   "Polonus Foot Knights",
+   "Gondor Citadel Guard",
+   "Dale Elite Hird",
+   "Norgebor Iron Guard",
+   "Sindar Guard Swordsmen",
+   "Rhûn Fire-Guard",
+   "Hellforged Warriors",
+   "Uruk Black Captains",
+   "Imperial Guard"
+  ],
+  "judgement": "Holds: 36-46 across Polonus, Gondor, Dale, Imperium, Hell. Off: Uruk Black Captains armour 1 (armour tag UNSURE, leather); Rhun Fire-Guard 25 (professional-level tags)."
+ },
+ "Archers": {
+  "units": [
+   "Pospolite Ruszenie with Bows",
+   "Gondor Archers",
+   "Rohan Archers",
+   "Eldar Archers",
+   "Uruk Archers",
+   "Undead Bows",
+   "Haradrim Archers",
+   "Mercenary Longbowmen",
+   "Goatmen Raiders"
+  ],
+  "judgement": "Holds: 16-28, elves on top per man, Uruk archers solid. Low: Haradrim Archers 5, Goatmen Raiders 5, Undead Bows 2 (attack 2)."
+ },
+ "Guns and crossbows": {
+  "units": [
+   "Polish Bandolet Infantry",
+   "Riflemen",
+   "Mercenary Arquebusiers",
+   "Rhûn Riflemen",
+   "Altishar Longbeard Crossbows",
+   "Yrch Riflemen",
+   "Thorn Crossbowmen"
+  ],
+  "judgement": "Holds: CW guns 17-21 at about 1060; Rhun Riflemen strongest (34, veteran tags). Mercenary Arquebusiers weakest (13)."
+ },
+ "Light horse": {
+  "units": [
+   "Rohan Scouts",
+   "Light Horse",
+   "Rhûn Steppe Raiders",
+   "Sindar Horse Archers",
+   "Yrch Warg Riders",
+   "Tomb Skeleton Horsemen",
+   "Centigors",
+   "Volunteer Cavalry"
+  ],
+  "judgement": "Holds: 7-24; warg riders on top, Rohan Scouts and Centigors light. Rhun Steppe Raiders priced high (930) for 42 men."
+ },
+ "Heavy horse": {
+  "units": [
+   "Polonus Knights",
+   "Knights of Gondor",
+   "Rohan Riders",
+   "Mercenary Feudal Knights",
+   "Eldar Lancers",
+   "Southron Lancers",
+   "Uruk Black Guard Riders",
+   "Hell Khornate Knights",
+   "Undead Black Knights"
+  ],
+  "judgement": "Holds: Polonus Knights, Gondor knights, Eldar Lancers, Hell knights on top. Low: Rohan Riders 18 and Southron Lancers 13 (leather/cap tags); Undead Black Knights attack 5."
+ },
+ "Royal guards on horse": {
+  "units": [
+   "Husaria",
+   "Rohan Royal Guard",
+   "Arnor Royal Knights",
+   "Imperial Knights",
+   "Rhûn Horse Guard",
+   "Noldor Knights",
+   "Uruk Warlord's Guard"
+  ],
+  "judgement": "Holds: tight, power 32-40, price 850-1140 for every people."
+ },
+ "War beasts and riders on beasts": {
+  "units": [
+   "Norgebor King's War-goat Hammerguard",
+   "Altishar War Boars",
+   "Tanarukk Boar Boyz",
+   "War Beasts of Harad",
+   "Auroch Riders",
+   "Harad Mûmakil",
+   "Rhûn Scythed Chariots"
+  ],
+  "judgement": "Mixed by design: crews keep today's men and hit points. War Beasts of Harad dear (2320: 20 men x 4 hit points); Rhun Scythed Chariots cheap (330, 12 crew)."
+ },
+ "Monsters": {
+  "units": [
+   "Uruk Mountain Trolls",
+   "Yrch Half-Trolls",
+   "Minotaurs",
+   "Crag Mountain Trolls",
+   "Uruk Olog-hai",
+   "The Imperfect"
+  ],
+  "judgement": "Holds: trolls 32-43 power, the dearest units in the game (1100-2500) as vanilla's elephants are; half-trolls dearer than trolls because they have more men."
+ }
+}

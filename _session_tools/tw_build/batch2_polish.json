@@ -1,0 +1,95 @@
+{
+ "edu": {
+  "Polish Swordsmen of Empire": "type             Polish Swordsmen of Empire\ndictionary       Swordsmen_of_Empire_mid\ncategory         infantry\nclass            light\nvoice_type       Light\nbanner faction   main_infantry\nbanner holy      crusade\nsoldier          prot_pol_spearmn_poland, 60, 0, 2\nofficer          bearer_knight_rb_rg_lesser_poland\nofficer          bearer_knight_s_woj_smolenskie\nofficer          bearer_knight_s_woj_inflanckie\nattributes       sea_faring, can_withdraw, mercenary_unit\nformation        1, 1, 2, 2, 5, square\nstat_health      1, 0\nstat_pri         24, 10, no, 0, 0, melee, melee_blade, piercing, spear, 0, 1\nstat_pri_attr    spear, spear_bonus_4\nstat_sec         0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1\nstat_sec_attr    no\nstat_pri_armour  13, 24, 0, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        0\nstat_ground      0, -1, -1, 0\nstat_mental      21, normal, trained\nstat_charge_dist 20\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        1, 300, 150, 100, 100, 750, 4, 1000\narmour_ug_levels 0, 3, 6, 9\narmour_ug_models prot_pol_spearmn_poland, prot_pol_spearm2_poland, prot_polish_hevyspear_poland, prot_polish_hevyspear_poland\nownership        commonwealth\nrecruit_priority_offset   40\n\n",
+  "Polish Halberdmen": "type             Polish Halberdmen\ndictionary       Halberdmen_mid\ncategory         infantry\nclass            heavy\nvoice_type       Heavy\nbanner faction   main_spear\nbanner holy      crusade\nsoldier          pospolite_halberds0, 60, 0, 2.25\nofficer          bearer_knight_rb_rg_lesser_poland\nofficer          bearer_knight_r_rg_ruthenia\nofficer          bearer_knight_r_rg_lesser_poland\nmount_effect     elephant +2, horse +2, camel +2\nattributes       sea_faring, can_withdraw, mercenary_unit\nformation        1, 1, 2, 2, 5, square, phalanx\nstat_health      1, 0\nstat_pri         24, 10, no, 0, 0, melee, melee_blade, piercing, axe, 105, 1\nstat_pri_attr    ap\nstat_sec         0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1\nstat_sec_attr    no\nstat_pri_armour  12, 9, 16, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        0\nstat_ground      0, -1, -1, 0\nstat_mental      25, normal, trained\nstat_charge_dist 20\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        1, 300, 140, 100, 100, 700, 4, 1000\narmour_ug_levels 0, 3, 6, 9\narmour_ug_models pospolite_halberds0, pospolite_halberds1, pospolite_halberds2, pospolite_halberds3\nownership        commonwealth\nrecruit_priority_offset    50\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n;;;;;;;;;; POLISH ;;;;;;;;;;;;\n;;;;;;;;;; END    ;;;;;;;;;;;;\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n;;;;;;;;;; ROMANS ;;;;;;;;;;;;\n;;;;;;;;;; START  ;;;;;;;;;;;;\n;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;\n\n",
+  "Polish Empire archers": "type             Polish Empire archers\ndictionary       Empire_archers_mid\ncategory         infantry\nclass            missile\nvoice_type       Light\nbanner faction   main_missile\nbanner holy      crusade\nsoldier          pospolite_bows0, 60, 0, 1.25\nofficer          flag_knight_pogon_banner\nofficer          bearer_knight_r_rg_ruthenia\nofficer          bearer_knight_r_rg_lithuania\nattributes       sea_faring, can_withdraw, free_upkeep_unit, stakes, extreme_range, mercenary_unit\nformation        1, 1.5, 2, 3, 5, square\nstat_health      1, 0\nstat_pri         9, 0, quality_mass_bodkin_arrow, 200, 24, missile, missile_mechanical, piercing, none, 0, 1\nstat_pri_attr    no\nstat_sec         19, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1\nstat_sec_attr    no\nstat_pri_armour  7, 8, 0, leather\nstat_sec_armour  0, 0, flesh\nstat_heat        0\nstat_ground      0, -1, -1, 0\nstat_mental      17, normal, trained\nstat_charge_dist 40\nstat_fire_delay  90\nstat_food        60, 300\nstat_cost        1, 300, 170, 100, 100, 850, 4, 1000\narmour_ug_levels 0, 3, 6\narmour_ug_models pospolite_bows0, pospolite_bows1, pospolite_bows2\nownership        commonwealth\nrecruit_priority_offset    20\n\n",
+  "Polish Swordsmen of Empire mounted": "type             Polish Swordsmen of Empire mounted\ndictionary       Swordsmen_of_Empire_mounted_mid\ncategory         cavalry\nclass            light\nvoice_type       Light\nbanner faction   main_cavalry\nbanner holy      crusade_cavalry\nsoldier          d3_polnobles_sw, 42, 0, 1\nofficer          flag_knight_ukraine_tryzub\nofficer          bearer_knight_s_kingdom_poland\nofficer          bearer_knight_s_pogon_banner\nmount            eorlingas horse\nattributes       sea_faring, can_withdraw, mercenary_unit\nformation        1.5, 1.5, 3, 3, 4, square\nstat_health      1, 0\nstat_pri         18, 16, no, 0, 0, melee, melee_blade, piercing, sword, 25, 1\nstat_pri_attr    no\nstat_sec         0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1\nstat_sec_attr    no\nstat_pri_armour  11, 12, 27, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        0\nstat_ground      0, -2, -4, -1\nstat_mental      19, normal, trained\nstat_charge_dist 30\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        1, 300, 300, 100, 100, 1500, 2, 1000\narmour_ug_levels 0, 3, 6, 9\narmour_ug_models d3_polnobles_sw, d3_polretainer2_sw, d3_polguard_sw, d3_polguard_sw\nownership        commonwealth\nrecruit_priority_offset   10\n\n",
+  "Polish Mounted Crossbows": "type             Polish Mounted Crossbows\ndictionary       Prot_Polish_Mounted_Crossbows      ; Polish Mounted Crossbows (native protectorate)\ncategory         cavalry\nclass            missile\nvoice_type       Heavy\nbanner faction   main_cavalry\nbanner holy      crusade_cavalry\nsoldier          prot_polish_shooter2_poland, 50, 0, 1\nofficer          flag_knight_kingdom_poland\nofficer          banner_europa\nofficer          d3_hetman_general\nmount            eorlingas horse\nattributes       sea_faring, can_withdraw, mercenary_unit, gunpowder_unit\nformation        1.5, 1.5, 3, 3, 4, square\nstat_health      1, 0\nstat_pri         14, 8, mounted_arquebus_bullet, 120, 15, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1\nstat_pri_attr    ap\nstat_sec         11, 18, no, 0, 0, melee, melee_blade, piercing, spear, 0, 1\nstat_sec_attr    no\nstat_pri_armour  17, 9, 6, metal\nstat_sec_armour  0, 0, flesh\nstat_heat        0\nstat_ground      0, -2, -4, -1\nstat_mental      23, disciplined, highly_trained\nstat_charge_dist 30\nstat_fire_delay  0\nstat_food        60, 300\nstat_cost        4, 1200, 120, 100, 100, 600, 2, 1000\narmour_ug_levels 0, 3, 6, 9\narmour_ug_models prot_polish_shooter2_poland, prot_polish_shooters_pg1_poland, prot_polish_shooters_pg1_poland, prot_polish_shooters_pg1_poland\nownership        commonwealth, slave\nrecruit_priority_offset   10\n\n"
+ },
+ "edb_removed": [
+  "        recruit_pool \"Polish Mounted Crossbows\"  1   0.25   2  4  requires factions { commonwealth, } and region_religion polish 65 and event_counter ESC_DOMINION 1 and hidden_resource prot_poland and hidden_resource region_full",
+  "        recruit_pool \"Polish Mounted Crossbows\"  1   0.3   3  4  requires factions { commonwealth, } and region_religion polish 65 and event_counter ESC_DOMINION 1 and hidden_resource prot_poland and hidden_resource region_full",
+  "        recruit_pool \"Polish Mounted Crossbows\"  1   0.35   4  4  requires factions { commonwealth, } and region_religion polish 65 and event_counter ESC_DOMINION 1 and hidden_resource prot_poland and hidden_resource region_full"
+ ],
+ "edb_added": [
+  "\t\t\t\trecruit_pool \"Polish Mounted Crossbows\"  2   0.5   4  0  requires factions { commonwealth, } and region_religion polish 20 and hidden_resource school_polonus and hidden_resource cw_mil\r",
+  "\t\t\t\trecruit_pool \"Polish Mounted Crossbows\"  2   0.5   4  0  requires factions { commonwealth, } and region_religion polish 20 and hidden_resource school_polonus and hidden_resource cw_mil\r",
+  "\t\t\t\trecruit_pool \"Polish Mounted Crossbows\"  2   0.5   4  3  requires factions { commonwealth, } and region_religion polish 20 and hidden_resource school_polonus and hidden_resource cw_mil\r",
+  "\t\t\t\trecruit_pool \"Polish Mounted Crossbows\"  2   0.5   4  4  requires factions { commonwealth, } and region_religion polish 20 and hidden_resource school_polonus and hidden_resource cw_mil\r",
+  "\t\t\t\trecruit_pool \"Polish Mounted Crossbows\"  2   0.5   4  4  requires factions { commonwealth, } and region_religion polish 20 and hidden_resource school_polonus and hidden_resource cw_mil\r",
+  "\t\t\t\trecruit_pool \"Polish Mounted Crossbows\"  2   0.5   4  0  requires factions { commonwealth, } and region_religion polish 20 and hidden_resource school_polonus and hidden_resource cw_mil\r",
+  "\t\t\t\trecruit_pool \"Polish Mounted Crossbows\"  2   0.5   4  0  requires factions { commonwealth, } and region_religion polish 20 and hidden_resource school_polonus and hidden_resource cw_mil\r",
+  "\t\t\t\trecruit_pool \"Polish Mounted Crossbows\"  2   0.5   4  3  requires factions { commonwealth, } and region_religion polish 20 and hidden_resource school_polonus and hidden_resource cw_mil\r",
+  "\t\t\t\trecruit_pool \"Polish Mounted Crossbows\"  2   0.5   4  4  requires factions { commonwealth, } and region_religion polish 20 and hidden_resource school_polonus and hidden_resource cw_mil\r",
+  "\t\t\t\trecruit_pool \"Polish Mounted Crossbows\"  2   0.5   4  4  requires factions { commonwealth, } and region_religion polish 20 and hidden_resource school_polonus and hidden_resource cw_mil\r",
+  "\t\t\t\trecruit_pool \"Polish Mounted Crossbows\"  2   0.5   4  4  requires factions { commonwealth, } and region_religion polish 20 and hidden_resource school_polonus and hidden_resource cw_mil\r",
+  "\t\t\t\trecruit_pool \"Polish Mounted Crossbows\"  2   0.5   4  4  requires factions { commonwealth, } and region_religion polish 20 and hidden_resource school_polonus and hidden_resource cw_mil\r"
+ ],
+ "store": [
+  {
+   "unit": "Polish Mounted Crossbows",
+   "ini": 1.0,
+   "gain": 0.25,
+   "max": 2.0,
+   "xp": 4,
+   "cond": "factions { commonwealth, } and region_religion polish 65 and event_counter ESC_DOMINION 1 and hidden_resource prot_poland and hidden_resource region_full and hidden_resource region_noncap",
+   "tier": "prof",
+   "chain": "equestrian"
+  },
+  {
+   "unit": "Polish Mounted Crossbows",
+   "ini": 1.0,
+   "gain": 0.25,
+   "max": 2.0,
+   "xp": 4,
+   "cond": "factions { commonwealth, } and region_religion polish 65 and event_counter ESC_DOMINION 1 and hidden_resource prot_poland and hidden_resource region_full and hidden_resource region_noncap",
+   "tier": "prof",
+   "chain": "equestrian"
+  },
+  {
+   "unit": "Polish Mounted Crossbows",
+   "ini": 1.0,
+   "gain": 0.25,
+   "max": 2.0,
+   "xp": 4,
+   "cond": "factions { commonwealth, } and region_religion polish 65 and event_counter ESC_DOMINION 1 and hidden_resource prot_poland and hidden_resource region_full and hidden_resource region_noncap",
+   "tier": "prof",
+   "chain": "barracks"
+  },
+  {
+   "unit": "Polish Mounted Crossbows",
+   "ini": 1.0,
+   "gain": 0.25,
+   "max": 2.0,
+   "xp": 4,
+   "cond": "factions { commonwealth, } and region_religion polish 65 and event_counter ESC_DOMINION 1 and hidden_resource prot_poland and hidden_resource region_full and hidden_resource region_noncap",
+   "tier": "prof",
+   "chain": "barracks"
+  },
+  {
+   "unit": "Polish Mounted Crossbows",
+   "ini": 1.0,
+   "gain": 0.25,
+   "max": 2.0,
+   "xp": 4,
+   "cond": "factions { commonwealth, } and region_religion polish 65 and event_counter ESC_DOMINION 1 and hidden_resource prot_poland and hidden_resource region_full and hidden_resource region_noncap",
+   "tier": "prof",
+   "chain": "barracks"
+  },
+  {
+   "unit": "Polish Mounted Crossbows",
+   "ini": 1.0,
+   "gain": 0.25,
+   "max": 2.0,
+   "xp": 4,
+   "cond": "factions { commonwealth, } and region_religion polish 65 and event_counter ESC_DOMINION 1 and hidden_resource prot_poland and hidden_resource region_full and hidden_resource region_noncap",
+   "tier": "prof",
+   "chain": "barracks"
+  }
+ ],
+ "text": {
+  "Prot_Polish_Mounted_Crossbows": "Polish Mounted Crossbows",
+  "Prot_Polish_Mounted_Crossbows_descr": "Polish professional regiment, raised only in the castles of the Polish lands.",
+  "Prot_Polish_Mounted_Crossbows_descr_short": "Polish professional regiment (regional)."
+ }
+}

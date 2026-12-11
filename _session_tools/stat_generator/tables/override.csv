@@ -1,0 +1,19 @@
+who,men,attack,charge,armour,skill,morale,missile,note
+noldor,1.5,0,0,0,0,0,0,fascist elf empire: numbers over quality (home faction)
+lindon,1,1,0,1,1,1,0,the most elite elves: skill and gear (home faction)
+Silvan,0.75,0,0,0,0,0,0,elf supremacists: an unpopular view, so few of them
+Adunaim,1.5,0,0,0,0,0,0,the Noldor of the Eneidain: more men
+Arnor,1.1,0,0,0,0,0,0,numerous militias
+Rhudaur,1.2,0,0,0,0,0,0,northmen numbers
+Anduin Vale,1.2,0,0,0,0,0,0,more numerous northmen
+Beornings,0.83,0,0,0,0,0,0,eneidain numbers (1.0 / northmen 1.2)
+Angmar,1.3,0,0,0,0,0,0,overwhelming numbers
+Duergar,0.75,0,0,0,0,0,0,even fewer than other dwarves
+Automatons,0.5,0,0,0,0,0,0,take a lot of work to build
+Snaga,1.17,0,0,0,0,0,0,beastmen numbers (1.4 / orc 1.2)
+Uruks,0.83,0,0,0,0,0,0,eneidain numbers (1.0 / orc 1.2)
+Pale Orcs,0.83,0,0,0,0,0,0,eneidain numbers
+Snow Orcs,0.83,0,0,0,0,0,0,eneidain numbers
+Rath,0.83,0,0,0,0,0,0,eneidain numbers
+Black Uruks,0.83,0,0,0,0,0,0,eneidain numbers
+Tanarukk,1.33,0,0,0,0,0,0,hell numbers (1.6 / orc 1.2)

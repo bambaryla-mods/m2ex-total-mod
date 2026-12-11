@@ -1,0 +1,4459 @@
+{
+ "me_stewards_guards": {
+  "faction": "gondor",
+  "template": "Axemen of Lossarnach",
+  "tf": "gondor",
+  "source": "live",
+  "officers": [
+   "banner_gondor",
+   "lossarnach_banner_carrier",
+   "lossarnach_officer"
+  ],
+  "tdic": "axemen_of_lossarnach"
+ },
+ "me_lamedon_clansmen": {
+  "faction": "gondor",
+  "template": "Gondor Spearmen",
+  "tf": "gondor",
+  "source": "live",
+  "officers": [
+   "banner_gondor",
+   "gondor_banner_carrier_ug1",
+   "gondor_officer_ug2"
+  ],
+  "tdic": "Gondor_Spearmen"
+ },
+ "me_lebennin_marines": {
+  "faction": "gondor",
+  "template": "Gondor Spearmen",
+  "tf": "gondor",
+  "source": "live",
+  "officers": [
+   "banner_gondor",
+   "gondor_banner_carrier_ug1",
+   "gondor_officer_ug2"
+  ],
+  "tdic": "Gondor_Spearmen"
+ },
+ "me_territorial_cavalry": {
+  "faction": "gondor",
+  "template": "Gondor Cavalry",
+  "tf": "gondor",
+  "source": "live",
+  "officers": [
+   "banner_gondor",
+   "gondor_banner_carrier_ug1",
+   "gondor_officer_ug2"
+  ],
+  "tdic": "Gondor_Cavalry"
+ },
+ "me_ringlo_pikemen": {
+  "faction": "gondor",
+  "template": "Gondor Spearmen",
+  "tf": "gondor",
+  "source": "live",
+  "officers": [
+   "banner_gondor",
+   "gondor_banner_carrier_ug1",
+   "gondor_officer_ug2"
+  ],
+  "tdic": "Gondor_Spearmen"
+ },
+ "me_pinnath_gelin_footmen": {
+  "faction": "gondor",
+  "template": "Gondor Spearmen",
+  "tf": "gondor",
+  "source": "live",
+  "officers": [
+   "banner_gondor",
+   "gondor_banner_carrier_ug1",
+   "gondor_officer_ug2"
+  ],
+  "tdic": "Gondor_Spearmen"
+ },
+ "me_pinnath_gelin_cavalry": {
+  "faction": "gondor",
+  "template": "Knights Minas Tirith",
+  "tf": "gondor",
+  "source": "live",
+  "officers": [
+   "banner_gondor",
+   "gondor_banner_carrier_ug1",
+   "gondor_officer_ug2"
+  ],
+  "tdic": "Knights_Minas_Tirith"
+ },
+ "me_riders_of_the_green_hills": {
+  "faction": "gondor",
+  "template": "Gondor Cavalry",
+  "tf": "gondor",
+  "source": "live",
+  "officers": [
+   "banner_gondor",
+   "gondor_banner_carrier_ug1",
+   "gondor_officer_ug2"
+  ],
+  "tdic": "Gondor_Cavalry"
+ },
+ "me_lamedon_champions": {
+  "faction": "gondor",
+  "template": "Axemen of Lossarnach",
+  "tf": "gondor",
+  "source": "live",
+  "officers": [
+   "banner_gondor",
+   "lossarnach_banner_carrier",
+   "lossarnach_officer"
+  ],
+  "tdic": "axemen_of_lossarnach"
+ },
+ "me_lossarnach_household_guard": {
+  "faction": "gondor",
+  "template": "Axemen of Lossarnach",
+  "tf": "gondor",
+  "source": "live",
+  "officers": [
+   "banner_gondor",
+   "lossarnach_banner_carrier",
+   "lossarnach_officer"
+  ],
+  "tdic": "axemen_of_lossarnach"
+ },
+ "me_ringlo_house_guards": {
+  "faction": "gondor",
+  "template": "Gondor Pikemen",
+  "tf": "gondor",
+  "source": "live",
+  "officers": [
+   "banner_gondor",
+   "gondor_banner_carrier_ug1",
+   "gondor_officer_ug2"
+  ],
+  "tdic": "Gondor_Pikemen"
+ },
+ "me_boromir_s_company": {
+  "faction": "gondor",
+  "template": "Axemen of Lossarnach",
+  "tf": "gondor",
+  "source": "live",
+  "officers": [
+   "banner_gondor",
+   "lossarnach_banner_carrier",
+   "lossarnach_officer"
+  ],
+  "tdic": "axemen_of_lossarnach"
+ },
+ "me_osgiliath_veterans": {
+  "faction": "gondor",
+  "template": "Citadel Guard Archers",
+  "tf": "gondor",
+  "source": "live",
+  "officers": [
+   "banner_gondor",
+   "gondor_banner_carrier_ug1",
+   "gondor_officer_ug2"
+  ],
+  "tdic": "Citadel_Guard_Archers"
+ },
+ "me_dunedain_volunteers": {
+  "faction": "arnor",
+  "template": "Dismounted Arnor MAA",
+  "tf": "arnor",
+  "source": "live",
+  "officers": [
+   "banner_arnor",
+   "arnor_captain_early_flag",
+   "arnor_captain"
+  ],
+  "tdic": "Dismounted_Arnor_MAA"
+ },
+ "me_sworn_spearmen": {
+  "faction": "arnor",
+  "template": "Arnor Pikemen",
+  "tf": "arnor",
+  "source": "live",
+  "officers": [
+   "banner_arnor",
+   "arnor_captain_early_flag",
+   "arnor_captain"
+  ],
+  "tdic": "Arnor_Pikemen"
+ },
+ "me_sworn_defenders": {
+  "faction": "arnor",
+  "template": "Dismounted Arnor MAA",
+  "tf": "arnor",
+  "source": "live",
+  "officers": [
+   "banner_arnor",
+   "arnor_captain_early_flag",
+   "arnor_captain"
+  ],
+  "tdic": "Dismounted_Arnor_MAA"
+ },
+ "me_dunedain_scouts": {
+  "faction": "arnor",
+  "template": "Arnor Sergeants",
+  "tf": "arnor",
+  "source": "live",
+  "officers": [
+   "banner_arnor",
+   "arnor_captain_early_flag",
+   "arnor_captain"
+  ],
+  "tdic": "Arnor_Sergeants"
+ },
+ "me_dunedain_armsmen": {
+  "faction": "arnor",
+  "template": "Dismounted Arnor MAA",
+  "tf": "arnor",
+  "source": "live",
+  "officers": [
+   "banner_arnor",
+   "arnor_captain_early_flag",
+   "arnor_captain"
+  ],
+  "tdic": "Dismounted_Arnor_MAA"
+ },
+ "me_dunedain_blademasters": {
+  "faction": "arnor",
+  "template": "Dismounted Dunedain Knights",
+  "tf": "arnor",
+  "source": "live",
+  "officers": [
+   "banner_arnor",
+   "arnor_captain_early_flag",
+   "arnor_captain"
+  ],
+  "tdic": "Dismounted_Dunedain_Knights"
+ },
+ "me_dunedain_axemen": {
+  "faction": "arnor",
+  "template": "Dismounted Dunedain Knights",
+  "tf": "arnor",
+  "source": "live",
+  "officers": [
+   "banner_arnor",
+   "arnor_captain_early_flag",
+   "arnor_captain"
+  ],
+  "tdic": "Dismounted_Dunedain_Knights"
+ },
+ "me_sons_of_numenor": {
+  "faction": "arnor",
+  "template": "Dismounted Dunedain Knights",
+  "tf": "arnor",
+  "source": "live",
+  "officers": [
+   "banner_arnor",
+   "arnor_captain_early_flag",
+   "arnor_captain"
+  ],
+  "tdic": "Dismounted_Dunedain_Knights"
+ },
+ "me_annuminas_gateguards": {
+  "faction": "arnor",
+  "template": "Arnor Pikemen",
+  "tf": "arnor",
+  "source": "live",
+  "officers": [
+   "banner_arnor",
+   "arnor_captain_early_flag",
+   "arnor_captain"
+  ],
+  "tdic": "Arnor_Pikemen"
+ },
+ "me_dunedain_steelbowmen": {
+  "faction": "arnor",
+  "template": "Arnorian Archers",
+  "tf": "arnor",
+  "source": "live",
+  "officers": [
+   "banner_arnor",
+   "arnor_captain_early_flag",
+   "arnor_captain"
+  ],
+  "tdic": "Arnorian_Archers"
+ },
+ "me_arthedain_royal_guard": {
+  "faction": "arnor",
+  "template": "Arnor Knights",
+  "tf": "arnor",
+  "source": "live",
+  "officers": [
+   "banner_arnor",
+   "arnor_captain_early_flag",
+   "arnor_captain"
+  ],
+  "tdic": "Arnor_Knights"
+ },
+ "me_farmhand_pikemen": {
+  "faction": "eriador",
+  "template": "Breeland Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Breeland_Militia"
+ },
+ "me_breeland_militia": {
+  "faction": "eriador",
+  "template": "Breeland Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Breeland_Militia"
+ },
+ "me_ruffians": {
+  "faction": "eriador",
+  "template": "Bree Archer Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Bree_Archer_Militia"
+ },
+ "me_watchmen_swordguard": {
+  "faction": "eriador",
+  "template": "Merchant Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Merchant_Militia"
+ },
+ "me_watchmen_axeguard": {
+  "faction": "eriador",
+  "template": "Merchant Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Merchant_Militia"
+ },
+ "me_cardolan_men_at_arms": {
+  "faction": "eriador",
+  "template": "Merchant Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Merchant_Militia"
+ },
+ "me_tharbad_tollkeepers": {
+  "faction": "eriador",
+  "template": "Breeland Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Breeland_Militia"
+ },
+ "me_watchmen_bowguard": {
+  "faction": "eriador",
+  "template": "Bree Archer Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Bree_Archer_Militia"
+ },
+ "me_merchant_infantry": {
+  "faction": "eriador",
+  "template": "BR Dunedain",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "BR_Dunedain"
+ },
+ "me_gate_keepers": {
+  "faction": "eriador",
+  "template": "Dunedain Rangers",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "grco_captain"
+  ],
+  "tdic": "Dunedain_Rangers"
+ },
+ "me_cardolan_sharpshooters": {
+  "faction": "eriador",
+  "template": "Dunedain Rangers",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "grco_captain"
+  ],
+  "tdic": "Dunedain_Rangers"
+ },
+ "me_tharbad_warhammer": {
+  "faction": "eriador",
+  "template": "BR Dunedain",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "BR_Dunedain"
+ },
+ "me_peasant_militia": {
+  "faction": "rohan",
+  "template": "dragon boat",
+  "tf": "rohan",
+  "source": "live",
+  "officers": [],
+  "tdic": "dragon_boat"
+ },
+ "me_peasant_militia_archers": {
+  "faction": "rohan",
+  "template": "dragon boat",
+  "tf": "rohan",
+  "source": "live",
+  "officers": [],
+  "tdic": "dragon_boat"
+ },
+ "me_rohirrim_archers": {
+  "faction": "rohan",
+  "template": "rohan scouts",
+  "tf": "rohan",
+  "source": "live",
+  "officers": [
+   "banner_rohan",
+   "rohan_captain_early_flag",
+   "rohan_captain"
+  ],
+  "tdic": "rohan_scouts"
+ },
+ "me_eored_swordsmen": {
+  "faction": "rohan",
+  "template": "Rohan Axemen",
+  "tf": "rohan",
+  "source": "live",
+  "officers": [
+   "banner_rohan",
+   "rohan_captain_early_flag",
+   "rohan_captain"
+  ],
+  "tdic": "Rohan_Axemen"
+ },
+ "me_riddermark_cavalry": {
+  "faction": "rohan",
+  "template": "aum Rohan Mounted Axemen",
+  "tf": "rohan",
+  "source": "live",
+  "officers": [
+   "banner_rohan",
+   "rohan_captain_early_flag",
+   "rohan_captain"
+  ],
+  "tdic": "aum_Rohan_Mounted_Axemen"
+ },
+ "me_guard_of_the_golden_hall": {
+  "faction": "rohan",
+  "template": "Rohan Axemen",
+  "tf": "rohan",
+  "source": "live",
+  "officers": [
+   "banner_rohan",
+   "rohan_captain_early_flag",
+   "rohan_captain"
+  ],
+  "tdic": "Rohan_Axemen"
+ },
+ "me_guard_of_the_caves": {
+  "faction": "rohan",
+  "template": "Dismounted Eored Lancers",
+  "tf": "rohan",
+  "source": "live",
+  "officers": [
+   "banner_rohan",
+   "rohan_captain_early_flag",
+   "rohan_captain"
+  ],
+  "tdic": "Dismounted_Eored_Lancers"
+ },
+ "me_royal_guard": {
+  "faction": "rohan",
+  "template": "Royal Guard",
+  "tf": "rohan",
+  "source": "live",
+  "officers": [
+   "banner_rohan",
+   "rohan_captain_early_flag",
+   "rohan_captain"
+  ],
+  "tdic": "Royal_Guard"
+ },
+ "me_the_red_shields_of_erkenbrand": {
+  "faction": "rohan",
+  "template": "Rohan Horsearchers",
+  "tf": "rohan",
+  "source": "live",
+  "officers": [
+   "banner_rohan",
+   "rohan_captain_early_flag",
+   "rohan_captain"
+  ],
+  "tdic": "Rohan_Horsearchers"
+ },
+ "me_helm_s_hammers": {
+  "faction": "rohan",
+  "template": "Dismounted Eored Lancers",
+  "tf": "rohan",
+  "source": "live",
+  "officers": [
+   "banner_rohan",
+   "rohan_captain_early_flag",
+   "rohan_captain"
+  ],
+  "tdic": "Dismounted_Eored_Lancers"
+ },
+ "me_northmen_militia": {
+  "faction": "dale",
+  "template": "Rivermen",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale",
+   "dale_captain_early_flag",
+   "dale_captain"
+  ],
+  "tdic": "Rivermen"
+ },
+ "me_dalian_billmen": {
+  "faction": "dale",
+  "template": "Rhovanion",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale",
+   "dale_captain_early_flag",
+   "dale_captain"
+  ],
+  "tdic": "Rhovanion"
+ },
+ "me_lake_town_pikemen": {
+  "faction": "dale",
+  "template": "Rhovanion",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale",
+   "dale_captain_early_flag",
+   "dale_captain"
+  ],
+  "tdic": "Rhovanion"
+ },
+ "me_hearthguard": {
+  "faction": "dale",
+  "template": "Bardian Archers2",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale",
+   "dale_captain_early_flag",
+   "dale_captain"
+  ],
+  "tdic": "Bardian_Archers2"
+ },
+ "me_belegaer_footmen": {
+  "faction": "adunaim",
+  "template": "Azrazair Raiders",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "aduniam_banner_carrier",
+   "azrazair_captains"
+  ],
+  "tdic": "Azrazair_Raiders"
+ },
+ "me_belegaer_pikemen": {
+  "faction": "adunaim",
+  "template": "Rozadan Footmen",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "aduniam_banner_carrier",
+   "aduniam_sargents"
+  ],
+  "tdic": "Rozadan_Footmen"
+ },
+ "me_balaketh_axeguard": {
+  "faction": "adunaim",
+  "template": "Azrazair Raiders",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "aduniam_banner_carrier",
+   "azrazair_captains"
+  ],
+  "tdic": "Azrazair_Raiders"
+ },
+ "me_belegaer_archers": {
+  "faction": "adunaim",
+  "template": "Azrazair Archers",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "aduniam_banner_carrier",
+   "azrazair_captains"
+  ],
+  "tdic": "Azrazair_Archers"
+ },
+ "me_numenorean_shieldguard": {
+  "faction": "adunaim",
+  "template": "Abrazanim Nardutarik",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "aduniam_banner_carrier",
+   "aduniam_sargents"
+  ],
+  "tdic": "Abrazanim_Nardutarik"
+ },
+ "me_numenorean_cohort": {
+  "faction": "adunaim",
+  "template": "Abrazanim Nardutarik",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "aduniam_banner_carrier",
+   "aduniam_sargents"
+  ],
+  "tdic": "Abrazanim_Nardutarik"
+ },
+ "me_numenorean_marksmen": {
+  "faction": "adunaim",
+  "template": "Azrazair Archers",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "aduniam_banner_carrier",
+   "azrazair_captains"
+  ],
+  "tdic": "Azrazair_Archers"
+ },
+ "me_numenorean_vanguard": {
+  "faction": "adunaim",
+  "template": "Arulad Dragonriders",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "dc_rhun_captain_early_flag"
+  ],
+  "tdic": "Arulad_Dragonriders"
+ },
+ "me_alcarondas_legion": {
+  "faction": "adunaim",
+  "template": "Abrazanim Narduzagar",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "aduniam_banner_carrier",
+   "aduniam_sargents"
+  ],
+  "tdic": "Abrazanim_Narduzagar"
+ },
+ "me_seafarers_of_nindamos": {
+  "faction": "adunaim",
+  "template": "Abrazanim Nardubawib",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "aduniam_banner_carrier",
+   "aduniam_sargents"
+  ],
+  "tdic": "Abrazanim_Nardubawib"
+ },
+ "me_naru_n_aru_sentinels": {
+  "faction": "adunaim",
+  "template": "Abrazanim Nardutarik",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "aduniam_banner_carrier",
+   "aduniam_sargents"
+  ],
+  "tdic": "Abrazanim_Nardutarik"
+ },
+ "me_adunaim_shadowbows": {
+  "faction": "adunaim",
+  "template": "Abrazanim Nardubawib",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "aduniam_banner_carrier",
+   "aduniam_sargents"
+  ],
+  "tdic": "Abrazanim_Nardubawib"
+ },
+ "me_alcontaras_faithful": {
+  "faction": "adunaim",
+  "template": "Naru n'Aru Royal Knights",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "aduniam_banner_carrier"
+  ],
+  "tdic": "Naru_nAru_Royal_Knights"
+ },
+ "me_melkor_s_executioners": {
+  "faction": "adunaim",
+  "template": "Abrazanim Narduzagar",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "aduniam_banner_carrier",
+   "aduniam_sargents"
+  ],
+  "tdic": "Abrazanim_Narduzagar"
+ },
+ "me_pharazim_swordmasters": {
+  "faction": "adunaim",
+  "template": "Abrazanim Narduzagar",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "aduniam_banner_carrier",
+   "aduniam_sargents"
+  ],
+  "tdic": "Abrazanim_Narduzagar"
+ },
+ "me_royal_legion_of_armenelos": {
+  "faction": "adunaim",
+  "template": "Abrazanim Narduzagar",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "aduniam_banner_carrier",
+   "aduniam_sargents"
+  ],
+  "tdic": "Abrazanim_Narduzagar"
+ },
+ "me_melkor_s_marksmen": {
+  "faction": "adunaim",
+  "template": "Beruthiels Rangers",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "naru_house_guard"
+  ],
+  "tdic": "Beruthiels_Rangers"
+ },
+ "me_azrazair_archers_swap": {
+  "faction": "adunaim",
+  "template": "Azrazair Archers",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "aduniam_banner_carrier",
+   "azrazair_captains"
+  ],
+  "tdic": "Azrazair_Archers"
+ },
+ "me_azrazair_raiders_swap": {
+  "faction": "adunaim",
+  "template": "Rozadan Footmen",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "aduniam_banner_carrier",
+   "aduniam_sargents"
+  ],
+  "tdic": "Rozadan_Footmen"
+ },
+ "me_rozadan_halberdiers_swap": {
+  "faction": "adunaim",
+  "template": "Abrazanim Nardutarik",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "aduniam_banner_carrier",
+   "aduniam_sargents"
+  ],
+  "tdic": "Abrazanim_Nardutarik"
+ },
+ "me_abrazanim_narduzagar": {
+  "faction": "adunaim",
+  "template": "Abrazanim Nardutarik",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "aduniam_banner_carrier",
+   "aduniam_sargents"
+  ],
+  "tdic": "Abrazanim_Nardutarik"
+ },
+ "me_abrazanim_halberdiers": {
+  "faction": "adunaim",
+  "template": "Abrazanim Nardutarik",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "aduniam_banner_carrier",
+   "aduniam_sargents"
+  ],
+  "tdic": "Abrazanim_Nardutarik"
+ },
+ "me_beruthiels_rangers_swap": {
+  "faction": "adunaim",
+  "template": "Azrazair Archers",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "aduniam_banner_carrier",
+   "azrazair_captains"
+  ],
+  "tdic": "Azrazair_Archers"
+ },
+ "me_abrazanim_telemnarnarika": {
+  "faction": "adunaim",
+  "template": "Beruthiels Rangers",
+  "tf": "adunaim",
+  "source": "live",
+  "officers": [
+   "banner_adunaim",
+   "naru_house_guard"
+  ],
+  "tdic": "Beruthiels_Rangers"
+ },
+ "me_muhad_beasttamers": {
+  "faction": "harad",
+  "template": "Southron Pikemen",
+  "tf": "harad",
+  "source": "live",
+  "officers": [
+   "harad_captain_early_flag",
+   "harad_captain"
+  ],
+  "tdic": "Southron_Pikemen"
+ },
+ "me_serpent_spearmen": {
+  "faction": "harad",
+  "template": "Beastmaster",
+  "tf": "harad",
+  "source": "live",
+  "officers": [
+   "harad_captain_early_flag",
+   "harad_captain"
+  ],
+  "tdic": "Beastmaster"
+ },
+ "me_troll_men_warriors": {
+  "faction": "harad",
+  "template": "Corsairs",
+  "tf": "harad",
+  "source": "live",
+  "officers": [
+   "harad_captain_early_flag",
+   "harad_captain"
+  ],
+  "tdic": "Corsairs"
+ },
+ "me_troll_men_hunters": {
+  "faction": "harad",
+  "template": "Corsairs",
+  "tf": "harad",
+  "source": "live",
+  "officers": [
+   "harad_captain_early_flag",
+   "harad_captain"
+  ],
+  "tdic": "Corsairs"
+ },
+ "me_serpent_archers": {
+  "faction": "harad",
+  "template": "Raiders Cavalry",
+  "tf": "harad",
+  "source": "live",
+  "officers": [
+   "harad_captain_early_flag",
+   "harad_captain"
+  ],
+  "tdic": "Raiders_Cavalry"
+ },
+ "me_war_beasts_of_harad": {
+  "faction": "harad",
+  "template": "Beastmaster",
+  "tf": "harad",
+  "source": "live",
+  "officers": [
+   "harad_captain_early_flag",
+   "harad_captain"
+  ],
+  "tdic": "Beastmaster"
+ },
+ "me_rhunnic_spears": {
+  "faction": "rhun",
+  "template": "Easterling Clansmen",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Easterling_Clansmen"
+ },
+ "me_rhunnic_warriors": {
+  "faction": "rhun",
+  "template": "Easterling Clansmen",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Easterling_Clansmen"
+ },
+ "me_fang_guard": {
+  "faction": "rhun",
+  "template": "Easterling Clansmen",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Easterling_Clansmen"
+ },
+ "me_claw_guard": {
+  "faction": "rhun",
+  "template": "Kataphracts",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Kataphracts"
+ },
+ "me_loke_rim_spearmen": {
+  "faction": "rhun",
+  "template": "Halberdiers",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Halberdiers"
+ },
+ "me_loke_scion_rim": {
+  "faction": "rhun",
+  "template": "Halberdiers",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Halberdiers"
+ },
+ "me_kar_s_chosen": {
+  "faction": "rhun",
+  "template": "Rhunnic Elite Archers",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Rhunnic_Elite_Archers"
+ },
+ "me_kholad_emberguard": {
+  "faction": "rhun",
+  "template": "Rhunnic Elite Infantry",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Rhunnic_Elite_Infantry"
+ },
+ "me_zaghur_hammerlance": {
+  "faction": "rhun",
+  "template": "Kataphracts",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Kataphracts"
+ },
+ "me_zarkhura_fangs": {
+  "faction": "rhun",
+  "template": "Rhunnic Swordsmen",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Rhunnic_Swordsmen"
+ },
+ "me_thulkar_ironbound": {
+  "faction": "rhun",
+  "template": "Rhunnic Swordsmen",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Rhunnic_Swordsmen"
+ },
+ "me_rhalkhun_dragonpikes": {
+  "faction": "rhun",
+  "template": "Rhunnic Swordsmen",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Rhunnic_Swordsmen"
+ },
+ "me_dragon_wrath_swiftblades": {
+  "faction": "rhun",
+  "template": "Rhunnic Elite Infantry",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Rhunnic_Elite_Infantry"
+ },
+ "me_dragons_wrath_guardians": {
+  "faction": "rhun",
+  "template": "Halberdiers",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Halberdiers"
+ },
+ "me_daruk_khazarn": {
+  "faction": "rhun",
+  "template": "Rhunnic Elite Infantry",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Rhunnic_Elite_Infantry"
+ },
+ "me_dragon_wrath_crossbowmen": {
+  "faction": "rhun",
+  "template": "Balchoth Horde",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Balchoth_Horde"
+ },
+ "me_khamuls_shadowguard": {
+  "faction": "rhun",
+  "template": "Rhunnic Elite Infantry",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Rhunnic_Elite_Infantry"
+ },
+ "me_khamuls_shadow_rangers": {
+  "faction": "rhun",
+  "template": "Rhunnic Elite Archers",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Rhunnic_Elite_Archers"
+ },
+ "me_khamuls_shadowknights": {
+  "faction": "rhun",
+  "template": "Kataphracts",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Kataphracts"
+ },
+ "me_farrhun_mercenaries": {
+  "faction": "rhun",
+  "template": "Halberdiers",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Halberdiers"
+ },
+ "me_lumbermen": {
+  "faction": "thorns",
+  "template": "Thorn Guard",
+  "tf": "thorns",
+  "source": "live",
+  "officers": [
+   "banner_thorns",
+   "dorwin_flag",
+   "court_knights"
+  ],
+  "tdic": "Thorn_Guard"
+ },
+ "me_nandor_gladeguard": {
+  "faction": "thorns",
+  "template": "Thorn Guard",
+  "tf": "thorns",
+  "source": "live",
+  "officers": [
+   "banner_thorns",
+   "dorwin_flag",
+   "court_knights"
+  ],
+  "tdic": "Thorn_Guard"
+ },
+ "me_nandor_glade_riders": {
+  "faction": "thorns",
+  "template": "Privateer Cavalry",
+  "tf": "thorns",
+  "source": "live",
+  "officers": [
+   "banner_thorns"
+  ],
+  "tdic": "Privateer_Cavalry"
+ },
+ "me_elvellyn_infantry": {
+  "faction": "thorns",
+  "template": "Dorwinion Infantry",
+  "tf": "thorns",
+  "source": "live",
+  "officers": [
+   "banner_thorns",
+   "dorwin_flag",
+   "court_knights"
+  ],
+  "tdic": "Dorwinion_Infantry"
+ },
+ "me_moriquendi_protectors": {
+  "faction": "thorns",
+  "template": "Dorwinion Infantry",
+  "tf": "thorns",
+  "source": "live",
+  "officers": [
+   "banner_thorns",
+   "dorwin_flag",
+   "court_knights"
+  ],
+  "tdic": "Dorwinion_Infantry"
+ },
+ "me_moriquendi_glademasters": {
+  "faction": "thorns",
+  "template": "Dorwinion Armsmen",
+  "tf": "thorns",
+  "source": "live",
+  "officers": [
+   "banner_thorns",
+   "dorwin_flag",
+   "court_knights"
+  ],
+  "tdic": "Dorwinion_Armsmen"
+ },
+ "me_elvellyn_marksmen": {
+  "faction": "thorns",
+  "template": "Regent Bowguard",
+  "tf": "thorns",
+  "source": "live",
+  "officers": [
+   "banner_thorns",
+   "dorwin_flag",
+   "court_knights"
+  ],
+  "tdic": "Regent_Bowguard"
+ },
+ "me_moriquendi_sentinels": {
+  "faction": "thorns",
+  "template": "Athala Rangers",
+  "tf": "thorns",
+  "source": "live",
+  "officers": [
+   "banner_dale",
+   "dale_captain_early_flag",
+   "dale_captain"
+  ],
+  "tdic": "Athala_Rangers"
+ },
+ "me_moriquendi_gladelords": {
+  "faction": "thorns",
+  "template": "Privateer Cavalry",
+  "tf": "thorns",
+  "source": "live",
+  "officers": [
+   "banner_thorns"
+  ],
+  "tdic": "Privateer_Cavalry"
+ },
+ "me_moriquendi_stalkers": {
+  "faction": "thorns",
+  "template": "Privateer Cavalry",
+  "tf": "thorns",
+  "source": "live",
+  "officers": [
+   "banner_thorns"
+  ],
+  "tdic": "Privateer_Cavalry"
+ },
+ "me_elvellyn_hammerguard": {
+  "faction": "thorns",
+  "template": "Dorwinion Armsmen",
+  "tf": "thorns",
+  "source": "live",
+  "officers": [
+   "banner_thorns",
+   "dorwin_flag",
+   "court_knights"
+  ],
+  "tdic": "Dorwinion_Armsmen"
+ },
+ "me_mounted_quendi": {
+  "faction": "eldar",
+  "template": "Eldar Cavalry",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "Eldar_Cavalry"
+ },
+ "me_amanyar_pikes": {
+  "faction": "eldar",
+  "template": "Lindon Longspears",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "Lindon_Longspears"
+ },
+ "me_amanyar_riders": {
+  "faction": "eldar",
+  "template": "Eldar Cavalry",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "Eldar_Cavalry"
+ },
+ "me_noldorin_veterans": {
+  "faction": "eldar",
+  "template": "Elf Spear",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "Elf_Spear"
+ },
+ "me_noldorin_archers": {
+  "faction": "eldar",
+  "template": "Elf Archer3",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "Elf_Archer3"
+ },
+ "me_elderinwe_tirno": {
+  "faction": "eldar",
+  "template": "rivendell spearmen",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "rivendell_spearmen"
+ },
+ "me_lorien_warders": {
+  "faction": "galadhrim",
+  "template": "Lorien Infantry",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Infantry"
+ },
+ "me_lorien_sentries": {
+  "faction": "galadhrim",
+  "template": "Lorien Infantry",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Infantry"
+ },
+ "me_gurdhinen": {
+  "faction": "galadhrim",
+  "template": "Lorien Infantry",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Infantry"
+ },
+ "me_lorien_scouts": {
+  "faction": "galadhrim",
+  "template": "Lorien Archer",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Archer"
+ },
+ "me_sentinels_of_cerin_amroth": {
+  "faction": "galadhrim",
+  "template": "Lorien Infantry",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Infantry"
+ },
+ "me_yavannas_chosen": {
+  "faction": "galadhrim",
+  "template": "Lorien Infantry",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Infantry"
+ },
+ "me_hitherbin": {
+  "faction": "galadhrim",
+  "template": "Lorien Bandolet Infantry",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Bandolet_Infantry"
+ },
+ "me_galadhrim_guards": {
+  "faction": "galadhrim",
+  "template": "Lorien Infantry",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Infantry"
+ },
+ "me_galadhrim_swordsmen": {
+  "faction": "galadhrim",
+  "template": "Silvan Heavy Swordsmen",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Silvan_Heavy_Swordsmen"
+ },
+ "me_galadhrim_cavalry": {
+  "faction": "galadhrim",
+  "template": "Elf Archer1",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [],
+  "tdic": "Elf_Archer1"
+ },
+ "me_galadhrim_horsearcher": {
+  "faction": "galadhrim",
+  "template": "Lorien Bandolet Infantry",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Bandolet_Infantry"
+ },
+ "me_galadhrim_pikes": {
+  "faction": "galadhrim",
+  "template": "Lorien Spear",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Spear"
+ },
+ "me_berio_i_ngelaidh": {
+  "faction": "galadhrim",
+  "template": "Elf Archer1",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [],
+  "tdic": "Elf_Archer1"
+ },
+ "me_gurveleg": {
+  "faction": "galadhrim",
+  "template": "Elf Archer1",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [],
+  "tdic": "Elf_Archer1"
+ },
+ "me_elder_council": {
+  "faction": "silvan",
+  "template": "Galadhrim Heavy Spearmen",
+  "tf": "silvan",
+  "source": "live",
+  "officers": [
+   "silvan_captain_early_flag",
+   "mirk_captain"
+  ],
+  "tdic": "Galadhrim_Heavy_Spearmen"
+ },
+ "me_elven_bow_stagriders": {
+  "faction": "silvan",
+  "template": "Elves Ballista",
+  "tf": "silvan",
+  "source": "live",
+  "officers": [
+   "elves_ballista_crew"
+  ],
+  "tdic": "Elves_Ballista"
+ },
+ "me_elvenkings_axeguard": {
+  "faction": "silvan",
+  "template": "Galadhrim Heavy Spearmen",
+  "tf": "silvan",
+  "source": "live",
+  "officers": [
+   "silvan_captain_early_flag",
+   "mirk_captain"
+  ],
+  "tdic": "Galadhrim_Heavy_Spearmen"
+ },
+ "me_elvenking_s_zweiguard": {
+  "faction": "silvan",
+  "template": "Galadhrim Heavy Spearmen",
+  "tf": "silvan",
+  "source": "live",
+  "officers": [
+   "silvan_captain_early_flag",
+   "mirk_captain"
+  ],
+  "tdic": "Galadhrim_Heavy_Spearmen"
+ },
+ "me_hin_e_daur": {
+  "faction": "silvan",
+  "template": "Mirkwood Forest Wardens",
+  "tf": "silvan",
+  "source": "live",
+  "officers": [
+   "mirk_captain",
+   "mirk_captain",
+   "mirk_captain"
+  ],
+  "tdic": "Mirkwood_Forest_Wardens"
+ },
+ "me_heavy_spear_stagriders": {
+  "faction": "silvan",
+  "template": "Erynnor Riflemen",
+  "tf": "silvan",
+  "source": "live",
+  "officers": [
+   "silvan_captain_early_flag",
+   "mirk_captain"
+  ],
+  "tdic": "Erynnor_Riflemen"
+ },
+ "me_blacklock_engineers": {
+  "faction": "norgebor",
+  "template": "Kings Warriors",
+  "tf": "norgebor",
+  "source": "live",
+  "officers": [
+   "dc_dwarf_captain_early_flag",
+   "dc_iron_guard_upg"
+  ],
+  "tdic": "Kings_Warriors"
+ },
+ "me_iron_pikemen": {
+  "faction": "norgebor",
+  "template": "Kings Axes",
+  "tf": "norgebor",
+  "source": "live",
+  "officers": [
+   "dc_dwarf_captain_early_flag",
+   "dc_iron_guard_upg"
+  ],
+  "tdic": "Kings_Axes"
+ },
+ "me_iron_crossbowmen": {
+  "faction": "norgebor",
+  "template": "Kings Warriors",
+  "tf": "norgebor",
+  "source": "live",
+  "officers": [
+   "dc_dwarf_captain_early_flag",
+   "dc_iron_guard_upg"
+  ],
+  "tdic": "Kings_Warriors"
+ },
+ "me_king_s_mounted_hammerguard": {
+  "faction": "norgebor",
+  "template": "Dale Cavalry",
+  "tf": "norgebor",
+  "source": "live",
+  "officers": [
+   "banner_dale"
+  ],
+  "tdic": "Dale_Cavalry"
+ },
+ "me_king_s_war_goat_spearguard": {
+  "faction": "norgebor",
+  "template": "Dale Cavalry",
+  "tf": "norgebor",
+  "source": "live",
+  "officers": [
+   "banner_dale"
+  ],
+  "tdic": "Dale_Cavalry"
+ },
+ "me_legionaries_of_erebor": {
+  "faction": "norgebor",
+  "template": "Durins Guard",
+  "tf": "norgebor",
+  "source": "live",
+  "officers": [
+   "dc_dwarf_captain_early_flag",
+   "dc_dwarf_captain_early_flag"
+  ],
+  "tdic": "Durins_Guard"
+ },
+ "me_longbeard_javelins": {
+  "faction": "alpenluin",
+  "template": "Azaghals Tomb Protectors",
+  "tf": "alpenluin",
+  "source": "live",
+  "officers": [
+   "dc_dwarf_captain_early_flag",
+   "palace_guards"
+  ],
+  "tdic": "Azaghals_Tomb_Protectors"
+ },
+ "me_gabilgathol_pikemen": {
+  "faction": "alpenluin",
+  "template": "Longbeard Phalanx",
+  "tf": "alpenluin",
+  "source": "live",
+  "officers": [
+   "dc_dwarf_captain_early_flag",
+   "palace_guards"
+  ],
+  "tdic": "Longbeard_Phalanx"
+ },
+ "me_eredluin_boar_riders": {
+  "faction": "alpenluin",
+  "template": "Azaghals Tomb Protectors",
+  "tf": "alpenluin",
+  "source": "live",
+  "officers": [
+   "dc_dwarf_captain_early_flag",
+   "palace_guards"
+  ],
+  "tdic": "Azaghals_Tomb_Protectors"
+ },
+ "me_buzradum_ziraknazg": {
+  "faction": "alpenluin",
+  "template": "Azaghals Tomb Protectors",
+  "tf": "alpenluin",
+  "source": "live",
+  "officers": [
+   "dc_dwarf_captain_early_flag",
+   "palace_guards"
+  ],
+  "tdic": "Azaghals_Tomb_Protectors"
+ },
+ "me_eredluin_elite_boar_riders": {
+  "faction": "alpenluin",
+  "template": "Azaghals Tomb Protectors",
+  "tf": "alpenluin",
+  "source": "live",
+  "officers": [
+   "dc_dwarf_captain_early_flag",
+   "palace_guards"
+  ],
+  "tdic": "Azaghals_Tomb_Protectors"
+ },
+ "me_legion_crossbows": {
+  "faction": "laconum",
+  "template": "Hithaeglir Beast Hunters",
+  "tf": "laconum",
+  "source": "live",
+  "officers": [
+   "dc_dwarf_captain_early_flag",
+   "dwarven_officer"
+  ],
+  "tdic": "Hithaeglir_Beasthunters"
+ },
+ "me_khazad_war_goat_spearguard": {
+  "faction": "laconum",
+  "template": "First Legion",
+  "tf": "laconum",
+  "source": "live",
+  "officers": [
+   "dc_dwarf_captain_early_flag",
+   "dwarven_officer"
+  ],
+  "tdic": "First_Legion"
+ },
+ "me_dragonslayers": {
+  "faction": "laconum",
+  "template": "Balins Guard",
+  "tf": "laconum",
+  "source": "live",
+  "officers": [
+   "dc_dwarf_captain_early_flag",
+   "dc_dwarf_captain_early_flag"
+  ],
+  "tdic": "Balins_Guard"
+ },
+ "me_troll_drummers": {
+  "faction": "uruks",
+  "template": "Battle Trolls",
+  "tf": "uruks",
+  "source": "live",
+  "officers": [],
+  "tdic": "Battle_Trolls"
+ },
+ "me_orc_band": {
+  "faction": "uruks",
+  "template": "Mordor Orcs",
+  "tf": "uruks",
+  "source": "live",
+  "officers": [
+   "mordor_captain_early_flag",
+   "mordor_captain"
+  ],
+  "tdic": "Mordor_Orcs"
+ },
+ "me_orc_host": {
+  "faction": "uruks",
+  "template": "Mordor Orcs",
+  "tf": "uruks",
+  "source": "live",
+  "officers": [
+   "mordor_captain_early_flag",
+   "mordor_captain"
+  ],
+  "tdic": "Mordor_Orcs"
+ },
+ "me_black_uruk_warg_riders": {
+  "faction": "uruks",
+  "template": "Grail knights me",
+  "tf": "uruks",
+  "source": "live",
+  "officers": [
+   "Grail_knights",
+   "Grail_knights",
+   "Grail_knights"
+  ],
+  "tdic": "Grail_knights"
+ },
+ "me_desert_uruk_camel_riders": {
+  "faction": "uruks",
+  "template": "Grail knights me",
+  "tf": "uruks",
+  "source": "live",
+  "officers": [
+   "Grail_knights",
+   "Grail_knights",
+   "Grail_knights"
+  ],
+  "tdic": "Grail_knights"
+ },
+ "me_temple_wards": {
+  "faction": "uruks",
+  "template": "Dismounted Numenorians",
+  "tf": "uruks",
+  "source": "live",
+  "officers": [
+   "mordor_captain_early_flag",
+   "mordor_captain"
+  ],
+  "tdic": "Dismounted_Numenorians"
+ },
+ "me_temple_marksmen": {
+  "faction": "uruks",
+  "template": "Mordor Archers",
+  "tf": "uruks",
+  "source": "live",
+  "officers": [
+   "mordor_captain_early_flag",
+   "mordor_captain"
+  ],
+  "tdic": "Mordor_Archers"
+ },
+ "me_melkor_s_chosen": {
+  "faction": "uruks",
+  "template": "Grail knights me",
+  "tf": "uruks",
+  "source": "live",
+  "officers": [
+   "Grail_knights",
+   "Grail_knights",
+   "Grail_knights"
+  ],
+  "tdic": "Grail_knights"
+ },
+ "me_olog_hai": {
+  "faction": "uruks",
+  "template": "Battle Trolls",
+  "tf": "uruks",
+  "source": "live",
+  "officers": [],
+  "tdic": "Battle_Trolls"
+ },
+ "me_great_beasts": {
+  "faction": "uruks",
+  "template": "Battle Trolls",
+  "tf": "uruks",
+  "source": "live",
+  "officers": [],
+  "tdic": "Battle_Trolls"
+ },
+ "me_lurtz_s_hunting_pack": {
+  "faction": "yrch",
+  "template": "Uruk-Hai Archers",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "isengard_captain_early_flag",
+   "IS_captain"
+  ],
+  "tdic": "Uruk-Hai_Archers"
+ },
+ "me_guard_of_the_hand": {
+  "faction": "yrch",
+  "template": "Uruk-Hai Archers",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "isengard_captain_early_flag",
+   "IS_captain"
+  ],
+  "tdic": "Uruk-Hai_Archers"
+ },
+ "me_orc_men_baneguard": {
+  "faction": "yrch",
+  "template": "Dunlending Axemen",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "dunland_captain_early_flag",
+   "dunland_captain"
+  ],
+  "tdic": "Dunlending_Axemen"
+ },
+ "me_orc_men_spearguard": {
+  "faction": "yrch",
+  "template": "Dunlending Axemen",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "dunland_captain_early_flag",
+   "dunland_captain"
+  ],
+  "tdic": "Dunlending_Axemen"
+ },
+ "me_uruk_hai_spearguard": {
+  "faction": "yrch",
+  "template": "Orthanc Guard",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "isengard_captain_early_flag",
+   "IS_captain"
+  ],
+  "tdic": "Orthanc_Guard"
+ },
+ "me_uruk_hai_crossbow": {
+  "faction": "yrch",
+  "template": "Uruk-Hai Archers",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "isengard_captain_early_flag",
+   "IS_captain"
+  ],
+  "tdic": "Uruk-Hai_Archers"
+ },
+ "me_orthanc_guard": {
+  "faction": "yrch",
+  "template": "Uruk-Hai Archers",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "isengard_captain_early_flag",
+   "IS_captain"
+  ],
+  "tdic": "Uruk-Hai_Archers"
+ },
+ "me_champions_of_the_white_hand": {
+  "faction": "yrch",
+  "template": "Wargs",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "isengard_captain_early_flag",
+   "IS_captain"
+  ],
+  "tdic": "Wargs"
+ },
+ "me_trolls_of_the_white_hand": {
+  "faction": "yrch",
+  "template": "Berserkers",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "isengard_captain_early_flag",
+   "IS_captain"
+  ],
+  "tdic": "Berserkers"
+ },
+ "me_isengard_half_trolls": {
+  "faction": "yrch",
+  "template": "Berserkers",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "isengard_captain_early_flag",
+   "IS_captain"
+  ],
+  "tdic": "Berserkers"
+ },
+ "me_goblin_band": {
+  "faction": "goblins",
+  "template": "Goblin Orcs",
+  "tf": "goblins",
+  "source": "live",
+  "officers": [
+   "orcsmm_captain_early_flag",
+   "orcsmm_captain_early_flag"
+  ],
+  "tdic": "Goblin_Orcs"
+ },
+ "me_warg_scouts": {
+  "faction": "goblins",
+  "template": "Goblin Wargs",
+  "tf": "goblins",
+  "source": "live",
+  "officers": [
+   "orcsmm_captain_early_flag",
+   "orcsmm_captain_early_flag"
+  ],
+  "tdic": "Goblin_Wargs"
+ },
+ "me_black_pit_spears": {
+  "faction": "goblins",
+  "template": "Goblin Orcs",
+  "tf": "goblins",
+  "source": "live",
+  "officers": [
+   "orcsmm_captain_early_flag",
+   "orcsmm_captain_early_flag"
+  ],
+  "tdic": "Goblin_Orcs"
+ },
+ "me_uruk_overseers": {
+  "faction": "goblins",
+  "template": "Goblin Orcs",
+  "tf": "goblins",
+  "source": "live",
+  "officers": [
+   "orcsmm_captain_early_flag",
+   "orcsmm_captain_early_flag"
+  ],
+  "tdic": "Goblin_Orcs"
+ },
+ "me_black_pit_crossbows": {
+  "faction": "goblins",
+  "template": "Goblin Archers",
+  "tf": "goblins",
+  "source": "live",
+  "officers": [
+   "orcsmm_captain_early_flag",
+   "orcsmm_captain_early_flag"
+  ],
+  "tdic": "Goblin_Archers"
+ },
+ "me_heavy_goblin_warg_riders": {
+  "faction": "goblins",
+  "template": "Goblin Wargs",
+  "tf": "goblins",
+  "source": "live",
+  "officers": [
+   "orcsmm_captain_early_flag",
+   "orcsmm_captain_early_flag"
+  ],
+  "tdic": "Goblin_Wargs"
+ },
+ "me_mountain_uruks": {
+  "faction": "goblins",
+  "template": "Moria Orcs",
+  "tf": "goblins",
+  "source": "live",
+  "officers": [
+   "orcsmm_captain_early_flag",
+   "orcsmm_captain_early_flag"
+  ],
+  "tdic": "Moria_Orcs"
+ },
+ "me_mountain_deathspears": {
+  "faction": "goblins",
+  "template": "Goblin Orcs",
+  "tf": "goblins",
+  "source": "live",
+  "officers": [
+   "orcsmm_captain_early_flag",
+   "orcsmm_captain_early_flag"
+  ],
+  "tdic": "Goblin_Orcs"
+ },
+ "me_black_pit_berserkers": {
+  "faction": "goblins",
+  "template": "Moria Orcs",
+  "tf": "goblins",
+  "source": "live",
+  "officers": [
+   "orcsmm_captain_early_flag",
+   "orcsmm_captain_early_flag"
+  ],
+  "tdic": "Moria_Orcs"
+ },
+ "me_azogs_defilers": {
+  "faction": "goblins",
+  "template": "Goblin Wargs",
+  "tf": "goblins",
+  "source": "live",
+  "officers": [
+   "orcsmm_captain_early_flag",
+   "orcsmm_captain_early_flag"
+  ],
+  "tdic": "Goblin_Wargs"
+ },
+ "me_trolls": {
+  "faction": "goblins",
+  "template": "Moria Orcs",
+  "tf": "goblins",
+  "source": "live",
+  "officers": [
+   "orcsmm_captain_early_flag",
+   "orcsmm_captain_early_flag"
+  ],
+  "tdic": "Moria_Orcs"
+ },
+ "me_cave_trolls": {
+  "faction": "goblins",
+  "template": "Moria Orcs",
+  "tf": "goblins",
+  "source": "live",
+  "officers": [
+   "orcsmm_captain_early_flag",
+   "orcsmm_captain_early_flag"
+  ],
+  "tdic": "Moria_Orcs"
+ },
+ "me_falas_lords": {
+  "faction": "lindon",
+  "template": "Elf Spear",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "Elf_Spear"
+ },
+ "me_lindar_guards": {
+  "faction": "lindon",
+  "template": "High Sword",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "High_Sword"
+ },
+ "me_lindar_mariners": {
+  "faction": "lindon",
+  "template": "Elf Archer2",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "Elf_Archer2"
+ },
+ "me_lindon_longspears": {
+  "faction": "lindon",
+  "template": "Lindon Longspears",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "Lindon_Longspears"
+ },
+ "me_lindar_bowmen": {
+  "faction": "lindon",
+  "template": "Elf Archer2",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "Elf_Archer2"
+ },
+ "me_sindar_spearmen": {
+  "faction": "lindon",
+  "template": "High Sword",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "High_Sword"
+ },
+ "me_sindar_axemen": {
+  "faction": "lindon",
+  "template": "Elf Nobel",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "Elf_Nobel"
+ },
+ "me_sindar_archers": {
+  "faction": "lindon",
+  "template": "Elf Archer2",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "Elf_Archer2"
+ },
+ "me_sindar_riders": {
+  "faction": "lindon",
+  "template": "Eldar Cavalry",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "Eldar_Cavalry"
+ },
+ "me_heavy_falathrim_axeguard": {
+  "faction": "lindon",
+  "template": "Elf Spear",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "Elf_Spear"
+ },
+ "me_heavy_falathrim_wavebreakers": {
+  "faction": "lindon",
+  "template": "Elf Nobel",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "Elf_Nobel"
+ },
+ "me_heavy_falathrim_shipwrights": {
+  "faction": "lindon",
+  "template": "Elf Archer3",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "Elf_Archer3"
+ },
+ "me_heavy_falathrim_spears": {
+  "faction": "lindon",
+  "template": "Elf Nobel",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "Elf_Nobel"
+ },
+ "me_heavy_falathrim_archers": {
+  "faction": "lindon",
+  "template": "Elf Archer3",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "Elf_Archer3"
+ },
+ "me_heavy_falathrim_skirmishers": {
+  "faction": "lindon",
+  "template": "Imladris Riders",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "Imladris_Riders"
+ },
+ "me_mithlond_nobles": {
+  "faction": "lindon",
+  "template": "Elf Spear",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "Elf_Spear"
+ },
+ "me_lindon_chariot": {
+  "faction": "lindon",
+  "template": "Eldar Cavalry",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "Eldar_Cavalry"
+ },
+ "me_eregion_warriors": {
+  "faction": "lindon",
+  "template": "Elf Spear",
+  "tf": "eldar",
+  "source": "live",
+  "officers": [
+   "highel_captain_early_flag",
+   "high_elves_captain"
+  ],
+  "tdic": "Elf_Spear"
+ },
+ "me_eregion_smiths": {
+  "faction": "noldor",
+  "template": "Silvan Heavy Swordsmen",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Silvan_Heavy_Swordsmen"
+ },
+ "me_mornhith_warriors": {
+  "faction": "noldor",
+  "template": "Lorien Infantry",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Infantry"
+ },
+ "me_gathring_shieldbearers": {
+  "faction": "noldor",
+  "template": "Lorien Infantry",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Infantry"
+ },
+ "me_daerbor_archers": {
+  "faction": "noldor",
+  "template": "Lorien Archer",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Archer"
+ },
+ "me_seregil_riders": {
+  "faction": "noldor",
+  "template": "Lorien Archer",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Archer"
+ },
+ "me_dagnir_swordmasters": {
+  "faction": "noldor",
+  "template": "Lorien Infantry",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Infantry"
+ },
+ "me_shadowblades_of_himring": {
+  "faction": "noldor",
+  "template": "Lorien Infantry",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Infantry"
+ },
+ "me_feanturi_halberdiers": {
+  "faction": "noldor",
+  "template": "Lorien Spear",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Spear"
+ },
+ "me_doross_archers": {
+  "faction": "noldor",
+  "template": "Lorien Archer",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Archer"
+ },
+ "me_carinquar_riders": {
+  "faction": "noldor",
+  "template": "Lorien Archer",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Archer"
+ },
+ "me_celegorm_hunters": {
+  "faction": "noldor",
+  "template": "Lorien Archer",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Archer"
+ },
+ "me_sentinels_of_feanor": {
+  "faction": "noldor",
+  "template": "Lorien Spear",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Spear"
+ },
+ "me_ost_in_edhil_champions": {
+  "faction": "noldor",
+  "template": "Lorien Infantry",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Infantry"
+ },
+ "me_guardians_of_eregion": {
+  "faction": "noldor",
+  "template": "Lorien Infantry",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Infantry"
+ },
+ "me_hirneryn_marchwardens": {
+  "faction": "noldor",
+  "template": "Lorien Archer",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Archer"
+ },
+ "me_maglor_knights": {
+  "faction": "noldor",
+  "template": "Lorien Bandolet Infantry",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Bandolet_Infantry"
+ },
+ "me_ost_in_edhil_rangers": {
+  "faction": "noldor",
+  "template": "Lorien Bandolet Infantry",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Bandolet_Infantry"
+ },
+ "me_feanorian_lancers": {
+  "faction": "noldor",
+  "template": "Lorien Bandolet Infantry",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Bandolet_Infantry"
+ },
+ "me_noldorinwe_spearmen": {
+  "faction": "noldor",
+  "template": "Silvan Heavy Swordsmen",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Silvan_Heavy_Swordsmen"
+ },
+ "me_noldorinwe_guardians": {
+  "faction": "noldor",
+  "template": "Silvan Heavy Swordsmen",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Silvan_Heavy_Swordsmen"
+ },
+ "me_noldor_honourguard": {
+  "faction": "noldor",
+  "template": "Silvan Heavy Swordsmen",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Silvan_Heavy_Swordsmen"
+ },
+ "me_maedhros_oathsworn": {
+  "faction": "noldor",
+  "template": "Lorien Infantry",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Infantry"
+ },
+ "me_helevorn_pikemen": {
+  "faction": "noldor",
+  "template": "Lorien Spear",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Spear"
+ },
+ "me_alqualonde_accursed": {
+  "faction": "noldor",
+  "template": "Silvan Heavy Swordsmen",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Silvan_Heavy_Swordsmen"
+ },
+ "me_eregion_pikemen": {
+  "faction": "noldor",
+  "template": "Lorien Spear",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lorien_Spear"
+ },
+ "me_eregion_avengers": {
+  "faction": "noldor",
+  "template": "Silvan Heavy Swordsmen",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Silvan_Heavy_Swordsmen"
+ },
+ "me_reavers_of_the_dark_coast": {
+  "faction": "noldor",
+  "template": "Silvan Heavy Swordsmen",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Silvan_Heavy_Swordsmen"
+ },
+ "me_eregion_moon_guard": {
+  "faction": "noldor",
+  "template": "Silvan Heavy Swordsmen",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Silvan_Heavy_Swordsmen"
+ },
+ "me_noldorinwe_wardens": {
+  "faction": "noldor",
+  "template": "Lothlorien Ranger",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lothlorien_Ranger"
+ },
+ "me_carnil_sharpshooters": {
+  "faction": "noldor",
+  "template": "Lothlorien Ranger",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [
+   "lorien_captain_early_flag",
+   "lorien_captain"
+  ],
+  "tdic": "Lothlorien_Ranger"
+ },
+ "me_vanda_etyangoldi": {
+  "faction": "noldor",
+  "template": "Elf Archer1",
+  "tf": "galadhrim",
+  "source": "live",
+  "officers": [],
+  "tdic": "Elf_Archer1"
+ },
+ "me_blue_crag_blunt": {
+  "faction": "scros",
+  "template": "Dunlending Axemen",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "dunland_captain_early_flag",
+   "dunland_captain"
+  ],
+  "tdic": "Dunlending_Axemen"
+ },
+ "me_blue_crag_dual": {
+  "faction": "scros",
+  "template": "Dunlending Axemen",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "dunland_captain_early_flag",
+   "dunland_captain"
+  ],
+  "tdic": "Dunlending_Axemen"
+ },
+ "me_blue_crag_skirmishers": {
+  "faction": "scros",
+  "template": "Dunlending Axemen",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "dunland_captain_early_flag",
+   "dunland_captain"
+  ],
+  "tdic": "Dunlending_Axemen"
+ },
+ "me_blue_crag_slingers": {
+  "faction": "scros",
+  "template": "Dunlending Axemen",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "dunland_captain_early_flag",
+   "dunland_captain"
+  ],
+  "tdic": "Dunlending_Axemen"
+ },
+ "me_blue_crag_goblin_axes": {
+  "faction": "scros",
+  "template": "Dunlending Axemen",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "dunland_captain_early_flag",
+   "dunland_captain"
+  ],
+  "tdic": "Dunlending_Axemen"
+ },
+ "me_blue_crag_goblin_dual": {
+  "faction": "scros",
+  "template": "Dunlending Axemen",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "dunland_captain_early_flag",
+   "dunland_captain"
+  ],
+  "tdic": "Dunlending_Axemen"
+ },
+ "me_blue_crag_goblin_spears": {
+  "faction": "scros",
+  "template": "Dunlending Axemen",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "dunland_captain_early_flag",
+   "dunland_captain"
+  ],
+  "tdic": "Dunlending_Axemen"
+ },
+ "me_blue_crag_goblin_slingers": {
+  "faction": "scros",
+  "template": "Dunlending Axemen",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "dunland_captain_early_flag",
+   "dunland_captain"
+  ],
+  "tdic": "Dunlending_Axemen"
+ },
+ "me_wolf_pack": {
+  "faction": "scros",
+  "template": "Wargs",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "isengard_captain_early_flag",
+   "IS_captain"
+  ],
+  "tdic": "Wargs"
+ },
+ "me_blue_crag_warg_warriors": {
+  "faction": "scros",
+  "template": "Orthanc Guard",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "isengard_captain_early_flag",
+   "IS_captain"
+  ],
+  "tdic": "Orthanc_Guard"
+ },
+ "me_blue_crag_warg_riders": {
+  "faction": "scros",
+  "template": "Wargs",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "isengard_captain_early_flag",
+   "IS_captain"
+  ],
+  "tdic": "Wargs"
+ },
+ "me_swords_of_rath": {
+  "faction": "scros",
+  "template": "Orthanc Guard",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "isengard_captain_early_flag",
+   "IS_captain"
+  ],
+  "tdic": "Orthanc_Guard"
+ },
+ "me_spears_of_rath": {
+  "faction": "scros",
+  "template": "Orthanc Guard",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "isengard_captain_early_flag",
+   "IS_captain"
+  ],
+  "tdic": "Orthanc_Guard"
+ },
+ "me_bows_of_rath": {
+  "faction": "scros",
+  "template": "Uruk-Hai Archers",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "isengard_captain_early_flag",
+   "IS_captain"
+  ],
+  "tdic": "Uruk-Hai_Archers"
+ },
+ "me_blue_crag_orc_blunt": {
+  "faction": "scros",
+  "template": "Orthanc Guard",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "isengard_captain_early_flag",
+   "IS_captain"
+  ],
+  "tdic": "Orthanc_Guard"
+ },
+ "me_blue_crag_berserkers": {
+  "faction": "scros",
+  "template": "Berserkers",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "isengard_captain_early_flag",
+   "IS_captain"
+  ],
+  "tdic": "Berserkers"
+ },
+ "me_blue_crag_orc_javs": {
+  "faction": "scros",
+  "template": "Orthanc Guard",
+  "tf": "yrch",
+  "source": "live",
+  "officers": [
+   "isengard_captain_early_flag",
+   "IS_captain"
+  ],
+  "tdic": "Orthanc_Guard"
+ },
+ "me_auroch_riders": {
+  "faction": "duergar",
+  "template": "Dale Cavalry",
+  "tf": "norgebor",
+  "officers": [
+   "banner_dale"
+  ],
+  "tdic": "Dale_Cavalry",
+  "source": "live"
+ },
+ "me_teraig_infantry": {
+  "faction": "scros",
+  "template": "Dunlending Axemen",
+  "tf": "yrch",
+  "officers": [
+   "dunland_captain_early_flag",
+   "dunland_captain"
+  ],
+  "tdic": "Dunlending_Axemen",
+  "source": "live"
+ },
+ "me_teraig_halberds": {
+  "faction": "scros",
+  "template": "Orthanc Guard",
+  "tf": "yrch",
+  "officers": [
+   "isengard_captain_early_flag",
+   "IS_captain"
+  ],
+  "tdic": "Orthanc_Guard",
+  "source": "live"
+ },
+ "me_teraig_slingers": {
+  "faction": "scros",
+  "template": "Dunlending Axemen",
+  "tf": "yrch",
+  "officers": [
+   "dunland_captain_early_flag",
+   "dunland_captain"
+  ],
+  "tdic": "Dunlending_Axemen",
+  "source": "live"
+ },
+ "me_dourhand_axemen": {
+  "faction": "duergar",
+  "template": "Axeguard of Erebor",
+  "tf": "norgebor",
+  "source": "live",
+  "officers": [
+   "dc_dwarf_captain_early_flag",
+   "dc_iron_guard_upg"
+  ],
+  "tdic": "Axeguard_of_Erebor"
+ },
+ "me_dourhand_spears": {
+  "faction": "duergar",
+  "template": "Axeguard of Erebor",
+  "tf": "norgebor",
+  "source": "live",
+  "officers": [
+   "dc_dwarf_captain_early_flag",
+   "dc_iron_guard_upg"
+  ],
+  "tdic": "Axeguard_of_Erebor"
+ },
+ "me_dourhand_crossbows": {
+  "faction": "duergar",
+  "template": "Kings Warriors",
+  "tf": "norgebor",
+  "source": "live",
+  "officers": [
+   "dc_dwarf_captain_early_flag",
+   "dc_iron_guard_upg"
+  ],
+  "tdic": "Kings_Warriors"
+ },
+ "me_dourhand_halberds": {
+  "faction": "duergar",
+  "template": "Sons of the Fallen",
+  "tf": "norgebor",
+  "source": "live",
+  "officers": [
+   "dc_dwarf_captain_early_flag"
+  ],
+  "tdic": "Dwarven_Fallen"
+ },
+ "me_dourhand_flails": {
+  "faction": "duergar",
+  "template": "Durins Guard",
+  "tf": "norgebor",
+  "source": "live",
+  "officers": [
+   "dc_dwarf_captain_early_flag",
+   "dc_dwarf_captain_early_flag"
+  ],
+  "tdic": "Durins_Guard"
+ },
+ "me_dourhand_elite_grenadiers": {
+  "faction": "duergar",
+  "template": "Erebor Axethrowers",
+  "tf": "norgebor",
+  "source": "live",
+  "officers": [
+   "dc_dwarf_captain_early_flag",
+   "dc_iron_guard_upg"
+  ],
+  "tdic": "Erebor_Axethrowers"
+ },
+ "me_dourhand_oxen_crossbows": {
+  "faction": "duergar",
+  "template": "Dale Cavalry",
+  "tf": "norgebor",
+  "source": "live",
+  "officers": [
+   "banner_dale"
+  ],
+  "tdic": "Dale_Cavalry"
+ },
+ "me_crag_trolls": {
+  "faction": "duergar",
+  "template": "Durins Guard",
+  "tf": "norgebor",
+  "source": "live",
+  "officers": [
+   "dc_dwarf_captain_early_flag",
+   "dc_dwarf_captain_early_flag"
+  ],
+  "tdic": "Durins_Guard"
+ },
+ "me_armoured_crag_trolls": {
+  "faction": "duergar",
+  "template": "Durins Guard",
+  "tf": "norgebor",
+  "source": "live",
+  "officers": [
+   "dc_dwarf_captain_early_flag",
+   "dc_dwarf_captain_early_flag"
+  ],
+  "tdic": "Durins_Guard"
+ },
+ "me_blue_crag_troll_hurlers": {
+  "faction": "duergar",
+  "template": "Durins Guard",
+  "tf": "norgebor",
+  "source": "live",
+  "officers": [
+   "dc_dwarf_captain_early_flag",
+   "dc_dwarf_captain_early_flag"
+  ],
+  "tdic": "Durins_Guard"
+ },
+ "me_clan_axemen": {
+  "faction": "dunland",
+  "template": "Breeland Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Breeland_Militia"
+ },
+ "me_clan_spearmen": {
+  "faction": "dunland",
+  "template": "Breeland Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Breeland_Militia"
+ },
+ "me_clan_hunters": {
+  "faction": "dunland",
+  "template": "Bree Archer Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Bree_Archer_Militia"
+ },
+ "me_frekkalingir_hill_riders": {
+  "faction": "dunland",
+  "template": "Greenway Guards",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Greenway_Guards"
+ },
+ "me_dunhird_berserkers": {
+  "faction": "dunland",
+  "template": "Breeland Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Breeland_Militia"
+ },
+ "me_dunlending_longspears": {
+  "faction": "dunland",
+  "template": "Breeland Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Breeland_Militia"
+ },
+ "me_dunlending_raiders": {
+  "faction": "dunland",
+  "template": "Breeland Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Breeland_Militia"
+ },
+ "me_druedain_hunters": {
+  "faction": "dunland",
+  "template": "Bree Archer Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Bree_Archer_Militia"
+ },
+ "me_frekkalingir_harriers": {
+  "faction": "dunland",
+  "template": "Greenway Guards",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Greenway_Guards"
+ },
+ "me_warband_host": {
+  "faction": "dunland",
+  "template": "Merchant Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Merchant_Militia"
+ },
+ "me_warband_blades": {
+  "faction": "dunland",
+  "template": "Merchant Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Merchant_Militia"
+ },
+ "me_dunhird_warriors": {
+  "faction": "dunland",
+  "template": "Dunedain Rangers",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "grco_captain"
+  ],
+  "tdic": "Dunedain_Rangers"
+ },
+ "me_dunhird_slayers": {
+  "faction": "dunland",
+  "template": "Dunedain Rangers",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "grco_captain"
+  ],
+  "tdic": "Dunedain_Rangers"
+ },
+ "me_warband_sentries": {
+  "faction": "dunland",
+  "template": "Dunedain Rangers",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "grco_captain"
+  ],
+  "tdic": "Dunedain_Rangers"
+ },
+ "me_frekkalingir_stalwarts": {
+  "faction": "dunland",
+  "template": "Greenway Guards",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Greenway_Guards"
+ },
+ "me_wulfguard_axemen": {
+  "faction": "dunland",
+  "template": "BR Dunedain",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "BR_Dunedain"
+ },
+ "me_wulfguard_pikes": {
+  "faction": "dunland",
+  "template": "Greenway Sentries",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Greenway_Sentries"
+ },
+ "me_isen_enforcers": {
+  "faction": "dunland",
+  "template": "BR Dunedain",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "BR_Dunedain"
+ },
+ "me_isen_sentries": {
+  "faction": "dunland",
+  "template": "Bree Archer Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Bree_Archer_Militia"
+ },
+ "me_heralds_of_the_twofold_king": {
+  "faction": "dunland",
+  "template": "Greenway Guards",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Greenway_Guards"
+ },
+ "me_saralainn_mercenaries": {
+  "faction": "dunland",
+  "template": "Merchant Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Merchant_Militia"
+ },
+ "me_faolan_borderguard": {
+  "faction": "dunland",
+  "template": "Breeland Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Breeland_Militia"
+ },
+ "me_mordag_fishermen": {
+  "faction": "dunland",
+  "template": "Bree Archer Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Bree_Archer_Militia"
+ },
+ "me_mochaini_touta": {
+  "faction": "dunland",
+  "template": "Breeland Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Breeland_Militia"
+ },
+ "me_keefei_huntsmen": {
+  "faction": "dunland",
+  "template": "Bree Archer Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Bree_Archer_Militia"
+ },
+ "me_liadan_billmen": {
+  "faction": "dunland",
+  "template": "Breeland Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Breeland_Militia"
+ },
+ "me_faolan_warriors": {
+  "faction": "dunland",
+  "template": "Merchant Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Merchant_Militia"
+ },
+ "me_mordag_skirmishers": {
+  "faction": "dunland",
+  "template": "Bree Archer Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Bree_Archer_Militia"
+ },
+ "me_fylani_herders": {
+  "faction": "dunland",
+  "template": "Greenway Guards",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Greenway_Guards"
+ },
+ "me_liadan_spearmen": {
+  "faction": "dunland",
+  "template": "Merchant Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Merchant_Militia"
+ },
+ "me_dubhshith_elders": {
+  "faction": "dunland",
+  "template": "BR Dunedain",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "BR_Dunedain"
+ },
+ "me_mochaini_ambaxtoi": {
+  "faction": "dunland",
+  "template": "Merchant Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Merchant_Militia"
+ },
+ "me_fylani_war_wagons": {
+  "faction": "dunland",
+  "template": "Greenway Guards",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Greenway_Guards"
+ },
+ "me_enedwaith_guardsmen": {
+  "faction": "dunland",
+  "template": "BR Dunedain",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "BR_Dunedain"
+ },
+ "me_tir_croicoill_cosantoiri": {
+  "faction": "dunland",
+  "template": "BR Dunedain",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "BR_Dunedain"
+ },
+ "me_enedwaith_marksmen": {
+  "faction": "dunland",
+  "template": "Bree Archer Militia",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Bree_Archer_Militia"
+ },
+ "me_dubhshith_foresters": {
+  "faction": "dunland",
+  "template": "Dunedain Rangers",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "grco_captain"
+  ],
+  "tdic": "Dunedain_Rangers"
+ },
+ "me_enedwaith_cavalry": {
+  "faction": "dunland",
+  "template": "Greenway Guards",
+  "tf": "eriador",
+  "source": "live",
+  "officers": [
+   "banner_eriador",
+   "eriador_captain_early_flag",
+   "eriador_captain"
+  ],
+  "tdic": "Greenway_Guards"
+ },
+ "me_windriders_of_khand": {
+  "faction": "variags",
+  "template": "Kataphracts",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Kataphracts"
+ },
+ "me_steppe_tribesmen": {
+  "faction": "variags",
+  "template": "Easterling Clansmen",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Easterling_Clansmen"
+ },
+ "me_steppe_archers": {
+  "faction": "variags",
+  "template": "Balchoth Horde",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Balchoth_Horde"
+ },
+ "me_nomad_warriors": {
+  "faction": "variags",
+  "template": "Easterling Clansmen",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Easterling_Clansmen"
+ },
+ "me_nomad_axemen": {
+  "faction": "variags",
+  "template": "Easterling Clansmen",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Easterling_Clansmen"
+ },
+ "me_khandish_hunters": {
+  "faction": "variags",
+  "template": "Balchoth Horde",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Balchoth_Horde"
+ },
+ "me_marauders": {
+  "faction": "variags",
+  "template": "Kataphracts",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Kataphracts"
+ },
+ "me_khandish_raiders": {
+  "faction": "variags",
+  "template": "Kataphracts",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Kataphracts"
+ },
+ "me_nomad_horsemen": {
+  "faction": "variags",
+  "template": "Mounted Clanguard",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Mounted_Clanguard"
+ },
+ "me_variag_swordsmen": {
+  "faction": "variags",
+  "template": "Rhunnic Swordsmen",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Rhunnic_Swordsmen"
+ },
+ "me_variag_bowmen": {
+  "faction": "variags",
+  "template": "Balchoth Horde",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Balchoth_Horde"
+ },
+ "me_variag_horse_archers": {
+  "faction": "variags",
+  "template": "Mounted Clanguard",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Mounted_Clanguard"
+ },
+ "me_khand_elite_axemen": {
+  "faction": "variags",
+  "template": "Rhunnic Elite Infantry",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Rhunnic_Elite_Infantry"
+ },
+ "me_khand_elite_swordsmen": {
+  "faction": "variags",
+  "template": "Rhunnic Elite Infantry",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Rhunnic_Elite_Infantry"
+ },
+ "me_khand_elite_spearmen": {
+  "faction": "variags",
+  "template": "Halberdiers",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Halberdiers"
+ },
+ "me_orocarni_warriors": {
+  "faction": "variags",
+  "template": "Halberdiers",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Halberdiers"
+ },
+ "me_khand_elite_lancers": {
+  "faction": "variags",
+  "template": "Kataphracts",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Kataphracts"
+ },
+ "me_khand_elite_horse_archers": {
+  "faction": "variags",
+  "template": "Mounted Clanguard",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Mounted_Clanguard"
+ },
+ "me_khand_elite_assassins": {
+  "faction": "variags",
+  "template": "Rhunnic Elite Infantry",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Rhunnic_Elite_Infantry"
+ },
+ "me_warlords_kataphracts": {
+  "faction": "variags",
+  "template": "Kataphracts",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Kataphracts"
+ },
+ "me_warlords_kataphract_archers": {
+  "faction": "variags",
+  "template": "Kataphracts",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Kataphracts"
+ },
+ "me_khand_heavy_crossbow_chariots": {
+  "faction": "variags",
+  "template": "Mounted Clanguard",
+  "tf": "rhun",
+  "source": "live",
+  "officers": [
+   "banner_rhun",
+   "rhun_captain_early_flag",
+   "rhun_captain"
+  ],
+  "tdic": "Mounted_Clanguard"
+ },
+ "me_beorning_axemen": {
+  "faction": "anduin",
+  "template": "Rivermen",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale",
+   "dale_captain_early_flag",
+   "dale_captain"
+  ],
+  "tdic": "Rivermen"
+ },
+ "me_vale_archers": {
+  "faction": "anduin",
+  "template": "Dale Longbowmen",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale",
+   "dale_captain_early_flag",
+   "dale_captain"
+  ],
+  "tdic": "Dale_Longbowmen"
+ },
+ "me_beekeepers": {
+  "faction": "anduin",
+  "template": "Dale Longbowmen",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale",
+   "dale_captain_early_flag",
+   "dale_captain"
+  ],
+  "tdic": "Dale_Longbowmen"
+ },
+ "me_woodman_warriors": {
+  "faction": "anduin",
+  "template": "Rivermen",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale",
+   "dale_captain_early_flag",
+   "dale_captain"
+  ],
+  "tdic": "Rivermen"
+ },
+ "me_woodman_defenders": {
+  "faction": "anduin",
+  "template": "Rivermen",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale",
+   "dale_captain_early_flag",
+   "dale_captain"
+  ],
+  "tdic": "Rivermen"
+ },
+ "me_woodman_hunters": {
+  "faction": "anduin",
+  "template": "Dale Longbowmen",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale",
+   "dale_captain_early_flag",
+   "dale_captain"
+  ],
+  "tdic": "Dale_Longbowmen"
+ },
+ "me_beorning_defenders": {
+  "faction": "anduin",
+  "template": "Rivermen",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale",
+   "dale_captain_early_flag",
+   "dale_captain"
+  ],
+  "tdic": "Rivermen"
+ },
+ "me_beorning_spearmen": {
+  "faction": "anduin",
+  "template": "Dalesmen",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale",
+   "dale_captain_early_flag",
+   "dale_captain"
+  ],
+  "tdic": "Dalesmen"
+ },
+ "me_woodman_wardens": {
+  "faction": "anduin",
+  "template": "Dale Longbowmen",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale",
+   "dale_captain_early_flag",
+   "dale_captain"
+  ],
+  "tdic": "Dale_Longbowmen"
+ },
+ "me_woodman_trackers": {
+  "faction": "anduin",
+  "template": "Dale Longbowmen",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale",
+   "dale_captain_early_flag",
+   "dale_captain"
+  ],
+  "tdic": "Dale_Longbowmen"
+ },
+ "me_eotheod_cavalry": {
+  "faction": "anduin",
+  "template": "Dale Cavalry",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale"
+  ],
+  "tdic": "Dale_Cavalry"
+ },
+ "me_eotheod_horsemen": {
+  "faction": "anduin",
+  "template": "Dale Cavalry",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale"
+  ],
+  "tdic": "Dale_Cavalry"
+ },
+ "me_eotheod_archers": {
+  "faction": "anduin",
+  "template": "Dale Cavalry",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale"
+  ],
+  "tdic": "Dale_Cavalry"
+ },
+ "me_framsguard_dismounted_axemen": {
+  "faction": "anduin",
+  "template": "Barding Hird",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale",
+   "dale_captain_early_flag",
+   "dale_captain"
+  ],
+  "tdic": "Barding_Hird"
+ },
+ "me_framsguard_dismounted_spearmen": {
+  "faction": "anduin",
+  "template": "Barding Hird",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale",
+   "dale_captain_early_flag",
+   "dale_captain"
+  ],
+  "tdic": "Barding_Hird"
+ },
+ "me_greenwood_watchers": {
+  "faction": "anduin",
+  "template": "Dalesmen",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale",
+   "dale_captain_early_flag",
+   "dale_captain"
+  ],
+  "tdic": "Dalesmen"
+ },
+ "me_woodland_realm_axemen": {
+  "faction": "anduin",
+  "template": "Barding Hird",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale",
+   "dale_captain_early_flag",
+   "dale_captain"
+  ],
+  "tdic": "Barding_Hird"
+ },
+ "me_greenwood_foresters": {
+  "faction": "anduin",
+  "template": "Athala Rangers",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale",
+   "dale_captain_early_flag",
+   "dale_captain"
+  ],
+  "tdic": "Athala_Rangers"
+ },
+ "me_silvan_marchwardens": {
+  "faction": "anduin",
+  "template": "Athala Rangers",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale",
+   "dale_captain_early_flag",
+   "dale_captain"
+  ],
+  "tdic": "Athala_Rangers"
+ },
+ "me_framsguard": {
+  "faction": "anduin",
+  "template": "Earls",
+  "tf": "dale",
+  "source": "live",
+  "officers": [
+   "banner_dale",
+   "dale_captain_early_flag",
+   "dale_captain"
+  ],
+  "tdic": "Earls"
+ },
+ "me_angmarim_levies": {
+  "faction": "rhudaur",
+  "template": "Angmarim Infantry",
+  "tf": "dominion",
+  "source": "live",
+  "officers": [
+   "banner_dominion",
+   "angmarim_captain_early_flag",
+   "carn_dum_maces"
+  ],
+  "tdic": "Angmarim_Infantry"
+ },
+ "me_rhudaur_savages": {
+  "faction": "rhudaur",
+  "template": "Angmarim Infantry",
+  "tf": "dominion",
+  "source": "live",
+  "officers": [
+   "banner_dominion",
+   "angmarim_captain_early_flag",
+   "carn_dum_maces"
+  ],
+  "tdic": "Angmarim_Infantry"
+ },
+ "me_hillmen": {
+  "faction": "rhudaur",
+  "template": "Angmarim Infantry",
+  "tf": "dominion",
+  "source": "live",
+  "officers": [
+   "banner_dominion",
+   "angmarim_captain_early_flag",
+   "carn_dum_maces"
+  ],
+  "tdic": "Angmarim_Infantry"
+ },
+ "me_rhudaur_huscarles": {
+  "faction": "rhudaur",
+  "template": "Angmar Bodyguards",
+  "tf": "dominion",
+  "source": "live",
+  "officers": [
+   "banner_dominion",
+   "angmarim_captain_early_flag",
+   "carn_dum_maces"
+  ],
+  "tdic": "Angmar_Bodyguards"
+ },
+ "me_rhudaur_spearmen": {
+  "faction": "rhudaur",
+  "template": "Angmarim Levies",
+  "tf": "dominion",
+  "source": "live",
+  "officers": [
+   "banner_dominion",
+   "angmarim_captain_early_flag",
+   "carn_dum_maces"
+  ],
+  "tdic": "Angmarim_Levies"
+ },
+ "me_rhudaur_warriors": {
+  "faction": "rhudaur",
+  "template": "Angmarim Archers",
+  "tf": "dominion",
+  "source": "live",
+  "officers": [
+   "banner_dominion",
+   "angmarim_captain_early_flag",
+   "carn_dum_maces"
+  ],
+  "tdic": "Angmarim_Archers"
+ },
+ "me_angmarim_warriors": {
+  "faction": "rhudaur",
+  "template": "Angmar Bodyguards",
+  "tf": "dominion",
+  "source": "live",
+  "officers": [
+   "banner_dominion",
+   "angmarim_captain_early_flag",
+   "carn_dum_maces"
+  ],
+  "tdic": "Angmar_Bodyguards"
+ },
+ "me_angmarim_pikes": {
+  "faction": "rhudaur",
+  "template": "Iron Crown Halberdiers",
+  "tf": "dominion",
+  "source": "live",
+  "officers": [
+   "banner_dominion",
+   "angmarim_captain_early_flag",
+   "carn_dum_maces"
+  ],
+  "tdic": "Iron_Crown_Halberdiers"
+ },
+ "me_rhudaur_swordsmen": {
+  "faction": "rhudaur",
+  "template": "Angmar Bodyguards",
+  "tf": "dominion",
+  "source": "live",
+  "officers": [
+   "banner_dominion",
+   "angmarim_captain_early_flag",
+   "carn_dum_maces"
+  ],
+  "tdic": "Angmar_Bodyguards"
+ },
+ "me_morholt_chosen": {
+  "faction": "rhudaur",
+  "template": "Angmar Bodyguards",
+  "tf": "dominion",
+  "source": "live",
+  "officers": [
+   "banner_dominion",
+   "angmarim_captain_early_flag",
+   "carn_dum_maces"
+  ],
+  "tdic": "Angmar_Bodyguards"
+ },
+ "me_black_hammerguard_of_angmar": {
+  "faction": "rhudaur",
+  "template": "Angmar Bodyguards",
+  "tf": "dominion",
+  "source": "live",
+  "officers": [
+   "banner_dominion",
+   "angmarim_captain_early_flag",
+   "carn_dum_maces"
+  ],
+  "tdic": "Angmar_Bodyguards"
+ },
+ "me_black_pikeguard_of_angmar": {
+  "faction": "rhudaur",
+  "template": "Iron Crown Halberdiers",
+  "tf": "dominion",
+  "source": "live",
+  "officers": [
+   "banner_dominion",
+   "angmarim_captain_early_flag",
+   "carn_dum_maces"
+  ],
+  "tdic": "Iron_Crown_Halberdiers"
+ },
+ "me_angmarim_archers": {
+  "faction": "rhudaur",
+  "template": "Darkblades",
+  "tf": "dominion",
+  "source": "live",
+  "officers": [
+   "banner_dominion",
+   "carn_dum_maces"
+  ],
+  "tdic": "Darkblades"
+ },
+ "me_dreadguard": {
+  "faction": "rhudaur",
+  "template": "Angmar Bodyguards",
+  "tf": "dominion",
+  "source": "live",
+  "officers": [
+   "banner_dominion",
+   "angmarim_captain_early_flag",
+   "carn_dum_maces"
+  ],
+  "tdic": "Angmar_Bodyguards"
+ },
+ "me_angmar_shadowmaces": {
+  "faction": "rhudaur",
+  "template": "Angmar Bodyguards",
+  "tf": "dominion",
+  "source": "live",
+  "officers": [
+   "banner_dominion",
+   "angmarim_captain_early_flag",
+   "carn_dum_maces"
+  ],
+  "tdic": "Angmar_Bodyguards"
+ },
+ "me_angmar_shadowswords": {
+  "faction": "rhudaur",
+  "template": "Angmar Bodyguards",
+  "tf": "dominion",
+  "source": "live",
+  "officers": [
+   "banner_dominion",
+   "angmarim_captain_early_flag",
+   "carn_dum_maces"
+  ],
+  "tdic": "Angmar_Bodyguards"
+ },
+ "me_guardians_of_carn_dum": {
+  "faction": "rhudaur",
+  "template": "Guardians of Carn Dum",
+  "tf": "dominion",
+  "source": "live",
+  "officers": [
+   "banner_dominion",
+   "angmarim_captain_early_flag"
+  ],
+  "tdic": "Carn_Dum_Guardians"
+ },
+ "me_witch_realm_inquisitors": {
+  "faction": "rhudaur",
+  "template": "Guardians of Carn Dum",
+  "tf": "dominion",
+  "source": "live",
+  "officers": [
+   "banner_dominion",
+   "angmarim_captain_early_flag"
+  ],
+  "tdic": "Carn_Dum_Guardians"
+ },
+ "me_angmar_shadowguards": {
+  "faction": "rhudaur",
+  "template": "Guardians of Carn Dum",
+  "tf": "dominion",
+  "source": "live",
+  "officers": [
+   "banner_dominion",
+   "angmarim_captain_early_flag"
+  ],
+  "tdic": "Carn_Dum_Guardians"
+ },
+ "me_warg_marauders": {
+  "faction": "ondonti",
+  "template": "Goblin Spears",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Goblin_Spears"
+ },
+ "me_snaga_skirmishers": {
+  "faction": "ondonti",
+  "template": "Goblin Trackers",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Goblin_Trackers"
+ },
+ "me_snaga_stalkers": {
+  "faction": "ondonti",
+  "template": "Goblin Spears",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Goblin_Spears"
+ },
+ "me_snaga_archers": {
+  "faction": "ondonti",
+  "template": "Goblin Trackers",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Goblin_Trackers"
+ },
+ "me_cave_troll_drummers": {
+  "faction": "ondonti",
+  "template": "Heavy Orcs",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Heavy_Orcs"
+ },
+ "me_mountain_orc_hunters": {
+  "faction": "ondonti",
+  "template": "Heavy Orcs",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Heavy_Orcs"
+ },
+ "me_raider_skirmishers": {
+  "faction": "ondonti",
+  "template": "Goblin Trackers",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Goblin_Trackers"
+ },
+ "me_raider_warband": {
+  "faction": "ondonti",
+  "template": "Goblin Spears",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Goblin_Spears"
+ },
+ "me_snow_orc_raiders": {
+  "faction": "ondonti",
+  "template": "Goblin Spears",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Goblin_Spears"
+ },
+ "me_snow_orc_spearmen": {
+  "faction": "ondonti",
+  "template": "Goblin Spears",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Goblin_Spears"
+ },
+ "me_snow_orc_scouts": {
+  "faction": "ondonti",
+  "template": "Goblin Trackers",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Goblin_Trackers"
+ },
+ "me_white_wolves": {
+  "faction": "ondonti",
+  "template": "Heavy Orcs",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Heavy_Orcs"
+ },
+ "me_blackshield_warband": {
+  "faction": "ondonti",
+  "template": "Goblin Spears",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Goblin_Spears"
+ },
+ "me_blackshield_warriors": {
+  "faction": "ondonti",
+  "template": "Goblin Spears",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Goblin_Spears"
+ },
+ "me_blackshield_halberds": {
+  "faction": "ondonti",
+  "template": "Goblin Spears",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Goblin_Spears"
+ },
+ "me_blackshield_archers": {
+  "faction": "ondonti",
+  "template": "Goblin Trackers",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Goblin_Trackers"
+ },
+ "me_blackshield_warg_riders": {
+  "faction": "ondonti",
+  "template": "Heavy Orcs",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Heavy_Orcs"
+ },
+ "me_orc_avengers": {
+  "faction": "ondonti",
+  "template": "Heavy Orcs",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Heavy_Orcs"
+ },
+ "me_pale_uruks": {
+  "faction": "ondonti",
+  "template": "Heavy Orcs",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Heavy_Orcs"
+ },
+ "me_pale_uruks_glaives": {
+  "faction": "ondonti",
+  "template": "Orc Halberd",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Orc_Halberd"
+ },
+ "me_pale_uruks_spears": {
+  "faction": "ondonti",
+  "template": "Heavy Orcs",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Heavy_Orcs"
+ },
+ "me_wolfguard_champions": {
+  "faction": "ondonti",
+  "template": "Angmar Axe Host",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [],
+  "tdic": "Angmar_Axe_Host"
+ },
+ "me_wolfguard_sentinel": {
+  "faction": "ondonti",
+  "template": "Goblin Trackers",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Goblin_Trackers"
+ },
+ "me_deep_forge_reavers": {
+  "faction": "ondonti",
+  "template": "Angmar Axe Host",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [],
+  "tdic": "Angmar_Axe_Host"
+ },
+ "me_pale_uruks_archers": {
+  "faction": "ondonti",
+  "template": "Goblin Trackers",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Goblin_Trackers"
+ },
+ "me_warg_avengers": {
+  "faction": "ondonti",
+  "template": "Heavy Orcs",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [
+   "angmar_captain_early_flag",
+   "orcsmm_captain"
+  ],
+  "tdic": "Heavy_Orcs"
+ },
+ "me_bolgs_champions": {
+  "faction": "ondonti",
+  "template": "Angmar Axe Host",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [],
+  "tdic": "Angmar_Axe_Host"
+ },
+ "me_half_trolls": {
+  "faction": "ondonti",
+  "template": "Angmar Axe Host",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [],
+  "tdic": "Angmar_Axe_Host"
+ },
+ "me_armoured_half_trolls": {
+  "faction": "ondonti",
+  "template": "Angmar Axe Host",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [],
+  "tdic": "Angmar_Axe_Host"
+ },
+ "me_savage_half_trolls": {
+  "faction": "ondonti",
+  "template": "Angmar Axe Host",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [],
+  "tdic": "Angmar_Axe_Host"
+ },
+ "me_troll_avengers": {
+  "faction": "ondonti",
+  "template": "Angmar Axe Host",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [],
+  "tdic": "Angmar_Axe_Host"
+ },
+ "me_snow_trolls": {
+  "faction": "ondonti",
+  "template": "Angmar Axe Host",
+  "tf": "ondonti",
+  "source": "ondonti_backup",
+  "officers": [],
+  "tdic": "Angmar_Axe_Host"
+ }
+}

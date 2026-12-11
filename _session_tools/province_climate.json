@@ -1,0 +1,2188 @@
+{
+"Inverness_Province": {
+"temperate_coniferous": 0.85,
+"252": 0.12,
+"249": 0.02
+},
+"Oslo_Province": {
+"temperate_coniferous": 0.44,
+"temperate_deciduous": 0.18,
+"unused1": 0.15
+},
+"Nykoeping_Province": {
+"temperate_coniferous": 0.54,
+"temperate_deciduous": 0.39,
+"252": 0.05
+},
+"Novgorod_Province": {
+"temperate_coniferous": 0.93,
+"temperate_deciduous": 0.06,
+"252": 0.01
+},
+"Moscow_Province": {
+"temperate_coniferous": 1.0,
+"252": 0.0
+},
+"Bulgar_Province": {
+"steppe": 0.5,
+"temperate_deciduous": 0.43,
+"temperate_coniferous": 0.04
+},
+"Riga_Province": {
+"temperate_coniferous": 0.61,
+"temperate_deciduous": 0.38,
+"252": 0.0
+},
+"Arhus_Province": {
+"temperate_deciduous": 0.71,
+"temperate_coniferous": 0.17,
+"252": 0.1
+},
+"Edinburgh_Province": {
+"temperate_coniferous": 0.86,
+"temperate_deciduous": 0.13,
+"252": 0.01
+},
+"Smolensk_Province": {
+"temperate_coniferous": 0.98,
+"temperate_deciduous": 0.02
+},
+"Dublin_Province": {
+"temperate_deciduous": 0.94,
+"252": 0.04,
+"temperate_coniferous": 0.02
+},
+"Oleshe_Province": {
+"steppe": 0.74,
+"temperate_deciduous": 0.26
+},
+"Vilnius_Province": {
+"temperate_deciduous": 0.69,
+"temperate_coniferous": 0.31
+},
+"York_Province": {
+"temperate_deciduous": 0.86,
+"temperate_coniferous": 0.12,
+"252": 0.01
+},
+"Ryazan_Province": {
+"temperate_deciduous": 0.48,
+"temperate_coniferous": 0.38,
+"steppe": 0.14
+},
+"Caernarvon_Province": {
+"temperate_coniferous": 0.59,
+"temperate_deciduous": 0.32,
+"252": 0.07
+},
+"Thorn_Province": {
+"temperate_deciduous": 0.89,
+"steppe": 0.07,
+"temperate_coniferous": 0.05
+},
+"Nottingham_Province": {
+"temperate_deciduous": 0.99,
+"252": 0.01
+},
+"Stettin_Province": {
+"temperate_deciduous": 0.87,
+"temperate_coniferous": 0.11,
+"252": 0.02
+},
+"Hamburg_Province": {
+"temperate_deciduous": 0.87,
+"temperate_coniferous": 0.11,
+"252": 0.01
+},
+"Sarkel_Province": {
+"steppe": 0.71,
+"highland": 0.28,
+"252": 0.01
+},
+"Antwerp_Province": {
+"temperate_deciduous": 0.87,
+"temperate_coniferous": 0.11,
+"252": 0.01
+},
+"Magdeburg_Province": {
+"temperate_deciduous": 0.9,
+"temperate_coniferous": 0.1
+},
+"Halych_Province": {
+"temperate_deciduous": 0.64,
+"steppe": 0.26,
+"alpine": 0.06
+},
+"Krakow_Province": {
+"temperate_deciduous": 0.82,
+"alpine": 0.13,
+"temperate_coniferous": 0.04
+},
+"London_Province": {
+"temperate_deciduous": 0.94,
+"252": 0.04,
+"249": 0.02
+},
+"Wroclaw_Province": {
+"temperate_deciduous": 0.93,
+"temperate_coniferous": 0.07,
+"steppe": 0.0
+},
+"Kiev_Province": {
+"steppe": 0.53,
+"temperate_deciduous": 0.45,
+"temperate_coniferous": 0.02
+},
+"Bruges_Province": {
+"temperate_deciduous": 0.95,
+"temperate_coniferous": 0.05
+},
+"Frankfurt_Province": {
+"temperate_deciduous": 0.94,
+"temperate_coniferous": 0.06
+},
+"Metz_Province": {
+"temperate_deciduous": 0.78,
+"temperate_coniferous": 0.08,
+"steppe": 0.07
+},
+"Caen_Province": {
+"temperate_deciduous": 0.98,
+"252": 0.02
+},
+"Prague_Province": {
+"temperate_deciduous": 0.91,
+"temperate_coniferous": 0.09
+},
+"Rheims_Province": {
+"temperate_deciduous": 0.9,
+"temperate_coniferous": 0.1
+},
+"Rennes_Province": {
+"temperate_deciduous": 0.95,
+"252": 0.05,
+"249": 0.0
+},
+"Nuremburg_Province": {
+"temperate_deciduous": 0.93,
+"temperate_coniferous": 0.07
+},
+"Paris_Province": {
+"temperate_deciduous": 0.94,
+"temperate_coniferous": 0.06
+},
+"Staufen_Province": {
+"alpine": 0.7,
+"temperate_deciduous": 0.27,
+"temperate_coniferous": 0.03
+},
+"Baia_Province": {
+"steppe": 0.87,
+"alpine": 0.1,
+"temperate_deciduous": 0.02
+},
+"Esztergom_Province": {
+"temperate_deciduous": 0.99,
+"temperate_coniferous": 0.01
+},
+"Angers_Province": {
+"temperate_deciduous": 0.99,
+"steppe": 0.01
+},
+"Brasov_Province": {
+"alpine": 0.45,
+"temperate_deciduous": 0.35,
+"unused1": 0.15
+},
+"Caffa_Province": {
+"steppe": 0.64,
+"mediterranean": 0.22,
+"252": 0.1
+},
+"Vienna_Province": {
+"temperate_deciduous": 0.78,
+"alpine": 0.17,
+"temperate_coniferous": 0.05
+},
+"Dijon_Province": {
+"temperate_deciduous": 0.7,
+"alpine": 0.25,
+"steppe": 0.03
+},
+"Bern_Province": {
+"alpine": 0.9,
+"unused1": 0.08,
+"252": 0.02
+},
+"Innsbruck_Province": {
+"alpine": 0.63,
+"unused1": 0.28,
+"temperate_deciduous": 0.09
+},
+"Bordeaux_Province": {
+"temperate_deciduous": 0.94,
+"steppe": 0.03,
+"252": 0.02
+},
+"Tbilisi_Province": {
+"alpine": 0.57,
+"tropical": 0.15,
+"mediterranean": 0.11
+},
+"Targoviste_Province": {
+"temperate_deciduous": 0.57,
+"steppe": 0.24,
+"alpine": 0.1
+},
+"Milan_Province": {
+"alpine": 0.45,
+"mediterranean": 0.3,
+"unused1": 0.12
+},
+"Venice_Province": {
+"alpine": 0.44,
+"mediterranean": 0.35,
+"temperate_deciduous": 0.13
+},
+"Toulouse_Province": {
+"temperate_deciduous": 0.55,
+"alpine": 0.24,
+"mediterranean": 0.19
+},
+"Leon_Province": {
+"temperate_deciduous": 0.5,
+"mediterranean": 0.31,
+"semi_arid": 0.19
+},
+"Zagreb_Province": {
+"temperate_deciduous": 0.99,
+"alpine": 0.01
+},
+"Sofia_Province": {
+"mediterranean": 0.56,
+"temperate_deciduous": 0.44
+},
+"Ragusa_Province": {
+"mediterranean": 0.46,
+"temperate_deciduous": 0.43,
+"252": 0.09
+},
+"Toledo_Province": {
+"mediterranean": 0.73,
+"semi_arid": 0.27
+},
+"Bologna_Province": {
+"mediterranean": 0.8,
+"temperate_deciduous": 0.2,
+"252": 0.0
+},
+"Pamplona_Province": {
+"mediterranean": 0.4,
+"alpine": 0.25,
+"temperate_deciduous": 0.21
+},
+"Genoa_Province": {
+"mediterranean": 0.72,
+"alpine": 0.12,
+"temperate_deciduous": 0.12
+},
+"Pisa_Province": {
+"mediterranean": 0.93,
+"252": 0.04,
+"temperate_deciduous": 0.03
+},
+"Trebizond_Province": {
+"semi_arid": 0.77,
+"mediterranean": 0.23
+},
+"Marseille_Province": {
+"alpine": 0.51,
+"mediterranean": 0.39,
+"temperate_deciduous": 0.05
+},
+"Yerevan_Province": {
+"semi_arid": 0.41,
+"highland": 0.4,
+"mediterranean": 0.16
+},
+"Zaragoza_Province": {
+"mediterranean": 0.59,
+"semi_arid": 0.3,
+"alpine": 0.09
+},
+"Constantinople_Province": {
+"mediterranean": 0.73,
+"tropical": 0.21,
+"252": 0.05
+},
+"Lisbon_Province": {
+"mediterranean": 0.98,
+"252": 0.02
+},
+"Thessalonica_Province": {
+"mediterranean": 0.73,
+"semi_arid": 0.21,
+"252": 0.05
+},
+"Arta_Province": {
+"mediterranean": 0.51,
+"semi_arid": 0.38,
+"252": 0.11
+},
+"Ajaccio_Province": {
+"mediterranean": 0.82,
+"252": 0.08,
+"semi_arid": 0.07
+},
+"Nicaea_Province": {
+"mediterranean": 0.42,
+"semi_arid": 0.29,
+"highland": 0.24
+},
+"Rome_Province": {
+"mediterranean": 0.97,
+"252": 0.02,
+"semi_arid": 0.01
+},
+"Naples_Province": {
+"mediterranean": 0.74,
+"semi_arid": 0.2,
+"252": 0.05
+},
+"Caesarea_Province": {
+"semi_arid": 0.76,
+"mediterranean": 0.24
+},
+"Baghdad_Province": {
+"semi_arid": 0.35,
+"mediterranean": 0.25,
+"rocky_desert": 0.21
+},
+"Cordoba_Province": {
+"mediterranean": 0.8,
+"semi_arid": 0.2
+},
+"Durazzo_Province": {
+"mediterranean": 0.85,
+"temperate_deciduous": 0.07,
+"semi_arid": 0.05
+},
+"Valencia_Province": {
+"mediterranean": 0.84,
+"semi_arid": 0.12,
+"252": 0.02
+},
+"Iconium_Province": {
+"semi_arid": 0.76,
+"mediterranean": 0.21,
+"252": 0.03
+},
+"Adana_Province": {
+"semi_arid": 0.81,
+"mediterranean": 0.13,
+"tropical": 0.04
+},
+"Mosul_Province": {
+"semi_arid": 0.91,
+"mediterranean": 0.05,
+"252": 0.02
+},
+"Cagliari_Province": {
+"mediterranean": 0.76,
+"252": 0.11,
+"semi_arid": 0.09
+},
+"Edessa_Province": {
+"semi_arid": 0.79,
+"rocky_desert": 0.21,
+"mediterranean": 0.0
+},
+"Smyrna_Province": {
+"mediterranean": 0.75,
+"252": 0.11,
+"semi_arid": 0.08
+},
+"Antioch_Province": {
+"semi_arid": 0.99,
+"rocky_desert": 0.01,
+"252": 0.0
+},
+"Granada_Province": {
+"mediterranean": 0.86,
+"semi_arid": 0.07,
+"249": 0.06
+},
+"Aleppo_Province": {
+"semi_arid": 1.0
+},
+"Medina_Province": {
+"sandy_desert": 0.6,
+"rocky_desert": 0.34,
+"tropical": 0.03
+},
+"Palermo_Province": {
+"mediterranean": 0.77,
+"semi_arid": 0.13,
+"252": 0.09
+},
+"Corinth_Province": {
+"mediterranean": 0.45,
+"semi_arid": 0.39,
+"252": 0.12
+},
+"Marrakesh_Province": {
+"mediterranean": 0.72,
+"semi_arid": 0.28,
+"252": 0.0
+},
+"Nicosia_Province": {
+"mediterranean": 0.82,
+"252": 0.14,
+"249": 0.04
+},
+"Damascus_Province": {
+"rocky_desert": 0.77,
+"semi_arid": 0.23
+},
+"Algiers_Province": {
+"semi_arid": 0.83,
+"mediterranean": 0.06,
+"rocky_desert": 0.06
+},
+"Tunis_Province": {
+"mediterranean": 0.94,
+"semi_arid": 0.03,
+"252": 0.02
+},
+"Acre_Province": {
+"semi_arid": 0.92,
+"rocky_desert": 0.06,
+"252": 0.02
+},
+"Iraklion_Province": {
+"mediterranean": 0.79,
+"252": 0.18,
+"249": 0.02
+},
+"Jerusalem_Province": {
+"semi_arid": 0.5,
+"rocky_desert": 0.48,
+"252": 0.02
+},
+"Gaza_Province": {
+"semi_arid": 0.56,
+"rocky_desert": 0.44
+},
+"Tripoli_Province": {
+"semi_arid": 0.82,
+"mediterranean": 0.11,
+"sandy_desert": 0.06
+},
+"Alexandria_Province": {
+"tropical": 0.59,
+"semi_arid": 0.21,
+"mediterranean": 0.14
+},
+"Damietta_Province": {
+"rocky_desert": 0.41,
+"tropical": 0.4,
+"mediterranean": 0.1
+},
+"Cairo_Province": {
+"semi_arid": 0.46,
+"tropical": 0.29,
+"rocky_desert": 0.14
+},
+"Qarisiya_Province": {
+"rocky_desert": 0.74,
+"semi_arid": 0.24,
+"mediterranean": 0.02
+},
+"Basra_Province": {
+"sandy_desert": 0.43,
+"rocky_desert": 0.35,
+"semi_arid": 0.1
+},
+"Benghazi_Province": {
+"semi_arid": 0.54,
+"rocky_desert": 0.18,
+"mediterranean": 0.15
+},
+"Bryansk_Province": {
+"temperate_deciduous": 0.51,
+"temperate_coniferous": 0.41,
+"steppe": 0.09
+},
+"Lyon_Province": {
+"temperate_deciduous": 0.58,
+"alpine": 0.42,
+"steppe": 0.0
+},
+"Sinop_Province": {
+"mediterranean": 0.7,
+"highland": 0.21,
+"semi_arid": 0.09
+},
+"Belgrade_Province": {
+"temperate_deciduous": 1.0
+},
+"Barcelona_Province": {
+"mediterranean": 0.69,
+"alpine": 0.21,
+"252": 0.07
+},
+"Palma_Province": {
+"mediterranean": 0.58,
+"252": 0.27,
+"249": 0.15
+},
+"Bari_Province": {
+"semi_arid": 0.68,
+"mediterranean": 0.25,
+"252": 0.04
+},
+"Skara_Province": {
+"temperate_coniferous": 0.48,
+"temperate_deciduous": 0.48,
+"252": 0.03
+},
+"Exeter_Province": {
+"temperate_deciduous": 0.88,
+"252": 0.07,
+"249": 0.06
+},
+"Oporto_Province": {
+"mediterranean": 0.61,
+"temperate_deciduous": 0.39
+},
+"Mecca_Province": {
+"sandy_desert": 0.74,
+"tropical": 0.09,
+"rocky_desert": 0.08
+},
+"Beleb_el_Anab_Province": {
+"semi_arid": 0.66,
+"mediterranean": 0.16,
+"rocky_desert": 0.09
+},
+"Tortosa_Province": {
+"semi_arid": 0.96,
+"rocky_desert": 0.04
+},
+"Astrakhan_Province": {
+"highland": 0.97,
+"252": 0.02,
+"steppe": 0.01
+},
+"Luxor_Province": {
+"semi_arid": 0.54,
+"rocky_desert": 0.19,
+"tropical": 0.12
+},
+"Clermont_Province": {
+"temperate_deciduous": 0.97,
+"steppe": 0.03
+},
+"Groningen_Province": {
+"temperate_deciduous": 0.85,
+"temperate_coniferous": 0.09,
+"252": 0.05
+},
+"Salamanca_Province": {
+"mediterranean": 0.82,
+"semi_arid": 0.18
+},
+"Melilla_Province": {
+"semi_arid": 0.74,
+"mediterranean": 0.26,
+"252": 0.0
+},
+"Khlynov_Province": {
+"temperate_coniferous": 1.0,
+"permafrost": 0.0
+},
+"Salzburg_Province": {
+"alpine": 0.53,
+"temperate_deciduous": 0.35,
+"unused1": 0.11
+},
+"Diyarbakir_Province": {
+"semi_arid": 1.0
+},
+"Plock_Province": {
+"temperate_deciduous": 0.95,
+"temperate_coniferous": 0.04,
+"steppe": 0.02
+},
+"Ancona_Province": {
+"mediterranean": 0.89,
+"semi_arid": 0.08,
+"252": 0.02
+},
+"Athens_Province": {
+"semi_arid": 0.57,
+"252": 0.27,
+"mediterranean": 0.09
+},
+"Canakkale_Province": {
+"mediterranean": 0.88,
+"252": 0.09,
+"249": 0.02
+},
+"Bergen_Province": {
+"unused1": 0.38,
+"temperate_coniferous": 0.3,
+"alpine": 0.2
+},
+"Tmutarakan_Province": {
+"highland": 0.57,
+"mediterranean": 0.19,
+"alpine": 0.18
+},
+"Uppsala_Province": {
+"temperate_deciduous": 0.4,
+"alpine": 0.18,
+"unused1": 0.16
+},
+"Kassa_Province": {
+"temperate_deciduous": 0.52,
+"alpine": 0.28,
+"unused1": 0.12
+},
+"Silves_Province": {
+"mediterranean": 0.84,
+"semi_arid": 0.11,
+"252": 0.05
+},
+"Scopia_Province": {
+"mediterranean": 0.94,
+"temperate_deciduous": 0.06
+},
+"Winchester_Province": {
+"temperate_deciduous": 0.91,
+"252": 0.09,
+"249": 0.01
+},
+"Baku_Province": {
+"alpine": 0.63,
+"tropical": 0.19,
+"mediterranean": 0.1
+},
+"Murcia_Province": {
+"mediterranean": 0.64,
+"semi_arid": 0.31,
+"252": 0.04
+},
+"Syracuse_Province": {
+"mediterranean": 0.72,
+"semi_arid": 0.14,
+"252": 0.08
+},
+"Al-Mu'miniya_Province": {
+"sandy_desert": 0.68,
+"rocky_desert": 0.27,
+"semi_arid": 0.02
+},
+"Burgos_Province": {
+"mediterranean": 0.75,
+"temperate_deciduous": 0.19,
+"semi_arid": 0.06
+},
+"Mensk_Province": {
+"temperate_deciduous": 0.95,
+"temperate_coniferous": 0.05
+},
+"Cologne_Province": {
+"temperate_deciduous": 0.83,
+"temperate_coniferous": 0.11,
+"steppe": 0.06
+},
+"Al_Aqaba_Province": {
+"rocky_desert": 0.63,
+"semi_arid": 0.25,
+"mediterranean": 0.07
+},
+"Ankara_Province": {
+"semi_arid": 0.75,
+"mediterranean": 0.15,
+"highland": 0.09
+},
+"Yaroslavl_Province": {
+"temperate_coniferous": 0.95,
+"temperate_deciduous": 0.05
+},
+"Kerak_Province": {
+"rocky_desert": 0.85,
+"semi_arid": 0.15,
+"252": 0.0
+},
+"Eikundarsund_Province": {
+"temperate_coniferous": 0.58,
+"temperate_deciduous": 0.32,
+"unused1": 0.05
+},
+"Galway_Province": {
+"temperate_coniferous": 0.63,
+"temperate_deciduous": 0.36,
+"252": 0.01
+},
+"Palanga_Province": {
+"temperate_deciduous": 0.82,
+"temperate_coniferous": 0.13,
+"steppe": 0.04
+},
+"Pskov_Province": {
+"temperate_coniferous": 0.88,
+"temperate_deciduous": 0.11,
+"252": 0.01
+},
+"Visby_Province": {
+"temperate_coniferous": 0.59,
+"252": 0.23,
+"temperate_deciduous": 0.1
+},
+"Roskilde_Province": {
+"temperate_deciduous": 0.71,
+"252": 0.12,
+"temperate_coniferous": 0.1
+},
+"Lund_Province": {
+"temperate_deciduous": 0.71,
+"temperate_coniferous": 0.22,
+"252": 0.06
+},
+"Mashhad_Province": {
+"semi_arid": 0.48,
+"highland": 0.41,
+"rocky_desert": 0.11
+},
+"Kerman_Province": {
+"rocky_desert": 0.56,
+"semi_arid": 0.44,
+"252": 0.0
+},
+"Urgench_Province": {
+"rocky_desert": 0.53,
+"semi_arid": 0.29,
+"highland": 0.1
+},
+"Ray_Province": {
+"highland": 0.47,
+"semi_arid": 0.42,
+"sandy_desert": 0.05
+},
+"Isfahan_Province": {
+"semi_arid": 0.86,
+"rocky_desert": 0.14,
+"sandy_desert": 0.0
+},
+"Shiraz_Province": {
+"semi_arid": 0.96,
+"252": 0.02,
+"sandy_desert": 0.0
+},
+"Sharjah_Province": {
+"semi_arid": 0.6,
+"rocky_desert": 0.18,
+"tropical": 0.14
+},
+"Gorgan_Province": {
+"rocky_desert": 0.41,
+"highland": 0.22,
+"mediterranean": 0.15
+},
+"Khiva_Province": {
+"sandy_desert": 0.8,
+"semi_arid": 0.12,
+"rocky_desert": 0.07
+},
+"Kazan_Province": {
+"temperate_coniferous": 0.97,
+"temperate_deciduous": 0.02,
+"252": 0.01
+},
+"Tayma_Province": {
+"sandy_desert": 0.57,
+"rocky_desert": 0.19,
+"semi_arid": 0.16
+},
+"Jaiksk_Province": {
+"steppe": 0.71,
+"highland": 0.22,
+"temperate_deciduous": 0.07
+},
+"Konjikala_Province": {
+"rocky_desert": 0.72,
+"sandy_desert": 0.19,
+"semi_arid": 0.09
+},
+"Yazd_Province": {
+"rocky_desert": 0.5,
+"semi_arid": 0.33,
+"sandy_desert": 0.17
+},
+"Al-Mahdiya_Province": {
+"semi_arid": 0.81,
+"mediterranean": 0.08,
+"tropical": 0.07
+},
+"Zhytomyr_Province": {
+"steppe": 0.55,
+"temperate_deciduous": 0.43,
+"temperate_coniferous": 0.02
+},
+"Polotsk_Province": {
+"temperate_coniferous": 0.98,
+"temperate_deciduous": 0.02,
+"252": 0.0
+},
+"Embi_Province": {
+"steppe": 0.54,
+"unused1": 0.3,
+"alpine": 0.07
+},
+"Damghan_Province": {
+"semi_arid": 0.79,
+"highland": 0.13,
+"sandy_desert": 0.08
+},
+"Turku_Province": {
+"temperate_coniferous": 0.61,
+"temperate_deciduous": 0.3,
+"252": 0.03
+},
+"Fes_Province": {
+"mediterranean": 0.88,
+"semi_arid": 0.12,
+"249": 0.0
+},
+"Rhodes_Province": {
+"mediterranean": 0.38,
+"252": 0.36,
+"249": 0.18
+},
+"Kermanshah_Province": {
+"semi_arid": 0.98,
+"mediterranean": 0.01,
+"tropical": 0.01
+},
+"Tabriz_Province": {
+"highland": 0.48,
+"semi_arid": 0.44,
+"tropical": 0.05
+},
+"Pereyaslav_Province": {
+"steppe": 0.94,
+"temperate_deciduous": 0.06
+},
+"Adrianople_Province": {
+"mediterranean": 0.89,
+"tropical": 0.08,
+"252": 0.03
+},
+"Seville_Province": {
+"mediterranean": 0.57,
+"semi_arid": 0.43
+},
+"Aberdeen_Province": {
+"temperate_coniferous": 0.89,
+"252": 0.1,
+"249": 0.01
+},
+"Oran_Province": {
+"semi_arid": 0.89,
+"mediterranean": 0.1,
+"rocky_desert": 0.0
+},
+"Hrodna_Province": {
+"temperate_deciduous": 0.95,
+"temperate_coniferous": 0.05
+},
+"Azaq_Province": {
+"steppe": 0.91,
+"highland": 0.05,
+"252": 0.03
+},
+"Reval_Province": {
+"temperate_deciduous": 0.51,
+"temperate_coniferous": 0.42,
+"252": 0.06
+},
+"Varad_Province": {
+"temperate_deciduous": 0.85,
+"alpine": 0.1,
+"steppe": 0.03
+},
+"Kalmar_Province": {
+"temperate_deciduous": 0.61,
+"temperate_coniferous": 0.28,
+"252": 0.09
+},
+"Yelabuga_Province": {
+"temperate_coniferous": 0.86,
+"temperate_deciduous": 0.13,
+"steppe": 0.01
+},
+"Alamut_Province": {
+"semi_arid": 0.66,
+"highland": 0.32,
+"mediterranean": 0.02
+},
+"Murom_Province": {
+"temperate_coniferous": 0.65,
+"temperate_deciduous": 0.34,
+"steppe": 0.02
+},
+"Isparta_Province": {
+"mediterranean": 0.55,
+"semi_arid": 0.41,
+"252": 0.04
+},
+"Kutaisi_Province": {
+"alpine": 0.37,
+"mediterranean": 0.34,
+"unused1": 0.15
+},
+"Ahvaz_Province": {
+"semi_arid": 0.95,
+"tropical": 0.03,
+"252": 0.02
+},
+"Serdobinskaya_Province": {
+"steppe": 0.94,
+"temperate_deciduous": 0.05,
+"highland": 0.01
+},
+"Gdansk_Province": {
+"temperate_deciduous": 0.86,
+"temperate_coniferous": 0.09,
+"steppe": 0.03
+},
+"Gniezno_Province": {
+"temperate_deciduous": 0.92,
+"temperate_coniferous": 0.04,
+"steppe": 0.03
+},
+"Bratislava_Province": {
+"temperate_deciduous": 0.96,
+"temperate_coniferous": 0.04
+},
+"Lviv_Province": {
+"temperate_deciduous": 0.86,
+"temperate_coniferous": 0.07,
+"alpine": 0.04
+},
+"Vilnius2_Province": {
+"temperate_deciduous": 0.95,
+"temperate_coniferous": 0.05
+},
+"Curland_Province": {
+"temperate_deciduous": 0.89,
+"temperate_coniferous": 0.1,
+"252": 0.01
+},
+"Munich_Province": {
+"temperate_deciduous": 0.96,
+"temperate_coniferous": 0.04
+},
+"Hannover_Province": {
+"temperate_deciduous": 0.83,
+"steppe": 0.1,
+"temperate_coniferous": 0.07
+},
+"Orleans_Province": {
+"temperate_deciduous": 0.91,
+"steppe": 0.05,
+"temperate_coniferous": 0.04
+},
+"Madrid_Province": {
+"mediterranean": 0.74,
+"semi_arid": 0.26
+},
+"Aquileia_Province": {
+"temperate_deciduous": 0.39,
+"alpine": 0.28,
+"mediterranean": 0.22
+},
+"Aral_Province": {
+"rocky_desert": 0.68,
+"semi_arid": 0.29,
+"252": 0.02
+},
+"Ardabil_Province": {
+"highland": 0.66,
+"tropical": 0.33,
+"mediterranean": 0.01
+},
+"Argyll_Province": {
+"temperate_coniferous": 0.66,
+"temperate_deciduous": 0.26,
+"252": 0.08
+},
+"Augsburg_Province": {
+"alpine": 0.6,
+"temperate_deciduous": 0.37,
+"temperate_coniferous": 0.02
+},
+"Bastia_Province": {
+"mediterranean": 0.49,
+"semi_arid": 0.32,
+"252": 0.19
+},
+"Bitlis_Province": {
+"semi_arid": 0.96,
+"252": 0.03,
+"249": 0.01
+},
+"Braga_Province": {
+"temperate_deciduous": 0.95,
+"mediterranean": 0.03,
+"252": 0.02
+},
+"Carlisle_Province": {
+"temperate_deciduous": 0.65,
+"temperate_coniferous": 0.34,
+"252": 0.02
+},
+"Chernigov_Province": {
+"temperate_deciduous": 0.63,
+"steppe": 0.22,
+"temperate_coniferous": 0.15
+},
+"Chester_Province": {
+"temperate_deciduous": 0.78,
+"temperate_coniferous": 0.2,
+"252": 0.02
+},
+"Dehistan_Province": {
+"rocky_desert": 0.49,
+"sandy_desert": 0.44,
+"semi_arid": 0.06
+},
+"Derbent_Province": {
+"alpine": 0.52,
+"highland": 0.24,
+"unused1": 0.17
+},
+"Foggia_Province": {
+"mediterranean": 0.47,
+"semi_arid": 0.46,
+"252": 0.07
+},
+"Kholmogory_Province": {
+"temperate_coniferous": 0.97,
+"252": 0.02,
+"permafrost": 0.01
+},
+"Korela_Province": {
+"temperate_coniferous": 0.98,
+"permafrost": 0.01,
+"252": 0.0
+},
+"Linz_Province": {
+"alpine": 0.81,
+"temperate_deciduous": 0.19
+},
+"Lodz_Province": {
+"temperate_deciduous": 0.91,
+"temperate_coniferous": 0.06,
+"steppe": 0.03
+},
+"Mainz_Province": {
+"temperate_deciduous": 0.85,
+"temperate_coniferous": 0.12,
+"steppe": 0.02
+},
+"Malatya_Province": {
+"semi_arid": 1.0,
+"mediterranean": 0.0
+},
+"Mayo_Province": {
+"temperate_deciduous": 0.96,
+"tropical": 0.02,
+"252": 0.01
+},
+"Messina_Province": {
+"mediterranean": 0.66,
+"semi_arid": 0.14,
+"252": 0.13
+},
+"Munkacs_Province": {
+"temperate_deciduous": 0.67,
+"alpine": 0.24,
+"unused1": 0.08
+},
+"Munster_Province": {
+"temperate_deciduous": 0.87,
+"temperate_coniferous": 0.13
+},
+"Nis_Province": {
+"temperate_deciduous": 0.63,
+"mediterranean": 0.37
+},
+"Perm_Province": {
+"temperate_coniferous": 0.7,
+"unused1": 0.22,
+"steppe": 0.05
+},
+"Rimini_Province": {
+"mediterranean": 0.62,
+"semi_arid": 0.37,
+"252": 0.01
+},
+"Rodosto_Province": {
+"mediterranean": 0.87,
+"temperate_deciduous": 0.07,
+"252": 0.04
+},
+"Saraychik_Province": {
+"highland": 0.64,
+"steppe": 0.33,
+"252": 0.02
+},
+"Sassari_Province": {
+"mediterranean": 0.79,
+"semi_arid": 0.17,
+"252": 0.03
+},
+"Skye_Province": {
+"252": 0.45,
+"249": 0.36,
+"temperate_coniferous": 0.18
+},
+"Sopron_Province": {
+"temperate_deciduous": 0.98,
+"252": 0.01,
+"temperate_coniferous": 0.01
+},
+"Sygnak_Province": {
+"highland": 0.64,
+"semi_arid": 0.3,
+"steppe": 0.05
+},
+"Szeged_Province": {
+"temperate_deciduous": 0.8,
+"steppe": 0.2
+},
+"Ufa_Province": {
+"temperate_coniferous": 0.34,
+"unused1": 0.32,
+"temperate_deciduous": 0.13
+},
+"Ustyug_Province": {
+"temperate_coniferous": 0.99,
+"permafrost": 0.01,
+"252": 0.0
+},
+"Vidin_Province": {
+"temperate_deciduous": 0.8,
+"alpine": 0.2
+},
+"Wicklow_Province": {
+"temperate_deciduous": 0.9,
+"252": 0.06,
+"249": 0.05
+},
+"Zara_Province": {
+"temperate_deciduous": 0.51,
+"mediterranean": 0.43,
+"252": 0.06
+},
+"Aland_Province": {
+"temperate_deciduous": 0.24,
+"alpine": 0.22,
+"temperate_coniferous": 0.2
+},
+"Sligo_Province": {
+"temperate_coniferous": 0.73,
+"temperate_deciduous": 0.26,
+"252": 0.01
+},
+"Carrickfergus_Province": {
+"temperate_deciduous": 0.6,
+"temperate_coniferous": 0.3,
+"252": 0.07
+},
+"Norwich_Province": {
+"temperate_deciduous": 0.92,
+"252": 0.05,
+"249": 0.03
+},
+"Cadiz_Province": {
+"mediterranean": 0.71,
+"semi_arid": 0.27,
+"252": 0.02
+},
+"Heraclea_Province": {
+"mediterranean": 0.8,
+"highland": 0.15,
+"semi_arid": 0.04
+},
+"Amasya_Province": {
+"semi_arid": 0.84,
+"mediterranean": 0.16
+},
+"Samsun_Province": {
+"mediterranean": 0.68,
+"semi_arid": 0.32
+},
+"Bratslav_Province": {
+"steppe": 0.98,
+"temperate_deciduous": 0.02
+},
+"Akkerman_Province": {
+"steppe": 0.97,
+"temperate_deciduous": 0.02,
+"252": 0.02
+},
+"Bobovac_Province": {
+"temperate_deciduous": 1.0
+},
+"Troyes_Province": {
+"temperate_deciduous": 0.96,
+"temperate_coniferous": 0.04
+},
+"Poitiers_Province": {
+"temperate_deciduous": 0.96,
+"steppe": 0.04
+},
+"Lubeck_Province": {
+"temperate_deciduous": 0.9,
+"temperate_coniferous": 0.09,
+"252": 0.01
+},
+"Konstanz_Province": {
+"temperate_deciduous": 0.59,
+"alpine": 0.33,
+"temperate_coniferous": 0.08
+},
+"Regensburg_Province": {
+"temperate_deciduous": 0.94,
+"temperate_coniferous": 0.06
+},
+"Vitebsk_Province": {
+"temperate_deciduous": 0.76,
+"temperate_coniferous": 0.24
+},
+"Sirte_Province": {
+"semi_arid": 0.8,
+"sandy_desert": 0.11,
+"tropical": 0.04
+},
+"Tobruk_Province": {
+"semi_arid": 0.72,
+"sandy_desert": 0.18,
+"mediterranean": 0.06
+},
+"Kursk_Province": {
+"steppe": 0.62,
+"temperate_deciduous": 0.27,
+"temperate_coniferous": 0.11
+},
+"Yelets_Province": {
+"steppe": 0.88,
+"temperate_deciduous": 0.11,
+"temperate_coniferous": 0.0
+},
+"Poltava_Province": {
+"steppe": 1.0,
+"temperate_deciduous": 0.0
+},
+"Izium_Province": {
+"steppe": 0.92,
+"highland": 0.06,
+"temperate_deciduous": 0.01
+},
+"Maghas_Province": {
+"highland": 0.87,
+"alpine": 0.12,
+"unused1": 0.01
+},
+"Hormuz_Province": {
+"semi_arid": 0.74,
+"rocky_desert": 0.15,
+"tropical": 0.06
+},
+"Hamar_Province": {
+"temperate_coniferous": 0.66,
+"unused1": 0.13,
+"alpine": 0.12
+},
+"Elverum_Province": {
+"unused1": 0.48,
+"alpine": 0.2,
+"temperate_coniferous": 0.18
+},
+"Merv_Province": {
+"sandy_desert": 0.73,
+"rocky_desert": 0.2,
+"steppe": 0.03
+},
+"Herat_Province": {
+"highland": 0.72,
+"rocky_desert": 0.1,
+"alpine": 0.09
+},
+"Bukhara_Province": {
+"sandy_desert": 0.75,
+"semi_arid": 0.23,
+"steppe": 0.02
+},
+"Samarkand_Province": {
+"steppe": 0.44,
+"sandy_desert": 0.3,
+"alpine": 0.12
+},
+"Tashkent_Province": {
+"semi_arid": 0.43,
+"sandy_desert": 0.28,
+"alpine": 0.12
+},
+"Akhsikath_Province": {
+"semi_arid": 0.54,
+"highland": 0.23,
+"alpine": 0.19
+},
+"Balkh_Province": {
+"semi_arid": 0.35,
+"highland": 0.32,
+"sandy_desert": 0.22
+},
+"Kabul_Province": {
+"alpine": 0.5,
+"highland": 0.34,
+"unused1": 0.14
+},
+"Ghazni_Province": {
+"alpine": 0.57,
+"highland": 0.41,
+"unused1": 0.02
+},
+"Kandahar_Province": {
+"highland": 0.53,
+"sandy_desert": 0.25,
+"alpine": 0.22
+},
+"Zaranj_Province": {
+"sandy_desert": 0.71,
+"rocky_desert": 0.19,
+"highland": 0.09
+},
+"Peshawar_Province": {
+"semi_arid": 0.31,
+"steppe": 0.28,
+"highland": 0.21
+},
+"Srinagar_Province": {
+"unused1": 0.56,
+"alpine": 0.19,
+"highland": 0.15
+},
+"Lahore_Province": {
+"semi_arid": 0.73,
+"steppe": 0.12,
+"unused1": 0.1
+},
+"Multan_Province": {
+"semi_arid": 0.81,
+"highland": 0.15,
+"rocky_desert": 0.04
+},
+"Delhi_Province": {
+"tropical": 0.77,
+"sandy_desert": 0.12,
+"semi_arid": 0.05
+},
+"Mansura_Province": {
+"semi_arid": 0.69,
+"sandy_desert": 0.29,
+"steppe": 0.01
+},
+"Debal_Province": {
+"semi_arid": 0.68,
+"rocky_desert": 0.31,
+"steppe": 0.01
+},
+"Kalat_Province": {
+"rocky_desert": 0.46,
+"highland": 0.23,
+"semi_arid": 0.23
+},
+"Ajmer_Province": {
+"sandy_desert": 0.57,
+"tropical": 0.19,
+"semi_arid": 0.13
+},
+"Kannauj_Province": {
+"sandy_desert": 0.56,
+"tropical": 0.42,
+"steppe": 0.01
+},
+"Kashgar_Province": {
+"unused1": 0.49,
+"alpine": 0.24,
+"highland": 0.17
+},
+"Khotan_Province": {
+"unused1": 0.56,
+"sandy_desert": 0.21,
+"alpine": 0.12
+},
+"Aksu_Province": {
+"unused1": 0.36,
+"alpine": 0.24,
+"sandy_desert": 0.22
+},
+"Balasagun_Province": {
+"steppe": 0.34,
+"alpine": 0.26,
+"sandy_desert": 0.12
+},
+"Taraz_Province": {
+"steppe": 0.27,
+"sandy_desert": 0.25,
+"semi_arid": 0.19
+},
+"Otrar_Province": {
+"sandy_desert": 0.45,
+"semi_arid": 0.26,
+"highland": 0.14
+},
+"Almaliq_Province": {
+"sandy_desert": 0.35,
+"steppe": 0.34,
+"alpine": 0.21
+},
+"Ulytau_Province": {
+"steppe": 0.73,
+"semi_arid": 0.18,
+"sandy_desert": 0.05
+},
+"Yangikent_Province": {
+"sandy_desert": 0.46,
+"steppe": 0.32,
+"semi_arid": 0.21
+},
+"Kurgan_Province": {
+"steppe": 0.74,
+"temperate_coniferous": 0.25,
+"temperate_deciduous": 0.01
+},
+"Isker_Province": {
+"temperate_coniferous": 1.0
+},
+"Kimak_Province": {
+"steppe": 0.88,
+"temperate_coniferous": 0.08,
+"sandy_desert": 0.02
+},
+"Tyumen_Province": {
+"temperate_coniferous": 0.9,
+"steppe": 0.1
+},
+"Palisor_Province": {
+"temperate_coniferous": 1.0
+},
+"Hildorien_Province": {
+"temperate_coniferous": 0.98,
+"sandy_desert": 0.01,
+"steppe": 0.01
+},
+"Tara_Province": {
+"temperate_coniferous": 0.5,
+"steppe": 0.5
+},
+"Ishim_Province": {
+"steppe": 0.66,
+"temperate_coniferous": 0.34
+},
+"Orocarni_Province": {
+"steppe": 0.43,
+"sandy_desert": 0.39,
+"temperate_coniferous": 0.17
+},
+"Akmola_Province": {
+"steppe": 0.92,
+"temperate_coniferous": 0.04,
+"highland": 0.03
+},
+"Semey_Province": {
+"steppe": 0.58,
+"sandy_desert": 0.38,
+"highland": 0.03
+},
+"Turgay_Province": {
+"steppe": 0.95,
+"temperate_deciduous": 0.02,
+"semi_arid": 0.01
+},
+"Karkaraly_Province": {
+"steppe": 0.79,
+"highland": 0.21,
+"sandy_desert": 0.0
+},
+"Cuivienen_Province": {
+"steppe": 0.6,
+"rocky_desert": 0.14,
+"sandy_desert": 0.13
+},
+"Kayalyk_Province": {
+"steppe": 0.45,
+"sandy_desert": 0.39,
+"alpine": 0.09
+},
+"Nasaf_Province": {
+"semi_arid": 0.31,
+"sandy_desert": 0.28,
+"steppe": 0.27
+},
+"Khujand_Province": {
+"alpine": 0.34,
+"semi_arid": 0.16,
+"highland": 0.16
+},
+"Osh_Province": {
+"alpine": 0.38,
+"unused1": 0.33,
+"highland": 0.16
+},
+"Bamyan_Province": {
+"alpine": 0.67,
+"highland": 0.2,
+"unused1": 0.13
+},
+"Maymana_Province": {
+"highland": 0.62,
+"alpine": 0.21,
+"sandy_desert": 0.09
+},
+"Faizabad_Province": {
+"unused1": 0.4,
+"alpine": 0.23,
+"highland": 0.19
+},
+"Firozkoh_Province": {
+"alpine": 0.82,
+"highland": 0.18
+},
+"Shal_Province": {
+"highland": 0.4,
+"sandy_desert": 0.3,
+"rocky_desert": 0.15
+},
+"Kech_Province": {
+"rocky_desert": 0.88,
+"semi_arid": 0.07,
+"highland": 0.05
+},
+"Uch_Province": {
+"sandy_desert": 0.51,
+"semi_arid": 0.33,
+"rocky_desert": 0.07
+},
+"Gilgit_Province": {
+"unused1": 0.8,
+"alpine": 0.17,
+"highland": 0.03
+},
+"Thanesar_Province": {
+"semi_arid": 0.31,
+"unused1": 0.25,
+"sandy_desert": 0.1
+},
+"Gwalior_Province": {
+"tropical": 0.59,
+"sandy_desert": 0.28,
+"semi_arid": 0.07
+},
+"Ujjain_Province": {
+"steppe": 0.48,
+"sandy_desert": 0.2,
+"tropical": 0.16
+},
+"Anhilwara_Province": {
+"sandy_desert": 0.98,
+"steppe": 0.02,
+"semi_arid": 0.0
+},
+"Jaisalmer_Province": {
+"sandy_desert": 0.9,
+"semi_arid": 0.1
+},
+"Chittor_Province": {
+"sandy_desert": 0.43,
+"steppe": 0.3,
+"tropical": 0.19
+},
+"Bhuj_Province": {
+"sandy_desert": 0.81,
+"semi_arid": 0.19
+},
+"Yarkand_Province": {
+"steppe": 0.36,
+"unused1": 0.32,
+"highland": 0.16
+},
+"Tumshuq_Province": {
+"steppe": 0.45,
+"sandy_desert": 0.22,
+"highland": 0.19
+},
+"Tenochtitlan_Province": {
+"semi_arid": 0.35,
+"highland": 0.33,
+"tropical": 0.27
+},
+"Tamtoc_Province": {
+"highland": 0.42,
+"semi_arid": 0.36,
+"mediterranean": 0.1
+},
+"Culiacan_Province": {
+"alpine": 0.28,
+"semi_arid": 0.25,
+"highland": 0.21
+},
+"Ures_Province": {
+"sandy_desert": 0.39,
+"highland": 0.36,
+"alpine": 0.19
+},
+"Paquime_Province": {
+"steppe": 0.47,
+"sandy_desert": 0.22,
+"highland": 0.2
+},
+"Loreto_Province": {
+"sandy_desert": 0.61,
+"semi_arid": 0.31,
+"alpine": 0.08
+},
+"Pueblo_Bonito_Province": {
+"highland": 0.45,
+"steppe": 0.34,
+"alpine": 0.19
+},
+"Snaketown_Province": {
+"sandy_desert": 0.7,
+"highland": 0.25,
+"alpine": 0.03
+},
+"Caddo_Province": {
+"temperate_deciduous": 0.76,
+"mediterranean": 0.15,
+"steppe": 0.09
+},
+"Karankawa_Province": {
+"steppe": 0.57,
+"mediterranean": 0.23,
+"temperate_deciduous": 0.17
+},
+"Etzanoa_Province": {
+"steppe": 0.73,
+"temperate_deciduous": 0.27
+},
+"Pawnee_Province": {
+"steppe": 0.54,
+"temperate_deciduous": 0.46
+},
+"On_a_Slant_Province": {
+"steppe": 0.83,
+"temperate_coniferous": 0.14,
+"temperate_deciduous": 0.02
+},
+"Spiro_Province": {
+"temperate_deciduous": 0.98,
+"steppe": 0.02
+},
+"Cahokia_Province": {
+"temperate_deciduous": 1.0
+},
+"Moundville_Province": {
+"temperate_deciduous": 0.56,
+"mediterranean": 0.44
+},
+"Emerald_Mound_Province": {
+"temperate_deciduous": 0.56,
+"mediterranean": 0.44
+},
+"Etowah_Province": {
+"temperate_deciduous": 0.87,
+"mediterranean": 0.12,
+"tropical": 0.01
+},
+"Ocale_Province": {
+"temperate_deciduous": 0.67,
+"mediterranean": 0.17,
+"tropical": 0.16
+},
+"Mound_Key_Province": {
+"tropical": 0.97,
+"mediterranean": 0.03
+},
+"Werowocomoco_Province": {
+"temperate_deciduous": 1.0
+},
+"Manahatta_Province": {
+"temperate_deciduous": 1.0
+},
+"Onondaga_Province": {
+"temperate_deciduous": 1.0
+},
+"Ossossane_Province": {
+"temperate_deciduous": 0.82,
+"temperate_coniferous": 0.18
+},
+"Hochelaga_Province": {
+"temperate_deciduous": 0.63,
+"temperate_coniferous": 0.37
+},
+"Stadacona_Province": {
+"temperate_deciduous": 0.55,
+"temperate_coniferous": 0.45
+},
+"Patuxet_Province": {
+"temperate_deciduous": 1.0
+},
+"Kjipuktuk_Province": {
+"temperate_deciduous": 1.0
+},
+"Leifsbudir_Province": {
+"temperate_coniferous": 0.8,
+"temperate_deciduous": 0.2
+},
+"Nain_Province": {
+"temperate_coniferous": 0.69,
+"permafrost": 0.29,
+"temperate_deciduous": 0.02
+},
+"SunWatch_Province": {
+"temperate_deciduous": 1.0
+},
+"Aztalan_Province": {
+"temperate_deciduous": 1.0
+},
+"Michilimackinac_Province": {
+"temperate_deciduous": 0.58,
+"temperate_coniferous": 0.42
+},
+"Moose_Factory_Province": {
+"temperate_coniferous": 0.62,
+"temperate_deciduous": 0.24,
+"permafrost": 0.14
+},
+"Kitchi_Province": {
+"temperate_coniferous": 0.59,
+"permafrost": 0.36,
+"temperate_deciduous": 0.05
+},
+"Red_River_Province": {
+"temperate_deciduous": 0.64,
+"temperate_coniferous": 0.26,
+"steppe": 0.09
+},
+"Wanuskewin_Province": {
+"temperate_coniferous": 0.97,
+"steppe": 0.03
+},
+"Napi_Province": {
+"temperate_coniferous": 0.37,
+"alpine": 0.27,
+"highland": 0.21
+},
+"Wind_River_Province": {
+"alpine": 0.37,
+"highland": 0.27,
+"steppe": 0.23
+},
+"Yuta_Province": {
+"alpine": 0.49,
+"highland": 0.36,
+"unused1": 0.07
+},
+"Lovelock_Province": {
+"highland": 0.55,
+"mediterranean": 0.14,
+"rocky_desert": 0.1
+},
+"Syuxtun_Province": {
+"mediterranean": 0.65,
+"sandy_desert": 0.27,
+"highland": 0.06
+},
+"Ohlone_Province": {
+"mediterranean": 0.74,
+"alpine": 0.15,
+"highland": 0.08
+},
+"Celilo_Province": {
+"steppe": 0.41,
+"temperate_coniferous": 0.34,
+"highland": 0.13
+},
+"Ozette_Province": {
+"temperate_coniferous": 0.66,
+"alpine": 0.17,
+"highland": 0.11
+},
+"Athabasca_Province": {
+"temperate_coniferous": 0.85,
+"permafrost": 0.14,
+"alpine": 0.01
+},
+"Tinde_Province": {
+"permafrost": 0.8,
+"alpine": 0.1,
+"temperate_coniferous": 0.06
+},
+"Sitka_Province": {
+"temperate_coniferous": 0.69,
+"alpine": 0.2,
+"highland": 0.06
+},
+"Yukon_Province": {
+"permafrost": 0.73,
+"alpine": 0.2,
+"temperate_coniferous": 0.04
+},
+"Unalakleet_Province": {
+"permafrost": 0.9,
+"temperate_coniferous": 0.07,
+"alpine": 0.03
+},
+"Kodiak_Province": {
+"temperate_coniferous": 0.81,
+"permafrost": 0.18,
+"alpine": 0.01
+},
+"Cartagena_Province": {
+"semi_arid": 0.71,
+"tropical": 0.21,
+"highland": 0.08
+},
+"Tairona_Province": {
+"semi_arid": 0.48,
+"tropical": 0.48,
+"highland": 0.03
+},
+"Riohacha_Province": {
+"tropical": 0.52,
+"semi_arid": 0.48
+},
+"Maracaibo_Province": {
+"semi_arid": 0.63,
+"tropical": 0.33,
+"highland": 0.03
+},
+"Coro_Province": {
+"semi_arid": 0.52,
+"tropical": 0.47,
+"highland": 0.01
+},
+"Caracas_Province": {
+"semi_arid": 0.51,
+"tropical": 0.49,
+"highland": 0.0
+},
+"Cumana_Province": {
+"tropical": 0.64,
+"semi_arid": 0.36
+},
+"Barinas_Province": {
+"semi_arid": 0.76,
+"tropical": 0.09,
+"highland": 0.07
+},
+"Apure_Province": {
+"semi_arid": 0.49,
+"tropical": 0.48,
+"highland": 0.02
+},
+"Angostura_Province": {
+"semi_arid": 0.57,
+"tropical": 0.43,
+"highland": 0.01
+},
+"Antioquia_Province": {
+"highland": 0.44,
+"tropical": 0.38,
+"semi_arid": 0.17
+},
+"Bacata_Province": {
+"highland": 0.39,
+"tropical": 0.27,
+"semi_arid": 0.2
+},
+"Popayan_Province": {
+"highland": 0.82,
+"alpine": 0.17,
+"unused1": 0.0
+},
+"Quito_Province": {
+"highland": 0.78,
+"alpine": 0.19,
+"unused1": 0.04
+},
+"Caqueta_Province": {
+"highland": 0.83,
+"tropical": 0.16,
+"alpine": 0.0
+},
+"Mitu_Province": {
+"tropical": 0.83,
+"highland": 0.09,
+"semi_arid": 0.08
+},
+"Sao_Gabriel_Province": {
+"tropical": 0.98,
+"semi_arid": 0.02
+},
+"Pacaraima_Province": {
+"tropical": 0.69,
+"semi_arid": 0.29,
+"highland": 0.02
+},
+"Boa_Vista_Province": {
+"tropical": 0.96,
+"highland": 0.03,
+"semi_arid": 0.01
+},
+"Kyk_over_al_Province": {
+"tropical": 0.81,
+"semi_arid": 0.19
+},
+"Paramaribo_Province": {
+"tropical": 0.84,
+"semi_arid": 0.12,
+"highland": 0.04
+},
+"Cayenne_Province": {
+"tropical": 0.84,
+"semi_arid": 0.16
+},
+"Macapa_Province": {
+"tropical": 1.0
+},
+"Tomebamba_Province": {
+"highland": 0.86,
+"alpine": 0.13,
+"unused1": 0.01
+},
+"Guayaquil_Province": {
+"highland": 0.86,
+"alpine": 0.11,
+"unused1": 0.03
+},
+"Tumbes_Province": {
+"highland": 0.96,
+"alpine": 0.04
+},
+"Chan_Chan_Province": {
+"highland": 0.5,
+"alpine": 0.26,
+"unused1": 0.23
+},
+"Cajamarca_Province": {
+"highland": 0.52,
+"alpine": 0.45,
+"unused1": 0.03
+},
+"Chachapoyas_Province": {
+"highland": 0.93,
+"alpine": 0.07
+},
+"Pucallpa_Province": {
+"highland": 0.49,
+"tropical": 0.45,
+"alpine": 0.04
+},
+"Iquitos_Province": {
+"tropical": 0.61,
+"highland": 0.39
+},
+"Tefe_Province": {
+"tropical": 1.0
+},
+"Manaus_Province": {
+"tropical": 0.96,
+"semi_arid": 0.04
+},
+"Porto_Velho_Province": {
+"tropical": 1.0
+},
+"Santarem_Province": {
+"tropical": 0.88,
+"semi_arid": 0.12
+},
+"Altamira_Province": {
+"tropical": 0.79,
+"semi_arid": 0.21
+},
+"Belem_Province": {
+"tropical": 0.99,
+"semi_arid": 0.01
+},
+"Maraba_Province": {
+"tropical": 0.56,
+"semi_arid": 0.44
+},
+"Sao_Luis_Province": {
+"tropical": 0.93,
+"semi_arid": 0.07
+},
+"Teresina_Province": {
+"semi_arid": 0.77,
+"tropical": 0.22,
+"rocky_desert": 0.01
+},
+"Fortaleza_Province": {
+"semi_arid": 0.9,
+"tropical": 0.1,
+"rocky_desert": 0.0
+},
+"Natal_Province": {
+"semi_arid": 0.51,
+"tropical": 0.47,
+"rocky_desert": 0.02
+},
+"Olinda_Province": {
+"semi_arid": 0.83,
+"tropical": 0.12,
+"rocky_desert": 0.05
+},
+"Xaragua_Province": {
+"semi_arid": 0.51,
+"tropical": 0.49
+},
+"Maguana_Province": {
+"semi_arid": 0.56,
+"tropical": 0.44
+},
+"Higuey_Province": {
+"semi_arid": 0.51,
+"tropical": 0.47,
+"sandy_desert": 0.01
+},
+"Cubanacan_Province": {
+"tropical": 0.58,
+"semi_arid": 0.38,
+"mediterranean": 0.03
+},
+"Somnath_Province": {
+"sandy_desert": 0.65,
+"semi_arid": 0.33,
+"tropical": 0.03
+},
+"Surat_Province": {
+"sandy_desert": 0.79,
+"semi_arid": 0.18,
+"tropical": 0.03
+},
+"Sopara_Province": {
+"semi_arid": 0.59,
+"tropical": 0.29,
+"sandy_desert": 0.1
+},
+"Devagiri_Province": {
+"semi_arid": 0.99,
+"tropical": 0.01
+},
+"Chanda_Province": {
+"semi_arid": 0.43,
+"sandy_desert": 0.29,
+"tropical": 0.26
+},
+"Kalyani_Province": {
+"semi_arid": 0.89,
+"tropical": 0.11
+},
+"Warangal_Province": {
+"tropical": 0.48,
+"semi_arid": 0.39,
+"sandy_desert": 0.12
+},
+"Vengi_Province": {
+"tropical": 0.8,
+"semi_arid": 0.16,
+"sandy_desert": 0.04
+},
+"Goa_Province": {
+"semi_arid": 0.58,
+"tropical": 0.42
+},
+"Hampi_Province": {
+"semi_arid": 0.86,
+"tropical": 0.14
+},
+"Mangalore_Province": {
+"semi_arid": 0.56,
+"tropical": 0.44
+},
+"Calicut_Province": {
+"semi_arid": 0.5,
+"tropical": 0.48,
+"alpine": 0.02
+},
+"Kanchipuram_Province": {
+"semi_arid": 0.54,
+"tropical": 0.46
+},
+"Thanjavur_Province": {
+"tropical": 0.91,
+"semi_arid": 0.09
+},
+"Madurai_Province": {
+"tropical": 0.74,
+"semi_arid": 0.23,
+"alpine": 0.03
+},
+"Kollam_Province": {
+"tropical": 0.89,
+"semi_arid": 0.11
+},
+"Anuradhapura_Province": {
+"tropical": 0.85,
+"semi_arid": 0.09,
+"sandy_desert": 0.05
+},
+"Zabid_Province": {
+"tropical": 0.71,
+"highland": 0.12,
+"semi_arid": 0.11
+},
+"Sanaa_Province": {
+"highland": 0.28,
+"semi_arid": 0.26,
+"rocky_desert": 0.22
+},
+"Aden_Province": {
+"tropical": 0.38,
+"semi_arid": 0.23,
+"rocky_desert": 0.23
+},
+"Shibam_Province": {
+"semi_arid": 0.33,
+"sandy_desert": 0.3,
+"rocky_desert": 0.24
+},
+"Shihr_Province": {
+"semi_arid": 0.34,
+"rocky_desert": 0.3,
+"tropical": 0.27
+},
+"Qishn_Province": {
+"tropical": 0.62,
+"semi_arid": 0.23,
+"rocky_desert": 0.09
+},
+"Zafar_Province": {
+"tropical": 0.66,
+"semi_arid": 0.15,
+"rocky_desert": 0.12
+},
+"Sur_Province": {
+"tropical": 0.63,
+"rocky_desert": 0.16,
+"semi_arid": 0.15
+}
+}

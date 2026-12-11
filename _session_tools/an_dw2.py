@@ -1,0 +1,6 @@
+from edu import *
+def csv(v): return [x.strip() for x in (v or '').split(';')[0].split(',') if x.strip()]
+t1,s = load_units('SS6.3'); t2,d = load_units('Divide_and_Conquer'); t3,tt = load_units('Third_Age_3')
+S = {n:b for n,_,_,b in s}; D = {n.split(';')[0].strip():b for n,_,_,b in d}; T = {n:b for n,_,_,b in tt}
+for n in ['Khazad-dum Guardians','Dragonslayers','Durins Guard','Hammers of Gundabad','Kings Warriors','Sons of the Fallen','Blacklock Engineers','Iron Fist Hammers','Thunderers','Axeguard of Erebor','Kings Shields','Kings Axes','Iron Guard','Erebor Infantry','Stonefoot Spearmen','Stiffbeard Archers','Erebor Axethrowers','Beorning Warriors','Beorning Riders','Hithaeglir Beast Hunters','Woodland Sentinels','Khazad-dum Reclaimers','First Legion','Longbeard Phalanx','Longbeard Swordsmen','Longbeard Crossbows','Broadbeam Marksmen','Lindar Mariners','Beleriand Honour Guard','Tumunzahar Nobles','Azaghals Tomb Protectors','Gabilgathol Guard','Grimborn Reavers']:
+    print('%-26s SS6.3=%-22s D&C=%-34s TA3=%s' % (n, ','.join(csv(field(S[n],'ownership'))) if n in S else '-', ','.join(csv(field(D[n],'ownership'))) if n in D else '-', ','.join(csv(field(T[n],'ownership')))[:30] if n in T else '-'))

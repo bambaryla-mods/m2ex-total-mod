@@ -1,0 +1,266 @@
+beastmen-forest-Beastmen (9):
+>Beasts of the forest, numerous and agressive, but the smaller guys are very weak compared to humans
+>The exception are the bestigors and other huge beasts, which are very strong and formidable, albeit outnumbered by the smaller beasts.
+beastmen-forest-Big Beast (3): [now: beast.csv]
+commonwealth-commonwealth:
+>Commonwealth humans combine the strength of Eneidain with the numbers of the Northmen. 
+commonwealth-commonwealth-Bohemian (18):
+>Bohemians specifically specialize in crossbows and handguns.
+commonwealth-commonwealth-British (39): [now: +1 morale, +1 missile]
+commonwealth-commonwealth-Burgher (43):
+>Burghers are the vanilla-like people, they dont really have a specialty.
+commonwealth-commonwealth-Cascadian (9):
+>they follow romanus concepts, they are freed by CW and they pick up the Romanus way of warfare
+commonwealth-commonwealth-Commonwealth (13):
+>These are just guys that were given some basic gear and thrown into battle. I don't think anything specific about them makes sense. Maybe -1 morale?
+commonwealth-commonwealth-Hungarian (19):
+>Hungarians specialize in cavalry warfare.
+commonwealth-commonwealth-Kievan (17):
+>Kievans specialize in bows
+commonwealth-commonwealth-Knightly Orders (107): [now: +1 attack, +1 skill, +2 morale]
+commonwealth-commonwealth-Lithuanian (16):
+>Lithuanians specialize in light cavalry and light infantry
+commonwealth-commonwealth-Outremer (16):
+>Outremer specialize in heavy infantry
+commonwealth-commonwealth-Polish (61): [now: +1 charge] + 1 morale?
+commonwealth-commonwealth-Pskovian (19):
+>same as kievan
+commonwealth-commonwealth-Republican (4):
+commonwealth-commonwealth-Roman (42): [now: +1 skill, +1 morale, higher discipline]
+commonwealth-commonwealth-Vladimir (20):
+>same as kievan
+commonwealth-commonwealth-Yrch Stomper (3):
+> +1 armor
+daemons-hell-Cursed Followers (3):
+>These are hell spawns on their way to become crused lords. , like minor demons
+daemons-hell-Cursed Lords (13): [now: +1 attack, +1 charge, +1 skill, +1 morale]
+daemons-hell-Daemon (5): [now: +3 attack, +2 charge, +1 armour, +3 morale]
+daemons-hell-Devils (1): [now: +2 attack, +1 charge, +1 armour, +1 skill, +2 morale]
+dwarves-alpenluin-Altishar (23):
+>Steppe dwarves, mobile and rather lighter?
+dwarves-duergar-Automatons (6):
+>Metallic abominations using an unholy concoction of magic and technology to break the enemy lines.
+>I think they should be lower in numbers (since they take a lot of work to build) but be devastiating (magic/technology giving them skill) and unbrekable (machines). Since they are full metal, maybe 2-3 hitpoints?
+dwarves-duergar-Big Beast (2): [now: beast.csv]
+dwarves-duergar-Duergar (9):
+>my feel on duergar is that they should in general be even less numerous that other dwarves.
+>They are the technology-dwarves, their armor should be better and their swords sharper, but they are not more skilled or anything. They rely more on their elven and mechanical slaves to do war.
+dwarves-dwarves-Dwarves (13):
+>generic dwarves, they dont get any boons or maluses of the factions because they are a mix brought into CW warfare style
+dwarves-laconum-Lacon-Um (15):
+>Hold-the-line, hard armors and high morale, very disciplined.
+dwarves-norgebor-Norgebor (21):
+>More brutal and mobile than laconum but less quick and more melee than altishar.
+dwarves-svart-Svartalfar (19):
+>high damage output and high morale, not very mobile
+easterlings-harad-Big Dudes (4): [now: +5 attack, +3 charge, +2 armour, -1 skill, +3 morale (Harad troll-men)]
+easterlings-harad-Harad (19):
+>basically rohan
+easterlings-harad-Variags (1):
+>variags are mobile and ranged
+easterlings-northmen-Balchoth (1):
+>trash
+easterlings-northmen-Harad (2):
+>rohan like
+easterlings-northmen-Umbar (1):
+>no need for umbar for one unit
+easterlings-rhun-Balchoth (1):
+>we dont need all of those subnations, balchoth should just be generic tribesmen
+easterlings-rhun-Rhun (41):
+>highly disciplined, high morale, good gear. they are the gondor of the east.
+easterlings-variags-Variags (22):
+>variags are mobile and archery
+elves-duergar-Duergar (3):
+>Mind-broken elves force-bred and force-enthralled by Duergar unholy tech. High discipline and high morale with rather militia-level damage and skill, since their minds are so broken
+elves-eldar-Eldar (21): [now: +1 attack, +1 skill, +1 morale, +1 missile]
+elves-elves-Elves (23):
+>the native elven regiments are just kinda like normal (similar to dwarves) while the refugee ones are elven-stated with the school's vibe (so romanus: discipline and shield, polonus: lance/charge etc)
+elves-galadhrim-Galadhrim (22):
+>Galadhrim are the least war-like of the elves, prefer to keep their distance and break easier than other elven peoples.
+elves-lindon-Lindon (20):
+>Lindon elves are the most elite elves. They dont have the noldor numbers but they make up with skill and gear.
+elves-noldor-Noldor (30): [now: +1 attack, +1 skill, +1 morale, +1 missile]
+>Noldor are the fascist fanatics hellbent on dominating the world; the evil elves if you will. they dont have a problem raising bigger armies than other elven realms. While one-on-one they're the same as other elves, they will outnumber them in battle.
+elves-silvan-Silvan (22): [now: -1 attack, -1 morale, +1 missile]
+>Silvans are nazi counterpart of the noldor. they dont only want to conquer, they wnat to eradiacte non-elven peoples. this is not a very popualr veiw, so 
+elves-thorns-Moriquendi (16): [now: -1 attack, -1 morale]
+>Moriquendi should be Lindon-level
+eneidain-adunaim-Adunaim (33):
+>Adunaim are the equivalent of Noldor, the fascist Eneidain, they should follow the noldor offset in that they have bigger numbers of same-species-level units.
+eneidain-amroth-Dol Amroth (24): [now: +1 attack, +1 skill, +1 morale]
+> Dol Amroth should be more noble-adjacent, with high-hitting cavalry
+eneidain-arnor-Arnor (28):
+> arnor is more mobile and ranged based, leaning into numerous militias and heavy hitting flankers
+eneidain-gondor-Gondor (29):
+> gondor is heavy on infantry and professional troops
+eneidain-eneidain-Eneidain (16):
+> like dwarves and elves, nothing special
+eneidain-gondor-Anfalas (1):
+> drop
+eneidain-gondor-Blackroot Vale (1):
+> more skill butl esser armor
+eneidain-gondor-Ithilien (2):
+> more skill butl esser armor
+eneidain-gondor-Lamedon (3):
+> brutal and less disciplined than normal, more damage, less defense
+eneidain-gondor-Lebennin (8):
+> more discipline and better gear
+eneidain-gondor-Lossarnach (5):
+> less discipline and better gear
+eneidain-gondor-Pelargir (1):
+> this should be lebennin too
+eneidain-gondor-Pinnath Gelin (2):
+> faster and less armored than equivalents
+eneidain-rhudaur-Rhudaur (17):
+> brutal and less disciplined, like lamedon, with northmen numbers, not eneidain.
+europeans-europa-Albanian (10):
+> polish-like
+europeans-europa-Almohadi (16):
+> polish-like
+europeans-europa-Aragonese (20):
+> burgher-like
+europeans-europa-Austrian (18):
+> burgher-like
+europeans-europa-Bavarian (17):
+> burgher-like
+europeans-europa-Bosnian (9):
+> polish-like
+europeans-europa-Bulgarian (19):
+> polish-like
+europeans-europa-Byzantine (16):
+> roman-like
+europeans-europa-Castilian (14):
+> roman-like
+europeans-europa-Cilician (13):
+> polish-like
+europeans-europa-Croatian (9):
+> polish-like
+europeans-europa-Danish (15):
+> british-like
+europeans-europa-English (15):
+> british-like
+europeans-europa-Europa (44):
+> vanilla-like
+europeans-europa-Florentine (9):
+> roman-like
+europeans-europa-French (18):
+> polish-like
+europeans-europa-Genoese (9):
+> roman-like
+europeans-europa-Georgian (20):
+> polish-like
+europeans-europa-Imperial (19):
+> roman+british hybrid
+europeans-europa-Karamanid (13):
+> polish-like
+europeans-europa-Khwarazmian (12):
+> roman-like
+europeans-europa-Kipchak (18):
+> burgher-like
+europeans-europa-Milanese (14):
+> roman-like
+europeans-europa-Neapolitan (9):
+> roman-like
+europeans-europa-Norse (17):
+> british-like
+europeans-europa-Papal (7):
+> roman-like
+europeans-europa-Portuguese (15):
+> roman-like
+europeans-europa-Romanian (18):
+> polish-like
+europeans-europa-Scottish (13):
+> british-like
+europeans-europa-Serbian (19):
+> polish-like
+europeans-europa-Sicilian (14):
+> roman-like
+europeans-europa-Tatar (16):
+> elven-like
+europeans-europa-Toulousian (20):
+> polish-like
+europeans-europa-Venetian (16):
+> roman-like
+europeans-europa-Vlach (11):
+> polish-like
+europeans-europa-Volga Bulgar (16):
+> polish-like
+europeans-imperium-Imperium (39):
+> roman/british hybrid
+northmen-anduin-Anduin Vale (8):
+> Anduin-vale is norhtmen-level with more numerous units
+northmen-anduin-Beornings (4): [now: +2 attack, +1 charge, +2 morale]
+> eneidain-level stats with eneidain-level numbers
+northmen-anduin-Woodmen (5):
+> standard northmen
+northmen-anduin-Éothéod (3):
+> rohan-like
+northmen-commonwealth-Ondonti Remnant (5):
+> elite northmen, no special additions
+northmen-dale-Dale (24):
+> bow and light cavalry based
+northmen-dominion-Angmar (10):
+> heavy, numerous infantries, overwhelming numbers
+northmen-dominion-Big Beast (1): [now: beast.csv]
+northmen-dunland-Dunland (23): [now: +1 attack, -1 skill]
+northmen-dunland-Enedwaith (20):
+> they are the dunland professionals, they dont do the standard dunland charge recklessly, this guys actually know how to fight
+northmen-eriador-Cardolan (4):
+> nobles 
+northmen-eriador-Eriador (24):
+> citizens, merchants, just kinda "guys"
+northmen-northmen-Dunland (1): [now: +1 attack, -1 skill]
+
+northmen-northmen-Enedwaith (1):
+northmen-northmen-Northmen (14):
+> nothing special about them
+northmen-rohan-Rohan (28): [now: +1 charge, +1 morale (horse people)]
+> very horse-y people, they should get even more
+northmen-thorns-Thornland (18):
+orcs-goblins-Big Beast (2): [now: beast.csv]
+orcs-goblins-Goblins (14): [now: -1 attack, -1 morale]
+> should be faster too, so they're weaker than other orcs, but can run faster
+orcs-goblins-Snaga (2): [now: -2 attack, -1 charge, -1 armour, -1 skill, -2 morale, -1 missile (slaves of the orc hosts)]
+> they are already slaves i dont think we should nerf them anymore
+orcs-goblins-Uruks (5): [now: +1 attack, +1 charge, +1 skill, +1 morale]
+orcs-ondonti-Big Beast (5): [now: beast.csv]
+orcs-ondonti-Gundabad Orcs (11):
+> base orcs, professionals, soldiers
+orcs-ondonti-Mountain Orcs (1): [now: +1 attack, +1 morale]
+orcs-ondonti-Pale Orcs (4): [now: +2 attack, +1 charge, +1 skill, +2 morale]
+> the nobles, hard hitting, inspiring
+orcs-ondonti-Snaga (3): [now: -2 attack, -1 charge, -1 armour, -1 skill, -2 morale, -1 missile (slaves of the orc hosts)]
+> snaga again
+orcs-ondonti-Snow Orcs (9):
+> the nobles, the rulers, the hard-hitters
+orcs-scros-Rath (6): [now: +3 attack, +2 charge, +1 armour, +1 skill, +3 morale (huge Scros (user: noble/elite))]
+> the nobles, the rulers, the hard-hitters
+orcs-scros-Scros (5):
+profesionals, soldiers
+orcs-scros-Snaga (10): [now: -2 attack, -1 charge, -1 armour, -1 skill, -2 morale, -1 missile (slaves of the orc hosts)]
+> snaga again
+orcs-tanarukk-Tanarukk (11): [now: +3 attack, +2 charge, +1 armour, +2 skill, +4 morale]
+> looks good
+orcs-uruks-Big Beast (2): [now: beast.csv]
+orcs-uruks-Black Uruks (2): [now: +3 attack, +2 charge, +2 skill, +3 morale]
+> the nobles, the rulers, the hard-hitters
+orcs-uruks-Mordor Orcs (6):
+> the orsimer are more of a disciplined variant, closest to Yrch i guess
+orcs-uruks-Snaga (5): [now: -2 attack, -1 charge, -1 armour, -1 skill, -2 morale, -1 missile (slaves of the orc hosts)]
+orcs-uruks-Uruks (27): [now: +1 attack, +1 charge, +1 skill, +1 morale]
+professionals
+orcs-yrch-Big Beast (2): [now: beast.csv]
+orcs-yrch-Orc-Men (2): [now: +1 attack, +1 skill, +1 morale]
+> trash peasants
+orcs-yrch-Snaga (1): [now: -2 attack, -1 charge, -1 armour, -1 skill, -2 morale, -1 missile (slaves of the orc hosts)]
+> snaaga again
+orcs-yrch-Yrch (18): [now: +2 attack, +1 charge, +1 skill, +2 morale (the Uruk-hai)]
+> professionals, soldiers
+undead-undead-Draugr (3):
+> great gear
+undead-undead-Tomb (12):
+> good gear
+undead-undead-Undead (17):
+> bad gear
+undead-undead-Wreck (5):
+> bad gear, slow (just like now i guess)

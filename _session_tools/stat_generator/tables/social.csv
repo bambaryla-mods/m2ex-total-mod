@@ -1,0 +1,7 @@
+value,attack,charge,armour,skill,morale,missile,note
+slave,-1,-1,0,-1,-2,-1,
+peasant,-1,0,0,-1,-1,0,
+citizen,0,0,0,0,0,0,plain militia anchor
+sellsword,2,0,0,0,-1,1,fights for pay: hits harder than a soldier, breaks sooner
+soldier,1,0,0,0,1,0,plain professional anchor
+noble,5,0,0,2,4,1,plain noble anchor (with level veteran; skill 2 + sword 1)

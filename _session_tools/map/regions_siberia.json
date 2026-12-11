@@ -1,0 +1,2004 @@
+{
+ "_doc": "Far-east Siberia batch (user 2026-12-04): spec for east_regions.py + region_data.py -> regions_siberia.json.",
+ "cand_boxes": [
+  [
+   1584,
+   1728,
+   0,
+   1
+  ],
+  [
+   1584,
+   1728,
+   1,
+   2
+  ],
+  [
+   1585,
+   1728,
+   2,
+   3
+  ],
+  [
+   1586,
+   1728,
+   3,
+   4
+  ],
+  [
+   1589,
+   1728,
+   4,
+   5
+  ],
+  [
+   1592,
+   1728,
+   5,
+   6
+  ],
+  [
+   1593,
+   1728,
+   6,
+   7
+  ],
+  [
+   1595,
+   1728,
+   7,
+   8
+  ],
+  [
+   1595,
+   1728,
+   8,
+   9
+  ],
+  [
+   1596,
+   1728,
+   9,
+   10
+  ],
+  [
+   1596,
+   1728,
+   10,
+   11
+  ],
+  [
+   1594,
+   1728,
+   11,
+   12
+  ],
+  [
+   1594,
+   1728,
+   12,
+   13
+  ],
+  [
+   1596,
+   1728,
+   13,
+   14
+  ],
+  [
+   1598,
+   1728,
+   14,
+   15
+  ],
+  [
+   1598,
+   1728,
+   15,
+   16
+  ],
+  [
+   1599,
+   1728,
+   16,
+   17
+  ],
+  [
+   1599,
+   1728,
+   17,
+   18
+  ],
+  [
+   1596,
+   1728,
+   18,
+   19
+  ],
+  [
+   1594,
+   1728,
+   19,
+   20
+  ],
+  [
+   1592,
+   1728,
+   20,
+   21
+  ],
+  [
+   1590,
+   1728,
+   21,
+   22
+  ],
+  [
+   1588,
+   1728,
+   22,
+   23
+  ],
+  [
+   1588,
+   1728,
+   23,
+   24
+  ],
+  [
+   1588,
+   1728,
+   24,
+   25
+  ],
+  [
+   1589,
+   1728,
+   25,
+   26
+  ],
+  [
+   1590,
+   1728,
+   26,
+   27
+  ],
+  [
+   1592,
+   1728,
+   27,
+   28
+  ],
+  [
+   1592,
+   1728,
+   28,
+   29
+  ],
+  [
+   1591,
+   1728,
+   29,
+   30
+  ],
+  [
+   1591,
+   1728,
+   30,
+   31
+  ],
+  [
+   1593,
+   1728,
+   31,
+   32
+  ],
+  [
+   1591,
+   1728,
+   32,
+   33
+  ],
+  [
+   1592,
+   1728,
+   33,
+   34
+  ],
+  [
+   1591,
+   1728,
+   34,
+   35
+  ],
+  [
+   1591,
+   1728,
+   35,
+   36
+  ],
+  [
+   1590,
+   1728,
+   36,
+   37
+  ],
+  [
+   1591,
+   1728,
+   37,
+   38
+  ],
+  [
+   1591,
+   1728,
+   38,
+   39
+  ],
+  [
+   1592,
+   1728,
+   39,
+   40
+  ],
+  [
+   1593,
+   1728,
+   40,
+   41
+  ],
+  [
+   1595,
+   1728,
+   41,
+   42
+  ],
+  [
+   1596,
+   1728,
+   42,
+   43
+  ],
+  [
+   1596,
+   1728,
+   43,
+   44
+  ],
+  [
+   1595,
+   1728,
+   44,
+   45
+  ],
+  [
+   1595,
+   1728,
+   45,
+   46
+  ],
+  [
+   1595,
+   1728,
+   46,
+   47
+  ],
+  [
+   1595,
+   1728,
+   47,
+   48
+  ],
+  [
+   1594,
+   1728,
+   48,
+   49
+  ],
+  [
+   1594,
+   1728,
+   49,
+   50
+  ],
+  [
+   1595,
+   1728,
+   50,
+   51
+  ],
+  [
+   1594,
+   1728,
+   51,
+   52
+  ],
+  [
+   1593,
+   1728,
+   52,
+   53
+  ],
+  [
+   1591,
+   1728,
+   53,
+   54
+  ],
+  [
+   1591,
+   1728,
+   54,
+   55
+  ],
+  [
+   1592,
+   1728,
+   55,
+   56
+  ],
+  [
+   1593,
+   1728,
+   56,
+   57
+  ],
+  [
+   1594,
+   1728,
+   57,
+   58
+  ],
+  [
+   1594,
+   1728,
+   58,
+   59
+  ],
+  [
+   1596,
+   1728,
+   59,
+   60
+  ],
+  [
+   1596,
+   1728,
+   60,
+   61
+  ],
+  [
+   1596,
+   1728,
+   61,
+   62
+  ],
+  [
+   1596,
+   1728,
+   62,
+   63
+  ],
+  [
+   1595,
+   1728,
+   63,
+   64
+  ],
+  [
+   1596,
+   1728,
+   64,
+   470
+  ]
+ ],
+ "seam_boxes": [],
+ "reach": 60,
+ "ref_tile": [
+  1553,
+  136
+ ],
+ "preview_box": [
+  1560,
+  1728,
+  0,
+  470
+ ],
+ "passes": [
+  [
+   "Ketsk",
+   "Makovsky"
+  ],
+  [
+   "Narym",
+   "Ketsk"
+  ],
+  [
+   "Vakh",
+   "Ketsk"
+  ],
+  [
+   "Yartsevo",
+   "Makovsky"
+  ],
+  [
+   "Verkhneimbatsk",
+   "Vakh"
+  ],
+  [
+   "Mangazeya",
+   "Verkhneimbatsk"
+  ],
+  [
+   "Turukhansk",
+   "Verkhneimbatsk"
+  ]
+ ],
+ "new": [
+  {
+   "sett": "Mangazeya",
+   "prov": "Mangazeya_Province",
+   "disp": "Mangazeya",
+   "kind": "town",
+   "level": "village",
+   "pop": 900,
+   "centre": [
+    1640,
+    10
+   ],
+   "owner": "forest",
+   "template": "Tara",
+   "res": [
+    "furs"
+   ],
+   "garrison": [
+    "Gor Herd",
+    "Ungor Spearmen",
+    "Ungor Raiders"
+   ],
+   "realm": "Mangazeya",
+   "rad": 7,
+   "seed": [
+    1640,
+    10
+   ],
+   "colour": [
+    101,
+    82,
+    70
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "furs",
+     1644,
+     971
+    ]
+   ],
+   "tiles": 3105,
+   "main_donor": [
+    45,
+    150,
+    128
+   ]
+  },
+  {
+   "sett": "Turukhansk",
+   "prov": "Turukhansk_Province",
+   "disp": "Turukhansk",
+   "kind": "castle",
+   "level": "village",
+   "pop": 800,
+   "centre": [
+    1698,
+    12
+   ],
+   "owner": "forest",
+   "template": "Tara",
+   "res": [
+    "furs",
+    "fish"
+   ],
+   "garrison": [
+    "Gor Herd",
+    "Ungor Spearmen",
+    "Ungor Raiders"
+   ],
+   "realm": "Mangazeya",
+   "rad": 7,
+   "seed": [
+    1698,
+    12
+   ],
+   "colour": [
+    120,
+    165,
+    31
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "furs",
+     1704,
+     975
+    ],
+    [
+     "fish",
+     1701,
+     968
+    ]
+   ],
+   "tiles": 1928,
+   "main_donor": [
+    45,
+    150,
+    128
+   ]
+  },
+  {
+   "sett": "Verkhneimbatsk",
+   "prov": "Verkhneimbatsk_Province",
+   "disp": "Imbatsk",
+   "kind": "town",
+   "level": "village",
+   "pop": 900,
+   "centre": [
+    1686,
+    39
+   ],
+   "owner": "forest",
+   "template": "Tara",
+   "res": [
+    "furs"
+   ],
+   "garrison": [
+    "Gor Herd",
+    "Ungor Spearmen",
+    "Ungor Raiders"
+   ],
+   "realm": "Mangazeya",
+   "seed": [
+    1686,
+    39
+   ],
+   "colour": [
+    160,
+    225,
+    183
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "furs",
+     1681,
+     955
+    ]
+   ],
+   "tiles": 2037,
+   "main_donor": [
+    45,
+    150,
+    128
+   ]
+  },
+  {
+   "sett": "Vakh",
+   "prov": "Vakh_Province",
+   "disp": "Vakh",
+   "kind": "town",
+   "level": "village",
+   "pop": 900,
+   "centre": [
+    1647,
+    73
+   ],
+   "owner": "forest",
+   "template": "Tara",
+   "res": [
+    "furs"
+   ],
+   "garrison": [
+    "Gor Herd",
+    "Ungor Spearmen",
+    "Ungor Raiders"
+   ],
+   "realm": "Narym",
+   "rad": 7,
+   "clear": true,
+   "seed": [
+    1647,
+    71
+   ],
+   "colour": [
+    208,
+    78,
+    210
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "furs",
+     1649,
+     906
+    ]
+   ],
+   "tiles": 2607,
+   "main_donor": [
+    45,
+    150,
+    128
+   ]
+  },
+  {
+   "sett": "Narym",
+   "prov": "Narym_Province",
+   "disp": "Narym",
+   "kind": "castle",
+   "level": "village",
+   "pop": 800,
+   "centre": [
+    1624,
+    103
+   ],
+   "owner": "forest",
+   "template": "Tara",
+   "res": [
+    "furs",
+    "fish"
+   ],
+   "garrison": [
+    "Gor Herd",
+    "Ungor Spearmen",
+    "Ungor Raiders",
+    "Gor Shieldbearers"
+   ],
+   "realm": "Narym",
+   "rad": 7,
+   "clear": true,
+   "seed": [
+    1624,
+    103
+   ],
+   "colour": [
+    214,
+    32,
+    103
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "furs",
+     1618,
+     883
+    ],
+    [
+     "fish",
+     1628,
+     885
+    ]
+   ],
+   "tiles": 1411,
+   "main_donor": [
+    45,
+    150,
+    128
+   ]
+  },
+  {
+   "sett": "Ketsk",
+   "prov": "Ketsk_Province",
+   "disp": "Ketsk",
+   "kind": "castle",
+   "level": "village",
+   "pop": 800,
+   "centre": [
+    1651,
+    108
+   ],
+   "owner": "forest",
+   "template": "Tara",
+   "res": [
+    "timber"
+   ],
+   "garrison": [
+    "Gor Herd",
+    "Ungor Spearmen",
+    "Ungor Raiders"
+   ],
+   "realm": "Narym",
+   "rad": 7,
+   "clear": true,
+   "seed": [
+    1651,
+    106
+   ],
+   "colour": [
+    62,
+    130,
+    125
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "timber",
+     1656,
+     872
+    ]
+   ],
+   "tiles": 1385,
+   "main_donor": [
+    45,
+    150,
+    128
+   ]
+  },
+  {
+   "sett": "Yartsevo",
+   "prov": "Yartsevo_Province",
+   "disp": "Yartsevo",
+   "kind": "castle",
+   "level": "village",
+   "pop": 800,
+   "centre": [
+    1707,
+    84
+   ],
+   "owner": "forest",
+   "template": "Tara",
+   "res": [
+    "furs"
+   ],
+   "garrison": [
+    "Gor Herd",
+    "Ungor Spearmen",
+    "Ungor Raiders"
+   ],
+   "realm": "Yenisei",
+   "rad": 7,
+   "clear": true,
+   "seed": [
+    1706,
+    83
+   ],
+   "colour": [
+    30,
+    39,
+    63
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "furs",
+     1706,
+     895
+    ]
+   ],
+   "tiles": 1593,
+   "main_donor": [
+    45,
+    150,
+    128
+   ]
+  },
+  {
+   "sett": "Makovsky",
+   "prov": "Makovsky_Province",
+   "disp": "Makovsky",
+   "kind": "castle",
+   "level": "village",
+   "pop": 800,
+   "centre": [
+    1688,
+    111
+   ],
+   "owner": "forest",
+   "template": "Tara",
+   "res": [
+    "furs"
+   ],
+   "garrison": [
+    "Gor Herd",
+    "Ungor Spearmen",
+    "Ungor Raiders"
+   ],
+   "realm": "Yenisei",
+   "rad": 7,
+   "clear": true,
+   "seed": [
+    1687,
+    109
+   ],
+   "colour": [
+    193,
+    30,
+    89
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "furs",
+     1693,
+     872
+    ]
+   ],
+   "tiles": 1256,
+   "main_donor": [
+    45,
+    150,
+    128
+   ]
+  },
+  {
+   "sett": "Yeniseysk",
+   "prov": "Yeniseysk_Province",
+   "disp": "Yeniseysk",
+   "kind": "town",
+   "level": "village",
+   "pop": 900,
+   "centre": [
+    1711,
+    113
+   ],
+   "owner": "forest",
+   "template": "Tara",
+   "res": [
+    "furs",
+    "fish"
+   ],
+   "garrison": [
+    "Gor Herd",
+    "Ungor Spearmen",
+    "Ungor Raiders",
+    "Gor Shieldbearers"
+   ],
+   "realm": "Yenisei",
+   "rad": 7,
+   "clear": true,
+   "seed": [
+    1713,
+    115
+   ],
+   "colour": [
+    108,
+    164,
+    154
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "furs",
+     1713,
+     864
+    ],
+    [
+     "fish",
+     1709,
+     863
+    ]
+   ],
+   "tiles": 928,
+   "main_donor": [
+    45,
+    150,
+    128
+   ]
+  },
+  {
+   "sett": "Tomsk",
+   "prov": "Tomsk_Province",
+   "disp": "Tomsk",
+   "kind": "town",
+   "level": "village",
+   "pop": 900,
+   "centre": [
+    1657,
+    141
+   ],
+   "owner": "forest",
+   "template": "Tara",
+   "res": [
+    "furs",
+    "timber"
+   ],
+   "garrison": [
+    "Gor Herd",
+    "Ungor Spearmen",
+    "Ungor Raiders",
+    "Gor Shieldbearers"
+   ],
+   "realm": "Chulym",
+   "rad": 6,
+   "clear": true,
+   "seed": [
+    1656,
+    141
+   ],
+   "colour": [
+    137,
+    167,
+    168
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "furs",
+     1649,
+     842
+    ],
+    [
+     "timber",
+     1655,
+     852
+    ]
+   ],
+   "tiles": 1062,
+   "main_donor": [
+    45,
+    150,
+    128
+   ]
+  },
+  {
+   "sett": "Mariinsk",
+   "prov": "Mariinsk_Province",
+   "disp": "Mariinsk",
+   "kind": "town",
+   "level": "village",
+   "pop": 900,
+   "centre": [
+    1685,
+    146
+   ],
+   "owner": "forest",
+   "template": "Tara",
+   "res": [
+    "gold"
+   ],
+   "garrison": [
+    "Gor Herd",
+    "Ungor Spearmen",
+    "Ungor Raiders"
+   ],
+   "realm": "Chulym",
+   "rad": 6,
+   "clear": true,
+   "seed": [
+    1685,
+    146
+   ],
+   "colour": [
+    199,
+    76,
+    41
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "gold",
+     1687,
+     846
+    ]
+   ],
+   "tiles": 1037,
+   "main_donor": [
+    45,
+    150,
+    128
+   ]
+  },
+  {
+   "sett": "Achinsk",
+   "prov": "Achinsk_Province",
+   "disp": "Achinsk",
+   "kind": "castle",
+   "level": "village",
+   "pop": 800,
+   "centre": [
+    1709,
+    146
+   ],
+   "owner": "forest",
+   "template": "Tara",
+   "res": [
+    "grain"
+   ],
+   "garrison": [
+    "Gor Herd",
+    "Ungor Spearmen",
+    "Ungor Raiders"
+   ],
+   "realm": "Chulym",
+   "rad": 8,
+   "clear": true,
+   "seed": [
+    1709,
+    145
+   ],
+   "colour": [
+    160,
+    112,
+    45
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "grain",
+     1706,
+     833
+    ]
+   ],
+   "tiles": 1638,
+   "main_donor": [
+    45,
+    150,
+    128
+   ]
+  },
+  {
+   "sett": "Kolyvan",
+   "prov": "Kolyvan_Province",
+   "disp": "Kolyvan",
+   "kind": "town",
+   "level": "village",
+   "pop": 900,
+   "centre": [
+    1637,
+    163
+   ],
+   "owner": "forest",
+   "template": "Tara",
+   "res": [
+    "timber"
+   ],
+   "garrison": [
+    "Gor Herd",
+    "Ungor Spearmen",
+    "Ungor Raiders"
+   ],
+   "realm": "Chulym",
+   "rad": 6,
+   "clear": true,
+   "seed": [
+    1637,
+    163
+   ],
+   "colour": [
+    108,
+    117,
+    47
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "timber",
+     1627,
+     823
+    ]
+   ],
+   "tiles": 1393,
+   "main_donor": [
+    45,
+    150,
+    128
+   ]
+  },
+  {
+   "sett": "Barnaul",
+   "prov": "Barnaul_Province",
+   "disp": "Barnaul",
+   "kind": "town",
+   "level": "village",
+   "pop": 900,
+   "centre": [
+    1646,
+    189
+   ],
+   "owner": "undead",
+   "template": "Semey",
+   "res": [
+    "grain"
+   ],
+   "garrison": [
+    "Undead Skeleton Spearmen",
+    "Undead Skeleton Warriors",
+    "Undead Zombies",
+    "Undead Skeleton Spearmen"
+   ],
+   "realm": "Kuznetsk",
+   "rad": 6,
+   "clear": true,
+   "seed": [
+    1646,
+    189
+   ],
+   "colour": [
+    200,
+    53,
+    90
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "grain",
+     1643,
+     806
+    ]
+   ],
+   "tiles": 768,
+   "main_donor": [
+    86,
+    179,
+    139
+   ]
+  },
+  {
+   "sett": "Kuznetsk",
+   "prov": "Kuznetsk_Province",
+   "disp": "Kuznetsk",
+   "kind": "castle",
+   "level": "village",
+   "pop": 800,
+   "centre": [
+    1679,
+    183
+   ],
+   "owner": "undead",
+   "template": "Semey",
+   "res": [
+    "coal",
+    "iron"
+   ],
+   "garrison": [
+    "Undead Skeleton Spearmen",
+    "Undead Skeleton Warriors",
+    "Undead Zombies",
+    "Undead Skeleton Spearmen"
+   ],
+   "realm": "Kuznetsk",
+   "rad": 6,
+   "clear": true,
+   "seed": [
+    1678,
+    183
+   ],
+   "colour": [
+    130,
+    137,
+    52
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "coal",
+     1684,
+     799
+    ],
+    [
+     "iron",
+     1680,
+     810
+    ]
+   ],
+   "tiles": 1790,
+   "main_donor": [
+    86,
+    179,
+    139
+   ]
+  },
+  {
+   "sett": "Biysk",
+   "prov": "Biysk_Province",
+   "disp": "Biysk",
+   "kind": "town",
+   "level": "large_city",
+   "pop": 15000,
+   "centre": [
+    1661,
+    202
+   ],
+   "owner": "undead",
+   "template": "Semey",
+   "res": [
+    "grain",
+    "wool"
+   ],
+   "garrison": [
+    "Undead Skeleton Spearmen",
+    "Undead Skeleton Warriors",
+    "Undead Zombies",
+    "Undead Skeleton Spearmen",
+    "Undead Crypt Ghouls",
+    "Undead Grave Guard Greatswords",
+    "Undead Skeleton Spearmen",
+    "Undead Skeleton Warriors",
+    "Undead Crypt Ghouls",
+    "Undead Grave Guard Greatswords"
+   ],
+   "realm": "Altai",
+   "rad": 6,
+   "clear": true,
+   "seed": [
+    1661,
+    202
+   ],
+   "colour": [
+    121,
+    59,
+    58
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "grain",
+     1657,
+     793
+    ],
+    [
+     "wool",
+     1663,
+     778
+    ]
+   ],
+   "tiles": 829,
+   "main_donor": [
+    86,
+    179,
+    139
+   ]
+  },
+  {
+   "sett": "Ulala",
+   "prov": "Ulala_Province",
+   "disp": "Ulala",
+   "kind": "town",
+   "level": "village",
+   "pop": 900,
+   "centre": [
+    1668,
+    224
+   ],
+   "owner": "undead",
+   "template": "Semey",
+   "res": [
+    "timber"
+   ],
+   "garrison": [
+    "Undead Skeleton Spearmen",
+    "Undead Skeleton Warriors",
+    "Undead Zombies",
+    "Undead Skeleton Spearmen"
+   ],
+   "realm": "Altai",
+   "rad": 6,
+   "seed": [
+    1668,
+    224
+   ],
+   "colour": [
+    64,
+    223,
+    163
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "timber",
+     1671,
+     765
+    ]
+   ],
+   "tiles": 868,
+   "main_donor": [
+    86,
+    179,
+    139
+   ]
+  },
+  {
+   "sett": "Katon_Karagay",
+   "prov": "Katon_Karagay_Province",
+   "disp": "Katon-Karagay",
+   "kind": "town",
+   "level": "village",
+   "pop": 900,
+   "centre": [
+    1665,
+    251
+   ],
+   "owner": "undead",
+   "template": "Semey",
+   "res": [
+    "wool"
+   ],
+   "garrison": [
+    "Undead Skeleton Spearmen",
+    "Undead Skeleton Warriors",
+    "Undead Zombies",
+    "Undead Skeleton Spearmen"
+   ],
+   "realm": "Altai",
+   "rad": 6,
+   "seed": [
+    1665,
+    251
+   ],
+   "colour": [
+    178,
+    102,
+    174
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "wool",
+     1661,
+     726
+    ]
+   ],
+   "tiles": 938,
+   "main_donor": [
+    86,
+    179,
+    139
+   ]
+  },
+  {
+   "sett": "Kosh_Agach",
+   "prov": "Kosh_Agach_Province",
+   "disp": "Kosh-Agach",
+   "kind": "castle",
+   "level": "village",
+   "pop": 800,
+   "centre": [
+    1697,
+    236
+   ],
+   "owner": "undead",
+   "template": "Semey",
+   "res": [
+    "wool"
+   ],
+   "garrison": [
+    "Undead Skeleton Spearmen",
+    "Undead Skeleton Warriors",
+    "Undead Zombies",
+    "Undead Skeleton Spearmen"
+   ],
+   "realm": "Altai",
+   "rad": 9,
+   "clear": true,
+   "seed": [
+    1697,
+    236
+   ],
+   "colour": [
+    220,
+    76,
+    100
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "wool",
+     1694,
+     751
+    ]
+   ],
+   "tiles": 2222,
+   "main_donor": [
+    86,
+    179,
+    139
+   ]
+  },
+  {
+   "sett": "Zmeinogorsk",
+   "prov": "Zmeinogorsk_Province",
+   "disp": "Zmeinogorsk",
+   "kind": "castle",
+   "level": "village",
+   "pop": 800,
+   "centre": [
+    1630,
+    222
+   ],
+   "owner": "undead",
+   "template": "Semey",
+   "res": [
+    "silver"
+   ],
+   "garrison": [
+    "Undead Skeleton Spearmen",
+    "Undead Skeleton Warriors",
+    "Undead Zombies",
+    "Undead Skeleton Spearmen"
+   ],
+   "realm": "Upper Irtysh",
+   "rad": 6,
+   "seed": [
+    1630,
+    222
+   ],
+   "colour": [
+    126,
+    87,
+    169
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "silver",
+     1627,
+     767
+    ]
+   ],
+   "tiles": 748,
+   "main_donor": [
+    86,
+    179,
+    139
+   ]
+  },
+  {
+   "sett": "Ust_Kamenogorsk",
+   "prov": "Ust_Kamenogorsk_Province",
+   "disp": "Ust-Kamenogorsk",
+   "kind": "castle",
+   "level": "village",
+   "pop": 800,
+   "centre": [
+    1635,
+    241
+   ],
+   "owner": "undead",
+   "template": "Semey",
+   "res": [
+    "silver",
+    "wool"
+   ],
+   "garrison": [
+    "Undead Skeleton Spearmen",
+    "Undead Skeleton Warriors",
+    "Undead Zombies",
+    "Undead Skeleton Spearmen"
+   ],
+   "realm": "Upper Irtysh",
+   "rad": 6,
+   "seed": [
+    1635,
+    241
+   ],
+   "colour": [
+    182,
+    88,
+    91
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "silver",
+     1639,
+     738
+    ],
+    [
+     "wool",
+     1643,
+     749
+    ]
+   ],
+   "tiles": 1098,
+   "main_donor": [
+    86,
+    179,
+    139
+   ]
+  },
+  {
+   "sett": "Zaysan",
+   "prov": "Zaysan_Province",
+   "disp": "Zaysan",
+   "kind": "town",
+   "level": "village",
+   "pop": 900,
+   "centre": [
+    1658,
+    280
+   ],
+   "owner": "undead",
+   "template": "Semey",
+   "res": [
+    "fish",
+    "wool"
+   ],
+   "garrison": [
+    "Undead Skeleton Spearmen",
+    "Undead Skeleton Warriors",
+    "Undead Zombies",
+    "Undead Skeleton Spearmen"
+   ],
+   "realm": "Upper Irtysh",
+   "rad": 6,
+   "seed": [
+    1658,
+    280
+   ],
+   "colour": [
+    182,
+    197,
+    49
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "fish",
+     1663,
+     701
+    ],
+    [
+     "wool",
+     1668,
+     706
+    ]
+   ],
+   "tiles": 799,
+   "main_donor": [
+    86,
+    179,
+    139
+   ]
+  },
+  {
+   "sett": "Altay",
+   "prov": "Altay_Province",
+   "disp": "Altay",
+   "kind": "town",
+   "level": "village",
+   "pop": 900,
+   "centre": [
+    1690,
+    274
+   ],
+   "owner": "undead",
+   "template": "Semey",
+   "res": [
+    "gold"
+   ],
+   "garrison": [
+    "Undead Skeleton Spearmen",
+    "Undead Skeleton Warriors",
+    "Undead Zombies",
+    "Undead Skeleton Spearmen"
+   ],
+   "realm": "Upper Irtysh",
+   "rad": 6,
+   "seed": [
+    1690,
+    274
+   ],
+   "colour": [
+    214,
+    59,
+    193
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "gold",
+     1696,
+     705
+    ]
+   ],
+   "tiles": 2380,
+   "main_donor": [
+    86,
+    179,
+    139
+   ]
+  },
+  {
+   "sett": "Chuguchak",
+   "prov": "Chuguchak_Province",
+   "disp": "Chuguchak",
+   "kind": "town",
+   "level": "village",
+   "pop": 900,
+   "centre": [
+    1639,
+    290
+   ],
+   "owner": "slave",
+   "template": "Kayalyk",
+   "res": [
+    "wool"
+   ],
+   "garrison": [
+    "me_rhunnic_spears",
+    "me_rhunnic_warriors",
+    "me_loke_rim_spearmen",
+    "me_rhunnic_warriors"
+   ],
+   "realm": "Dzungaria",
+   "rad": 6,
+   "seed": [
+    1639,
+    290
+   ],
+   "colour": [
+    164,
+    146,
+    188
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "wool",
+     1643,
+     687
+    ]
+   ],
+   "tiles": 1413,
+   "main_donor": [
+    90,
+    219,
+    80
+   ]
+  },
+  {
+   "sett": "Karamay",
+   "prov": "Karamay_Province",
+   "disp": "Karamay",
+   "kind": "town",
+   "level": "village",
+   "pop": 900,
+   "centre": [
+    1658,
+    308
+   ],
+   "owner": "slave",
+   "template": "Kayalyk",
+   "res": [
+    "sulfur"
+   ],
+   "garrison": [
+    "me_rhunnic_spears",
+    "me_rhunnic_warriors",
+    "me_loke_rim_spearmen",
+    "me_rhunnic_warriors"
+   ],
+   "realm": "Dzungaria",
+   "rad": 6,
+   "seed": [
+    1658,
+    308
+   ],
+   "colour": [
+    55,
+    69,
+    66
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "sulfur",
+     1649,
+     681
+    ]
+   ],
+   "tiles": 1116,
+   "main_donor": [
+    90,
+    219,
+    80
+   ]
+  },
+  {
+   "sett": "Manas",
+   "prov": "Manas_Province",
+   "disp": "Manas",
+   "kind": "castle",
+   "level": "village",
+   "pop": 800,
+   "centre": [
+    1675,
+    318
+   ],
+   "owner": "undead",
+   "template": "Kayalyk",
+   "res": [
+    "iron"
+   ],
+   "garrison": [
+    "Tomb Skeleton Spearmen",
+    "Tomb Skeleton Warriors",
+    "Tomb Skeleton Archers",
+    "Tomb Skeleton Horsemen"
+   ],
+   "realm": "Dzungaria",
+   "rad": 7,
+   "clear": true,
+   "seed": [
+    1675,
+    318
+   ],
+   "colour": [
+    61,
+    125,
+    208
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "iron",
+     1675,
+     658
+    ]
+   ],
+   "tiles": 1293,
+   "main_donor": [
+    90,
+    219,
+    80
+   ]
+  },
+  {
+   "sett": "Beshbalik",
+   "prov": "Beshbalik_Province",
+   "disp": "Beshbalik",
+   "kind": "town",
+   "level": "village",
+   "pop": 900,
+   "centre": [
+    1701,
+    334
+   ],
+   "owner": "undead",
+   "template": "Kayalyk",
+   "res": [
+    "silk"
+   ],
+   "garrison": [
+    "Tomb Skeleton Spearmen",
+    "Tomb Skeleton Warriors",
+    "Tomb Skeleton Archers",
+    "Tomb Skeleton Horsemen"
+   ],
+   "realm": "Uyghuria",
+   "rad": 6,
+   "seed": [
+    1701,
+    334
+   ],
+   "colour": [
+    80,
+    144,
+    166
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "silk",
+     1708,
+     659
+    ]
+   ],
+   "tiles": 1068,
+   "main_donor": [
+    90,
+    219,
+    80
+   ]
+  },
+  {
+   "sett": "Turpan",
+   "prov": "Turpan_Province",
+   "disp": "Turpan",
+   "kind": "town",
+   "level": "village",
+   "pop": 900,
+   "centre": [
+    1702,
+    350
+   ],
+   "owner": "undead",
+   "template": "Kayalyk",
+   "res": [
+    "wine",
+    "cotton"
+   ],
+   "garrison": [
+    "Tomb Skeleton Spearmen",
+    "Tomb Skeleton Warriors",
+    "Tomb Skeleton Archers",
+    "Tomb Skeleton Horsemen"
+   ],
+   "realm": "Uyghuria",
+   "rad": 6,
+   "seed": [
+    1702,
+    349
+   ],
+   "colour": [
+    115,
+    224,
+    115
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "wine",
+     1708,
+     643
+    ],
+    [
+     "cotton",
+     1708,
+     630
+    ]
+   ],
+   "tiles": 1984,
+   "main_donor": [
+    90,
+    219,
+    80
+   ]
+  },
+  {
+   "sett": "Kucha",
+   "prov": "Kucha_Province",
+   "disp": "Kucha",
+   "kind": "town",
+   "level": "village",
+   "pop": 900,
+   "centre": [
+    1640,
+    368
+   ],
+   "owner": "undead",
+   "template": "Aksu",
+   "res": [
+    "cotton",
+    "camels"
+   ],
+   "garrison": [
+    "Tomb Skeleton Spearmen",
+    "Tomb Skeleton Warriors",
+    "Tomb Skeleton Archers",
+    "Tomb Skeleton Horsemen",
+    "Tomb Skeleton Spearmen",
+    "Tomb Guard"
+   ],
+   "realm": "Tarim Basin",
+   "rad": 6,
+   "seed": [
+    1640,
+    368
+   ],
+   "colour": [
+    159,
+    87,
+    118
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "cotton",
+     1634,
+     620
+    ],
+    [
+     "camels",
+     1643,
+     614
+    ]
+   ],
+   "tiles": 2065,
+   "main_donor": [
+    188,
+    155,
+    117
+   ]
+  },
+  {
+   "sett": "Karashahr",
+   "prov": "Karashahr_Province",
+   "disp": "Karashahr",
+   "kind": "castle",
+   "level": "village",
+   "pop": 800,
+   "centre": [
+    1676,
+    363
+   ],
+   "owner": "undead",
+   "template": "Aksu",
+   "res": [
+    "camels"
+   ],
+   "garrison": [
+    "Tomb Skeleton Spearmen",
+    "Tomb Skeleton Warriors",
+    "Tomb Skeleton Archers",
+    "Tomb Skeleton Horsemen",
+    "Tomb Skeleton Spearmen",
+    "Tomb Guard"
+   ],
+   "realm": "Tarim Basin",
+   "rad": 6,
+   "seed": [
+    1676,
+    363
+   ],
+   "colour": [
+    172,
+    216,
+    103
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "camels",
+     1685,
+     619
+    ]
+   ],
+   "tiles": 1660,
+   "main_donor": [
+    188,
+    155,
+    117
+   ]
+  },
+  {
+   "sett": "Cherchen",
+   "prov": "Cherchen_Province",
+   "disp": "Cherchen",
+   "kind": "town",
+   "level": "village",
+   "pop": 900,
+   "centre": [
+    1665,
+    408
+   ],
+   "owner": "undead",
+   "template": "Aksu",
+   "res": [
+    "gold"
+   ],
+   "garrison": [
+    "Tomb Skeleton Spearmen",
+    "Tomb Skeleton Warriors",
+    "Tomb Skeleton Archers",
+    "Tomb Skeleton Horsemen",
+    "Tomb Skeleton Spearmen",
+    "Tomb Guard"
+   ],
+   "realm": "Tarim Basin",
+   "rad": 9,
+   "clear": true,
+   "seed": [
+    1665,
+    408
+   ],
+   "colour": [
+    208,
+    174,
+    144
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "gold",
+     1668,
+     574
+    ]
+   ],
+   "tiles": 4721,
+   "main_donor": [
+    188,
+    155,
+    117
+   ]
+  }
+ ]
+}

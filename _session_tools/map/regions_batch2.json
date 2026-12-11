@@ -1,0 +1,484 @@
+{
+ "new": [
+  {
+   "sett": "Norwich",
+   "prov": "Norwich_Province",
+   "disp": "East Anglia",
+   "kind": "town",
+   "port": true,
+   "centre": [
+    174.91102318734247,
+    126.49861980125412
+   ],
+   "rad": 7.478256977755294,
+   "_seed": [
+    126,
+    174
+   ],
+   "colour": [
+    90,
+    137,
+    97
+   ],
+   "seed": [
+    174,
+    126
+   ],
+   "main_donor": [
+    232,
+    41,
+    46
+   ],
+   "tiles": 345,
+   "port_tile": [
+    178,
+    123
+   ]
+  },
+  {
+   "sett": "Cadiz",
+   "prov": "Cadiz_Province",
+   "disp": "Cadiz",
+   "kind": "town",
+   "port": true,
+   "centre": [
+    74.50895074660392,
+    363.27380236702896
+   ],
+   "rad": 11.95443335750594,
+   "take_ports": true,
+   "_seed": [
+    362,
+    75
+   ],
+   "colour": [
+    162,
+    56,
+    202
+   ],
+   "seed": [
+    75,
+    362
+   ],
+   "main_donor": [
+    17,
+    13,
+    198
+   ],
+   "tiles": 774,
+   "port_tile": [
+    69,
+    360
+   ]
+  },
+  {
+   "sett": "Heraclea",
+   "prov": "Heraclea_Province",
+   "disp": "Heraclea",
+   "kind": "town",
+   "port": true,
+   "centre": [
+    607.4841250865459,
+    292.6151515514353
+   ],
+   "rad": 7.22878821989584,
+   "_seed": [
+    291,
+    607
+   ],
+   "colour": [
+    194,
+    121,
+    166
+   ],
+   "seed": [
+    607,
+    291
+   ],
+   "main_donor": [
+    255,
+    255,
+    176
+   ],
+   "tiles": 851,
+   "port_tile": [
+    606,
+    289
+   ]
+  },
+  {
+   "sett": "Amasya",
+   "prov": "Amasya_Province",
+   "disp": "Amaseia",
+   "kind": "castle",
+   "port": false,
+   "centre": [
+    660.3442508179753,
+    306.35950311179323
+   ],
+   "rad": 6.332446730612351,
+   "_seed": [
+    306,
+    660
+   ],
+   "colour": [
+    141,
+    45,
+    219
+   ],
+   "seed": [
+    660,
+    306
+   ],
+   "main_donor": [
+    177,
+    58,
+    148
+   ],
+   "tiles": 734
+  },
+  {
+   "sett": "Samsun",
+   "prov": "Samsun_Province",
+   "disp": "Pontus",
+   "kind": "town",
+   "port": true,
+   "centre": [
+    692.9708758665915,
+    291.2062019550149
+   ],
+   "rad": 9.102681556733435,
+   "_seed": [
+    293,
+    692
+   ],
+   "colour": [
+    76,
+    116,
+    198
+   ],
+   "seed": [
+    692,
+    293
+   ],
+   "main_donor": [
+    202,
+    156,
+    17
+   ],
+   "tiles": 509,
+   "port_tile": [
+    694,
+    291
+   ]
+  },
+  {
+   "sett": "Bratslav",
+   "prov": "Bratslav_Province",
+   "disp": "Podolia",
+   "kind": "town",
+   "port": false,
+   "centre": [
+    584.2065670704798,
+    190.0254851514143
+   ],
+   "rad": 6.363979809462837,
+   "_seed": [
+    190,
+    584
+   ],
+   "colour": [
+    125,
+    225,
+    95
+   ],
+   "seed": [
+    584,
+    190
+   ],
+   "main_donor": [
+    33,
+    131,
+    116
+   ],
+   "tiles": 1684
+  },
+  {
+   "sett": "Akkerman",
+   "prov": "Akkerman_Province",
+   "disp": "Budjak",
+   "kind": "town",
+   "port": true,
+   "centre": [
+    594.6428402504167,
+    215.53531963822965
+   ],
+   "rad": 4.4166738164492685,
+   "_seed": [
+    215,
+    594
+   ],
+   "colour": [
+    207,
+    206,
+    81
+   ],
+   "seed": [
+    594,
+    215
+   ],
+   "main_donor": [
+    0,
+    0,
+    121
+   ],
+   "tiles": 898,
+   "port_tile": [
+    591,
+    216
+   ]
+  },
+  {
+   "sett": "Bobovac",
+   "prov": "Bobovac_Province",
+   "disp": "Bosnia",
+   "kind": "castle",
+   "port": false,
+   "centre": [
+    413.3297665617822,
+    243.04194267244605
+   ],
+   "rad": 10.104658859878038,
+   "_seed": [
+    243,
+    413
+   ],
+   "colour": [
+    210,
+    208,
+    127
+   ],
+   "seed": [
+    413,
+    243
+   ],
+   "main_donor": [
+    217,
+    255,
+    217
+   ],
+   "tiles": 671
+  },
+  {
+   "sett": "Troyes",
+   "prov": "Troyes_Province",
+   "disp": "Troyes",
+   "kind": "town",
+   "port": false,
+   "centre": [
+    213.98847105715504,
+    201.79154504110753
+   ],
+   "rad": 5.462419940717663,
+   "_seed": [
+    201,
+    213
+   ],
+   "colour": [
+    32,
+    224,
+    179
+   ],
+   "seed": [
+    213,
+    201
+   ],
+   "main_donor": [
+    85,
+    114,
+    141
+   ],
+   "tiles": 645
+  },
+  {
+   "sett": "Poitiers",
+   "prov": "Poitiers_Province",
+   "disp": "Poitou",
+   "kind": "town",
+   "port": false,
+   "centre": [
+    169.28922379507506,
+    231.96865157097187
+   ],
+   "rad": 5.319458431197399,
+   "_seed": [
+    230,
+    169
+   ],
+   "colour": [
+    109,
+    85,
+    117
+   ],
+   "seed": [
+    169,
+    230
+   ],
+   "main_donor": [
+    68,
+    232,
+    41
+   ],
+   "tiles": 903
+  },
+  {
+   "sett": "Lubeck",
+   "prov": "Lubeck_Province",
+   "disp": "Holstein",
+   "kind": "town",
+   "port": true,
+   "centre": [
+    329.472404765888,
+    111.8482759060541
+   ],
+   "rad": 7.230807261174387,
+   "_seed": [
+    111,
+    329
+   ],
+   "colour": [
+    208,
+    120,
+    58
+   ],
+   "seed": [
+    329,
+    111
+   ],
+   "main_donor": [
+    203,
+    41,
+    232
+   ],
+   "tiles": 593,
+   "port_tile": [
+    330,
+    103
+   ]
+  },
+  {
+   "sett": "Konstanz",
+   "prov": "Konstanz_Province",
+   "disp": "Hegau",
+   "kind": "town",
+   "port": false,
+   "centre": [
+    287.1378258439073,
+    184.29110697434513
+   ],
+   "rad": 6.2245753287477905,
+   "_seed": [
+    183,
+    287
+   ],
+   "colour": [
+    137,
+    98,
+    42
+   ],
+   "seed": [
+    287,
+    183
+   ],
+   "main_donor": [
+    148,
+    148,
+    248
+   ],
+   "tiles": 330
+  },
+  {
+   "sett": "Regensburg",
+   "prov": "Regensburg_Province",
+   "disp": "Nordgau",
+   "kind": "town",
+   "port": false,
+   "centre": [
+    334.84508068633244,
+    177.6316819976072
+   ],
+   "rad": 6.78890190983223,
+   "_seed": [
+    177,
+    334
+   ],
+   "colour": [
+    111,
+    67,
+    196
+   ],
+   "seed": [
+    334,
+    177
+   ],
+   "main_donor": [
+    230,
+    41,
+    232
+   ],
+   "tiles": 564
+  }
+ ],
+ "move": [
+  {
+   "sett": "Mensk",
+   "colour": [
+    222,
+    90,
+    37
+   ],
+   "centre": [
+    505.2403818798035,
+    138.0034951993776
+   ],
+   "rad": 12.131686168918716,
+   "port": false,
+   "replace": {
+    "sett": "Vitebsk",
+    "prov": "Vitebsk_Province",
+    "disp": "Vitebsk",
+    "kind": "town",
+    "port": false,
+    "colour": [
+     161,
+     50,
+     76
+    ],
+    "seed": [
+     550,
+     107
+    ],
+    "main_donor": [
+     222,
+     90,
+     37
+    ],
+    "tiles": 2459
+   },
+   "seed": [
+    504,
+    138
+   ],
+   "main_donor": [
+    233,
+    39,
+    153
+   ],
+   "tiles": 1081,
+   "old_seed": [
+    550,
+    107
+   ]
+  }
+ ]
+}

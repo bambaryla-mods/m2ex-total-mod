@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M2EX Total Mod - scripts and tools</title>
+<meta name="description" content="Quirrel and Lua plugin scripts and Python modding tools for Medieval II: Total War on the M2EX engine.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">M2EX Total Mod <span>scripts &amp; tools</span></a>
+<nav><a href="index.html" class="on">Overview</a><a href="plugin.html">Plugin guide</a><a href="modules.html">Modules</a><a href="tools.html">Tools guide</a><a href="catalog.html">Tool catalogue</a></nav></div></header>
+<main class="wrap">
+
+<h1>Scripts and tools for M2EX mods</h1>
+<p class="lead">This is the code behind SS6.3, a total conversion of <em>Medieval II: Total War</em> that runs on the
+<a href="https://github.com/Pannoniae/rex">M2EX</a> engine. It includes a large M2EX script plugin, a small Lua plugin and
+about a thousand Python tools for the game's data files. You can read them, copy them or adapt them for your own mod.</p>
+
+<div class="cards">
+  <a class="card" href="plugin.html"><strong>Plugin guide</strong><span>How the M2EX Quirrel plugin is laid out, loaded and tested, plus the engine gotchas we hit.</span></a>
+  <a class="card" href="modules.html"><strong>Modules</strong><span>Every plugin module and what it does, from bodyguard windows to border invasions.</span></a>
+  <a class="card" href="tools.html"><strong>Tools guide</strong><span>Setting up Python, the conventions the tools follow, and the main tool families.</span></a>
+  <a class="card" href="catalog.html"><strong>Tool catalogue</strong><span>Each Python tool with its description, searchable.</span></a>
+</div>
+
+<h2>What is in the repository</h2>
+<table>
+<thead><tr><th>Path</th><th>Contents</th></tr></thead>
+<tbody>
+<tr><td><code>script/</code></td><td>The M2EX Quirrel plugin: <code>manifest.nut</code>, <code>main.nut</code>, the feature modules in <code>ss63/</code>, and dev/test hooks in <code>dev/</code>.</td></tr>
+<tr><td><code>youneuoy_data/plugins/lua/</code></td><td>The Lua plugin (EOP-compatible loader) and a front-end ImGui panel.</td></tr>
+<tr><td><code>_session_tools/</code></td><td>Python tools: parsers and writers for EDU, EDB, modeldb, .mesh, .texture and the animation DB; map editors; generators that write the plugin's data modules; the stat generator; tests.</td></tr>
+<tr><td><code>.claude/skills/</code></td><td>Two step-by-step guides with file-format references: editing the campaign map and editing unit models. They are written as Claude Code skills, but they read fine as plain Markdown.</td></tr>
+<tr><td><code>docs/</code></td><td>Design notes and catalogues written while building the mod.</td></tr>
+<tr><td><code>default.cfg</code>, <code>Stainless Steel 6.3.bat</code></td><td>The M2EX launch setup: mod folder, logging, army mode, video options.</td></tr>
+<tr><td><code>site/</code></td><td>This website.</td></tr>
+</tbody>
+</table>
+
+<div class="note">
+<p><strong>No game assets.</strong> Models, textures, sounds, pictures, saves and the mod's own data files are not in
+this repository. They come from other mods, including Stainless Steel, Third Age: Total War, Divide and Conquer, BOTET and others, and
+belong to their authors. You get the code and its configuration, not a playable mod.</p>
+</div>
+
+<h2>What you need</h2>
+<ul>
+<li><em>Medieval II: Total War</em> with <em>Kingdoms</em> (the Steam release).</li>
+<li><a href="https://github.com/Pannoniae/rex">M2EX</a>. The plugin targets the M2EX build from December 2026 (script API version 1).</li>
+<li>For the tools: Python 3.12 with <code>pillow</code>, <code>numpy</code> and <code>scipy</code>. See the <a href="tools.html#setup">Tools guide</a>.</li>
+</ul>
+
+<h2>Where to start</h2>
+<ol>
+<li><strong>Writing your own M2EX plugin?</strong> Read the <a href="plugin.html">Plugin guide</a>, then open
+  <a href="https://github.com/bambaryla-mods/m2ex-total-mod/blob/main/script/main.nut"><code>script/main.nut</code></a> and
+  <a href="https://github.com/bambaryla-mods/m2ex-total-mod/blob/main/script/ss63/util.nut"><code>script/ss63/util.nut</code></a>.
+  Those two files show the loading pattern and the lifecycle helpers that most modules build on.</li>
+<li><strong>Editing unit models or the campaign map with Python?</strong> Start with the two guides in
+  <a href="https://github.com/bambaryla-mods/m2ex-total-mod/tree/main/.claude/skills"><code>.claude/skills/</code></a>,
+  then go to <a href="tools.html#families">the tool families</a>.</li>
+<li><strong>Looking for one feature?</strong> Search the <a href="modules.html">module list</a> or the
+  <a href="catalog.html">tool catalogue</a>.</li>
+</ol>
+
+<h2>Read this before you run anything</h2>
+<ul>
+<li>The tools were written for one mod on one machine. Paths to the game folder are hard-coded at the top of most scripts. Change them first.</li>
+<li>Most tools that change game files only report what they would do, and write only with <code>--apply</code> (some use <code>--write</code>). Run them without it first.</li>
+<li>Back up your mod folder. The tools make their own backups, but a backup of your own costs nothing.</li>
+<li>This is working code from a real project, not a polished library. Generators assume SS6.3's factions, regions and file layout. Expect to adapt them.</li>
+</ul>
+
+
+<h2>License</h2>
+<p>The code and writing here are under the <a href="https://github.com/bambaryla-mods/m2ex-total-mod/blob/main/LICENSE">MIT license</a>.
+Names and other material that the generated data files copy from <em>Medieval II</em> and other mods belong to their authors.</p>
+
+</main>
+<footer class="wrap"><a href="https://github.com/bambaryla-mods/m2ex-total-mod">Source on GitHub</a> · MIT license</footer>
+</body>
+</html>

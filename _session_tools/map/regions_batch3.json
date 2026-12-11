@@ -1,0 +1,74 @@
+{
+ "new": [
+  {
+   "sett": "Sirte",
+   "prov": "Sirte_Province",
+   "disp": "Syrtica",
+   "kind": "town",
+   "port": true,
+   "centre": [
+    412.6745673322941,
+    438.4607790540904
+   ],
+   "rad": 6.0,
+   "_seed": [
+    439,
+    412
+   ],
+   "colour": [
+    97,
+    35,
+    59
+   ],
+   "seed": [
+    412,
+    439
+   ],
+   "main_donor": [
+    202,
+    17,
+    48
+   ],
+   "tiles": 2549,
+   "port_tile": [
+    412,
+    437
+   ]
+  },
+  {
+   "sett": "Tobruk",
+   "prov": "Tobruk_Province",
+   "disp": "Marmarica",
+   "kind": "town",
+   "port": true,
+   "centre": [
+    537.9870279249511,
+    431.30252228666376
+   ],
+   "rad": 7.0,
+   "_seed": [
+    431,
+    537
+   ],
+   "colour": [
+    148,
+    188,
+    104
+   ],
+   "seed": [
+    537,
+    431
+   ],
+   "main_donor": [
+    193,
+    255,
+    255
+   ],
+   "tiles": 4835,
+   "port_tile": [
+    536,
+    429
+   ]
+  }
+ ]
+}

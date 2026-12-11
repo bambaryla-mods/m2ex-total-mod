@@ -1,0 +1,41 @@
+{
+  "_note": "Men per unit = base x species x social, then x cavalry for mounted units, rounded, clamped to min..max. Big Beasts take beast_men by species instead. A nation or home faction counts only through override.csv (2026-12-09). Species from the user's ranking 2026-12-08, most numerous first: undead, hell = 1.6; beastmen = 1.4; northmen (+Rhun), southrons = 1.2; eneidain, europeans = 1.0; dwarves = 0.75; elves = 0.6. 2026-12-09 stories: commonwealth = 1.2 (eneidain strength, northmen numbers); orcs = 1.2 (normal orcs = northmen level; Snaga, bigger-and-badder orcs and Tanarukk set in override.csv).",
+  "base": 60,
+  "cavalry": 0.65,
+  "min": 4,
+  "max": 150,
+  "species": {
+    "undead": 1.6,
+    "daemons": 1.6,
+    "beastmen": 1.4,
+    "orcs": 1.2,
+    "northmen": 1.2,
+    "easterlings": 1.2,
+    "commonwealth": 1.2,
+    "eneidain": 1.0,
+    "europeans": 1.0,
+    "dwarves": 0.75,
+    "elves": 0.6
+  },
+  "social": {
+    "slave": 1.3,
+    "peasant": 1.2,
+    "citizen": 1.0,
+    "sellsword": 0.9,
+    "soldier": 0.9,
+    "noble": 0.65
+  },
+  "beast_men": {
+    "default": 12,
+    "orcs": 16,
+    "beastmen": 20,
+    "dwarves": 8,
+    "northmen": 12
+  },
+  "_beast_words_note": "Big Beasts whose unit name or type holds one of these words take this count instead of beast_men (first match). User 2026-12-09: half-trolls are not trolls, they may have a bit bigger count.",
+  "beast_words": {
+    "half-troll": 20,
+    "half_troll": 20,
+    "half troll": 20
+  }
+}

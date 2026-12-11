@@ -1,0 +1,3241 @@
+{
+ "nations": {
+  "bohemia": {
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "src": {
+      "mod": "CRPFR",
+      "unit": "Bohemian Pavise Spearmen",
+      "faction": "milan"
+     },
+     "keep_model": false,
+     "note": "Bohemian Pavise Spearmen [spear, w0]"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "src": {
+      "mod": "CRPFR",
+      "unit": "Bohemian Light Swordsmen",
+      "faction": "milan"
+     },
+     "keep_model": false,
+     "note": "look gate 2026-11-28: CRPFR fallback (Flailmen out)"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Bohemian Archers",
+      "faction": "bohemia"
+     },
+     "keep_model": false,
+     "note": "Bohemian Archers [ranged, w0]"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Mounted Sergeants",
+      "faction": "bohemia"
+     },
+     "keep_model": false,
+     "note": "Mounted Sergeants [cav, w0]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "src": {
+      "mod": "CRPFR",
+      "unit": "Bohemian Swordsmen",
+      "faction": "milan"
+     },
+     "keep_model": false,
+     "note": "look gate 2026-11-28: CRPFR Bohemian Swordsmen"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Pavise Spearmen",
+      "faction": "bohemia"
+     },
+     "keep_model": false,
+     "note": "look gate 2026-11-28: swapped with Heavy"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Hussite Halberdiers",
+      "faction": "bohemia"
+     },
+     "keep_model": false,
+     "note": "Hussite Halberdiers [halberd, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "src": {
+      "mod": "CRPFR",
+      "unit": "Bohemian Nobles",
+      "faction": "milan"
+     },
+     "keep_model": false,
+     "note": "Bohemian Nobles [cav, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Pavise Crossbowmen",
+      "faction": "bohemia"
+     },
+     "keep_model": false,
+     "note": "Pavise Crossbowmen [ranged, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Hussite Pavise Crossbowmen",
+      "faction": "bohemia"
+     },
+     "keep_model": false,
+     "note": "Hussite Pavise Crossbowmen [ranged, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "src": {
+      "mod": "CRPFR",
+      "unit": "Bohemian Footmen",
+      "faction": "milan"
+     },
+     "keep_model": false,
+     "note": "look gate 2026-11-28: plate + axes, was Medium",
+     "label": "Heavy Axes"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "src": {
+      "mod": "CRPFR",
+      "unit": "Bohemian Heavy Spearmen",
+      "faction": "milan"
+     },
+     "keep_model": false,
+     "note": "look gate 2026-11-28: swapped with Medium"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Bohemian Bodyguard",
+      "faction": "bohemia"
+     },
+     "keep_model": false,
+     "note": "Royal Bodyguard [cav, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "src": {
+      "mod": "CRPFR",
+      "unit": "Bohemian Knights",
+      "faction": "milan"
+     },
+     "keep_model": false,
+     "note": "Bohemian Knights [lance, w1]"
+    }
+   ],
+   "swaps": [],
+   "regiment": []
+  },
+  "austria": {
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "German Polearm Militia",
+      "faction": "austria"
+     },
+     "keep_model": false,
+     "note": "Soldener Polearm Infantry [halberd, w0]"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Bidenhander",
+      "faction": "austria"
+     },
+     "keep_model": false,
+     "note": "Bidenhander Men-at-Arms [sword, w0]",
+     "label": "Light Two-Handers"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Doppelsoldner Swordsmen",
+      "faction": "austria"
+     },
+     "keep_model": false,
+     "note": "Doppelsoldner Swordsmen [sword, w1]",
+     "label": "Medium Two-Handers"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Landsknecht Halberdiers",
+      "faction": "austria"
+     },
+     "keep_model": false,
+     "note": "Landsknecht Halberdiers [halberd, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Landsknecht Pikemen",
+      "faction": "austria"
+     },
+     "keep_model": false,
+     "note": "Landsknecht Pikemen [pike, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Mounted Sergeants",
+      "faction": "austria"
+     },
+     "keep_model": false,
+     "note": "Mounted Sergeants [cav, w0]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Pavise Crossbowmen",
+      "faction": "austria"
+     },
+     "keep_model": false,
+     "note": "Pavise Crossbowmen [ranged, w0]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Mounted Crossbowmen",
+      "faction": "austria"
+     },
+     "keep_model": false,
+     "note": "Mounted Crossbowmen [mranged, w1]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Austrian Heavy Crossbowmen",
+      "faction": "austria"
+     },
+     "keep_model": false,
+     "note": "German Heavy Arbalestiers [ranged, w0]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Dismounted Bavarian Knights",
+      "faction": "austria"
+     },
+     "keep_model": false,
+     "note": "Dismounted Bavarian Knights [sword, w2]",
+     "label": "Heavy Maces"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Pavise Spearmen",
+      "faction": "austria"
+     },
+     "keep_model": false,
+     "note": "Pavise Spearmen [spear, w1]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Austrian Armoured Halberdiers",
+      "faction": "austria"
+     },
+     "keep_model": false,
+     "note": "German Armoured Halberdiers [halberd, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Dismounted Ritter",
+      "faction": "austria"
+     },
+     "keep_model": false,
+     "note": "Dismounted Ritter [pike, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "src": null,
+     "keep_model": false,
+     "note": "look gate 2026-11-28: dropped (Ritters look like no one in particular)"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Austrian Bodyguard",
+      "faction": "austria"
+     },
+     "keep_model": false,
+     "note": "German Bodyguard [cav, w2]"
+    }
+   ],
+   "swaps": [],
+   "regiment": []
+  },
+  "bavaria": {
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Burg Spearmen",
+      "faction": "bavaria"
+     },
+     "keep_model": false,
+     "note": "Burg Spearmen [spear, w0]"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Burg Crossbowmen",
+      "faction": "bavaria"
+     },
+     "keep_model": false,
+     "note": "Burg Crossbowmen [ranged, w0]"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Mounted Sergeants",
+      "faction": "bavaria"
+     },
+     "keep_model": false,
+     "note": "Mounted Sergeants [cav, w0]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Dienstleute Infantry",
+      "faction": "bavaria"
+     },
+     "keep_model": false,
+     "note": "Dienstleute Infantry [sword, w0]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Austrian Armoured Halberdiers",
+      "faction": "bavaria"
+     },
+     "keep_model": false,
+     "note": "German Armoured Halberdiers [halberd, w1]",
+     "label": "Medium Billmen"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Ritters",
+      "faction": "bavaria"
+     },
+     "keep_model": false,
+     "note": "Ritter Noble Cavalry [cav, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Pavise Crossbowmen",
+      "faction": "bavaria"
+     },
+     "keep_model": false,
+     "note": "Pavise Crossbowmen [ranged, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Mounted Crossbowmen",
+      "faction": "bavaria"
+     },
+     "keep_model": false,
+     "note": "Mounted Crossbowmen [mranged, w1]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Austrian Heavy Crossbowmen",
+      "faction": "bavaria"
+     },
+     "keep_model": false,
+     "note": "German Heavy Arbalestiers [ranged, w1]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Bidenhander",
+      "faction": "bavaria"
+     },
+     "keep_model": false,
+     "note": "Bidenhander Men-at-Arms [sword, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Pavise Spearmen",
+      "faction": "bavaria"
+     },
+     "keep_model": false,
+     "note": "Pavise Spearmen [spear, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Austrian Late Bodyguard",
+      "faction": "bavaria"
+     },
+     "keep_model": false,
+     "note": "German Bodyguard [cav, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "German Knights",
+      "faction": "bavaria"
+     },
+     "keep_model": false,
+     "note": "German Knights [lance, w1]"
+    }
+   ],
+   "swaps": [],
+   "regiment": []
+  },
+  "romania": {
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Slujitori Spearmen",
+      "faction": "wallachia"
+     },
+     "keep_model": false,
+     "note": "Slujitori Spearmen [spear, w0]"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Mosneni Warband",
+      "faction": "wallachia"
+     },
+     "keep_model": false,
+     "note": "Mosneni Warband [sword, w0]"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Curteni Archers",
+      "faction": "wallachia"
+     },
+     "keep_model": false,
+     "note": "Curteni Archers [ranged, w0]"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Nemesi Medium Cavalry",
+      "faction": "moldova"
+     },
+     "keep_model": false,
+     "note": "Nemesi Medium Cavalry [cav, w0]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Dismounted Boieri",
+      "faction": "wallachia"
+     },
+     "keep_model": false,
+     "note": "Dismounted Boieri [sword, w1]",
+     "label": "Medium Infantry"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Lancieri Pikemen",
+      "faction": "wallachia"
+     },
+     "keep_model": false,
+     "note": "look gate 2026-11-28 round 4: was Heavy Pikemen ('become just pikes'); old Medium Pikes dropped"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Boieri Noble Cavalry",
+      "faction": "wallachia"
+     },
+     "keep_model": false,
+     "note": "Boieri Noble Cavalry [cav, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Arbaletier Crossbowmen",
+      "faction": "wallachia"
+     },
+     "keep_model": false,
+     "note": "Arbaletier Crossbowmen [ranged, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Plaiesi Border Riders",
+      "faction": "moldova"
+     },
+     "keep_model": false,
+     "note": "Plaiesi Border Riders [mranged, w1]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Voievod's Hunters",
+      "faction": "wallachia"
+     },
+     "keep_model": false,
+     "note": "Voievod's Hunters [ranged, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Armas Guard",
+      "faction": "wallachia"
+     },
+     "keep_model": false,
+     "note": "Armas Guard [sword, w2]",
+     "label": "Heavy Double Axes"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Voinici Spearmen",
+      "faction": "wallachia"
+     },
+     "keep_model": false,
+     "note": "Voinici Spearmen [spear, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "src": null,
+     "keep_model": false,
+     "note": "look gate 2026-11-28 round 4: moved to Medium Pikes"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Garda Domneasca",
+      "faction": "wallachia"
+     },
+     "keep_model": false,
+     "note": "Garda Domneasca [cav, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Boieri Mici Lancers",
+      "faction": "wallachia"
+     },
+     "keep_model": false,
+     "note": "Boieri Mici Lancers [lance, w2]"
+    }
+   ],
+   "swaps": [],
+   "regiment": []
+  },
+  "vlach": {
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "src": null,
+     "keep_model": false,
+     "note": "look gate 2026-11-28 round 4: dropped (broken models, halberds)"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Szekely Archers",
+      "faction": "hungary"
+     },
+     "keep_model": false,
+     "note": "Szekely Archers [ranged, w0]"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Vlach Horsemen",
+      "faction": "croatia"
+     },
+     "keep_model": false,
+     "note": "look gate 2026-11-28 round 4: nothing heavy about them"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "src": {
+      "mod": "MEDM_1185",
+      "unit": "Vlach Axemen",
+      "faction": "hungary"
+     },
+     "keep_model": false,
+     "note": "Vlach Axemen [sword, w1]",
+     "label": "Medium Axes"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "src": null,
+     "keep_model": false,
+     "note": "look gate 2026-11-28 round 4: dropped (broken models, not archers)"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Szekely Horse Archers",
+      "faction": "hungary"
+     },
+     "keep_model": false,
+     "note": "Szekely Horse Archers [mranged, w0]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "src": {
+      "mod": "MEDM_1185",
+      "unit": "Vlach Archers",
+      "faction": "hungary"
+     },
+     "keep_model": false,
+     "note": "Vlach Archers [ranged, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "src": null,
+     "keep_model": false,
+     "note": "look gate 2026-11-28 round 4: moved to Heavy Spearmen"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Vlach Warriors",
+      "faction": "bosnia"
+     },
+     "keep_model": false,
+     "note": "look gate 2026-11-28 round 4: the 'heavy swords' unit is spearmen; old Heavy Spearmen dropped"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "src": {
+      "mod": "1648_2",
+      "unit": "Szekler Hussars",
+      "faction": "siebenbuergen"
+     },
+     "keep_model": false,
+     "note": "look gate 2026-11-28 round 6: Szekler Hussars are mounted swordsmen, not lancers"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "src": null,
+     "keep_model": false,
+     "note": "look gate 2026-11-28 round 6: moved to Heavy Cavalry (maces or swords)"
+    }
+   ],
+   "swaps": [],
+   "regiment": []
+  },
+  "albania": {
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Albanian Archers",
+      "faction": "albania"
+     },
+     "keep_model": false,
+     "note": "Albanian Archers [ranged, w0]"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Albanian Swordsmen",
+      "faction": "albania"
+     },
+     "keep_model": false,
+     "note": "Albanian Swordsmen [sword, w0]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Albanian Veteran Halberdiers",
+      "faction": "albania"
+     },
+     "keep_model": false,
+     "note": "Albanian Veteran Halberdiers [halberd, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Albanian Nobles",
+      "faction": "albania"
+     },
+     "keep_model": false,
+     "note": "Albanian Nobles [cav, w0]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Durres Crossbowmen",
+      "faction": "albania"
+     },
+     "keep_model": false,
+     "note": "Durres Crossbowmen [ranged, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Albanian Heavy Archers",
+      "faction": "albania"
+     },
+     "keep_model": false,
+     "note": "Albanian Heavy Archers [ranged, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Tosk Heavy Macemen",
+      "faction": "albania"
+     },
+     "keep_model": false,
+     "note": "Tosk Heavy Macemen [sword, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Albanian Spearmen",
+      "faction": "albania"
+     },
+     "keep_model": false,
+     "note": "Albanian Spearmen [spear, w1]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Albanian Bodyguard",
+      "faction": "albania"
+     },
+     "keep_model": false,
+     "note": "Albanian Bodyguard [cav, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Arvanite Heavy Lancers",
+      "faction": "serbia"
+     },
+     "keep_model": false,
+     "note": "Arvanite Heavy Lancers [lance, w0]"
+    }
+   ],
+   "swaps": [],
+   "regiment": []
+  },
+  "bosnia": {
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Bosnian Macemen",
+      "faction": "bosnia"
+     },
+     "keep_model": false,
+     "note": "Bosnian Macemen [sword, w0]"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Bosnian Bowmen",
+      "faction": "bosnia"
+     },
+     "keep_model": false,
+     "note": "Bosnian Bowmen [ranged, w0]"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Bosnian Swordsmen",
+      "faction": "bosnia"
+     },
+     "keep_model": false,
+     "note": "Bosnian Swordsmen [sword, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Bosnian Crossbowmen",
+      "faction": "bosnia"
+     },
+     "keep_model": false,
+     "note": "Bosnian Crossbowmen [ranged, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Bosnian Medium Archers",
+      "faction": "bosnia"
+     },
+     "keep_model": false,
+     "note": "Bosnian Medium Archers [ranged, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Bosnian Royal Guard",
+      "faction": "bosnia"
+     },
+     "keep_model": false,
+     "note": "Bosnian Royal Guard [sword, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Bosnian Spearmen",
+      "faction": "bosnia"
+     },
+     "keep_model": false,
+     "note": "Bosnian Spearmen [spear, w1]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Bosnian Cavalry",
+      "faction": "bosnia"
+     },
+     "keep_model": false,
+     "note": "Bosnian Cavalry [cav, w0]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Bosnian Bodyguard",
+      "faction": "bosnia"
+     },
+     "keep_model": false,
+     "note": "Bosnian Bodyguard [cav, w2]"
+    }
+   ],
+   "swaps": [],
+   "regiment": []
+  },
+  "croatia": {
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Croatian Spear Militia",
+      "faction": "croatia"
+     },
+     "keep_model": false,
+     "note": "Croatian Spear Militia [spear, w0]"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Dinaric Archers",
+      "faction": "croatia"
+     },
+     "keep_model": false,
+     "note": "Croatian Bow Militia [ranged, w0]"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Dalmatian Halberdiers",
+      "faction": "croatia"
+     },
+     "keep_model": false,
+     "note": "Oklopnici Halberdiers [halberd, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Croatian Light Pikemen",
+      "faction": "croatia"
+     },
+     "keep_model": false,
+     "note": "Pike Militia [pike, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Bosnian Light Lancers",
+      "faction": "croatia"
+     },
+     "keep_model": false,
+     "note": "Laka Konijca Lancers [lance, w0]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Croatian Crossbow Militia",
+      "faction": "croatia"
+     },
+     "keep_model": false,
+     "note": "Croatian Crossbow Militia [ranged, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "src": {
+      "mod": "1648_2",
+      "unit": "Kroaten",
+      "faction": "hre"
+     },
+     "keep_model": false,
+     "note": "Croat Cavalry [mranged, w1]; user 2026-11-29: they carry arquebuses - renamed",
+     "label": "Mounted Arquebusiers"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Hajduks",
+      "faction": "croatia"
+     },
+     "keep_model": false,
+     "note": "Hajduks [ranged, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "src": null,
+     "keep_model": false,
+     "note": "look gate 2026-11-28 round 5: dropped"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Croatian Castle Spearmen",
+      "faction": "croatia"
+     },
+     "keep_model": false,
+     "note": "Jobbagiones Castle Spearmen [spear, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Croatian Banderium",
+      "faction": "croatia"
+     },
+     "keep_model": false,
+     "note": "Croatian Banderium [lance, w2]"
+    }
+   ],
+   "swaps": [],
+   "regiment": []
+  },
+  "genoa": {
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "src": null,
+     "keep_model": false,
+     "note": "look gate 2026-11-28 round 5: dropped (look terrible)"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Pavesari Crossbowmen",
+      "faction": "genoa"
+     },
+     "keep_model": false,
+     "note": "Pavesari Crossbowmen [ranged, w0]"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Rotulari Swordsmen",
+      "faction": "genoa"
+     },
+     "keep_model": false,
+     "note": "Rotulari Swordsmen [sword, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Condotta Pikemen",
+      "faction": "genoa"
+     },
+     "keep_model": false,
+     "note": "Condotta Pikemen [pike, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Merchant Cavalry Militia",
+      "faction": "genoa"
+     },
+     "keep_model": false,
+     "note": "Merchant Cavalry Militia [cav, w0]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Genoese Arbalestiers",
+      "faction": "genoa"
+     },
+     "keep_model": false,
+     "note": "Genoese Arbalestiers [ranged, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Genoese Pavise Arbalestiers",
+      "faction": "genoa"
+     },
+     "keep_model": false,
+     "note": "Genoese Pavise Arbalestiers [ranged, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Genoese Condotta Guard",
+      "faction": "genoa"
+     },
+     "keep_model": false,
+     "note": "Genoese Condotta Guard [sword, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Signori Noble Cavalry",
+      "faction": "genoa"
+     },
+     "keep_model": false,
+     "note": "Signori Noble Cavalry [cav, w1]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Condottieri Heavy Cavalry",
+      "faction": "genoa"
+     },
+     "keep_model": false,
+     "note": "Condottieri Heavy Cavalry [cav, w2]"
+    }
+   ],
+   "swaps": [],
+   "regiment": []
+  },
+  "florence": {
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Rotulari Swordsmen",
+      "faction": "florence"
+     },
+     "keep_model": false,
+     "note": "look gate 2026-11-28 round 5: Rotulari (was Heavy)"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "src": null,
+     "keep_model": false,
+     "note": "look gate 2026-11-28 round 5: Bargello Guard moved to Medium Halberds"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Bargello Guard",
+      "faction": "florence"
+     },
+     "keep_model": false,
+     "note": "look gate 2026-11-28 round 5: voulgiers",
+     "label": "Medium Voulges"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Florentine Citizen Pikemen",
+      "faction": "florence"
+     },
+     "keep_model": false,
+     "note": "Florentine Citizen Pikemen [pike, w0]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Pisan Archers",
+      "faction": "florence"
+     },
+     "keep_model": false,
+     "note": "Pisan Archers [ranged, w0]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Sienese Pavise Crossbowmen",
+      "faction": "florence"
+     },
+     "keep_model": false,
+     "note": "Sienese Pavise Crossbowmen [ranged, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Doppisoldi Longswordsmen",
+      "faction": "florence"
+     },
+     "keep_model": false,
+     "note": "look gate 2026-11-28 round 5: full-plate two-handers (was Light)",
+     "label": "Heavy Two-Handers"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Braccheschi Pikemen",
+      "faction": "florence"
+     },
+     "keep_model": false,
+     "note": "Bracceschi Pikemen [pike, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Signori Noble Cavalry",
+      "faction": "florence"
+     },
+     "keep_model": false,
+     "note": "Signori Noble Cavalry [cav, w0]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Italian Bodyguard",
+      "faction": "florence"
+     },
+     "keep_model": false,
+     "note": "Italian Bodyguard [cav, w2]"
+    }
+   ],
+   "swaps": [],
+   "regiment": []
+  },
+  "naples": {
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Guastatori Marauders",
+      "faction": "naples"
+     },
+     "keep_model": false,
+     "note": "Guastatori Marauders [sword, w0]"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Italian Lesser Knights",
+      "faction": "naples"
+     },
+     "keep_model": false,
+     "note": "Italian Lesser Knights [lance, w0]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Huissiers dArmes",
+      "faction": "naples"
+     },
+     "keep_model": false,
+     "note": "Huissiers d'Armes Voulgiers [sword, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Scutiferi Cavalry",
+      "faction": "naples"
+     },
+     "keep_model": false,
+     "note": "Scutiferi Cavalry [cav, w0]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Archibugieri Arquebusiers",
+      "faction": "naples"
+     },
+     "keep_model": false,
+     "note": "look gate 2026-11-28 round 5: proper arquebus (Schiopettieri had a hookgun)",
+     "label": "Arquebusiers"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Italian Mounted Crossbowmen",
+      "faction": "naples"
+     },
+     "keep_model": false,
+     "note": "Italian Mounted Crossbowmen [mranged, w1]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Condotta Handgunners",
+      "faction": "naples"
+     },
+     "keep_model": false,
+     "note": "Condotta Handgunners [gun, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Rotulari Swordsmen",
+      "faction": "naples"
+     },
+     "keep_model": false,
+     "note": "Rotulari Swordsmen [sword, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Lanze Spezzate Cavalry",
+      "faction": "naples"
+     },
+     "keep_model": false,
+     "note": "Lanze Spezzate Cavalry [cav, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Sforzeschi Knights",
+      "faction": "naples"
+     },
+     "keep_model": false,
+     "note": "Sforzeschi Knights [lance, w2]"
+    }
+   ],
+   "swaps": [],
+   "regiment": []
+  },
+  "papal": {
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Serragente Officers",
+      "faction": "papal_states"
+     },
+     "keep_model": false,
+     "note": "Serragente Officers [sword, w0]"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Rotulari Swordsmen",
+      "faction": "papal_states"
+     },
+     "keep_model": false,
+     "note": "Rotulari Swordsmen [sword, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Ronconieri Militia",
+      "faction": "papal_states"
+     },
+     "keep_model": false,
+     "note": "Ronconieri Militia [halberd, w0]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Archibugieri Arquebusiers",
+      "faction": "papal_states"
+     },
+     "keep_model": false,
+     "note": "Archibugieri Arquebusiers [gun, w1]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Cohorta Pontifica Guard",
+      "faction": "papal_states"
+     },
+     "keep_model": false,
+     "note": "Cohorta Pontifica Guard [sword, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Braccheschi Targonieri Spearmen",
+      "faction": "papal_states"
+     },
+     "keep_model": false,
+     "note": "Bracceschi Targonieri Spearmen [spear, w1]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Signori Noble Cavalry",
+      "faction": "papal_states"
+     },
+     "keep_model": false,
+     "note": "Signori Noble Cavalry [cav, w1]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Bracceschi Knights",
+      "faction": "papal_states"
+     },
+     "keep_model": false,
+     "note": "Bracceschi Knights [lance, w1]"
+    }
+   ],
+   "swaps": [],
+   "regiment": []
+  },
+  "karaman": {
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Fityan Swordsmen",
+      "faction": "karaman"
+     },
+     "keep_model": false,
+     "note": "Fityan Swordsmen [sword, w0]"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Senior Kul Guards",
+      "faction": "karaman"
+     },
+     "keep_model": false,
+     "note": "Senior Kul Guards [sword, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Fityan Braves",
+      "faction": "karaman"
+     },
+     "keep_model": false,
+     "note": "Fityan Braves [ranged, w0]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Junior Kul Horse Archers",
+      "faction": "karaman"
+     },
+     "keep_model": false,
+     "note": "Junior Kul Horse Archers [mranged, w0]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Junior Kul Archers",
+      "faction": "karaman"
+     },
+     "keep_model": false,
+     "note": "Junior Kul Archers [ranged, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Gonullu Assault Infantry",
+      "faction": "karaman"
+     },
+     "keep_model": false,
+     "note": "Gonullu Assault Infantry [sword, w1]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Igdish Spearmen",
+      "faction": "karaman"
+     },
+     "keep_model": false,
+     "note": "Igdish Spearmen [spear, w1]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Mamluk Cavalry",
+      "faction": "karaman"
+     },
+     "keep_model": false,
+     "note": "Mamluk Cavalry [cav, w1]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Senior Kul Lancers",
+      "faction": "karaman"
+     },
+     "keep_model": false,
+     "note": "Senior Kul Lancers [lance, w1]"
+    }
+   ],
+   "swaps": [],
+   "regiment": []
+  },
+  "tatars": {
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Tatar Light Spearmen",
+      "faction": "tatars"
+     },
+     "keep_model": false,
+     "note": "Tatar Light Spearmen [spear, w0]"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Kishtim Slaves",
+      "faction": "tatars"
+     },
+     "keep_model": false,
+     "note": "Kishtim Slaves [sword, w0]"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Tatar Light Lancers",
+      "faction": "tatars"
+     },
+     "keep_model": false,
+     "note": "Tatar Light Lancers [lance, w0]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Mongol Assault Infantry",
+      "faction": "tatars"
+     },
+     "keep_model": false,
+     "note": "Mongol Assault Infantry [sword, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Ruthenian Spearmen",
+      "faction": "tatars"
+     },
+     "keep_model": false,
+     "note": "Ruthenian Spearmen [spear, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Tatar Lancers",
+      "faction": "tatars"
+     },
+     "keep_model": false,
+     "note": "Tatar Lancers [lance, w1]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Tatar Foot Archers",
+      "faction": "tatars"
+     },
+     "keep_model": false,
+     "note": "Tatar Foot Archers [ranged, w0]"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Nuker Horse Archers",
+      "faction": "tatars"
+     },
+     "keep_model": false,
+     "note": "Nuker Horse Archers [mranged, w1]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Mongol Heavy Archers",
+      "faction": "tatars"
+     },
+     "keep_model": false,
+     "note": "Mongol Heavy Archers [ranged, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Dismounted Rus Boyars",
+      "faction": "tatars"
+     },
+     "keep_model": false,
+     "note": "Dismounted Rus Boyars [sword, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Kapi Kula Guard Spearmen",
+      "faction": "tatars"
+     },
+     "keep_model": false,
+     "note": "Kapi Kula Guard Spearmen [spear, w2]"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "src": null,
+     "keep_model": false,
+     "note": ""
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Mirza Lancers",
+      "faction": "tatars"
+     },
+     "keep_model": false,
+     "note": "Mirza Lancers [lance, w2]"
+    }
+   ],
+   "swaps": [],
+   "regiment": []
+  },
+  "hungary": {
+   "slots": [],
+   "swaps": [
+    {
+     "type": "Hungarian Archers",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Magyar Foot Archers",
+      "faction": "hungary"
+     },
+     "note": "Magyar Foot Archers [ranged, w1]"
+    },
+    {
+     "type": "Hungarian Heavy Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Hungarian Pavise Crossbowmen",
+      "faction": "hungary"
+     },
+     "note": "Hungarian Pavise Crossbowmen [ranged, w2]"
+    },
+    {
+     "type": "Hungarian Heavy Lancers",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Royal Banderium",
+      "faction": "hungary"
+     },
+     "note": "Royal Banderium [lance, w2]"
+    },
+    {
+     "type": "Hungarian Heavy Spears",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Castle Spearmen",
+      "faction": "hungary"
+     },
+     "note": "Varjobbagy Castle Spearmen [spear, w2]"
+    },
+    {
+     "type": "Hungarian Heavy Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Hungarian Swordsmen",
+      "faction": "hungary"
+     },
+     "note": "Hungarian Swordsmen [sword, w1]"
+    },
+    {
+     "type": "Hungarian Medium Halberds",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Armati Halberdiers",
+      "faction": "hungary"
+     },
+     "note": "look gate 2026-11-28 round 5: was on Hungarian Light Halberds"
+    },
+    {
+     "type": "Hungarian Light Spears",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Hungarian Spear Militia",
+      "faction": "hungary"
+     },
+     "note": "Hungarian Spear Militia [spear, w0]"
+    },
+    {
+     "type": "Hungarian Light Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Kosezi Axemen",
+      "faction": "austria"
+     },
+     "note": "Kosezi Axemen [sword, w0]"
+    },
+    {
+     "type": "Hungarian Medium Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Clipeati Pavisers",
+      "faction": "hungary"
+     },
+     "note": "Clipeati Pavisers [sword, w1]"
+    }
+   ],
+   "regiment": []
+  },
+  "serbia": {
+   "slots": [],
+   "swaps": [
+    {
+     "type": "Serbian Archers",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Serbian Bowmen",
+      "faction": "serbia"
+     },
+     "note": "Serbian Bowmen [ranged, w2]"
+    },
+    {
+     "type": "Serbian Heavy Lancers",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Serbian Knights",
+      "faction": "serbia"
+     },
+     "note": "Serbian Knights [lance, w1]"
+    },
+    {
+     "type": "Serbian Heavy Spears",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Vojnici Heavy Spearmen",
+      "faction": "serbia"
+     },
+     "note": "Vojnici Heavy Spearmen [spear, w2]"
+    },
+    {
+     "type": "Serbian Heavy Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Dismounted Serbian Knights",
+      "faction": "serbia"
+     },
+     "note": "Dismounted Serbian Knights [sword, w2]"
+    },
+    {
+     "type": "Serbian Medium Halberds",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Serbian Halberdiers",
+      "faction": "serbia"
+     },
+     "note": "look gate 2026-11-28 round 5: was on Serbian Light Halberds"
+    },
+    {
+     "type": "Serbian Light Horse",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Serbian Gusars",
+      "faction": "serbia"
+     },
+     "note": "Serbian Gusars [cav, w0]"
+    },
+    {
+     "type": "Serbian Pikes",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Serbian Spearmen",
+      "faction": "serbia"
+     },
+     "note": "look gate 2026-11-28 round 5: was on Serbian Light Spears"
+    },
+    {
+     "type": "Serbian Light Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Krajisnici",
+      "faction": "serbia"
+     },
+     "note": "Krajisnici Axemen [sword, w0]",
+     "display": "Serbian Light Axes"
+    },
+    {
+     "type": "Serbian Medium Horse",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Pronijar Cavalry",
+      "faction": "serbia"
+     },
+     "note": "Pronijar Cavalry [cav, w2]"
+    },
+    {
+     "type": "Serbian Medium Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Bastinik Heavy Swordsmen",
+      "faction": "serbia"
+     },
+     "note": "Bastinik Heavy Swordsmen [sword, w1]"
+    },
+    {
+     "type": "Serbian Mounted Archers",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Pronijar Horse Archers",
+      "faction": "serbia"
+     },
+     "note": "Pronijar Horse Archers [mranged, w0]"
+    }
+   ],
+   "regiment": []
+  },
+  "bulgaria": {
+   "slots": [],
+   "swaps": [
+    {
+     "type": "Bulgarian Heavy Archers",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Streltsi",
+      "faction": "bulgaria"
+     },
+     "note": "look gate 2026-11-28 round 5: archers re-weighted"
+    },
+    {
+     "type": "Bulgarian Light Archers",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Bulgarian Infantry",
+      "faction": "bulgaria"
+     },
+     "note": "look gate 2026-11-28 round 5: archers re-weighted"
+    },
+    {
+     "type": "Bulgarian Heavy Horse",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Pridvorni Retainers",
+      "faction": "bulgaria"
+     },
+     "note": "Pridvorni Retainers [cav, w2]"
+    },
+    {
+     "type": "Bulgarian Heavy Lancers",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Bolyars",
+      "faction": "bulgaria"
+     },
+     "note": "Bolyars Noble Cavalry [lance, w1]"
+    },
+    {
+     "type": "Bulgarian Heavy Spears",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Kopienostsi Spearmen",
+      "faction": "bulgaria"
+     },
+     "note": "Kopienostsi Spearmen [spear, w2]"
+    },
+    {
+     "type": "Bulgarian Heavy Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Mechenostsi Swordsmen",
+      "faction": "bulgaria"
+     },
+     "note": "Mechenostsi Swordsmen [sword, w1]"
+    },
+    {
+     "type": "Bulgarian Light Horse",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Razuznavachi Light Horsemen",
+      "faction": "bulgaria"
+     },
+     "note": "Razuznavachi Light Horsemen [cav, w0]"
+    },
+    {
+     "type": "Bulgarian Light Spears",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Strazha Spearmen",
+      "faction": "bulgaria"
+     },
+     "note": "Strazha Spearmen [spear, w0]"
+    },
+    {
+     "type": "Bulgarian Light Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Bulgarian Macemen",
+      "faction": "bulgaria"
+     },
+     "note": "Bulgarian Macemen [sword, w0]"
+    },
+    {
+     "type": "Bulgarian Medium Horse",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Bulgarian Pronoiars",
+      "faction": "bulgaria"
+     },
+     "note": "Bulgarian Pronoiars [cav, w1]"
+    },
+    {
+     "type": "Bulgarian Medium Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Zhelezoodezhdnitsi Heavy Macemen",
+      "faction": "bulgaria"
+     },
+     "note": "Zhelezoodezhdnitsi Heavy Macemen [sword, w1]",
+     "display": "Bulgarian Medium Maces"
+    },
+    {
+     "type": "Bulgarian Pikes",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Bulgarian Hooked Pikemen",
+      "faction": "bulgaria"
+     },
+     "note": "Bulgarian Hooked Pikemen [pike, w1]"
+    }
+   ],
+   "regiment": []
+  },
+  "aragon": {
+   "slots": [],
+   "swaps": [
+    {
+     "type": "Aragonese Archers",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Almogavar Archers",
+      "faction": "trinacria"
+     },
+     "note": "Almogavar Archers [ranged, w0]",
+     "display": "Aragonese Heavy Archers",
+     "retier": {
+      "role": "bow",
+      "tier": "elite"
+     }
+    },
+    {
+     "type": "Aragonese Heavy Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Catalan Crossbowmen",
+      "faction": "trinacria"
+     },
+     "note": "Catalan Crossbowmen [ranged, w2]"
+    },
+    {
+     "type": "Aragonese Heavy Horse",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Domanial Men-at-arms",
+      "faction": "trinacria"
+     },
+     "note": "Domanial Men-at-arms [cav, w2]"
+    },
+    {
+     "type": "Aragonese Heavy Lancers",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Catalan Knights",
+      "faction": "trinacria"
+     },
+     "note": "Catalan Knights [lance, w1]"
+    },
+    {
+     "type": "Aragonese Heavy Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Rodeleros Swordsmen",
+      "faction": "trinacria"
+     },
+     "note": "Rodeleros Swordsmen [sword, w2]"
+    },
+    {
+     "type": "Aragonese Light Horse",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Mesnaderos Horsemen",
+      "faction": "trinacria"
+     },
+     "note": "Mesnaderos Horsemen [cav, w0]"
+    },
+    {
+     "type": "Aragonese Light Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Aragonese Peones",
+      "faction": "trinacria"
+     },
+     "note": "Aragonese Peones [sword, w0]",
+     "display": "Aragonese Light Billmen"
+    },
+    {
+     "type": "Aragonese Medium Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Mesnaderos Swordsmen",
+      "faction": "trinacria"
+     },
+     "note": "Mesnaderos Swordsmen [sword, w1]"
+    },
+    {
+     "type": "Aragonese Mounted Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Jinete Skirmishers",
+      "faction": "trinacria"
+     },
+     "note": "Jinete Skirmishers [mranged, w1]"
+    },
+    {
+     "type": "Aragonese Noble Court",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Alforrats",
+      "faction": "serbia"
+     },
+     "note": "Alforrats [cav, w0]"
+    },
+    {
+     "type": "Aragonese Pikes",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Almogavar Long Spearmen",
+      "faction": "trinacria"
+     },
+     "note": "Almogavar Long Spearmen [pike, w1]"
+    }
+   ],
+   "regiment": []
+  },
+  "sicily": {
+   "slots": [],
+   "swaps": [
+    {
+     "type": "Sicilian Heavy Horse",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Ragusan Patricians",
+      "faction": "ragusa"
+     },
+     "note": "Ragusan Patrician Cavalry [cav, w1]"
+    },
+    {
+     "type": "Sicilian Heavy Lancers",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Barabant Lancers",
+      "faction": "ragusa"
+     },
+     "note": "Barabant Lancers [lance, w1]"
+    },
+    {
+     "type": "Sicilian Heavy Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Council Guard",
+      "faction": "ragusa"
+     },
+     "note": "Council Guard [sword, w2]"
+    },
+    {
+     "type": "Sicilian Light Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Ragusan Crossbowmen",
+      "faction": "ragusa"
+     },
+     "note": "Ragusan Crossbowmen [ranged, w1]"
+    },
+    {
+     "type": "Sicilian Light Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Ragusan City Militia",
+      "faction": "ragusa"
+     },
+     "note": "Ragusan Pavesarii [sword, w0]"
+    },
+    {
+     "type": "Sicilian Medium Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Barabant Swordsmen",
+      "faction": "ragusa"
+     },
+     "note": "Barabant Swordmen [sword, w1]"
+    },
+    {
+     "type": "Sicilian Pikes",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Soldati Pikemen",
+      "faction": "ragusa"
+     },
+     "note": "Soldati Pikemen [pike, w1]"
+    }
+   ],
+   "regiment": [],
+   "retire": [
+    "Sicilian Light Halberds"
+   ]
+  },
+  "milan": {
+   "slots": [],
+   "swaps": [
+    {
+     "type": "Milanese Heavy Horse",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Signori Noble Cavalry",
+      "faction": "milan"
+     },
+     "note": "Signori Noble Cavalry [cav, w2]"
+    },
+    {
+     "type": "Milanese Heavy Lancers",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Sforzeschi Knights",
+      "faction": "milan"
+     },
+     "note": "Sforzeschi Knights [lance, w1]"
+    },
+    {
+     "type": "Milanese Medium Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Provisionati Swordsmen",
+      "faction": "milan"
+     },
+     "note": "look gate 2026-11-28 round 5: Milanese Heavy<->Medium Swords models swapped"
+    },
+    {
+     "type": "Milanese Pikes",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Ronconieri Milanesi",
+      "faction": "milan"
+     },
+     "note": "look gate 2026-11-28 round 5: was on Milanese Light Halberds"
+    },
+    {
+     "type": "Milanese Light Horse",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Merchant Cavalry Militia",
+      "faction": "milan"
+     },
+     "note": "Merchant Cavalry Militia [cav, w0]"
+    },
+    {
+     "type": "Milanese Light Spears",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Provisionati Targeteers",
+      "faction": "milan"
+     },
+     "note": "look gate 2026-11-28 round 5: was on Milanese Light Swords"
+    },
+    {
+     "type": "Milanese Heavy Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Rotulari Swordsmen",
+      "faction": "milan"
+     },
+     "note": "look gate 2026-11-28 round 5: Milanese Heavy<->Medium Swords models swapped"
+    }
+   ],
+   "regiment": []
+  },
+  "venice": {
+   "slots": [],
+   "swaps": [
+    {
+     "type": "Venetian Crossbows",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Arsenalotti Arbalestiers",
+      "faction": "venice"
+     },
+     "note": "Arsenalotti Arbalestiers [ranged, w2]"
+    },
+    {
+     "type": "Venetian Heavy Horse",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Signori Noble Cavalry",
+      "faction": "venice"
+     },
+     "note": "Signori Noble Cavalry [cav, w2]"
+    },
+    {
+     "type": "Venetian Heavy Lancers",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Sforzeschi Knights",
+      "faction": "venice"
+     },
+     "note": "Sforzeschi Knights [lance, w1]"
+    },
+    {
+     "type": "Venetian Heavy Spears",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Excusati Guard",
+      "faction": "venice"
+     },
+     "note": "look gate 2026-11-28 round 5: was on Venetian Heavy Swords"
+    },
+    {
+     "type": "Venetian Light Archers",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Venetian Colonial Archers",
+      "faction": "venice"
+     },
+     "note": "Venetian Colonial Archers [ranged, w0]"
+    },
+    {
+     "type": "Venetian Light Horse",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Zaffones Cavalry",
+      "faction": "venice"
+     },
+     "note": "Zaffones Cavalry [cav, w0]"
+    },
+    {
+     "type": "Venetian Light Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Fanti da Mar",
+      "faction": "venice"
+     },
+     "note": "Fanti da Mar [sword, w0]"
+    },
+    {
+     "type": "Venetian Medium Swords",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Rotulari Swordsmen",
+      "faction": "venice"
+     },
+     "note": "Rotulari Swordsmen [sword, w0]"
+    },
+    {
+     "type": "Venetian Pikes",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Provisionati Pikemen",
+      "faction": "venice"
+     },
+     "note": "Provisionati Pikemen [pike, w1]"
+    }
+   ],
+   "regiment": []
+  },
+  "lithuania": {
+   "slots": [],
+   "swaps": [
+    {
+     "type": "Lithuanian Heavy Horse",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Lithuanian Boyars",
+      "faction": "tatars"
+     },
+     "note": "Lithuanian Bajorai Cavalry [cav, w1]"
+    },
+    {
+     "type": "Lithuanian Heavy Spears",
+     "src": {
+      "mod": "Tsardoms-3.0",
+      "unit": "Lithuanian Heavy Spearmen",
+      "faction": "tatars"
+     },
+     "note": "Lithuanian Heavy Spearmen [spear, w1]"
+    }
+   ],
+   "regiment": []
+  },
+  "hre": {
+   "slots": [],
+   "swaps": [],
+   "regiment": []
+  },
+  "denmark": {
+   "slots": [],
+   "swaps": [],
+   "regiment": []
+  },
+  "france": {
+   "slots": [],
+   "swaps": [],
+   "regiment": []
+  }
+ },
+ "look_battles": "shields"
+}

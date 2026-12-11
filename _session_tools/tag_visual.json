@@ -1,0 +1,9351 @@
+{
+"about": "armour and helmet read off a bust render of each model entry by Claude, 2026-12-08; see tag_prefill.py",
+"models": {
+"2handed_orcs": {
+"armour": "scaled",
+"helmet": "half"
+},
+"afghan_javelinmen": {
+"armour": "none",
+"helmet": "cap"
+},
+"armored_clerg": {
+"armour": "plate",
+"helmet": "full"
+},
+"armored_clerg_ug1": {
+"armour": "plate",
+"helmet": "full"
+},
+"arnor_cannon_crew_ost": {
+"armour": "lamellar",
+"helmet": "cap"
+},
+"arnor_cannon_crew_pap": {
+"armour": "lamellar",
+"helmet": "cap"
+},
+"arnor_cannon_crew_stir": {
+"armour": "lamellar",
+"helmet": "cap"
+},
+"arnor_knights_upg": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"aum_arnor_heavy_archers_upg1": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"aum_arnor_heavy_maa": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"aum_rhun_cavalry": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"aum_rhun_halberd": {
+"armour": "scaled",
+"helmet": "full"
+},
+"aum_rhun_heavy_archer": {
+"armour": "scaled",
+"helmet": "full"
+},
+"aum_rhun_inf_sword": {
+"armour": "scaled",
+"helmet": "full"
+},
+"aum_rohan_dismounted_royal_horsearcher": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"aum_rohan_mounted_axemen": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"aum_rohan_royal_horsearcher": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"avari_spear": {
+"armour": "scaled",
+"helmet": "none"
+},
+"avari_spear_upg": {
+"armour": "lamellar",
+"helmet": "none"
+},
+"avari_spear_upg2": {
+"armour": "halfplate",
+"helmet": "cap"
+},
+"battle_trolls": {
+"armour": "plate",
+"helmet": "half"
+},
+"beast_gor": {
+"armour": "leather",
+"helmet": "none"
+},
+"beast_gor_sh": {
+"armour": "leather",
+"helmet": "none"
+},
+"beastmaster": {
+"armour": "leather",
+"helmet": "cap"
+},
+"belegaer_swordmasters": {
+"armour": "scaled",
+"helmet": "full"
+},
+"bh_armoured2_gun": {
+"armour": "scaled",
+"helmet": "full"
+},
+"bh_militia_gun": {
+"armour": "none",
+"helmet": "half"
+},
+"bh_pavise_gun": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"bh_sergeant2_gun": {
+"armour": "leather",
+"helmet": "half"
+},
+"big_un_boar_boyz": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"big_un_boyz": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"black_knights": {
+"armour": "scaled",
+"helmet": "full"
+},
+"black_numenorians": {
+"armour": "plate",
+"helmet": "full"
+},
+"black_orcs": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"black_orcs_destroyer": {
+"armour": "plate",
+"helmet": "full"
+},
+"black_riders": {
+"armour": "scaled",
+"helmet": "full"
+},
+"bodyguard": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"bord_bow": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"bord_spe": {
+"armour": "scaled",
+"helmet": "full"
+},
+"bord_spe_up": {
+"armour": "scaled",
+"helmet": "full"
+},
+"bree_archers_upg": {
+"armour": "leather",
+"helmet": "half"
+},
+"bugman_axemens": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"carlsson": {
+"armour": "scaled",
+"helmet": "full"
+},
+"carlsson_cav": {
+"armour": "scaled",
+"helmet": "half"
+},
+"carlsson_cav_up": {
+"armour": "scaled",
+"helmet": "half"
+},
+"carlsson_up": {
+"armour": "scaled",
+"helmet": "full"
+},
+"carn_dum_cavalry": {
+"armour": "scaled",
+"helmet": "full"
+},
+"carn_dum_maces": {
+"armour": "scaled",
+"helmet": "full"
+},
+"casket_crew": {
+"armour": "leather",
+"helmet": "none"
+},
+"casket_guard": {
+"armour": "leather",
+"helmet": "cap"
+},
+"cleavers": {
+"armour": "leather",
+"helmet": "half"
+},
+"cobas_haven": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"court_bgs": {
+"armour": "advplate",
+"helmet": "full"
+},
+"court_knights": {
+"armour": "plate",
+"helmet": "full"
+},
+"court_paladins": {
+"armour": "plate",
+"helmet": "full"
+},
+"crp_dobr1_krakow": {
+"armour": "plate",
+"helmet": "full"
+},
+"crp_gp_nobles": {
+"armour": "plate",
+"helmet": "full"
+},
+"crp_gp_nobles_mounted": {
+"armour": "plate",
+"helmet": "full"
+},
+"crusader_sergeants": {
+"armour": "scaled",
+"helmet": "full"
+},
+"cw_crew_britonus": {
+"armour": "leather",
+"helmet": "half"
+},
+"cw_crew_polonus": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"cw_crew_romanus": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"cwp_almohadi_xbow": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"cwp_hastati_bow": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"cwp_knight_archers": {
+"armour": "scaled",
+"helmet": "full"
+},
+"cwp_knight_archers_ug1": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"cwp_knight_halberd": {
+"armour": "scaled",
+"helmet": "full"
+},
+"cwp_knight_halberd_ug1": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"cwp_noble_archers": {
+"armour": "scaled",
+"helmet": "half"
+},
+"cwp_noble_archers_ug1": {
+"armour": "scaled",
+"helmet": "full"
+},
+"cwp_noble_archers_ug2": {
+"armour": "plate",
+"helmet": "full"
+},
+"cwp_order_gun": {
+"armour": "lamellar",
+"helmet": "advanced"
+},
+"cwp_order_knight": {
+"armour": "halfplate",
+"helmet": "advanced"
+},
+"cwp_order_spear": {
+"armour": "lamellar",
+"helmet": "advanced"
+},
+"cwp_order_xbow": {
+"armour": "lamellar",
+"helmet": "advanced"
+},
+"cwp_scot_crossbow": {
+"armour": "scaled",
+"helmet": "full"
+},
+"cwp_triarii_gun": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"d3_armypike_karabiners6": {
+"armour": "leather",
+"helmet": "half"
+},
+"d3_armypike_shevoleger1550": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"d3_arquebusiers_ar1550_hs": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"d3_arquebusiers_fr1550_hs": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"d3_avangard1550_p": {
+"armour": "leather",
+"helmet": "half"
+},
+"d3_crew1550": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"d3_draby_arquebus": {
+"armour": "leather",
+"helmet": "cap"
+},
+"d3_dragoons_new": {
+"armour": "leather",
+"helmet": "cap"
+},
+"d3_gorodovoi": {
+"armour": "none",
+"helmet": "cap"
+},
+"d3_halberdier_1550": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"d3_karabiners6_foot": {
+"armour": "leather",
+"helmet": "half"
+},
+"d3_knights_1550": {
+"armour": "plate",
+"helmet": "full"
+},
+"d3_lancer_1550": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"d3_master_new": {
+"armour": "halfplate",
+"helmet": "cap",
+"unsure": true
+},
+"d3_max_knights": {
+"armour": "plate",
+"helmet": "full"
+},
+"d3_nma_dragoons_new": {
+"armour": "none",
+"helmet": "cap"
+},
+"d3_polnobles_sw": {
+"armour": "scaled",
+"helmet": "half"
+},
+"d3_polretainer2_sw": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"d3_pos_bows1_xbow": {
+"armour": "leather",
+"helmet": "full"
+},
+"d3_pos_bows2_xbow": {
+"armour": "scaled",
+"helmet": "full"
+},
+"d3_pos_swords1_pike": {
+"armour": "leather",
+"helmet": "full"
+},
+"d3_pos_swords1_twoh": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"d3_pos_swords2_pike": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"d3_pos_swords2_twoh": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"d3_reiters_carbine": {
+"armour": "plate",
+"helmet": "full"
+},
+"d3_reiters_musket": {
+"armour": "plate",
+"helmet": "full"
+},
+"d3_rondashier1550": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"d3_rundashir1550": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"d3_shevoleger1550_foot": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"d3_swiss_guard1550": {
+"armour": "none",
+"helmet": "cap"
+},
+"d3_swiss_guard_new": {
+"armour": "plate",
+"helmet": "half"
+},
+"d3_townwatch": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"d3_vibranz": {
+"armour": "none",
+"helmet": "cap"
+},
+"d3_wallg_avangard": {
+"armour": "leather",
+"helmet": "half"
+},
+"d3_wallg_rondashier": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"d3_wallg_rundashir": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"d3_zholner_m": {
+"armour": "none",
+"helmet": "cap"
+},
+"dark_rangers": {
+"armour": "scaled",
+"helmet": "cap"
+},
+"dbm_extraordinarii_clients_horse": {
+"armour": "scaled",
+"helmet": "half",
+"unsure": true
+},
+"dbm_legionary_alaudae": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"dbm_legionary_augusta3": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"dbm_legionary_fulminata_cw": {
+"armour": "lamellar",
+"helmet": "half",
+"unsure": true
+},
+"dbm_legionary_gallica3_pl": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"dbm_legionary_gemina10": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"dbm_legionary_germanica1": {
+"armour": "scaled",
+"helmet": "half"
+},
+"dbm_legionary_italica_ug1": {
+"armour": "scaled",
+"helmet": "half"
+},
+"dbm_legionary_minervia": {
+"armour": "scaled",
+"helmet": "half"
+},
+"dbm_legionary_primigenia": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"dbm_legionary_rapax_pl": {
+"armour": "halfplate",
+"helmet": "half",
+"unsure": true
+},
+"dbm_roman_auxiliary_archer": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"dbm_roman_auxiliary_cavalry": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"dbm_roman_auxiliary_spearman": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"dbm_roman_auxiliary_swordman": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"dbm_roman_equites": {
+"armour": "scaled",
+"helmet": "half"
+},
+"dbm_roman_pretorian_cavalry": {
+"armour": "scaled",
+"helmet": "half"
+},
+"dbm_roman_pretorian_cw": {
+"armour": "halfplate",
+"helmet": "half",
+"unsure": true
+},
+"dbm_roman_sagittarius": {
+"armour": "scaled",
+"helmet": "half"
+},
+"dc_kofm": {
+"armour": "scaled",
+"helmet": "half"
+},
+"dc_kofm_ug1": {
+"armour": "scaled",
+"helmet": "half"
+},
+"dc_rhunmg": {
+"armour": "scaled",
+"helmet": "full"
+},
+"dc_rhunmg_upg": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"dc_swan_knights": {
+"armour": "plate",
+"helmet": "advanced"
+},
+"dis_royal_guard": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"dismounted_armored_clerg": {
+"armour": "plate",
+"helmet": "full"
+},
+"dismounted_armored_clerg_ug1": {
+"armour": "plate",
+"helmet": "full"
+},
+"dismounted_polish_knight": {
+"armour": "scaled",
+"helmet": "full"
+},
+"dismounted_polish_knight_ug1": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"dismounted_polish_noble": {
+"armour": "scaled",
+"helmet": "half"
+},
+"dismounted_polish_noble_ug1": {
+"armour": "scaled",
+"helmet": "full"
+},
+"dol_amroth_archers": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"dol_amroth_archers_upg": {
+"armour": "scaled",
+"helmet": "full"
+},
+"dol_amroth_dismounted_squires": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"dol_amroth_dismounted_squires_ug1": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"dol_amroth_guardsmen": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"dol_amroth_guardsmen_ug1": {
+"armour": "scaled",
+"helmet": "full"
+},
+"dol_amroth_marines": {
+"armour": "leather",
+"helmet": "none"
+},
+"dol_amroth_marines_ug1": {
+"armour": "chainmail",
+"helmet": "none"
+},
+"dol_amroth_men": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"dol_amroth_men_ug1": {
+"armour": "scaled",
+"helmet": "full"
+},
+"dol_amroth_pikemen": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"dol_amroth_pikemen_ug1": {
+"armour": "scaled",
+"helmet": "full"
+},
+"dol_amroth_squires": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"dol_amroth_squires_ug1": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"dorwin_maa200": {
+"armour": "plate",
+"helmet": "cap"
+},
+"dorwin_maa201": {
+"armour": "plate",
+"helmet": "cap"
+},
+"dorwin_maa205": {
+"armour": "leather",
+"helmet": "half"
+},
+"dorwin_maa208": {
+"armour": "scaled",
+"helmet": "full"
+},
+"dorwin_maa209": {
+"armour": "scaled",
+"helmet": "none"
+},
+"dorwin_maa209_upg": {
+"armour": "lamellar",
+"helmet": "none"
+},
+"dorwin_maa209_upg2": {
+"armour": "halfplate",
+"helmet": "cap"
+},
+"dorwin_maa211": {
+"armour": "leather",
+"helmet": "cap"
+},
+"dorwin_maa211_mounted": {
+"armour": "leather",
+"helmet": "none"
+},
+"dorwin_maa211_mounted_upg": {
+"armour": "chainmail",
+"helmet": "none"
+},
+"dorwin_maa211_mounted_upg2": {
+"armour": "scaled",
+"helmet": "cap"
+},
+"dorwin_maa215": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"dorwin_maa215_upg": {
+"armour": "scaled",
+"helmet": "full"
+},
+"dorwin_maa216": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"dorwin_maa216_mounted": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"dorwin_maa216_mounted_upg": {
+"armour": "scaled",
+"helmet": "full"
+},
+"dorwin_maa216_upg": {
+"armour": "scaled",
+"helmet": "full"
+},
+"dorwin_maa217": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"dorwin_maa217_upg": {
+"armour": "scaled",
+"helmet": "full"
+},
+"dorwin_maa219": {
+"armour": "scaled",
+"helmet": "full"
+},
+"dun_bersekers": {
+"armour": "leather",
+"helmet": "none"
+},
+"dun_chieftain": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"dun_clansmen": {
+"armour": "leather",
+"helmet": "none"
+},
+"dun_horsemen": {
+"armour": "leather",
+"helmet": "none"
+},
+"dun_hunters": {
+"armour": "none",
+"helmet": "none"
+},
+"dun_huntsmen": {
+"armour": "leather",
+"helmet": "none"
+},
+"dun_slayer": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"dun_spearmen": {
+"armour": "leather",
+"helmet": "none"
+},
+"dun_swordsmen": {
+"armour": "scaled",
+"helmet": "full",
+"unsure": true
+},
+"dunland_ballista_crew": {
+"armour": "leather",
+"helmet": "none"
+},
+"dunland_catapult_crew": {
+"armour": "leather",
+"helmet": "none"
+},
+"dwarfs_axemens": {
+"armour": "leather",
+"helmet": "half"
+},
+"dwarfs_axemens_ug1": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"dwarfs_axemens_ug2": {
+"armour": "scaled",
+"helmet": "half"
+},
+"dwarfs_axemens_ug3": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"dwarfs_bolt_thrower_crew": {
+"armour": "leather",
+"helmet": "half"
+},
+"dwarfs_cannon_crew": {
+"armour": "leather",
+"helmet": "half"
+},
+"dwarfs_grudge_thrower_crew": {
+"armour": "leather",
+"helmet": "half"
+},
+"dwarfs_hammers": {
+"armour": "scaled",
+"helmet": "half"
+},
+"dwarfs_hammers_ug1": {
+"armour": "scaled",
+"helmet": "half"
+},
+"dwarfs_hammers_ug2": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"dwarfs_hammers_ug3": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"dwarfs_longdrong": {
+"armour": "none",
+"helmet": "cap"
+},
+"dwarfs_miners": {
+"armour": "chainmail",
+"helmet": "cap"
+},
+"dwarfs_rangers": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"dwarven_halberdmen": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"dwarven_miners": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"dwarven_pikemen": {
+"armour": "scaled",
+"helmet": "full"
+},
+"dwarven_pikemen_ug1": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"dwarven_wanderers": {
+"armour": "leather",
+"helmet": "cap"
+},
+"dwarven_warriors": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"dwarven_warriors_ug1": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"dwarven_warriors_ug2": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"dwarven_warriors_ug3": {
+"armour": "scaled",
+"helmet": "half"
+},
+"dwarven_warriors_upg": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"elephant_crew3": {
+"armour": "none",
+"helmet": "none",
+"unsure": true
+},
+"elephant_crew4": {
+"armour": "scaled",
+"helmet": "half"
+},
+"elf_archer": {
+"armour": "none",
+"helmet": "none"
+},
+"elf_guard2": {
+"armour": "advplate",
+"helmet": "advanced"
+},
+"elf_guard2_upg": {
+"armour": "advplate",
+"helmet": "advanced"
+},
+"elves_ballista_crew": {
+"armour": "none",
+"helmet": "none"
+},
+"elves_catapult_crew": {
+"armour": "none",
+"helmet": "none"
+},
+"ene_ref_m_archer": {
+"armour": "scaled",
+"helmet": "full"
+},
+"ene_ref_m_halberd": {
+"armour": "scaled",
+"helmet": "full"
+},
+"ene_ref_m_horse_gun": {
+"armour": "scaled",
+"helmet": "full"
+},
+"ene_ref_m_lancer": {
+"armour": "scaled",
+"helmet": "full"
+},
+"ene_ref_m_sword": {
+"armour": "scaled",
+"helmet": "full"
+},
+"ene_ref_m_xbow": {
+"armour": "scaled",
+"helmet": "full"
+},
+"english_knights": {
+"armour": "plate",
+"helmet": "full"
+},
+"english_knights_ug1": {
+"armour": "plate",
+"helmet": "full"
+},
+"eorlingas": {
+"armour": "scaled",
+"helmet": "half"
+},
+"erindol_marksmen": {
+"armour": "leather",
+"helmet": "none"
+},
+"erynnor_rifle": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"eu1_armats0": {
+"armour": "plate",
+"helmet": "full"
+},
+"eu1_armats1": {
+"armour": "advplate",
+"helmet": "advanced",
+"unsure": true
+},
+"eu1_arquebusiers0": {
+"armour": "none",
+"helmet": "half",
+"unsure": true
+},
+"eu1_crossbowmen0": {
+"armour": "scaled",
+"helmet": "full"
+},
+"eu1_crossbowmen1": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"eu1_demi_lancers0": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"eu1_demi_lancers1": {
+"armour": "plate",
+"helmet": "full"
+},
+"eu1_dismounted_armats0": {
+"armour": "plate",
+"helmet": "full"
+},
+"eu1_dismounted_armats1": {
+"armour": "plate",
+"helmet": "full"
+},
+"eu1_dismounted_feudal_knights0": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"eu1_dismounted_feudal_knights2": {
+"armour": "plate",
+"helmet": "full"
+},
+"eu1_dismounted_mailed_knights0": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"eu1_dismounted_mailed_knights1": {
+"armour": "scaled",
+"helmet": "full"
+},
+"eu1_feudal_knights0": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"eu1_feudal_knights2": {
+"armour": "plate",
+"helmet": "full"
+},
+"eu1_latin_handgunners0": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"eu1_light_swordsmen0": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"eu1_light_swordsmen1": {
+"armour": "scaled",
+"helmet": "full",
+"unsure": true
+},
+"eu1_lithuanian_cavalry0": {
+"armour": "leather",
+"helmet": "cap"
+},
+"eu1_lithuanian_cavalry1": {
+"armour": "leather",
+"helmet": "cap"
+},
+"eu1_mounted_arquebusiers0": {
+"armour": "none",
+"helmet": "cap"
+},
+"eu1_mounted_arquebusiers1": {
+"armour": "leather",
+"helmet": "half",
+"unsure": true
+},
+"eu1_mounted_crossbowmen0": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"eu1_mounted_crossbowmen1": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"eu1_mounted_sergeants0": {
+"armour": "leather",
+"helmet": "cap"
+},
+"eu1_mounted_sergeants1": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"eu1_norse_axemen0": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"eu1_norse_axemen2": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"eu1_pavise_crossbowmen0": {
+"armour": "scaled",
+"helmet": "half"
+},
+"eu1_pavise_crossbowmen1": {
+"armour": "scaled",
+"helmet": "half"
+},
+"eu1_pavise_spearmen0": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"eu1_pavise_spearmen1": {
+"armour": "scaled",
+"helmet": "full"
+},
+"eu1_peasant_archers0": {
+"armour": "leather",
+"helmet": "cap"
+},
+"eu1_peasant_archers1": {
+"armour": "leather",
+"helmet": "full"
+},
+"eu1_peasant_archers2": {
+"armour": "scaled",
+"helmet": "full"
+},
+"eu1_pikemen0": {
+"armour": "none",
+"helmet": "cap"
+},
+"eu1_pikemen1": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"eu1_pikemen2": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"eu1_prussian_archers0": {
+"armour": "leather",
+"helmet": "half"
+},
+"eu1_prussian_archers1": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"eu1_reiters0": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"eu1_reiters1": {
+"armour": "plate",
+"helmet": "full"
+},
+"eu1_spear_militia0": {
+"armour": "leather",
+"helmet": "full"
+},
+"eu1_spear_militia1": {
+"armour": "leather",
+"helmet": "full"
+},
+"eu1_spear_militia2": {
+"armour": "scaled",
+"helmet": "full"
+},
+"eu1_spear_militia3": {
+"armour": "scaled",
+"helmet": "full"
+},
+"eu1_voulgier0": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"eu1_voulgier1": {
+"armour": "scaled",
+"helmet": "full"
+},
+"eu1_voulgier3": {
+"armour": "plate",
+"helmet": "full"
+},
+"eu_almughavars_aragon": {
+"armour": "none",
+"helmet": "none"
+},
+"eu_almughavars_ug1_aragon": {
+"armour": "leather",
+"helmet": "none"
+},
+"eu_almughavars_ug2_aragon": {
+"armour": "scaled",
+"helmet": "full"
+},
+"eu_dismounted_armats_aragon": {
+"armour": "plate",
+"helmet": "full"
+},
+"eu_dismounted_longbowmen_england": {
+"armour": "scaled",
+"helmet": "full"
+},
+"eu_dismounted_longbowmen_ug1_england": {
+"armour": "scaled",
+"helmet": "full"
+},
+"eu_dismounted_longbowmen_ug2_england": {
+"armour": "scaled",
+"helmet": "full"
+},
+"eu_zweihander_hre": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"eu_zweihander_ug1_hre": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"eur_light_men_at_armn_spain": {
+"armour": "leather",
+"helmet": "half"
+},
+"eur_mounted_crossbowmen_aragon": {
+"armour": "none",
+"helmet": "half"
+},
+"eur_mounted_crossbowmen_ug1_aragon": {
+"armour": "leather",
+"helmet": "half"
+},
+"eur_sergeant_infantr26_spain": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"eur_sergeant_infantr32_spain": {
+"armour": "scaled",
+"helmet": "full"
+},
+"galadhrim_heavy_spearmen": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"ghoul": {
+"armour": "none",
+"helmet": "none"
+},
+"giantslayer": {
+"armour": "none",
+"helmet": "none"
+},
+"grail_knights": {
+"armour": "plate",
+"helmet": "full"
+},
+"grave_guard": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"grave_guard_greatswords": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"grave_guard_halberd": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"greek_firethrower": {
+"armour": "halfplate",
+"helmet": "advanced"
+},
+"gun_amroth_rifle": {
+"armour": "scaled",
+"helmet": "half"
+},
+"gun_bluecrag_arq": {
+"armour": "lamellar",
+"helmet": "none"
+},
+"gun_bluecrag_crew": {
+"armour": "lamellar",
+"helmet": "none"
+},
+"gun_dorwinion_arq": {
+"armour": "leather",
+"helmet": "half"
+},
+"gun_dorwinion_crew": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"gun_dorwinion_rifle": {
+"armour": "leather",
+"helmet": "cap"
+},
+"gun_gundabad_arq": {
+"armour": "scaled",
+"helmet": "full"
+},
+"gun_gundabad_crew": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"gun_isengard_arq": {
+"armour": "scaled",
+"helmet": "half"
+},
+"gun_isengard_crew": {
+"armour": "scaled",
+"helmet": "half"
+},
+"gun_isengard_crew_monster_ribault": {
+"armour": "scaled",
+"helmet": "half"
+},
+"gun_isengard_crew_ribault": {
+"armour": "scaled",
+"helmet": "half"
+},
+"gun_isengard_rifle": {
+"armour": "scaled",
+"helmet": "half"
+},
+"gun_lebennin_arq": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"gun_mordor_arq": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"gun_mordor_crew": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"gun_rhun_arq": {
+"armour": "scaled",
+"helmet": "full"
+},
+"gun_rhun_crew": {
+"armour": "leather",
+"helmet": "cap"
+},
+"gun_rhun_rifle": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"gun_rohan_arq": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"gun_rohan_crew": {
+"armour": "leather",
+"helmet": "cap"
+},
+"gun_woodland_arq": {
+"armour": "leather",
+"helmet": "none"
+},
+"gun_woodland_crew": {
+"armour": "none",
+"helmet": "none"
+},
+"gundabad_hammers": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"heavy_hussars": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"heavy_uruk_sword": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"husaria_ref": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"imortalz": {
+"armour": "plate",
+"helmet": "full"
+},
+"ironbreakers": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"irondrakes": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"irondrakes_torp": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"isengard_ballista_crew": {
+"armour": "scaled",
+"helmet": "none"
+},
+"isengard_catapult_crew": {
+"armour": "scaled",
+"helmet": "none"
+},
+"isenmach_axemen": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"isenmach_raiders": {
+"armour": "scaled",
+"helmet": "none"
+},
+"khazad_elite": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"khazad_guard": {
+"armour": "plate",
+"helmet": "advanced"
+},
+"khazad_pikes": {
+"armour": "scaled",
+"helmet": "half"
+},
+"khazad_pikes_upg": {
+"armour": "scaled",
+"helmet": "full"
+},
+"khazad_warriors": {
+"armour": "scaled",
+"helmet": "half"
+},
+"khazad_warriors_upg": {
+"armour": "scaled",
+"helmet": "full"
+},
+"knights_of_chaos_of_slaanesh": {
+"armour": "advplate",
+"helmet": "advanced"
+},
+"knights_of_chaos_of_slaanesh_ug1": {
+"armour": "advplate",
+"helmet": "advanced"
+},
+"knights_of_origo": {
+"armour": "lamellar",
+"helmet": "advanced"
+},
+"knights_of_stlazarus": {
+"armour": "scaled",
+"helmet": "full"
+},
+"knights_of_stlazarus_ug1": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"knights_of_stlazarus_ug2": {
+"armour": "plate",
+"helmet": "full"
+},
+"kofm": {
+"armour": "leather",
+"helmet": "half"
+},
+"kofm_ug1": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"kofm_ug2": {
+"armour": "scaled",
+"helmet": "half"
+},
+"kofm_ug3": {
+"armour": "lamellar",
+"helmet": "half",
+"unsure": true
+},
+"krell_guard": {
+"armour": "advplate",
+"helmet": "advanced"
+},
+"leg_aux_archer_blue": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_archer_green": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_archer_grey": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_archer_red": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_gun_blue": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_gun_green": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_gun_grey": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_gun_red": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_halberd_blue": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_halberd_green": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_halberd_grey": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_halberd_red": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_hcav_blue": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_hcav_green": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_hcav_grey": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_hcav_red": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_inf_blue": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_inf_green": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_inf_grey": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_inf_red": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_lcav_blue": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_lcav_green": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_lcav_grey": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_lcav_red": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_mskirm_blue": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_mskirm_green": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_mskirm_grey": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_mskirm_red": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_spear_blue": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_spear_green": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_spear_grey": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_spear_red": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_xbow_blue": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_xbow_green": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_xbow_grey": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_aux_xbow_red": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_early_archer_blue": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_early_archer_green": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_early_archer_grey": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_early_archer_red": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_early_gun_blue": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_early_gun_green": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_early_gun_grey": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_early_gun_red": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_early_halberd_blue": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_early_halberd_green": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_early_halberd_grey": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_early_halberd_red": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_early_hcav_blue": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_early_hcav_green": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_early_hcav_grey": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_early_hcav_red": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_early_inf_blue": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_early_inf_green": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_early_inf_grey": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_early_inf_red": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_early_lcav_blue": {
+"armour": "scaled",
+"helmet": "half"
+},
+"leg_early_lcav_green": {
+"armour": "scaled",
+"helmet": "half"
+},
+"leg_early_lcav_grey": {
+"armour": "scaled",
+"helmet": "half"
+},
+"leg_early_lcav_red": {
+"armour": "scaled",
+"helmet": "half"
+},
+"leg_early_mskirm_blue": {
+"armour": "scaled",
+"helmet": "half"
+},
+"leg_early_mskirm_green": {
+"armour": "scaled",
+"helmet": "half"
+},
+"leg_early_mskirm_grey": {
+"armour": "scaled",
+"helmet": "half"
+},
+"leg_early_mskirm_red": {
+"armour": "scaled",
+"helmet": "half"
+},
+"leg_early_spear_blue": {
+"armour": "scaled",
+"helmet": "half"
+},
+"leg_early_spear_green": {
+"armour": "scaled",
+"helmet": "half"
+},
+"leg_early_spear_grey": {
+"armour": "scaled",
+"helmet": "half"
+},
+"leg_early_spear_red": {
+"armour": "scaled",
+"helmet": "half"
+},
+"leg_early_xbow_blue": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_early_xbow_green": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_early_xbow_grey": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_early_xbow_red": {
+"armour": "scaled",
+"helmet": "full"
+},
+"leg_hastati_archer_blue": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_archer_green": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_archer_grey": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_archer_red": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_gun_blue": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_gun_green": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_gun_grey": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_gun_red": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_halberd_blue": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_halberd_green": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_halberd_grey": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_halberd_red": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_hcav_blue": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_hcav_green": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_hcav_grey": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_hcav_red": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_inf_blue": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_inf_green": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_inf_grey": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_inf_red": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_lcav_blue": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_lcav_green": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_lcav_grey": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_lcav_red": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_mskirm_blue": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_mskirm_green": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_mskirm_grey": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_mskirm_red": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_spear_blue": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_spear_green": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_spear_grey": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_spear_red": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_xbow_blue": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_xbow_green": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_xbow_grey": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_hastati_xbow_red": {
+"armour": "leather",
+"helmet": "half"
+},
+"leg_legion_archer_blue": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_archer_green": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_archer_grey": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_archer_red": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_gun_blue": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_gun_green": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_gun_grey": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_gun_red": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_halberd_blue": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_halberd_green": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_halberd_grey": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_halberd_red": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_hcav_blue": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_hcav_green": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_hcav_grey": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_hcav_red": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_inf_blue": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_inf_green": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_inf_grey": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_inf_red": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_lcav_blue": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_lcav_green": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_lcav_grey": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_lcav_red": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_mskirm_blue": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_mskirm_green": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_mskirm_grey": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_mskirm_red": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_spear_blue": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_spear_green": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_spear_grey": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_spear_red": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_xbow_blue": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_xbow_green": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_xbow_grey": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_legion_xbow_red": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"leg_praet_archer_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_archer_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_archer_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_archer_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_gun_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_gun_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_gun_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_gun_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_halberd_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_halberd_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_halberd_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_halberd_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_hcav_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_hcav_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_hcav_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_hcav_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_inf_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_inf_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_inf_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_inf_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_lcav_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_lcav_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_lcav_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_lcav_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_mskirm_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_mskirm_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_mskirm_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_mskirm_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_spear_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_spear_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_spear_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_spear_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_xbow_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_xbow_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_xbow_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_praet_xbow_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_principes_archer_blue": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_archer_green": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_archer_grey": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_archer_red": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_gun_blue": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_gun_green": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_gun_grey": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_gun_red": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_halberd_blue": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_halberd_green": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_halberd_grey": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_halberd_red": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_hcav_blue": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_hcav_green": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_hcav_grey": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_hcav_red": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_inf_blue": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_inf_green": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_inf_grey": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_inf_red": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_lcav_blue": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_lcav_green": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_lcav_grey": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_lcav_red": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_mskirm_blue": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_mskirm_green": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_mskirm_grey": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_mskirm_red": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_spear_blue": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_spear_green": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_spear_grey": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_spear_red": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_xbow_blue": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_xbow_green": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_xbow_grey": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_principes_xbow_red": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"leg_triarii_archer_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_archer_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_archer_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_archer_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_gun_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_gun_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_gun_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_gun_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_halberd_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_halberd_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_halberd_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_halberd_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_hcav_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_hcav_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_hcav_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_hcav_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_inf_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_inf_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_inf_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_inf_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_lcav_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_lcav_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_lcav_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_lcav_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_mskirm_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_mskirm_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_mskirm_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_mskirm_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_spear_blue": {
+"armour": "scaled",
+"helmet": "half",
+"unsure": true
+},
+"leg_triarii_spear_green": {
+"armour": "scaled",
+"helmet": "half",
+"unsure": true
+},
+"leg_triarii_spear_grey": {
+"armour": "scaled",
+"helmet": "half",
+"unsure": true
+},
+"leg_triarii_spear_red": {
+"armour": "scaled",
+"helmet": "half",
+"unsure": true
+},
+"leg_triarii_xbow_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_xbow_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_xbow_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_triarii_xbow_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_archer_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_archer_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_archer_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_archer_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_gun_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_gun_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_gun_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_gun_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_halberd_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_halberd_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_halberd_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_halberd_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_hcav_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_hcav_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_hcav_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_hcav_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_inf_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_inf_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_inf_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_inf_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_lcav_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_lcav_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_lcav_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_lcav_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_mskirm_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_mskirm_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_mskirm_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_mskirm_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_spear_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_spear_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_spear_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_spear_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_xbow_blue": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_xbow_green": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_xbow_grey": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_urban_xbow_red": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"leg_watch_archer_blue": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_archer_green": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_archer_grey": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_archer_red": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_gun_blue": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_gun_green": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_gun_grey": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_gun_red": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_halberd_blue": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_halberd_green": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_halberd_grey": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_halberd_red": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_hcav_blue": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_hcav_green": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_hcav_grey": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_hcav_red": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_inf_blue": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_inf_green": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_inf_grey": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_inf_red": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_lcav_blue": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_lcav_green": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_lcav_grey": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_lcav_red": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_mskirm_blue": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_mskirm_green": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_mskirm_grey": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_mskirm_red": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_spear_blue": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_spear_green": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_spear_grey": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_spear_red": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_xbow_blue": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_xbow_green": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_xbow_grey": {
+"armour": "none",
+"helmet": "half"
+},
+"leg_watch_xbow_red": {
+"armour": "none",
+"helmet": "half"
+},
+"ll_asnauri": {
+"armour": "chainmail",
+"helmet": "cap"
+},
+"ll_don_udal_foot": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"ll_dorobant2": {
+"armour": "none",
+"helmet": "cap"
+},
+"ll_dragoons_new": {
+"armour": "leather",
+"helmet": "cap"
+},
+"ll_finnish_hackapelittas": {
+"armour": "leather",
+"helmet": "cap"
+},
+"ll_halberdier_1550": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"ll_hayduk_valah": {
+"armour": "none",
+"helmet": "cap"
+},
+"ll_king_musketir": {
+"armour": "none",
+"helmet": "cap"
+},
+"ll_king_musketir_cav": {
+"armour": "none",
+"helmet": "cap"
+},
+"ll_king_musketir_foot": {
+"armour": "none",
+"helmet": "cap"
+},
+"ll_king_musketir_pike": {
+"armour": "none",
+"helmet": "cap"
+},
+"ll_kirasir_new": {
+"armour": "leather",
+"helmet": "cap"
+},
+"ll_kozak_kon": {
+"armour": "none",
+"helmet": "cap"
+},
+"ll_kozak_peh": {
+"armour": "none",
+"helmet": "cap"
+},
+"ll_lancer": {
+"armour": "leather",
+"helmet": "full"
+},
+"ll_landsknehts1550_halberd": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"ll_late_reiters4": {
+"armour": "leather",
+"helmet": "half"
+},
+"ll_mtielebi": {
+"armour": "chainmail",
+"helmet": "cap"
+},
+"ll_musketir_kmz_aztecs": {
+"armour": "none",
+"helmet": "cap"
+},
+"ll_musketir_kmz_bavaria": {
+"armour": "none",
+"helmet": "cap"
+},
+"ll_musketir_kmz_denmark": {
+"armour": "none",
+"helmet": "cap"
+},
+"ll_musketir_kmz_england": {
+"armour": "none",
+"helmet": "cap"
+},
+"ll_musketir_kmz_france": {
+"armour": "none",
+"helmet": "cap"
+},
+"ll_musketir_kmz_hre": {
+"armour": "none",
+"helmet": "cap"
+},
+"ll_musketir_kmz_milan": {
+"armour": "none",
+"helmet": "cap"
+},
+"ll_musketir_kmz_portugal": {
+"armour": "none",
+"helmet": "cap"
+},
+"ll_musketir_kmz_savoia": {
+"armour": "none",
+"helmet": "cap"
+},
+"ll_musketir_kmz_spain": {
+"armour": "none",
+"helmet": "cap"
+},
+"ll_musketir_kmz_venice": {
+"armour": "none",
+"helmet": "cap"
+},
+"ll_pischalnik_new": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"ll_reiterk_new": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"ll_reiterp_new": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"ll_rokis_spa": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"ll_shubosnebi": {
+"armour": "none",
+"helmet": "cap"
+},
+"ll_storozhs_foot": {
+"armour": "none",
+"helmet": "cap"
+},
+"ll_voiniki": {
+"armour": "none",
+"helmet": "cap"
+},
+"longbeards_axemens_ug0": {
+"armour": "scaled",
+"helmet": "half"
+},
+"longbeards_axemens_ug1": {
+"armour": "scaled",
+"helmet": "half"
+},
+"longbeards_axemens_ug2": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"longbeards_axemens_ug3": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"longbeards_warriors_ug0": {
+"armour": "scaled",
+"helmet": "half"
+},
+"longbeards_warriors_ug1": {
+"armour": "scaled",
+"helmet": "half"
+},
+"longbeards_warriors_ug2": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"longbeards_warriors_ug3": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"maspear": {
+"armour": "scaled",
+"helmet": "full"
+},
+"mattocks_iron": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_abrazanim_halberdiers": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_abrazanim_halberdiers_upg": {
+"armour": "plate",
+"helmet": "full"
+},
+"me_angmar_troll2": {
+"armour": "plate",
+"helmet": "full"
+},
+"me_angmarim_archer": {
+"armour": "leather",
+"helmet": "full"
+},
+"me_angmarim_archer_upg": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"me_angmarim_archer_upg2": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"me_angmarim_pikes": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"me_angmarim_pikes_upg": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_angmarim_pikes_upg2": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_angmarim_warrior": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"me_angmarim_warrior_upg1": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_angmarim_warrior_upg2": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_avari_gladeguard": {
+"armour": "plate",
+"helmet": "full"
+},
+"me_avari_horselords": {
+"armour": "plate",
+"helmet": "full"
+},
+"me_avari_stalkers": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_balchoth_spears": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_balchoth_spears_upg": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_battle_trolls": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"me_black_numenorians_upg": {
+"armour": "plate",
+"helmet": "full"
+},
+"me_bows_rath": {
+"armour": "scaled",
+"helmet": "none"
+},
+"me_bows_rath_upg": {
+"armour": "lamellar",
+"helmet": "none"
+},
+"me_calenardhon_knight": {
+"armour": "plate",
+"helmet": "full"
+},
+"me_cave_troll_drummers": {
+"armour": "none",
+"helmet": "none"
+},
+"me_cleavers": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_conscripts": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_court_knights_unupgraded": {
+"armour": "plate",
+"helmet": "full",
+"unsure": true
+},
+"me_court_paladins_unupgraded": {
+"armour": "advplate",
+"helmet": "advanced"
+},
+"me_court_paladins_upgraded2": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_crag_blunt": {
+"armour": "none",
+"helmet": "none"
+},
+"me_crag_blunt_upg": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_crag_dual": {
+"armour": "none",
+"helmet": "none"
+},
+"me_crag_dual_upg": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_crag_goblin_axes": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_crag_goblin_axes_upg": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_crag_goblin_dual": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_crag_goblin_dual_upg": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_crag_goblin_slingers": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_crag_goblin_slingers_upg": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_crag_goblin_spears": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_crag_goblin_spears_upg": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_crag_orc_berserkers": {
+"armour": "lamellar",
+"helmet": "none"
+},
+"me_crag_orc_berserkers_upg_dourhands": {
+"armour": "halfplate",
+"helmet": "none"
+},
+"me_crag_orc_blunt_upg_dourhands": {
+"armour": "lamellar",
+"helmet": "none"
+},
+"me_crag_orc_javs": {
+"armour": "lamellar",
+"helmet": "none"
+},
+"me_crag_orc_javs_upg_dourhands": {
+"armour": "lamellar",
+"helmet": "none"
+},
+"me_crag_skirmishers": {
+"armour": "none",
+"helmet": "none"
+},
+"me_crag_skirmishers_upg": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_crag_slingers": {
+"armour": "none",
+"helmet": "none"
+},
+"me_crag_slingers_upg": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_crag_warg_riders": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_crag_warg_riders_upg": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_crag_wargwarrior": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_crag_wargwarrior_upg": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_crossbow_bros": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_dale_paladin": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_darkhun_warcarvers": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_daruk_khazarn": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_dismounted_numenorians": {
+"armour": "plate",
+"helmet": "full"
+},
+"me_dorwin_maa200": {
+"armour": "scaled",
+"helmet": "cap",
+"unsure": true
+},
+"me_dorwin_maa201": {
+"armour": "scaled",
+"helmet": "cap",
+"unsure": true
+},
+"me_dorwin_maa51": {
+"armour": "scaled",
+"helmet": "cap"
+},
+"me_dorwin_maa52": {
+"armour": "scaled",
+"helmet": "cap"
+},
+"me_dreadguard": {
+"armour": "plate",
+"helmet": "advanced"
+},
+"me_east_mark_axemen": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"me_east_mark_axemen_upg2": {
+"armour": "lamellar",
+"helmet": "half",
+"unsure": true
+},
+"me_elephant_crew3": {
+"armour": "none",
+"helmet": "none",
+"unsure": true
+},
+"me_elvellyn_hammerguard": {
+"armour": "advplate",
+"helmet": "advanced"
+},
+"me_elvellyn_marksmen": {
+"armour": "plate",
+"helmet": "full"
+},
+"me_elvellyn_spears": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_elvellyn_swords": {
+"armour": "plate",
+"helmet": "full"
+},
+"me_ened_heavy_bows": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_ened_heavy_horse": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_enedwaith_chariots": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_eorlingas": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_eorlingas_upg": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_ered_high_bow": {
+"armour": "chainmail",
+"helmet": "cap"
+},
+"me_ered_high_bow_upg": {
+"armour": "scaled",
+"helmet": "cap"
+},
+"me_ered_low_axes": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"me_ered_low_axes_upg": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_ered_luin_marksmen": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_ered_luin_marksmen_upg": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"me_eriador_sword_unupg": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"me_erphin_en_taur": {
+"armour": "scaled",
+"helmet": "cap",
+"unsure": true
+},
+"me_erphin_en_taur_riders": {
+"armour": "scaled",
+"helmet": "cap"
+},
+"me_fold_riders": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_framsguard2": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_gelion_horse_archers": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_ghash_rider_upg0": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_ghash_rider_upg1": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"me_gorgoroth_beast_riders": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_gunda_orc_prowler_upg": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_gundabad_axe": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_gundabad_blackshield_warg": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_gundabad_bow": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_gundabad_halberd": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_gundabad_pale_uruk_bow_new": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_gundabad_pale_uruk_bow_new2": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_gundabad_pale_uruk_bow_new3": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_gundabad_pale_uruk_glaives_new": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_gundabad_pale_uruk_glaives_new2": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_gundabad_pale_uruk_glaives_new3": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_gundabad_pale_uruk_spears_new": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_gundabad_pale_uruk_spears_new2": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_gundabad_pale_uruk_spears_new3": {
+"armour": "plate",
+"helmet": "full"
+},
+"me_gundabad_spear": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_half_men2": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_half_men_elite": {
+"armour": "scaled",
+"helmet": "none",
+"unsure": true
+},
+"me_heavy_uruk_spears": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_heavy_uruk_spears_upg": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"me_heavy_uruk_spears_upg1": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"me_heavy_uruk_sword": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_heavy_uruk_sword_upg": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"me_heavy_uruk_warg": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_heavy_uruk_warg1": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"me_helmingas": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_isengard_battle_trolls": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_isengard_half_troll": {
+"armour": "none",
+"helmet": "none"
+},
+"me_isenmach_axemen": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_isenmach_axemen_upg": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_khand_assassins": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_khand_bros_archers": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_khand_bros_archers_upg2": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_khand_bros_axemen": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_khand_bros_axemen_upg2": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_khand_bros_lancers": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_khand_bros_lancers_upg2": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_khand_bros_shield": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_khand_bros_swordsmen": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_khand_bros_swordsmen_upg2": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_khand_elite_archers": {
+"armour": "leather",
+"helmet": "full"
+},
+"me_khand_elite_archers_upg": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"me_khand_elite_lancers": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_khand_horde_ug0": {
+"armour": "none",
+"helmet": "full"
+},
+"me_khand_horde_ug1": {
+"armour": "leather",
+"helmet": "full"
+},
+"me_khand_horse_archers": {
+"armour": "leather",
+"helmet": "full"
+},
+"me_khand_household_axe": {
+"armour": "scaled",
+"helmet": "full",
+"unsure": true
+},
+"me_khand_household_warblades": {
+"armour": "scaled",
+"helmet": "full",
+"unsure": true
+},
+"me_khand_noble_warblades": {
+"armour": "leather",
+"helmet": "full"
+},
+"me_khand_noble_warblades_upg": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"me_khand_nobles_mounted": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_khand_windriders": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_kholad_emberguard": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_liadan_billmen": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_lorien_horsearcher": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_lorien_horsearcher_upg": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_lorien_horsearcher_upg2": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_lurtz_guards": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_meduseld": {
+"armour": "plate",
+"helmet": "full"
+},
+"me_melkors_chosen": {
+"armour": "advplate",
+"helmet": "advanced"
+},
+"me_militia": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_militia_upg": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_mirkwood_arior_archers": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_mirkwood_arior_axemen": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_mirkwood_arior_axemen_upg": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_mirkwood_fwardens_axe": {
+"armour": "chainmail",
+"helmet": "cap"
+},
+"me_mirkwood_fwardens_spear": {
+"armour": "chainmail",
+"helmet": "cap"
+},
+"me_mirkwood_heavy_archers_upg": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_mirkwood_heavy_spearmen_upg": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_mirkwood_heavy_swordsmen": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_mirkwood_heavy_swordsmen_upg": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_mirkwood_marchwardens_upg": {
+"armour": "chainmail",
+"helmet": "cap"
+},
+"me_mirkwood_nobles": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_mirkwood_nobles_upg": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_morannon_dual": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_morannon_guard_upg": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_morannon_halberd": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_morannon_sword": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_mordor_orcs": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_mordor_orcs_dual": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_mordor_orcs_dual_upg": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_mordor_orcs_upg": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_mordor_scouts": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_mordor_uruk_archers": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_mordor_uruk_halberd": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_mordor_uruk_spears": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_mordor_uruks": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_mordor_uruks_wargs": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_morgul_bows": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_morgul_mauler": {
+"armour": "plate",
+"helmet": "full"
+},
+"me_morgul_uruks": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_morholt_chosen": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_mounted_castellans": {
+"armour": "plate",
+"helmet": "full"
+},
+"me_muhad_berk": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_nandor_glade_riders": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_nandor_gladeguard": {
+"armour": "leather",
+"helmet": "cap",
+"unsure": true
+},
+"me_naru_house_guard_divi": {
+"armour": "halfplate",
+"helmet": "advanced"
+},
+"me_naru_royal_knights": {
+"armour": "plate",
+"helmet": "advanced"
+},
+"me_nazg_champion": {
+"armour": "chainmail",
+"helmet": "full",
+"unsure": true
+},
+"me_nazg_hai": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_nogrod_elite_axemen": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_nogrod_elite_axemen_upg": {
+"armour": "plate",
+"helmet": "full"
+},
+"me_orc_archers": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_orc_avenger": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_orc_band": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_orc_band_upg": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_orc_key_band_upg0": {
+"armour": "leather",
+"helmet": "half"
+},
+"me_orc_key_raider_upg0": {
+"armour": "leather",
+"helmet": "half"
+},
+"me_orc_maulers": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_orc_prowler": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_orcbane": {
+"armour": "scaled",
+"helmet": "none"
+},
+"me_orcbane_spear": {
+"armour": "scaled",
+"helmet": "none"
+},
+"me_orcbane_spear_upg": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_orcbane_spear_upg1": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_orcbane_upg": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_orcbane_upg1": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_orop_chosen_upg2": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"me_orthanc_axe_guard": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"me_orthanc_bow_guard": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_palace_guard_upg": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_palace_guard_upg2": {
+"armour": "advplate",
+"helmet": "advanced"
+},
+"me_raider_javelins": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_raider_melee": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_regent_axeguard": {
+"armour": "leather",
+"helmet": "half"
+},
+"me_regent_axeguard_upg": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"me_regent_bowguard": {
+"armour": "leather",
+"helmet": "half"
+},
+"me_regent_spearguard": {
+"armour": "leather",
+"helmet": "half"
+},
+"me_rhalkhun_dragonpikes": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_rhudaur_axes_ug1": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_rhudaur_axethrower": {
+"armour": "leather",
+"helmet": "half"
+},
+"me_rhudaur_axethrower_upg1": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"me_rhudaur_axethrower_upg2": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_rhudaur_hillmen": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_rhudaur_hillmen_upg": {
+"armour": "leather",
+"helmet": "half"
+},
+"me_rhudaur_huscarl": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"me_rhudaur_huscarles_armo": {
+"armour": "leather",
+"helmet": "half"
+},
+"me_rhudaur_huscarles_armo_upg": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"me_rhudaur_huscarles_armo_upg2": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"me_rhudaur_light": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_rhudaur_light2": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_rhudaur_spear": {
+"armour": "plate",
+"helmet": "advanced"
+},
+"me_rhudaur_spearmen": {
+"armour": "leather",
+"helmet": "half"
+},
+"me_rhudaur_spearmen_upg1": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"me_rhudaur_spearmen_upg2": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_rhun_bg": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_rhun_bg_upg": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_rhun_bowmen": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_rhun_bowmen_upg": {
+"armour": "leather",
+"helmet": "half"
+},
+"me_rhun_cataphract_3": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_rhun_cataphract_4": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_rhun_dw_shields": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_rhun_dw_shields_upg": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_rhun_elitespear": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_rhun_flag_rim_1": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_rhun_flag_rim_2": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_rhun_halberdier": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_rhun_halberdier_upg": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_rhun_naptha": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_rhun_spears": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_rhun_spears_upg": {
+"armour": "leather",
+"helmet": "half"
+},
+"me_rhun_warriors": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_rhun_warriors_upg": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_rhunca": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_rhunca_upg": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_rhuncr_upg": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_rhundv": {
+"armour": "leather",
+"helmet": "half"
+},
+"me_rhunea": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_rhunea_upg": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_rhunec": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_rhunec_upg": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_rhunei": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_rhunei_upg": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_rhunel": {
+"armour": "scaled",
+"helmet": "cap"
+},
+"me_rhunel_upg": {
+"armour": "scaled",
+"helmet": "cap"
+},
+"me_rhunha": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_rhunha_upg": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_rhunka": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_rhunka_upg": {
+"armour": "halfplate",
+"helmet": "advanced"
+},
+"me_rhunmg": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_rhunmg_upg": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_rhunpi": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_rhunpi_upg": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_rhunsw": {
+"armour": "scaled",
+"helmet": "cap",
+"unsure": true
+},
+"me_rhunvr": {
+"armour": "leather",
+"helmet": "half"
+},
+"me_rk_marksmen_unupg": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"me_rohan_archers": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"me_rohan_archers_upg": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_rohan_dwarves": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_rohan_heavy_spearmen": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"me_rohan_heavy_spearmen_upg": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"me_rohan_mounted_archers_upg": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_rohan_mounted_axe": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_rohan_mounted_heavy_archers_upg": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"me_rohan_riddermark_axe": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_rohan_riddermark_ridders": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_rohan_rider_upg": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"me_rohan_royal_cav": {
+"armour": "plate",
+"helmet": "full"
+},
+"me_rohan_royal_spearmen": {
+"armour": "lamellar",
+"helmet": "full",
+"unsure": true
+},
+"me_rohan_swordsmen": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_rohan_swordsmen_upg": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_rohirrim_archers": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"me_rohirrim_riders_upg": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_saralainn": {
+"armour": "leather",
+"helmet": "full"
+},
+"me_sauron_bg": {
+"armour": "plate",
+"helmet": "advanced"
+},
+"me_scout_uruk_archers": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"me_scout_uruk_archers_upg": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_shadowknights": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_silvan_archer": {
+"armour": "none",
+"helmet": "cap"
+},
+"me_silvan_archer_upg": {
+"armour": "none",
+"helmet": "cap"
+},
+"me_silvan_axe": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"me_silvan_marchwardens": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_silvan_mounted_archers": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_silvan_spear": {
+"armour": "none",
+"helmet": "none"
+},
+"me_silver_swan_guard_gaw": {
+"armour": "plate",
+"helmet": "advanced"
+},
+"me_snaga_band": {
+"armour": "none",
+"helmet": "none"
+},
+"me_snaga_band_upg": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_snow_trolls": {
+"armour": "none",
+"helmet": "half"
+},
+"me_snow_trolls_mount": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_snoworc_axe": {
+"armour": "scaled",
+"helmet": "cap"
+},
+"me_snoworc_axe_upg": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"me_snoworc_bow": {
+"armour": "chainmail",
+"helmet": "cap"
+},
+"me_snoworc_bow_upg": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"me_snoworc_spear": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"me_snoworc_spear_upg": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"me_southron_archers": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_southron_lancers": {
+"armour": "scaled",
+"helmet": "cap"
+},
+"me_southron_pikemen": {
+"armour": "scaled",
+"helmet": "cap"
+},
+"me_southron_spearmen": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_spearmens": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"me_spearmens_upg": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_spears_rath": {
+"armour": "scaled",
+"helmet": "none"
+},
+"me_spears_rath_upg": {
+"armour": "lamellar",
+"helmet": "none"
+},
+"me_stag_riders": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_stag_riders2": {
+"armour": "chainmail",
+"helmet": "cap"
+},
+"me_stag_riders_upg": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_swords_rath": {
+"armour": "scaled",
+"helmet": "none"
+},
+"me_swords_rath_upg": {
+"armour": "lamellar",
+"helmet": "none"
+},
+"me_teraig_halberd": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"me_teraig_halberd_upg1": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_teraig_halberd_upg2": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_teraig_slinger": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"me_teraig_slingers_upg1": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_teraig_slingers_upg2": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_teraig_sword": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"me_teraig_sword_upg1": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_teraig_sword_upg2": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_territorial_swordsmen_upg0": {
+"armour": "leather",
+"helmet": "half"
+},
+"me_territorial_swordsmen_upg1": {
+"armour": "leather",
+"helmet": "half"
+},
+"me_territorial_swordsmen_upg2": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"me_territorial_swordsmen_upg3": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"me_thulkar_ironbound": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_troll_drummers": {
+"armour": "none",
+"helmet": "none"
+},
+"me_umbar_pikes": {
+"armour": "scaled",
+"helmet": "advanced"
+},
+"me_uruk_berserkers": {
+"armour": "none",
+"helmet": "none"
+},
+"me_uruk_berserkers_upg": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_uruk_berserkers_upg3": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_uruk_crossbow": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_uruk_crossbow_upg": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"me_uruk_halberd": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_uruk_halberd_upg": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"me_uruk_scout_sword": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_uruk_scout_sword_upg": {
+"armour": "scaled",
+"helmet": "half"
+},
+"me_variag_archer": {
+"armour": "none",
+"helmet": "cap"
+},
+"me_variag_cavalry": {
+"armour": "scaled",
+"helmet": "full",
+"unsure": true
+},
+"me_variag_spear": {
+"armour": "none",
+"helmet": "cap"
+},
+"me_warg_riders": {
+"armour": "leather",
+"helmet": "none"
+},
+"me_warg_riders_upg": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_warg_riders_upg1": {
+"armour": "chainmail",
+"helmet": "cap",
+"unsure": true
+},
+"me_witch_realm_defenders": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_witch_realm_defenders_unupg": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"me_witch_realm_defenders_upg": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_witch_realm_inq": {
+"armour": "plate",
+"helmet": "full"
+},
+"me_witch_realm_marauders": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_witch_realm_marauders_unupg": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"me_witch_realm_marauders_upg": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_wolfaxe": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_wolfaxe_upg": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_wolfaxe_upg1": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_wolfaxe_upg2": {
+"armour": "plate",
+"helmet": "full"
+},
+"me_wolffang_upg1": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_wolfjav": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"me_wolfjav_upg0": {
+"armour": "scaled",
+"helmet": "full"
+},
+"me_wolfjav_upg1": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_wolfjav_upg2": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"me_wolfpike_upg1": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"me_woodland_hunters": {
+"armour": "leather",
+"helmet": "cap"
+},
+"me_woodland_warriors": {
+"armour": "none",
+"helmet": "none"
+},
+"me_zaghur_hammerlance": {
+"armour": "plate",
+"helmet": "full"
+},
+"me_zarkhura_fangs": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"medm_armored_sergeant9": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"medm_armored_swordsmen_ugp": {
+"armour": "scaled",
+"helmet": "half"
+},
+"medm_dismounted_feudal_knight9": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"medm_dismounted_mailed_knights9": {
+"armour": "scaled",
+"helmet": "full"
+},
+"medm_hobilars": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"medm_light_men_at_armn": {
+"armour": "none",
+"helmet": "half"
+},
+"medm_longbowmen": {
+"armour": "none",
+"helmet": "cap"
+},
+"medm_mounted_sergeatnw": {
+"armour": "chainmail",
+"helmet": "half",
+"unsure": true
+},
+"medm_nspear_milit16": {
+"armour": "none",
+"helmet": "half"
+},
+"medm_peasant_archers": {
+"armour": "none",
+"helmet": "half"
+},
+"medm_prussian_archers": {
+"armour": "leather",
+"helmet": "half"
+},
+"medm_sergeant_infantr26": {
+"armour": "leather",
+"helmet": "half"
+},
+"medm_sergeant_spearmen": {
+"armour": "leather",
+"helmet": "half"
+},
+"menobone": {
+"armour": "none",
+"helmet": "cap"
+},
+"merc_cuirassiers": {
+"armour": "plate",
+"helmet": "full"
+},
+"merchants": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"militia": {
+"armour": "leather",
+"helmet": "half"
+},
+"mirkwood_fwardens": {
+"armour": "chainmail",
+"helmet": "cap"
+},
+"mirkwood_nobles": {
+"armour": "leather",
+"helmet": "half"
+},
+"mirkwood_ranger": {
+"armour": "leather",
+"helmet": "cap"
+},
+"morannon_guard": {
+"armour": "scaled",
+"helmet": "full"
+},
+"mordor_archers": {
+"armour": "scaled",
+"helmet": "none"
+},
+"mordor_archers_upg": {
+"armour": "scaled",
+"helmet": "none"
+},
+"mordor_ballista_crew": {
+"armour": "scaled",
+"helmet": "none"
+},
+"mordor_catapult_crew": {
+"armour": "leather",
+"helmet": "none"
+},
+"mordor_halberd": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"mordor_orcs": {
+"armour": "scaled",
+"helmet": "none"
+},
+"mordor_orcs_upg": {
+"armour": "scaled",
+"helmet": "half"
+},
+"mordor_scouts": {
+"armour": "leather",
+"helmet": "none"
+},
+"mordor_uruks": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"morgul_uruks": {
+"armour": "scaled",
+"helmet": "full"
+},
+"mountain_trolls": {
+"armour": "leather",
+"helmet": "none"
+},
+"mounted_nazgul": {
+"armour": "leather",
+"helmet": "cap",
+"unsure": true
+},
+"mtd_dorwin_maa215": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"mtd_dorwin_maa215_upg": {
+"armour": "scaled",
+"helmet": "full"
+},
+"mummy": {
+"armour": "scaled",
+"helmet": "cap"
+},
+"naffatun": {
+"armour": "scaled",
+"helmet": "half"
+},
+"nazgul": {
+"armour": "leather",
+"helmet": "cap",
+"unsure": true
+},
+"noble_pikemen": {
+"armour": "plate",
+"helmet": "full"
+},
+"noble_pikemen_ug1": {
+"armour": "plate",
+"helmet": "full"
+},
+"noble_spearmen": {
+"armour": "lamellar",
+"helmet": "advanced"
+},
+"noble_spearmen_ug1": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"norse_dwarfs_crossbows": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"norse_dwarfs_warriors": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"oc_dawnguard_bow": {
+"armour": "scaled",
+"helmet": "full"
+},
+"oc_dawnguard_gun": {
+"armour": "scaled",
+"helmet": "full"
+},
+"oc_dawnguard_halb": {
+"armour": "scaled",
+"helmet": "full"
+},
+"oc_dawnguard_knights": {
+"armour": "scaled",
+"helmet": "full"
+},
+"oc_dawnguard_lcav": {
+"armour": "scaled",
+"helmet": "full"
+},
+"oc_dawnguard_spear": {
+"armour": "scaled",
+"helmet": "full"
+},
+"oc_dawnguard_twoh": {
+"armour": "scaled",
+"helmet": "full"
+},
+"oc_hospitaller_bow": {
+"armour": "scaled",
+"helmet": "half"
+},
+"oc_hospitaller_dism": {
+"armour": "scaled",
+"helmet": "full"
+},
+"oc_hospitaller_gun": {
+"armour": "scaled",
+"helmet": "half"
+},
+"oc_hospitaller_halb": {
+"armour": "scaled",
+"helmet": "full"
+},
+"oc_hospitaller_knights": {
+"armour": "scaled",
+"helmet": "full"
+},
+"oc_hospitaller_lcav": {
+"armour": "scaled",
+"helmet": "half"
+},
+"oc_hospitaller_spear": {
+"armour": "scaled",
+"helmet": "half"
+},
+"oc_hospitaller_sword": {
+"armour": "scaled",
+"helmet": "half"
+},
+"oc_hospitaller_twoh": {
+"armour": "scaled",
+"helmet": "full"
+},
+"oc_hospitaller_xbow": {
+"armour": "scaled",
+"helmet": "full"
+},
+"oc_hunters_gun": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"oc_hunters_halb": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"oc_hunters_spear": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"oc_hunters_twoh": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"oc_hunters_xbow": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"oc_lazarus_bow": {
+"armour": "scaled",
+"helmet": "full"
+},
+"oc_lazarus_gun": {
+"armour": "scaled",
+"helmet": "full"
+},
+"oc_lazarus_lcav": {
+"armour": "scaled",
+"helmet": "full"
+},
+"oc_lazarus_xbow": {
+"armour": "scaled",
+"helmet": "full"
+},
+"oc_livonian_bow": {
+"armour": "leather",
+"helmet": "full"
+},
+"oc_livonian_lcav": {
+"armour": "leather",
+"helmet": "full"
+},
+"oc_livonian_spear": {
+"armour": "leather",
+"helmet": "full"
+},
+"oc_livonian_sword": {
+"armour": "leather",
+"helmet": "full"
+},
+"oc_montesa_bow": {
+"armour": "scaled",
+"helmet": "half"
+},
+"oc_montesa_gun": {
+"armour": "scaled",
+"helmet": "half"
+},
+"oc_montesa_halb": {
+"armour": "scaled",
+"helmet": "half"
+},
+"oc_montesa_knights": {
+"armour": "scaled",
+"helmet": "half"
+},
+"oc_montesa_lcav": {
+"armour": "scaled",
+"helmet": "half"
+},
+"oc_montesa_spear": {
+"armour": "scaled",
+"helmet": "half"
+},
+"oc_montesa_twoh": {
+"armour": "scaled",
+"helmet": "half"
+},
+"oc_montesa_xbow": {
+"armour": "scaled",
+"helmet": "half"
+},
+"oc_oathkeepers_bow": {
+"armour": "plate",
+"helmet": "full"
+},
+"oc_oathkeepers_gun": {
+"armour": "plate",
+"helmet": "full"
+},
+"oc_oathkeepers_halb": {
+"armour": "plate",
+"helmet": "full"
+},
+"oc_oathkeepers_lcav": {
+"armour": "plate",
+"helmet": "full"
+},
+"oc_oathkeepers_spear": {
+"armour": "plate",
+"helmet": "full"
+},
+"oc_oathkeepers_twoh": {
+"armour": "plate",
+"helmet": "full"
+},
+"oc_redcross_bow": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"oc_redcross_dism": {
+"armour": "plate",
+"helmet": "full"
+},
+"oc_redcross_gun": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"oc_redcross_halb": {
+"armour": "plate",
+"helmet": "full"
+},
+"oc_redcross_knights": {
+"armour": "plate",
+"helmet": "full"
+},
+"oc_redcross_lcav": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"oc_redcross_spear": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"oc_redcross_sword": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"oc_redcross_xbow": {
+"armour": "plate",
+"helmet": "full"
+},
+"oc_santiago_bow": {
+"armour": "scaled",
+"helmet": "half"
+},
+"oc_santiago_gun": {
+"armour": "scaled",
+"helmet": "half"
+},
+"oc_santiago_halb": {
+"armour": "scaled",
+"helmet": "full"
+},
+"oc_santiago_halb_1": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"oc_santiago_halb_2": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"oc_santiago_lcav": {
+"armour": "scaled",
+"helmet": "half"
+},
+"oc_santiago_sword": {
+"armour": "scaled",
+"helmet": "half"
+},
+"oc_santiago_twoh": {
+"armour": "scaled",
+"helmet": "full"
+},
+"oc_santiago_twoh_1": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"oc_santiago_twoh_2": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"oc_santiago_xbow": {
+"armour": "scaled",
+"helmet": "full"
+},
+"oc_santiago_xbow_1": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"oc_santiago_xbow_2": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"oc_templar_bow": {
+"armour": "leather",
+"helmet": "half"
+},
+"oc_templar_gun": {
+"armour": "leather",
+"helmet": "half"
+},
+"oc_templar_halb": {
+"armour": "scaled",
+"helmet": "full"
+},
+"oc_templar_lcav": {
+"armour": "leather",
+"helmet": "half"
+},
+"oc_templar_spear": {
+"armour": "leather",
+"helmet": "half"
+},
+"oc_templar_twoh": {
+"armour": "scaled",
+"helmet": "full"
+},
+"oc_templar_xbow": {
+"armour": "scaled",
+"helmet": "full"
+},
+"om_lazarus_dism_0": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"om_lazarus_halb_0": {
+"armour": "plate",
+"helmet": "full"
+},
+"om_lazarus_spear_0": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"om_lazarus_sword_0": {
+"armour": "scaled",
+"helmet": "full"
+},
+"om_lazarus_twoh_0": {
+"armour": "scaled",
+"helmet": "full"
+},
+"om_lazarus_twoh_1": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"om_lazarus_twoh_2": {
+"armour": "plate",
+"helmet": "full"
+},
+"om_livonian_dism_0": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"om_livonian_dism_1": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"om_livonian_gun_0": {
+"armour": "leather",
+"helmet": "full"
+},
+"om_livonian_gun_1": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"om_livonian_gun_2": {
+"armour": "scaled",
+"helmet": "full"
+},
+"om_livonian_halb_0": {
+"armour": "leather",
+"helmet": "full"
+},
+"om_livonian_halb_1": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"om_livonian_halb_2": {
+"armour": "scaled",
+"helmet": "full"
+},
+"om_livonian_knights_0": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"om_livonian_knights_1": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"om_livonian_twoh_0": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"om_livonian_twoh_1": {
+"armour": "plate",
+"helmet": "full"
+},
+"om_livonian_twoh_2": {
+"armour": "plate",
+"helmet": "full"
+},
+"om_montesa_dism_0": {
+"armour": "scaled",
+"helmet": "half"
+},
+"om_montesa_sword_0": {
+"armour": "scaled",
+"helmet": "half"
+},
+"om_redcross_twoh_0": {
+"armour": "plate",
+"helmet": "full"
+},
+"om_templar_dism_0": {
+"armour": "scaled",
+"helmet": "full"
+},
+"om_templar_knights_0": {
+"armour": "scaled",
+"helmet": "full"
+},
+"om_templar_sword_0": {
+"armour": "leather",
+"helmet": "half"
+},
+"om_templar_sword_1": {
+"armour": "scaled",
+"helmet": "half"
+},
+"om_teutonic_dism_0": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"om_teutonic_dism_1": {
+"armour": "plate",
+"helmet": "full"
+},
+"om_teutonic_gun_0": {
+"armour": "leather",
+"helmet": "full"
+},
+"om_teutonic_gun_1": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"om_teutonic_gun_2": {
+"armour": "scaled",
+"helmet": "full"
+},
+"om_teutonic_halb_0": {
+"armour": "leather",
+"helmet": "full"
+},
+"om_teutonic_halb_1": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"om_teutonic_halb_2": {
+"armour": "scaled",
+"helmet": "full"
+},
+"om_teutonic_knights_0": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"om_teutonic_knights_1": {
+"armour": "plate",
+"helmet": "full"
+},
+"om_teutonic_knights_2": {
+"armour": "plate",
+"helmet": "full"
+},
+"om_teutonic_lcav_0": {
+"armour": "scaled",
+"helmet": "half"
+},
+"om_teutonic_lcav_1": {
+"armour": "scaled",
+"helmet": "half"
+},
+"om_teutonic_spear_0": {
+"armour": "scaled",
+"helmet": "full"
+},
+"om_teutonic_spear_1": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"om_teutonic_sword_0": {
+"armour": "leather",
+"helmet": "full"
+},
+"om_teutonic_sword_1": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"om_teutonic_sword_2": {
+"armour": "scaled",
+"helmet": "full"
+},
+"om_teutonic_twoh_0": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"om_teutonic_twoh_1": {
+"armour": "plate",
+"helmet": "full"
+},
+"om_teutonic_twoh_2": {
+"armour": "plate",
+"helmet": "full"
+},
+"om_teutonic_xbow_0": {
+"armour": "scaled",
+"helmet": "full"
+},
+"orc_arrer": {
+"armour": "chainmail",
+"helmet": "none"
+},
+"orc_band": {
+"armour": "leather",
+"helmet": "none"
+},
+"orc_boyz": {
+"armour": "leather",
+"helmet": "none"
+},
+"orc_spear_boyz": {
+"armour": "leather",
+"helmet": "none"
+},
+"orcs_boar_boyz": {
+"armour": "leather",
+"helmet": "none"
+},
+"os_livonian_xbow_0": {
+"armour": "scaled",
+"helmet": "half"
+},
+"os_livonian_xbow_1": {
+"armour": "scaled",
+"helmet": "half"
+},
+"os_oathkeepers_xbow_0": {
+"armour": "plate",
+"helmet": "full"
+},
+"os_teutonic_bow_0": {
+"armour": "scaled",
+"helmet": "full"
+},
+"os_teutonic_bow_1": {
+"armour": "leather",
+"helmet": "full"
+},
+"outlaw_infantry": {
+"armour": "chainmail",
+"helmet": "none"
+},
+"peasants": {
+"armour": "none",
+"helmet": "cap"
+},
+"peasants_ug1": {
+"armour": "leather",
+"helmet": "cap"
+},
+"pirate_mhswd": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"pl_dismounted_armats": {
+"armour": "plate",
+"helmet": "full"
+},
+"pl_light_swordsmen": {
+"armour": "scaled",
+"helmet": "full"
+},
+"polish_knight": {
+"armour": "scaled",
+"helmet": "full"
+},
+"polish_knight_ug1": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"polish_noble": {
+"armour": "scaled",
+"helmet": "half"
+},
+"polish_noble_ug1": {
+"armour": "scaled",
+"helmet": "full"
+},
+"pomiestnaya": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"pospolite_halberds0": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"pospolite_halberds1": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"pospolite_halberds2": {
+"armour": "leather",
+"helmet": "full"
+},
+"pospolite_halberds3": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"pospolite_mounted_sw0": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"pospolite_mounted_sw1": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"pospolite_mounted_sw2": {
+"armour": "scaled",
+"helmet": "full"
+},
+"pospolite_mounted_sw3": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"pospolite_swords1": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"pospolite_swords2": {
+"armour": "scaled",
+"helmet": "full"
+},
+"pospolite_swords3": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"pr_bow0": {
+"armour": "scaled",
+"helmet": "half"
+},
+"pr_bow1": {
+"armour": "scaled",
+"helmet": "half"
+},
+"pr_polguard": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"pr_sword0": {
+"armour": "leather",
+"helmet": "half"
+},
+"pr_sword1": {
+"armour": "scaled",
+"helmet": "half"
+},
+"pr_sword2": {
+"armour": "scaled",
+"helmet": "half"
+},
+"privateer_hussars": {
+"armour": "none",
+"helmet": "cap"
+},
+"privateer_hussars_upg": {
+"armour": "none",
+"helmet": "cap"
+},
+"privateer_infantry": {
+"armour": "none",
+"helmet": "cap"
+},
+"privateer_infantry_upg": {
+"armour": "none",
+"helmet": "cap"
+},
+"prof_archers0": {
+"armour": "leather",
+"helmet": "full"
+},
+"prof_archers1": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prof_archers2": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prof_cavalry0": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prof_cavalry1": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prof_cavalry2": {
+"armour": "plate",
+"helmet": "full"
+},
+"prot_ahdath_militiaa_moors_halberd": {
+"armour": "chainmail",
+"helmet": "cap"
+},
+"prot_alan_aldary_cumans": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_alan_aldary_mongols": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_alan_druzhina_burtaov_turks": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_andalusian_infantr2_moors": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_andalusian_infantr2_moors_halberd": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_andalusian_infantr2_moors_pike": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_aor_armenian_axmen2_byzantium": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_aor_armenian_axmen_byzantium": {
+"armour": "none",
+"helmet": "cap"
+},
+"prot_armenian_archer5_pisa": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_armenian_jav_pisa": {
+"armour": "scaled",
+"helmet": "half",
+"unsure": true
+},
+"prot_armenian_militia_ug1_pisa_pike": {
+"armour": "chainmail",
+"helmet": "none"
+},
+"prot_armenian_militia_ug2_pisa": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_armenian_militia_ug2_pisa_halberd": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_armenian_militia_ug3_pisa": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_armenian_militia_ug3_pisa_halberd": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_armored_milieant9_portugal": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_armored_sergeant9_aragon": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_armored_sergeant9_denmark": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_armored_sergeant9_england": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_armored_sergeant9_france": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_armored_sergeant9_hre": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_armored_sergeant9_sicily": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_armored_swordsmen_ugp_england": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_aspatak_sergeants_pisa": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_baltic_archrmn1_lithuania": {
+"armour": "leather",
+"helmet": "none"
+},
+"prot_baltic_archrmn2_lithuania": {
+"armour": "leather",
+"helmet": "cap"
+},
+"prot_baltic_axearmen_lt1_lithuania": {
+"armour": "leather",
+"helmet": "cap"
+},
+"prot_baltic_axearmenew_lithuania": {
+"armour": "leather",
+"helmet": "cap"
+},
+"prot_baltic_ruthrmn2_lithuania": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_baltic_spearmen_lt1_lithuania": {
+"armour": "leather",
+"helmet": "cap"
+},
+"prot_baltic_spearmenew_lithuania": {
+"armour": "leather",
+"helmet": "cap"
+},
+"prot_bask_luchnik_toul": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_bask_luchnik_ug1_toul": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_bedouin_cavalr5_moors": {
+"armour": "none",
+"helmet": "cap"
+},
+"prot_billmen_ug1_england": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_billmen_ug2_england": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_border_horse_scotland": {
+"armour": "leather",
+"helmet": "none"
+},
+"prot_boyar_sonv_vlad": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_boyarv_vlad": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_brabansones_toul": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_brabansones_ug1_toul": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_bulgara2_spr_kwarezm_halberd": {
+"armour": "none",
+"helmet": "half"
+},
+"prot_bulgaran_hor2_kwarezm": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_bulgaran_hor_kwarezm": {
+"armour": "leather",
+"helmet": "cap"
+},
+"prot_bulgaran_spr_kwarezm_halberd": {
+"armour": "none",
+"helmet": "none"
+},
+"prot_bulgarian_brigands_kwarezm": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_byzant_guard_spearmen_byzantium": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"prot_byzant_guard_spearmen_ug1_byzantium": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"prot_caval_antioch_inf_jerusalem": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_crossbow_militia_france": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_crossbow_militia_hre": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_crossbow_militia_spain": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_crossbow_militia_ug1_france": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_crossbow_militia_ug1_hre": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_crossbow_militia_ug1_spain": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_cum_militia_cav_a_sw_ug0_timurids": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_cum_warinf_cumans": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_cuman_heavy_lancer2_cumans": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_cuman_heavy_lancers_cumans": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_cuman_heavy_lancers_cumans_halberd": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_cuman_heavy_lancers_cumans_pike": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_cuman_infntr_militia_ug0_cumans": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_cuman_infntr_militia_ug2_cumans": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_cuman_levyor_archera_ug0_cumans": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_desert_cavalry_moors": {
+"armour": "none",
+"helmet": "cap"
+},
+"prot_dism_tolouse_guard_toul": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_dismounted_arab_infanry_moors": {
+"armour": "chainmail",
+"helmet": "cap"
+},
+"prot_dismounted_druchima_ug1_vlad": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_dismounted_druchima_ugp_vlad": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_dismounted_druchima_vlad": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_dismounted_feudal_knight9_denmark": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_dismounted_feudal_knight9_france": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_dismounted_feudal_knight9_hre": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_dismounted_feudal_knight9_ptgl": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_dismounted_feudal_knight9_scotland": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_dismounted_hasha2_mongols": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_dismounted_heavy_lancer3_cumans": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_dismounted_jerusalem_knights4_jerusalem": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_dismounted_jerusalem_knights_jerusalem": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_dismounted_junior_druzhina_kievan_rus": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_dismounted_junior_druzhina_russia": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_dismounted_knights_of_santiago_spain": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_dismounted_knights_of_santiago_ug1_spain": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_dismounted_knights_of_santiago_ug2_spain": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_dismounted_mailed_knight26_denmark": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_dismounted_mailed_knight26_france": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_dismounted_mailed_knight26_hre": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_dismounted_mailed_knight26_hungary": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_dismounted_mailed_knight26_jerusalem": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_dismounted_mailed_knight26_portugal": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_dismounted_mailed_knight26_scotland": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_dismounted_mailed_knights9_denmark": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_dismounted_mailed_knights9_england": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_dismounted_mailed_knights9_france": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_dismounted_mailed_knights9_hre": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_dismounted_mailed_knights9_ptgl": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_dismounted_mailed_knights9_scotland": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_dismounted_mailed_knights9_spain": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_dismounted_sipahi_lancers2_mongols": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_dismounted_sipahi_lancers2_mongols_halberd": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_dismountev_boyar_sons_ug1_vlad": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_dismountev_boyar_sons_vlad": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_dismountev_dvor_ug1_vlad": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_dismountev_dvor_vlad": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_djuri_druz_cumans": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_dorse_archers_denmark": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_dorse_archers_ug1_denmark": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_dvov_cavalry_ug1_vlad": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_dvov_cavalry_vlad": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_ee_archer_militia_russia": {
+"armour": "leather",
+"helmet": "cap"
+},
+"prot_ee_archer_militia_ug1_russia": {
+"armour": "leather",
+"helmet": "none"
+},
+"prot_ee_archev_militia_ug1_vlad": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_ee_bodyg_caviti1_lithuania": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_ee_bodyguarv_vlad": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_ee_cavalry_militiv_ug1_vlad": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_ee_crossbow_militi1_kievan_rus": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_ee_crossbow_militi1_lithuania": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_ee_crossbow_militi1_russia": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_ee_crossbow_militia_nw1_kievan_rus": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_ee_crossbow_militia_nw1_lithuania": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_ee_crossbow_militia_nw1_russia": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_ee_noble_caviti1_lithuania": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_ee_peasant_archerv_vlad": {
+"armour": "none",
+"helmet": "cap"
+},
+"prot_ee_spear_caviti1_lithuania": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_ee_spear_militi1_lithuania_pike": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_ee_spear_militia_nw1_lithuania_pike": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_ee_speav_militia_ug1_vlad": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_ee_speav_militia_ug1_vlad_pike": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_ee_speav_militia_vlad": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_ee_speav_militia_vlad_pike": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_english_knights_ug1_england": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"prot_ere_arch_byzantium": {
+"armour": "none",
+"helmet": "cap"
+},
+"prot_ere_heavy_spearmen1_byzantium": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_ev_spearmen_ug1_vlad_halberd": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_ev_spearmen_vlad_halberd": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_frelsir_norway": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_gasmul2_byzantium": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_genoese_crossbow_militia3_portugal": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_georgian_bodygd_cavalryen_timurids": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_georgian_heavy_militia_ugp_pisa": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_georgian_hevium_swordsmen_timurids": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_georgian_khevum_swordsmen_timurids": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_georgian_litecv_cavalrye2_timurids": {
+"armour": "chainmail",
+"helmet": "half",
+"unsure": true
+},
+"prot_georgian_litecv_cavalryen_timurids": {
+"armour": "none",
+"helmet": "none"
+},
+"prot_georgian_medium_lancer2_timurids": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_georgian_metsik_archermen_timurids": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_georgian_monasp_archermen_timurids": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_georgian_svanin_archermen_timurids": {
+"armour": "leather",
+"helmet": "none"
+},
+"prot_granadine_lancer3_moors": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_greek_bodyguar4_byzantium": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_guard_pikemen_byzantium": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_guard_pikemen_byzantium_halberd": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_halberd_militia2_aragon": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_halberd_militia2_england": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_halberd_militia2_hre": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_halberd_militia2_scotland": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_halberd_militia2_sicily": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_halberd_militia2_spain": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_halberd_militia2_venice": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_hashamm_mongols": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_heavy_boyars_kievan_rus": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_heavy_boyars_russia": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_heavy_pike_militia_scotland": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_heavy_pike_militia_ug1_scotland": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_highland_spearmen_scotland": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_hirdmenn_norway": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_hobilars_england": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_hobilars_toul": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_imper_knights_hre": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_italian_militia_ugp_portugal_halberd": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_janissary_heavy_in2_mongols": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_jihadawwi_a_moors": {
+"armour": "none",
+"helmet": "cap"
+},
+"prot_jinetes_ug8_ptgl": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_jinetes_ug8_spain": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_junior_druzhina_russia": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_kievian_axemen2_kievan_rus": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_kievian_boyars2_kievan_rus": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_kievian_druzina_kievan_rus": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_kievian_milialt2_kievan_rus": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_kievian_milialt_kievan_rus": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_kievian_spearel_kievan_rus": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_kievian_spearlt2_kievan_rus": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_kievian_spearlt2_kievan_rus_halberd": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_kievian_spearlt2_kievan_rus_pike": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_kievian_spearlt_kievan_rus": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_kievian_spearlt_kievan_rus_halberd": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_kievian_spearlt_kievan_rus_pike": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_knights_of_santiago_spain": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_knights_of_santiago_ug1_spain": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_knights_of_santiago_ug2_spain": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_koj_armoured_sergeants_crossbowme2_aragon": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_koj_armoured_sergeants_crossbowme2_jerusalem": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_koj_armoured_sergeants_crossbowme2_venice": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_koj_armoured_sergeants_crossbowmen_aragon": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_koj_armoured_sergeants_crossbowmen_jerusalem": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_koj_armoured_sergeants_crossbowmen_venice": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_koj_bg_jerusalem": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_koj_sergeant_men_at_arms_jerusalem": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_koj_templar_brothers2_jerusalem": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_kosog_senior_militia_ug0_cumans_halberd": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_kosog_senior_militia_ug2_cumans_halberd": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_kypchak2_cumans": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_kypchaks_cumans": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_lasboga_landvarnarmenn2_norway": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_lasboga_landvarnarmenn3_norway": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_lasboga_landvarnarmenn_norway": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_leidang_denmark": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_leidang_ug1_denmark": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_leidangr1_norway": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_leidangr1_norway_halberd": {
+"armour": "leather",
+"helmet": "none"
+},
+"prot_leidangr1_norway_pike": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_leidangr2_norway": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_leidangr2_norway_halberd": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_leidangr2_norway_pike": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_leidangr3_norway": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_leidangr4_norway": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_leidangr4_norway_halberd": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_levy_archer2_norway": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_levy_archer_norway": {
+"armour": "leather",
+"helmet": "cap"
+},
+"prot_lights_arab_cavalr3_moors": {
+"armour": "leather",
+"helmet": "cap"
+},
+"prot_lithuania_regular_spearsmans_ug2_lithuania_halberd": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_lithuania_regular_swordsmans_ug2_lithuania": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_longbowmen_england": {
+"armour": "none",
+"helmet": "cap"
+},
+"prot_longbowmen_ug1_england": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_magyar_cavalr4_hungary": {
+"armour": "none",
+"helmet": "cap"
+},
+"prot_magyar_cavalry_ug4_hungary": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_me_crossbow_militia_moors": {
+"armour": "none",
+"helmet": "cap"
+},
+"prot_me_crossbow_militia_ug1_moors": {
+"armour": "scaled",
+"helmet": "cap"
+},
+"prot_me_peasant_archer4_moors": {
+"armour": "chainmail",
+"helmet": "cap"
+},
+"prot_merchant_cavalry_militi5_england": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_merchant_cavalry_militi5_france": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_merchant_cavalry_militi5_hre": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_merchant_cavalry_militi5_hungary": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_merchant_cavalry_militi5_ptgl": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_merchant_cavalry_militi5_scotland": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_merchant_cavalry_militi5_spain": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_militia_footman_ug1_vlad": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_militia_footman_vlad": {
+"armour": "none",
+"helmet": "cap"
+},
+"prot_militit_footman_toul": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_mon_kashtim_turks": {
+"armour": "none",
+"helmet": "cap"
+},
+"prot_mongol_heavy_lancer2_cumans": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_mounted_crossbowmen_denmark": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_mounted_crossbowmen_hre": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_mounted_crossbowmen_portugal": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_mounted_crossbowmen_sicily": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_mounted_crossbowmen_spain": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_mounted_crossbowmen_toul": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_mounted_crossbowmen_ug1_denmark": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_mounted_crossbowmen_ug1_hre": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_mounted_crossbowmen_ug1_portugal": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_mounted_crossbowmen_ug1_sicily": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_mounted_crossbowmen_ug1_spain": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_mounted_crossbowmen_ug1_toul": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_mounted_crossbowmen_ug1_venice": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_mounted_crossbowmen_venice": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_mounted_sergeants_nw1_england": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_mounted_sergeants_nw1_france": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_mounted_sergeants_nw1_hre": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_mounted_sergeants_nw1_jerusalem": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_mounted_sergeants_nw1_sicily": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_mounted_sergeatnw_england": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_mounted_sergeatnw_france": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_mounted_sergeatnw_hre": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_mounted_sergeatnw_jerusalem": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_mounted_sergeatnw_sicily": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_newmounted_feudal_knight5_denmark": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_newmounted_feudal_knight5_france": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_newmounted_feudal_knight5_hre": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_newmounted_feudal_knight5_hungary": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_newmounted_feudal_knight5_jerusalem": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_newmounted_feudal_knight5_portugal": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_newmounted_feudal_knight5_ptgl": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_newmounted_feudal_knight5_scotland": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_ngeorgian_light_spearmen_timurids": {
+"armour": "leather",
+"helmet": "none"
+},
+"prot_ngeorgian_light_spearmen_timurids_halberd": {
+"armour": "leather",
+"helmet": "none"
+},
+"prot_ngeorgian_light_spearmen_timurids_pike": {
+"armour": "leather",
+"helmet": "none"
+},
+"prot_ngeorgian_light_spearmenug_timurids": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_ngeorgian_light_spearmenug_timurids_halberd": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_ngeorgian_light_spearmenug_timurids_pike": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_ngeorgian_metskov_spearmen_timurids": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_ngeorgian_svent_infantry_timurids": {
+"armour": "leather",
+"helmet": "none"
+},
+"prot_noble_highland_archer2_scotland": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_noble_inf_lithuania": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_noble_knights_france": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"prot_noble_knights_ug1_france": {
+"armour": "plate",
+"helmet": "full"
+},
+"prot_noble_sons_cavalry_lithuania": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_nov_militia_senior_cav_sp_ug0_russia": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_novgord_axearl2_russia": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_novgord_axearlt_russia": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_novgord_axemen1_russia": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_novgord_axemen2_russia": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_novgord_spearl2_russia": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_novgord_spearl2_russia_halberd": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_novgord_spearl2_russia_pike": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_novgord_spearlt_russia": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_novgord_spearlt_russia_halberd": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_novgord_spearlt_russia_pike": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_nspear_milit16_aragon": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_nspear_milit16_denmark_halberd": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_nspear_milit16_england": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_nspear_milit16_france": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_nspear_milit16_hre": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_nspear_milit16_ptgl": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_nspear_milit16_spain": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_nspear_milit20_aragon": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_nspear_milit20_denmark_halberd": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_nspear_milit20_england": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_nspear_milit20_france": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_nspear_milit20_hre": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_nspear_milit20_ptgl": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_nspear_milit20_spain": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_nubian_spearmex_moors": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_nubian_swordmor_moors": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_outremer_hspear": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_outremer_lbow0": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_outremer_lbow1": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_outremer_lhalb0": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_outremer_lhalb1": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_outremer_lspear0": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_outremer_lspear1": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_outremer_mbow": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_outremer_mhalb": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_peasant_archers_denmark": {
+"armour": "none",
+"helmet": "half"
+},
+"prot_peasant_archers_england": {
+"armour": "none",
+"helmet": "half"
+},
+"prot_peasant_archers_france": {
+"armour": "none",
+"helmet": "half"
+},
+"prot_peasant_archers_hre": {
+"armour": "none",
+"helmet": "half"
+},
+"prot_peasant_archers_hungary": {
+"armour": "none",
+"helmet": "half"
+},
+"prot_peasant_archers_portugal": {
+"armour": "none",
+"helmet": "half"
+},
+"prot_peasant_archers_ptgl": {
+"armour": "none",
+"helmet": "half"
+},
+"prot_peasant_archers_scotland": {
+"armour": "none",
+"helmet": "half"
+},
+"prot_peasant_archers_sicily": {
+"armour": "none",
+"helmet": "half"
+},
+"prot_peasant_archers_toul": {
+"armour": "none",
+"helmet": "half"
+},
+"prot_peasant_crossbowme2_jerusalem": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_peasants_aragon_halberd": {
+"armour": "none",
+"helmet": "cap"
+},
+"prot_peasants_england_halberd": {
+"armour": "none",
+"helmet": "cap"
+},
+"prot_peasants_france_halberd": {
+"armour": "none",
+"helmet": "cap"
+},
+"prot_peasants_hre_halberd": {
+"armour": "none",
+"helmet": "cap"
+},
+"prot_peasants_spain_halberd": {
+"armour": "none",
+"helmet": "cap"
+},
+"prot_peasants_venice_halberd": {
+"armour": "none",
+"helmet": "cap"
+},
+"prot_pike_militia_england_pike": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_pike_militia_france_pike": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_pike_militia_hre_pike": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_pike_militia_ug1_england_pike": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_pike_militia_ug1_france_pike": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_pike_militia_ug1_hre_pike": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_pike_militia_ug1_venice": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_pike_militia_venice": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_pol_spearm2_poland": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_pol_spearmn_poland": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_polish_hevyspear_poland": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_polish_shooter2_poland": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_polish_shooters_pg1_poland": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_pronoiarii_byzantium": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_pronoiarii_ug1_byzantium": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_pronoiarii_ug4_byzantium": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_rus_senior_cavitia_kievan_rus": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_rus_senior_cavitia_russia": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_russian_druzhin2_russia": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_russian_druzhin8_russia": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_russian_pro_nov2_russia": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_s_archer_militia3_pisa": {
+"armour": "none",
+"helmet": "half"
+},
+"prot_s_archer_militia3_ug1_pisa": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_scoutatoi_sword_ug4_byzantium": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_scoutatoi_sword_ug5_byzantium": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"prot_scoutatoi_ug5_byzantium_pike": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"prot_scoutatoi_ug6_byzantium_pike": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"prot_se_bodyguard_ptgl": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_se_bodyguard_sicily": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_se_bodyguard_spain": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_se_bodyguard_venice": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_se_town_militia_ug1_teutonic_order": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_se_town_militia_ug1_teutonic_order_halberd": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_se_town_militia_ug2_teutonic_order": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_se_town_militia_ug2_teutonic_order_halberd": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_serbian_bowmen_teutonic_order": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_serbian_guard1_teutonic_order": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_serbian_guard2_teutonic_order": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_sergeant_infantr26_england": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_sergeant_infantr26_france": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_sergeant_infantr26_hre": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_sergeant_infantr26_portugal": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_sergeant_infantr26_scotland": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_sergeant_infantr26_spain": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_sergeant_infantr32_england": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_sergeant_infantr32_france": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_sergeant_infantr32_hre": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_sergeant_infantr32_portugal": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_sergeant_infantr32_scotland": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_sergeant_infantr32_spain": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_sergeant_infantrm2_ptgl": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_sergeant_infantrmn_ptgl": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_sergeant_santiago_spain": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_sergeant_spearmen_hng2_hungary_pike": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_sergeant_spearmen_hng_hungary_pike": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_sergeant_spearmep_ptgl_halberd": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_sergeant_spearmep_ug1_ptgl_halberd": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_sicilian_muslim_archers_sicily": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_sipahis5_mongols": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_sipahis9_mongols": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_skythikoi_byzantium": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_spartharii_tou_vasileos_ug1_byzantium": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_speat_militia_toul": {
+"armour": "leather",
+"helmet": "cap"
+},
+"prot_speat_militia_toul_halberd": {
+"armour": "leather",
+"helmet": "cap"
+},
+"prot_ss_archer_militi2_teutonic_order": {
+"armour": "leather",
+"helmet": "cap"
+},
+"prot_stratiotae_byzantium": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_stratiotae_ug1_byzantium": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_svenned_denmark": {
+"armour": "none",
+"helmet": "half"
+},
+"prot_svennen_norway": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_svenner_norway": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_svenner_ug1_norway": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_tercenary_crossbowmen_toul": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_tercenary_frankish_knights_toul": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_tismounted_frankish_knights_toul": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_tolouse_guard_toul": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_tolouse_spearmen_toul_halberd": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_tolouse_spearmen_toul_pike": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_toxotae_ug4_byzantium": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_transilvanian_peasant2_hungary_halberd": {
+"armour": "none",
+"helmet": "cap"
+},
+"prot_tribal_turkoman_cavalry_mongols": {
+"armour": "none",
+"helmet": "none"
+},
+"prot_tribal_turkoman_cavalry_ug1_mongols": {
+"armour": "leather",
+"helmet": "none"
+},
+"prot_tuareg_camel_spearmen3_moors": {
+"armour": "chainmail",
+"helmet": "cap"
+},
+"prot_turkish_archer5_mongols": {
+"armour": "none",
+"helmet": "cap"
+},
+"prot_turkish_ghulam_mongols": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_turkmen_kw2_mongols": {
+"armour": "leather",
+"helmet": "none"
+},
+"prot_turkmen_kwa_mongols": {
+"armour": "none",
+"helmet": "none"
+},
+"prot_turkoman_heavy_axeman_turks": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_turkoman_heavy_bowman_turks": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_ushkui_macemen_kievan_rus": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_veneian_sword_meleei3_venice": {
+"armour": "scaled",
+"helmet": "half"
+},
+"prot_vol_militia_a_sw_turks_halberd": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_vol_militia_arch_turks": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_vol_militia_cav2_turks": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_vol_militia_cavv_turks": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_vol_militia_cros2_turks": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_vol_militia_cros_turks": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_vol_militia_e_sp_turks": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_vol_militia_spr2_turks": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_vol_militia_spr2_turks_halberd": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_vol_militia_spr2_turks_pike": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"prot_vol_militia_sprr_turks": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_vol_militia_sprr_turks_halberd": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_vol_militia_sprr_turks_pike": {
+"armour": "leather",
+"helmet": "half"
+},
+"prot_vol_militia_u_gr_turks_halberd": {
+"armour": "leather",
+"helmet": "full"
+},
+"prot_volga_body_guard_turks": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_volga_foot_guard_turks": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_volgoman_heavy_cavman_turks": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_volgoman_heavy_horsec_turks": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_voulge_militia_france": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_voulge_militia_ug1_france": {
+"armour": "scaled",
+"helmet": "full"
+},
+"prot_vovgorod_home_guard_ug1_vlad": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_vovgorod_home_guard_ug1_vlad_halberd": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_vovgorod_home_guard_vlad": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"prot_vovgorod_home_guard_vlad_halberd": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_vuscarls_denmark": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"prot_watchmen_lithuania_halberd": {
+"armour": "none",
+"helmet": "none"
+},
+"quarrellers": {
+"armour": "leather",
+"helmet": "half"
+},
+"quarrellers_ug1": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"quarrellers_ug2": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"quarrellers_ug3": {
+"armour": "scaled",
+"helmet": "half"
+},
+"raiders_cavalry": {
+"armour": "leather",
+"helmet": "cap"
+},
+"regent_axeguard": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"regent_bowguard": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"regent_spearguard": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"reiksguard": {
+"armour": "advplate",
+"helmet": "full"
+},
+"rg_1648_kroaten_hre": {
+"armour": "none",
+"helmet": "cap"
+},
+"rg_1648_szekler_siebenbuergen": {
+"armour": "leather",
+"helmet": "cap"
+},
+"rg_crpf_bohemian_footmen_milan": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_crpf_bohemian_footmen_ug1_milan": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_crpf_bohemian_heavy_spearmen_milan": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_crpf_bohemian_heavy_spearmen_ug1_milan": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_crpf_bohemian_knights_milan": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_crpf_bohemian_knights_ug1_milan": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_crpf_bohemian_light_swordsmen_milan": {
+"armour": "leather",
+"helmet": "full"
+},
+"rg_crpf_bohemian_light_swordsmen_ug1_milan": {
+"armour": "leather",
+"helmet": "full"
+},
+"rg_crpf_bohemian_light_swordsmen_ug2_milan": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_crpf_bohemian_nobles_milan": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_crpf_bohemian_nobles_ug1_milan": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_crpf_bohemian_pavise_spearmen_milan": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_crpf_bohemian_pavise_spearmen_ug1_milan": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_crpf_bohemian_swordsmen_milan": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_crpf_bohemian_swordsmen_ug1_milan": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_medm_vlach_archers_hungary": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rg_medm_vlach_axemen_hungary": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rg_tsar_albanian_archers_albania": {
+"armour": "none",
+"helmet": "cap"
+},
+"rg_tsar_albanian_bodyguards_ug0_albania": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_albanian_bodyguards_ug1_albania": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_albanian_bodyguards_ug2_albania": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_albanian_crossbowmen_albania": {
+"armour": "none",
+"helmet": "cap"
+},
+"rg_tsar_albanian_halberdiers_albania": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"rg_tsar_albanian_heavy_archers_albania": {
+"armour": "chainmail",
+"helmet": "cap"
+},
+"rg_tsar_albanian_nobles_ug0_albania": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_albanian_nobles_ug1_albania": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_albanian_nobles_ug2_albania": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_albanian_spearmen_albania": {
+"armour": "leather",
+"helmet": "cap"
+},
+"rg_tsar_albanian_swordsmen_albania": {
+"armour": "leather",
+"helmet": "cap"
+},
+"rg_tsar_alforrats_serbia": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"rg_tsar_almogavar_archers_trinacria": {
+"armour": "chainmail",
+"helmet": "cap"
+},
+"rg_tsar_almogavar_archers_ug1_trinacria": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_almogavar_long_spearmen_trinacria": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_aragonese_peones_trinacria": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_aragonese_peones_ug1_trinacria": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_arbaletier_crossbowmen_ug1_wallachia": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"rg_tsar_arbaletier_crossbowmen_wallachia": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_armas_guards_ug1_wallachia": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_armas_guards_wallachia": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_armoured_halberdiers_austria": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_armoured_halberdiers_bavaria": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_arsenalotti_crossbowmen_ug1_venice": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rg_tsar_arsenalotti_crossbowmen_venice": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_arvanite_heavy_lancers_serbia": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"rg_tsar_arvanite_heavy_lancers_ug1_serbia": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_austrian_bodyguard_ug0_austria": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_austrian_bodyguard_ug0_bohemia": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_austrian_bodyguard_ug1_austria": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_austrian_bodyguard_ug1_bohemia": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_austrian_bodyguard_ug2_austria": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_austrian_bodyguard_ug2_bavaria": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_austrian_bodyguard_ug2_bohemia": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_austrian_heavy_crossbowmen_austria": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_austrian_heavy_crossbowmen_bavaria": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_austrian_heavy_crossbowmen_ug1_austria": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_austrian_heavy_crossbowmen_ug1_bavaria": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_bargello_guard_florence": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rg_tsar_bargello_guard_ug1_florence": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rg_tsar_bastinik_heavy_infantry_serbia": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"rg_tsar_bastinik_heavy_infantry_ug1_serbia": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_bidenhander_austria": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rg_tsar_bidenhander_bavaria": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rg_tsar_bidenhander_ug1_austria": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_bidenhander_ug1_bavaria": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_bohemian_archers_bohemia": {
+"armour": "leather",
+"helmet": "full"
+},
+"rg_tsar_bohemian_archers_ug1_bohemia": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_boieri_mici_lancers_wallachia": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_boieri_ug0_wallachia": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_boieri_ug1_wallachia": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_boieri_ug2_wallachia": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_bosnian_bodyguard_ug0_bosnia": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_bosnian_bodyguard_ug1_bosnia": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_bosnian_bodyguard_ug2_bosnia": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_bosnian_bowmen_bosnia": {
+"armour": "none",
+"helmet": "none"
+},
+"rg_tsar_bosnian_bowmen_ug1_bosnia": {
+"armour": "leather",
+"helmet": "none"
+},
+"rg_tsar_bosnian_cavalry_bosnia": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_bosnian_crossbowmen_bosnia": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_bosnian_lancers_croatia": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_bosnian_macemen_bosnia": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_bosnian_macemen_ug1_bosnia": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_bosnian_medium_archers_bosnia": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_bosnian_medium_archers_ug1_bosnia": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"rg_tsar_bosnian_royal_guard_bosnia": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rg_tsar_bosnian_royal_guard_ug1_bosnia": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"rg_tsar_bosnian_spearmen_bosnia": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rg_tsar_bosnian_swordsmen_bosnia": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rg_tsar_braccheschi_pikemen_florence": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_braccheschi_targonieri_spearmen_papal_states": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"rg_tsar_braccheschi_targonieri_spearmen_ug1_papal_states": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_broken_lances_ug0_naples": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_broken_lances_ug1_naples": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_broken_lances_ug1_papal_states": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_broken_lances_ug2_naples": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_broken_lances_ug2_papal_states": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_bulgarian_bolyars_ug0_bulgaria": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_bulgarian_bolyars_ug1_bulgaria": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_bulgarian_bolyars_ug2_bulgaria": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_bulgarian_bowmen_bulgaria": {
+"armour": "none",
+"helmet": "half"
+},
+"rg_tsar_bulgarian_bowmen_ug1_bulgaria": {
+"armour": "none",
+"helmet": "half"
+},
+"rg_tsar_bulgarian_elite_archers_bulgaria": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"rg_tsar_bulgarian_elite_archers_ug1_bulgaria": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_bulgarian_heavy_infantry_bulgaria": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_bulgarian_heavy_infantry_ug1_bulgaria": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_bulgarian_hooked_pikemen_bulgaria": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_bulgarian_hooked_pikemen_ug1_bulgaria": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_bulgarian_light_cavalry_bulgaria": {
+"armour": "none",
+"helmet": "half"
+},
+"rg_tsar_bulgarian_light_cavalry_ug1_bulgaria": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_bulgarian_macemen_bulgaria": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"rg_tsar_bulgarian_macemen_ug1_bulgaria": {
+"armour": "leather",
+"helmet": "full"
+},
+"rg_tsar_bulgarian_pronoiars_bulgaria": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_bulgarian_pronoiars_ug1_bulgaria": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_bulgarian_retainers_bulgaria": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_bulgarian_retainers_ug1_bulgaria": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_bulgarian_spearmen_bulgaria": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_bulgarian_spearmen_ug1_bulgaria": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_bulgarian_swordsmen_bulgaria": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_bulgarian_swordsmen_ug1_bulgaria": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_bulgarian_town_watch_bulgaria": {
+"armour": "none",
+"helmet": "half"
+},
+"rg_tsar_bulgarian_town_watch_ug1_bulgaria": {
+"armour": "none",
+"helmet": "half"
+},
+"rg_tsar_burg_crossbowmen_bavaria": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_burg_crossbowmen_ug1_bavaria": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_burg_spearmen_bavaria": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_burg_spearmen_ug1_bavaria": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_burg_spearmen_ug2_bavaria": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_catalan_crossbowmen_trinacria": {
+"armour": "leather",
+"helmet": "full"
+},
+"rg_tsar_catalan_knights_ug0_trinacria": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_catalan_knights_ug1_trinacria": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_catalan_knights_ug2_trinacria": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_condotta_pikemen_genoa": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"rg_tsar_condottieri_genoa": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_croatian_castle_spearmen_croatia": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_croatian_castle_spearmen_ug1_croatia": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_croatian_crossbow_militia_croatia": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_croatian_crossbow_militia_ug1_croatia": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_croatian_light_pikemen_croatia": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"rg_tsar_croatian_spear_militia_croatia": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_croatian_spear_militia_ug1_croatia": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_dalmatian_halberdiers_croatia": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rg_tsar_dalmatian_halberdiers_ug1_croatia": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_dienstleute_infantry_bavaria": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_dienstleute_infantry_ug1_bavaria": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_dinaric_archers_croatia": {
+"armour": "none",
+"helmet": "cap"
+},
+"rg_tsar_dismounted_bavarian_knights_ug0_austria": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_dismounted_bavarian_knights_ug1_austria": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_dismounted_bavarian_knights_ug2_austria": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_dismounted_boieri_ug0_wallachia": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_dismounted_boieri_ug1_wallachia": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_dismounted_boieri_ug2_wallachia": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_dismounted_druzhina_tatars": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_dismounted_mesnaderos_trinacria": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_dismounted_ritter_ug0_austria": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_dismounted_ritter_ug1_austria": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_doppisoldi_longswordsmen_florence": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_excusati_guard_ug1_venice": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_excusati_guard_venice": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_fityan_archers_karaman": {
+"armour": "chainmail",
+"helmet": "cap"
+},
+"rg_tsar_fityan_swordsmen_karaman": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_florentine_citizen_pikemen_florence": {
+"armour": "leather",
+"helmet": "cap"
+},
+"rg_tsar_garda_domneasca_ug0_wallachia": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_garda_domneasca_ug1_wallachia": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_garda_domneasca_ug2_wallachia": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_gen_bodyguard_genoa": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"rg_tsar_gen_bodyguard_ug1_genoa": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"rg_tsar_genoese_arbalesters_ug0_genoa": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_genoese_arbalesters_ug1_genoa": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"rg_tsar_genoese_pavise_crossbowmen_genoa": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"rg_tsar_german_knights_ug0_bavaria": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_german_knights_ug0_ragusa": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_german_knights_ug1_bavaria": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_german_knights_ug2_bavaria": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_german_polearm_militia_austria": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_german_polearm_militia_ug1_austria": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_gonullu_assault_infantry_karaman": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_guastatori_marauders_naples": {
+"armour": "leather",
+"helmet": "none"
+},
+"rg_tsar_guastatori_marauders_ug1_naples": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_hajduks_croatia": {
+"armour": "none",
+"helmet": "cap"
+},
+"rg_tsar_huissiers_darmes_naples": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rg_tsar_huissiers_darmes_ug1_naples": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rg_tsar_huissiers_darmes_ug2_naples": {
+"armour": "leather",
+"helmet": "full"
+},
+"rg_tsar_hungarian_archers_hungary": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rg_tsar_hungarian_archers_ug1_hungary": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_hungarian_bodyguard_ug0_hungary": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_hungarian_bodyguard_ug1_hungary": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_hungarian_bodyguard_ug2_hungary": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_hungarian_heavy_halberdiers_hungary": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_hungarian_pavise_crossbowmen_hungary": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rg_tsar_hungarian_pavise_crossbowmen_ug1_hungary": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_hungarian_pavise_spearmen_hungary": {
+"armour": "leather",
+"helmet": "full"
+},
+"rg_tsar_hungarian_pavise_spearmen_ug1_hungary": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"rg_tsar_hungarian_spear_militia_hungary": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_hungarian_spear_militia_ug1_hungary": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_hungarian_spearmen_hungary": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_hungarian_spearmen_ug1_hungary": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_hungarian_swordsmen_hungary": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_hungarian_swordsmen_ug1_hungary": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_hussite_halberdiers_bohemia": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_hussite_pavise_crossbowmen_bohemia": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_igdish_spearmen_karaman": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"rg_tsar_italian_arquebusiers_naples": {
+"armour": "leather",
+"helmet": "cap"
+},
+"rg_tsar_italian_arquebusiers_papal_states": {
+"armour": "leather",
+"helmet": "cap"
+},
+"rg_tsar_italian_bodyguards_ug1_florence": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_italian_bodyguards_ug2_florence": {
+"armour": "plate",
+"helmet": "full",
+"unsure": true
+},
+"rg_tsar_italian_knights_ug0_florence": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_italian_knights_ug0_genoa": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_italian_knights_ug0_milan": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_italian_knights_ug0_papal_states": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_italian_knights_ug0_venice": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_italian_knights_ug1_florence": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_italian_knights_ug1_genoa": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_italian_knights_ug1_milan": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_italian_knights_ug1_naples": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_italian_knights_ug1_papal_states": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_italian_knights_ug1_venice": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_italian_knights_ug2_florence": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_italian_knights_ug2_genoa": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_italian_knights_ug2_milan": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_italian_knights_ug2_papal_states": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_italian_knights_ug2_venice": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_italian_lesser_knights_naples": {
+"armour": "leather",
+"helmet": "full"
+},
+"rg_tsar_italian_lesser_knights_ug1_naples": {
+"armour": "leather",
+"helmet": "full"
+},
+"rg_tsar_italian_mounted_crossbowmen_naples": {
+"armour": "leather",
+"helmet": "full"
+},
+"rg_tsar_italian_mounted_crossbowmen_ug1_naples": {
+"armour": "leather",
+"helmet": "cap"
+},
+"rg_tsar_italian_pavise_crossbowmen_genoa": {
+"armour": "leather",
+"helmet": "cap"
+},
+"rg_tsar_italian_pavise_crossbowmen_ug1_genoa": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rg_tsar_jinetes_trinacria": {
+"armour": "leather",
+"helmet": "full"
+},
+"rg_tsar_jinetes_ug1_trinacria": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_kishtim_slaves_tatars": {
+"armour": "none",
+"helmet": "cap"
+},
+"rg_tsar_kosezi_axemen_austria": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_krajisnici_axemen_serbia": {
+"armour": "leather",
+"helmet": "none"
+},
+"rg_tsar_kul_archers_karaman": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_kul_archers_ug1_karaman": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_kul_guards_karaman": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_kul_horse_archers_karaman": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"rg_tsar_kul_horse_archers_ug1_karaman": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_kul_lancers_karaman": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_lancieri_pikemen_wallachia": {
+"armour": "none",
+"helmet": "cap"
+},
+"rg_tsar_landsknecht_halberdiers_austria": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_landsknecht_pikemen_austria": {
+"armour": "lamellar",
+"helmet": "cap"
+},
+"rg_tsar_landsknecht_zweihander_austria": {
+"armour": "lamellar",
+"helmet": "cap"
+},
+"rg_tsar_lithuanian_boyars_tatars": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_lithuanian_boyars_ug1_tatars": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_lithuanian_heavy_spearmen_tatars": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_mamluk_cavalry_karaman": {
+"armour": "lamellar",
+"helmet": "cap"
+},
+"rg_tsar_maximilian_lancers_bavaria": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_merchant_cavalry_militia_genoa": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_merchant_cavalry_militia_milan": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_mesnaderos_trinacria": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_mirza_lancers_tatars": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_mirza_lancers_ug1_tatars": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_mosneni_warband_ug1_wallachia": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_mosneni_warband_wallachia": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"rg_tsar_mounted_crossbowmen_austria": {
+"armour": "chainmail",
+"helmet": "cap"
+},
+"rg_tsar_mounted_crossbowmen_bavaria": {
+"armour": "chainmail",
+"helmet": "cap"
+},
+"rg_tsar_mounted_crossbowmen_ug1_austria": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_mounted_crossbowmen_ug1_bavaria": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_mounted_sergeants_austria": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_mounted_sergeants_bavaria": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_mounted_sergeants_bohemia": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_mounted_sergeants_ug1_austria": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_mounted_sergeants_ug1_bavaria": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_mounted_sergeants_ug1_bohemia": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_nemesi_medium_cavalry_moldova": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_nemesi_medium_cavalry_ug1_moldova": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_nuker_horse_archers_tatars": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_paramonai_pezoi_guards_albania": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_pavise_crossbowmen_austria": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_pavise_crossbowmen_bavaria": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_pavise_crossbowmen_bohemia": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_pavise_crossbowmen_ug1_austria": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_pavise_crossbowmen_ug1_bavaria": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_pavise_crossbowmen_ug1_bohemia": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_pavise_spearmen_austria": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_pavise_spearmen_bavaria": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_pavise_spearmen_bohemia": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_pavise_spearmen_ug1_austria": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_pavise_spearmen_ug1_bavaria": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_pavise_spearmen_ug1_bohemia": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_pisan_archers_florence": {
+"armour": "none",
+"helmet": "cap"
+},
+"rg_tsar_pisan_archers_ug1_florence": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_plaiesi_border_riders_moldova": {
+"armour": "leather",
+"helmet": "cap"
+},
+"rg_tsar_provisionati_pikemen_venice": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rg_tsar_provisionati_swordsmen_milan": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rg_tsar_provisionati_swordsmen_ug1_milan": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_provisionati_targeteers_milan": {
+"armour": "scaled",
+"helmet": "half",
+"unsure": true
+},
+"rg_tsar_provisionati_targeteers_ug1_milan": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_provvisionati_demaniali_trinacria": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_ragusan_barabants_ragusa": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"rg_tsar_ragusan_barabants_ug1_ragusa": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_ragusan_city_militia_ragusa": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_ragusan_city_militia_ug1_ragusa": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_ragusan_council_guard_ragusa": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_ragusan_council_guard_ug1_ragusa": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_ragusan_crossbowmen_ragusa": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_ragusan_crossbowmen_ug1_ragusa": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"rg_tsar_ragusan_mounted_barabants_ragusa": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"rg_tsar_ragusan_mounted_barabants_ug1_ragusa": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_ragusan_nobles_ug1_ragusa": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_ragusan_nobles_ug2_ragusa": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_ragusan_pikemen_ragusa": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_ragusan_pikemen_ug1_ragusa": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_rodeleros_trinacria": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_ronconieri_milanesi_milan": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"rg_tsar_ronconieri_milanesi_ug1_milan": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"rg_tsar_ronconieri_militia_papal_states": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_rotulari_florence": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"rg_tsar_rotulari_genoa": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"rg_tsar_rotulari_milan": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"rg_tsar_rotulari_naples": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"rg_tsar_rotulari_papal_states": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"rg_tsar_rotulari_venice": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"rg_tsar_ruthenian_spearmen_tatars": {
+"armour": "leather",
+"helmet": "cap"
+},
+"rg_tsar_ruthenian_spearmen_ug1_tatars": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_scutiferi_naples": {
+"armour": "leather",
+"helmet": "full"
+},
+"rg_tsar_scutiferi_ug1_naples": {
+"armour": "leather",
+"helmet": "full"
+},
+"rg_tsar_serbian_bowmen_ug1_serbia": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"rg_tsar_serbian_dismounted_knights_ug0_serbia": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_serbian_dismounted_knights_ug1_serbia": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_serbian_dismounted_knights_ug2_serbia": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_serbian_gusars_serbia": {
+"armour": "leather",
+"helmet": "cap"
+},
+"rg_tsar_serbian_halberdiers_serbia": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_serbian_heavy_spearmen_serbia": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_serbian_heavy_spearmen_ug1_serbia": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_serbian_knights_ug0_serbia": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_serbian_knights_ug1_serbia": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rg_tsar_serbian_knights_ug2_serbia": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_serbian_pronijar_cavalry_serbia": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_serbian_pronijar_cavalry_ug1_serbia": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_serbian_pronijar_horse_archers_serbia": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_serbian_pronijar_horse_archers_ug1_serbia": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"rg_tsar_serbian_spearmen_serbia": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"rg_tsar_serbian_spearmen_ug1_serbia": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_serragenti_papal_states": {
+"armour": "leather",
+"helmet": "full"
+},
+"rg_tsar_serragenti_ug1_papal_states": {
+"armour": "scaled",
+"helmet": "full",
+"unsure": true
+},
+"rg_tsar_sforzeschi_knights_ug1_milan": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_sforzeschi_knights_ug1_naples": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_sforzeschi_knights_ug1_venice": {
+"armour": "plate",
+"helmet": "full"
+},
+"rg_tsar_sienese_pavise_crossbowmen_florence": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rg_tsar_slujitori_spearmen_wallachia": {
+"armour": "leather",
+"helmet": "cap"
+},
+"rg_tsar_szekely_archers_hungary": {
+"armour": "leather",
+"helmet": "cap"
+},
+"rg_tsar_szekely_horse_archers_hungary": {
+"armour": "none",
+"helmet": "cap"
+},
+"rg_tsar_tatar_archers_tatars": {
+"armour": "leather",
+"helmet": "cap"
+},
+"rg_tsar_tatar_archers_ug1_tatars": {
+"armour": "leather",
+"helmet": "cap"
+},
+"rg_tsar_tatar_guard_spearmen_tatars": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_tatar_guard_spearmen_ug1_tatars": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_tatar_heavy_archers_tatars": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_tatar_lancers_tatars": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"rg_tsar_tatar_light_lancers_tatars": {
+"armour": "none",
+"helmet": "cap"
+},
+"rg_tsar_tatar_light_spearmen_tatars": {
+"armour": "none",
+"helmet": "cap"
+},
+"rg_tsar_timurid_assault_infantry_tatars": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_timurid_assault_infantry_ug1_tatars": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_tosk_macemen_ug0_albania": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_tosk_macemen_ug1_albania": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_varangian_guard_wallachia": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_venetian_colonial_archers_ug1_venice": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rg_tsar_venetian_colonial_archers_venice": {
+"armour": "leather",
+"helmet": "half"
+},
+"rg_tsar_venetian_heavy_infantry_ug1_venice": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"rg_tsar_venetian_heavy_infantry_venice": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rg_tsar_vlach_cavalry_croatia": {
+"armour": "leather",
+"helmet": "cap"
+},
+"rg_tsar_vlach_spearmen_bosnia": {
+"armour": "leather",
+"helmet": "cap"
+},
+"rg_tsar_voievod_hunters_ug1_wallachia": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rg_tsar_voievod_hunters_wallachia": {
+"armour": "leather",
+"helmet": "cap"
+},
+"rg_tsar_voinici_spearmen_ug1_wallachia": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"rg_tsar_voinici_spearmen_wallachia": {
+"armour": "scaled",
+"helmet": "full"
+},
+"rg_tsar_wallachia_curteni_archers_wallachia": {
+"armour": "none",
+"helmet": "cap"
+},
+"rg_tsar_zaffones_cavalry_venice": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rhudaur_axemen": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rhun_ballista_crew": {
+"armour": "none",
+"helmet": "cap"
+},
+"rhun_catapult_crew": {
+"armour": "none",
+"helmet": "cap"
+},
+"rhunbh": {
+"armour": "leather",
+"helmet": "cap"
+},
+"rhunbh_upg": {
+"armour": "leather",
+"helmet": "cap"
+},
+"rhundv": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rhunea": {
+"armour": "none",
+"helmet": "cap"
+},
+"rhunec": {
+"armour": "none",
+"helmet": "cap"
+},
+"rhunec_upg": {
+"armour": "chainmail",
+"helmet": "cap",
+"unsure": true
+},
+"rhunei": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"rhunel": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rhunka": {
+"armour": "halfplate",
+"helmet": "advanced"
+},
+"rhunsw": {
+"armour": "leather",
+"helmet": "half"
+},
+"rhunvr": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rohan_archers": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rohan_axemens": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rohan_ballista_crew": {
+"armour": "leather",
+"helmet": "none"
+},
+"rohan_bodyguards": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"rohan_catapult_crew": {
+"armour": "leather",
+"helmet": "none"
+},
+"rohan_heavy_axemens2": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rohan_heavy_spearmen": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rohan_mounted_archers": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rohan_rider": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rohan_scouts": {
+"armour": "none",
+"helmet": "none"
+},
+"rohirrim_archers": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rohirrim_riders": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rom_aux_archer_arquebus": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"rom_ferrata_arquebus": {
+"armour": "scaled",
+"helmet": "half"
+},
+"rom_sagittarius_arquebus": {
+"armour": "scaled",
+"helmet": "half"
+},
+"roman_foot_cilibinari": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"roman_legionary_i": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"roman_legionary_ii": {
+"armour": "scaled",
+"helmet": "half"
+},
+"roman_legionary_iii": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"roman_medieval_arquebusiers": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"roman_medieval_praetorian_cav": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"roman_medieval_urban": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"royal_guard": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"royal_guard_upg": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"royal_swan_guard_upg": {
+"armour": "plate",
+"helmet": "advanced"
+},
+"savage_bigun": {
+"armour": "none",
+"helmet": "none"
+},
+"savage_orc_boyz": {
+"armour": "none",
+"helmet": "none"
+},
+"scout_uruk_archers": {
+"armour": "leather",
+"helmet": "none"
+},
+"se_bodyguard": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"se_bodyguard_ug1": {
+"armour": "plate",
+"helmet": "full"
+},
+"silvan_archer": {
+"armour": "none",
+"helmet": "none"
+},
+"silvan_mounted_archers": {
+"armour": "chainmail",
+"helmet": "cap"
+},
+"silvan_spear": {
+"armour": "none",
+"helmet": "none"
+},
+"southron_archers": {
+"armour": "leather",
+"helmet": "cap"
+},
+"southron_lancers": {
+"armour": "leather",
+"helmet": "cap"
+},
+"southron_pikemen": {
+"armour": "leather",
+"helmet": "cap"
+},
+"southron_spearmen": {
+"armour": "scaled",
+"helmet": "cap"
+},
+"spearmens": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"sv_dwarven_warriors": {
+"armour": "leather",
+"helmet": "half"
+},
+"sv_thunderers": {
+"armour": "leather",
+"helmet": "half"
+},
+"sv_thunderers_ug1": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"sv_thunderers_ug2": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"sv_thunderers_ug3": {
+"armour": "scaled",
+"helmet": "half"
+},
+"swan_infantry": {
+"armour": "advplate",
+"helmet": "advanced"
+},
+"swan_knights": {
+"armour": "advplate",
+"helmet": "advanced"
+},
+"swan_knights_ug1": {
+"armour": "plate",
+"helmet": "advanced"
+},
+"thunderers": {
+"armour": "leather",
+"helmet": "half"
+},
+"thunderers_ug1": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"thunderers_ug2": {
+"armour": "chainmail",
+"helmet": "half"
+},
+"thunderers_ug3": {
+"armour": "scaled",
+"helmet": "half"
+},
+"tomb_guard": {
+"armour": "leather",
+"helmet": "cap"
+},
+"tomb_halberd": {
+"armour": "leather",
+"helmet": "cap"
+},
+"tomb_scorp_legion": {
+"armour": "scaled",
+"helmet": "half"
+},
+"tomb_skeleton_archer": {
+"armour": "none",
+"helmet": "none"
+},
+"tomb_skeleton_crew": {
+"armour": "none",
+"helmet": "none"
+},
+"tomb_skeleton_harcher": {
+"armour": "none",
+"helmet": "none"
+},
+"tomb_spear": {
+"armour": "none",
+"helmet": "none"
+},
+"tomb_spear_rider": {
+"armour": "none",
+"helmet": "none"
+},
+"tomb_spear_ug1": {
+"armour": "none",
+"helmet": "none"
+},
+"tomb_spear_ug2": {
+"armour": "none",
+"helmet": "none"
+},
+"tomb_warrior": {
+"armour": "none",
+"helmet": "none"
+},
+"tomb_warrior_ug1": {
+"armour": "none",
+"helmet": "none"
+},
+"tomb_warrior_ug2": {
+"armour": "none",
+"helmet": "none"
+},
+"triarii": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"tribal_axemen": {
+"armour": "leather",
+"helmet": "cap"
+},
+"tribal_pikemen": {
+"armour": "scaled",
+"helmet": "full"
+},
+"trollslayer": {
+"armour": "none",
+"helmet": "none"
+},
+"tw_aldmeri_archers_black": {
+"armour": "scaled",
+"helmet": "half"
+},
+"tw_aldmeri_archers_blue": {
+"armour": "scaled",
+"helmet": "half"
+},
+"tw_aldmeri_archers_green": {
+"armour": "scaled",
+"helmet": "half"
+},
+"tw_aldmeri_archers_red": {
+"armour": "scaled",
+"helmet": "half"
+},
+"tw_aldmeri_cavalry_black": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_aldmeri_cavalry_blue": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_aldmeri_cavalry_green": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_aldmeri_cavalry_red": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_aldmeri_halberds_black": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_aldmeri_halberds_blue": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_aldmeri_halberds_green": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_aldmeri_halberds_red": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_aldmeri_swordsmen_black": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_aldmeri_swordsmen_blue": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_aldmeri_swordsmen_green": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_aldmeri_swordsmen_red": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_camlorn_crossbow": {
+"armour": "plate",
+"helmet": "half"
+},
+"tw_camlorn_crushers": {
+"armour": "plate",
+"helmet": "half"
+},
+"tw_camlorn_guards": {
+"armour": "plate",
+"helmet": "half"
+},
+"tw_camlorn_infantry": {
+"armour": "plate",
+"helmet": "half"
+},
+"tw_camlorn_knights": {
+"armour": "plate",
+"helmet": "half"
+},
+"tw_daggerfall_lances": {
+"armour": "plate",
+"helmet": "full"
+},
+"tw_dawnguard": {
+"armour": "scaled",
+"helmet": "full"
+},
+"tw_dawnguard_cb": {
+"armour": "scaled",
+"helmet": "full"
+},
+"tw_dismounted_daggerfall_bowmen": {
+"armour": "halfplate",
+"helmet": "half"
+},
+"tw_dismounted_daggerfall_guard": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_dismounted_daggerfall_pikemen": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_draugr_archers": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"tw_draugr_infantry": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"tw_draugr_spearmen": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"tw_elite_archers": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"tw_elite_cavalry": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"tw_elite_falanx": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"tw_elite_swordsmen": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"tw_hr_archers_ever": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"tw_hr_halberds_ever": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"tw_hr_lancers_ever": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_hr_swords_ever": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"tw_knights_of_the_rim": {
+"armour": "plate",
+"helmet": "full"
+},
+"tw_legion_archers": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_legion_cavalry": {
+"armour": "plate",
+"helmet": "full"
+},
+"tw_legion_knights": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_legion_knights_ug1": {
+"armour": "plate",
+"helmet": "full"
+},
+"tw_legion_swordsmen": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_legion_swordsmen_ug1": {
+"armour": "plate",
+"helmet": "full"
+},
+"tw_nordplate_cavalry": {
+"armour": "plate",
+"helmet": "full"
+},
+"tw_nordplate_cavalry_ug1": {
+"armour": "plate",
+"helmet": "full"
+},
+"tw_nordplate_warriors": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_nordplate_warriors_ug1": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_oath_knight": {
+"armour": "plate",
+"helmet": "full"
+},
+"tw_orsinium_bodyguard": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_orsinium_halberds": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_orsinium_heavy_warriors": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_orsinium_warriors": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_orsinium_xbow": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_renegade_archers": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"tw_renegade_cavalry": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"tw_renegade_cavalry_skirmisher": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"tw_renegade_infantry": {
+"armour": "lamellar",
+"helmet": "full"
+},
+"tw_skyrim_huscarles": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"tw_te_bodyguard": {
+"armour": "plate",
+"helmet": "full"
+},
+"ud_black_knights": {
+"armour": "scaled",
+"helmet": "full"
+},
+"ud_vampire_skeleton": {
+"armour": "none",
+"helmet": "none"
+},
+"ud_vampire_skeleton_spears": {
+"armour": "none",
+"helmet": "none"
+},
+"ud_vampire_skeleton_spears_ug1": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"ud_vampire_skeleton_ug1": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"uruk_archers": {
+"armour": "scaled",
+"helmet": "full"
+},
+"uruk_berserkers": {
+"armour": "none",
+"helmet": "none"
+},
+"uruk_scout_sword": {
+"armour": "scaled",
+"helmet": "none"
+},
+"ushabti": {
+"armour": "scaled",
+"helmet": "none"
+},
+"ushabtiarcher": {
+"armour": "scaled",
+"helmet": "none"
+},
+"vampire_skeleton": {
+"armour": "none",
+"helmet": "none",
+"unsure": true
+},
+"vampire_skeleton_archer": {
+"armour": "none",
+"helmet": "none"
+},
+"vampire_skeleton_horse": {
+"armour": "none",
+"helmet": "none",
+"unsure": true
+},
+"vampire_skeleton_spears": {
+"armour": "none",
+"helmet": "none"
+},
+"vampire_skeleton_spears_ug1": {
+"armour": "lamellar",
+"helmet": "none"
+},
+"vampire_skeleton_spears_ug3": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"vampire_skeleton_ug1": {
+"armour": "lamellar",
+"helmet": "none"
+},
+"vampire_skeleton_ug1_horse": {
+"armour": "lamellar",
+"helmet": "none"
+},
+"vampire_skeleton_ug3": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"vampire_skeleton_ug4": {
+"armour": "plate",
+"helmet": "advanced"
+},
+"vampire_skeleton_ug7": {
+"armour": "none",
+"helmet": "half"
+},
+"vampire_skeleton_ugk": {
+"armour": "plate",
+"helmet": "advanced"
+},
+"warrior_of_chaos_of_khorne": {
+"armour": "plate",
+"helmet": "advanced"
+},
+"warriors": {
+"armour": "chainmail",
+"helmet": "full"
+},
+"warriors2": {
+"armour": "lamellar",
+"helmet": "half"
+},
+"wight_guard": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"wolosi": {
+"armour": "none",
+"helmet": "cap"
+},
+"y1648_hussaria": {
+"armour": "halfplate",
+"helmet": "full"
+},
+"zombie_crew": {
+"armour": "leather",
+"helmet": "none"
+},
+"zombie_deck": {
+"armour": "leather",
+"helmet": "cap"
+},
+"zombie_firewater": {
+"armour": "leather",
+"helmet": "cap"
+},
+"zombie_gunner": {
+"armour": "leather",
+"helmet": "cap"
+},
+"zombie_pistol": {
+"armour": "none",
+"helmet": "cap"
+},
+"zombies": {
+"armour": "none",
+"helmet": "none"
+}
+}
+}

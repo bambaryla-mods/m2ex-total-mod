@@ -1,0 +1,439 @@
+[
+ {
+  "type": "Elite Swordsmen",
+  "name": "Legion Heavy Swordsmen",
+  "dictionary": "Elite_Swordsmen",
+  "soldier": "elite_swordsmen",
+  "look": [
+   "elite_swordsmen"
+  ],
+  "officers": [
+   "tamriel_officer",
+   "tamriel_sargent",
+   "tamriel_lieutnt"
+  ],
+  "mount": ""
+ },
+ {
+  "type": "Elite Archers",
+  "name": "Legion Heavy Archers",
+  "dictionary": "Elite_Archers",
+  "soldier": "elite_archers",
+  "look": [
+   "elite_archers"
+  ],
+  "officers": [
+   "tamriel_officer",
+   "tamriel_sargent",
+   "tamriel_lieutnt"
+  ],
+  "mount": ""
+ },
+ {
+  "type": "Elite Falanx",
+  "name": "Legion Heavy Phalanx",
+  "dictionary": "Elite_Falanx",
+  "soldier": "elite_falanx",
+  "look": [
+   "elite_falanx"
+  ],
+  "officers": [
+   "tamriel_officer",
+   "tamriel_sargent",
+   "tamriel_lieutnt"
+  ],
+  "mount": ""
+ },
+ {
+  "type": "Legion Knights",
+  "name": "Legion Elite Swordmasters",
+  "dictionary": "Legion_Knights",
+  "soldier": "legion_knights",
+  "look": [
+   "legion_knights",
+   "legion_knights_ug1"
+  ],
+  "officers": [
+   "tamriel_officer",
+   "tamriel_sargent",
+   "tamriel_lieutnt"
+  ],
+  "mount": ""
+ },
+ {
+  "type": "Legion Archers",
+  "name": "Legion Elite Archers",
+  "dictionary": "Legion_Archers",
+  "soldier": "legion_archers",
+  "look": [
+   "legion_archers"
+  ],
+  "officers": [
+   "tamriel_officer",
+   "tamriel_sargent",
+   "tamriel_lieutnt"
+  ],
+  "mount": ""
+ },
+ {
+  "type": "Legion Swordsmen",
+  "name": "Legion Elite Infantry",
+  "dictionary": "Legion_Swordsmen",
+  "soldier": "legion_swordsmen",
+  "look": [
+   "legion_swordsmen",
+   "legion_swordsmen_ug1"
+  ],
+  "officers": [
+   "tamriel_officer",
+   "tamriel_sargent",
+   "tamriel_lieutnt"
+  ],
+  "mount": ""
+ },
+ {
+  "type": "Elite Cavalry",
+  "name": "Legion Heavy Cavalry",
+  "dictionary": "Elite_Cavalry",
+  "soldier": "elite_cavalry",
+  "look": [
+   "elite_cavalry"
+  ],
+  "officers": [
+   "tamriel_officer",
+   "tamriel_sargent",
+   "tamriel_lieutnt"
+  ],
+  "mount": "heavy horse"
+ },
+ {
+  "type": "Legion Cavalry",
+  "name": "Legion Elite Cavalry",
+  "dictionary": "Legion_Cavalry",
+  "soldier": "legion_cavalry",
+  "look": [
+   "legion_cavalry",
+   "legion_cavalry_ug1"
+  ],
+  "officers": [
+   "tamriel_officer",
+   "tamriel_sargent",
+   "tamriel_lieutnt"
+  ],
+  "mount": "heavy horse"
+ },
+ {
+  "type": "TE Bodyguard",
+  "name": "Legion Elite Knights",
+  "dictionary": "TE_Bodyguard",
+  "soldier": "TE_Bodyguard",
+  "look": [
+   "TE_Bodyguard"
+  ],
+  "officers": [
+   "tamriel_officer",
+   "tamriel_sargent",
+   "tamriel_lieutnt"
+  ],
+  "mount": "heavy horse"
+ },
+ {
+  "type": "Nordplate Warriors",
+  "name": "Nord Plate Warriors",
+  "dictionary": "Nordplate_Warriors",
+  "soldier": "nordplate_warriors",
+  "look": [
+   "nordplate_warriors",
+   "nordplate_warriors_ug1"
+  ],
+  "officers": [],
+  "mount": ""
+ },
+ {
+  "type": "Nordplate Cavalry",
+  "name": "Nord Plate Cavalry",
+  "dictionary": "Nordplate_Cavalry",
+  "soldier": "nordplate_cavalry",
+  "look": [
+   "nordplate_cavalry",
+   "nordplate_cavalry_ug1"
+  ],
+  "officers": [],
+  "mount": "heavy horse"
+ },
+ {
+  "type": "Skyrim Huscarles",
+  "name": "Skyrim Housecarls",
+  "dictionary": "Skyrim_Huscarles",
+  "soldier": "skyrim_huscarles",
+  "look": [
+   "skyrim_huscarles"
+  ],
+  "officers": [],
+  "mount": ""
+ },
+ {
+  "type": "Dismounted Daggerfall Guard",
+  "name": "Daggerfall Guard",
+  "dictionary": "Dismounted_Daggerfall_Guard",
+  "soldier": "dismounted_daggerfall_guard",
+  "look": [
+   "dismounted_daggerfall_guard"
+  ],
+  "officers": [],
+  "mount": ""
+ },
+ {
+  "type": "Dismounted Daggerfall Pikemen",
+  "name": "Daggerfall Guard Pikemen",
+  "dictionary": "Dismounted_Daggerfall_Pikemen",
+  "soldier": "dismounted_daggerfall_pikemen",
+  "look": [
+   "dismounted_daggerfall_pikemen"
+  ],
+  "officers": [],
+  "mount": ""
+ },
+ {
+  "type": "Dismounted Daggerfall Bowmen",
+  "name": "Daggerfall Guard Archers",
+  "dictionary": "Dismounted_Daggerfall_Bowmen",
+  "soldier": "dismounted_daggerfall_bowmen",
+  "look": [
+   "dismounted_daggerfall_bowmen"
+  ],
+  "officers": [],
+  "mount": ""
+ },
+ {
+  "type": "Daggerfall Lances",
+  "name": "Daggerfall Lancers",
+  "dictionary": "Daggerfall_Lances",
+  "soldier": "daggerfall_lances",
+  "look": [
+   "daggerfall_lances"
+  ],
+  "officers": [],
+  "mount": "heavy horse"
+ },
+ {
+  "type": "Draugr Archers",
+  "name": "Draugr Archers",
+  "dictionary": "Draugr_Archers",
+  "soldier": "draugr_archers",
+  "look": [
+   "draugr_archers"
+  ],
+  "officers": [],
+  "mount": ""
+ },
+ {
+  "type": "Draugr Infantry",
+  "name": "Draugr",
+  "dictionary": "Draugr_Infantry",
+  "soldier": "draugr_infantry",
+  "look": [
+   "draugr_infantry"
+  ],
+  "officers": [],
+  "mount": ""
+ },
+ {
+  "type": "Draugr Spearmen",
+  "name": "Draugr Spearmen",
+  "dictionary": "Draugr_Spearmen",
+  "soldier": "draugr_spearmen",
+  "look": [
+   "draugr_spearmen"
+  ],
+  "officers": [],
+  "mount": ""
+ },
+ {
+  "type": "Dawnguard",
+  "name": "Dawnguard",
+  "dictionary": "Dawnguard",
+  "soldier": "dawnguard",
+  "look": [
+   "dawnguard"
+  ],
+  "officers": [],
+  "mount": ""
+ },
+ {
+  "type": "Dawnguard CB",
+  "name": "Dawnguard Crossbowmen",
+  "dictionary": "Dawnguard_CB",
+  "soldier": "dawnguard_cb",
+  "look": [
+   "dawnguard_cb"
+  ],
+  "officers": [],
+  "mount": ""
+ },
+ {
+  "type": "Knights of the Rim",
+  "name": "Knights of the Circle",
+  "dictionary": "Knights_of_the_Rim",
+  "soldier": "knights_of_the_rim",
+  "look": [
+   "knights_of_the_rim"
+  ],
+  "officers": [],
+  "mount": ""
+ },
+ {
+  "type": "Renegade Cavalry",
+  "name": "Renegade Cavalry",
+  "dictionary": "Renegade_Cavalry",
+  "soldier": "renegade_cavalry",
+  "look": [
+   "renegade_cavalry"
+  ],
+  "officers": [],
+  "mount": "heavy horse"
+ },
+ {
+  "type": "Renegade Mounted Skirmishers",
+  "name": "Renegade Mounted Skirmishers",
+  "dictionary": "Renegade_Mounted_Skirmishers",
+  "soldier": "renegade_cavalry_skirmisher",
+  "look": [
+   "renegade_cavalry_skirmisher"
+  ],
+  "officers": [],
+  "mount": "heavy horse"
+ },
+ {
+  "type": "Renegade Infantry",
+  "name": "Renegade Infantry",
+  "dictionary": "Renegade_Infantry",
+  "soldier": "renegade_infantry",
+  "look": [
+   "renegade_infantry"
+  ],
+  "officers": [],
+  "mount": ""
+ },
+ {
+  "type": "Renegade Archers",
+  "name": "Renegade Archers",
+  "dictionary": "Renegade_Archers",
+  "soldier": "renegade_archers",
+  "look": [
+   "renegade_archers"
+  ],
+  "officers": [],
+  "mount": ""
+ },
+ {
+  "type": "Renegade Pikemen",
+  "name": "Renegade Pikemen",
+  "dictionary": "Renegade_Pikemen",
+  "soldier": "renegade_pikemen",
+  "look": [
+   "renegade_pikemen"
+  ],
+  "officers": [],
+  "mount": ""
+ },
+ {
+  "type": "Whiterun Archers",
+  "name": "Whiterun Archers",
+  "dictionary": "Whiterun_Archers",
+  "soldier": "Arrow_in_the_Knee_Bowmen",
+  "look": [
+   "whiterun_archers"
+  ],
+  "officers": [],
+  "mount": ""
+ },
+ {
+  "type": "Whiterun Guard",
+  "name": "Whiterun Guards",
+  "dictionary": "Whiterun_Guard",
+  "soldier": "arrow_in_the_knee_sw",
+  "look": [
+   "whiterun_guard"
+  ],
+  "officers": [],
+  "mount": ""
+ },
+ {
+  "type": "Whiterun Veterans",
+  "name": "Whiterun Veterans",
+  "dictionary": "Whiterun_Swordmasters",
+  "soldier": "arrow_in_the_knee_th",
+  "look": [
+   "whiterun_swordmasters"
+  ],
+  "officers": [],
+  "mount": ""
+ },
+ {
+  "type": "Whiterun Patrols",
+  "name": "Whiterun Patrols",
+  "dictionary": "Whiterun_Patrol",
+  "soldier": "arrow_in_the_knee_hs",
+  "look": [
+   "whiterun_patrol"
+  ],
+  "officers": [],
+  "mount": "heavy horse"
+ },
+ {
+  "type": "Camlorn Infantry",
+  "name": "Camlorn Infantry",
+  "dictionary": "Camlorn_Infantry",
+  "soldier": "camlorn_infantry",
+  "look": [
+   "camlorn_infantry"
+  ],
+  "officers": [],
+  "mount": ""
+ },
+ {
+  "type": "Camlorn Crushers",
+  "name": "Camlorn Crushers",
+  "dictionary": "Camlorn_Crushers",
+  "soldier": "camlorn_crushers",
+  "look": [
+   "camlorn_crushers"
+  ],
+  "officers": [],
+  "mount": ""
+ },
+ {
+  "type": "Camlorn Guards",
+  "name": "Camlorn Guards",
+  "dictionary": "Camlorn_Guards",
+  "soldier": "camlorn_guards",
+  "look": [
+   "camlorn_guards"
+  ],
+  "officers": [],
+  "mount": ""
+ },
+ {
+  "type": "Camlorn Crossbowmen",
+  "name": "Camlorn Crossbowmen",
+  "dictionary": "Camlorn_Crossbowmen",
+  "soldier": "camlorn_crossbow",
+  "look": [
+   "camlorn_crossbow"
+  ],
+  "officers": [],
+  "mount": ""
+ },
+ {
+  "type": "Camlorn Knights",
+  "name": "Camlorn Knights",
+  "dictionary": "Camlorn_Knights",
+  "soldier": "camlorn_knights",
+  "look": [
+   "camlorn_knights"
+  ],
+  "officers": [],
+  "mount": "heavy horse"
+ }
+]

@@ -1,0 +1,11 @@
+value,attack,charge,armour,skill,morale,missile,note
+bow,0,-1,0,0,0,5,missile = base missile attack; charge column adds to the missile slot's charge
+xbow,0,-1,0,0,0,9,vanilla Crossbowmen 9
+arquebus,0,-1,0,0,0,13,arquebus / hand gun
+musket,0,-1,0,0,0,15,
+pistol,0,-1,0,0,0,11,
+javelin,0,0,0,0,0,6,
+throwaxe,0,0,0,0,0,7,
+sling,0,-1,0,0,0,4,
+bomb,0,-1,0,0,0,12,naphtha / grenades
+ballista,0,-1,0,0,0,14,siege bolt thrower carried by a unit

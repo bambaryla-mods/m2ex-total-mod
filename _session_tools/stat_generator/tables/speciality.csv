@@ -1,0 +1,105 @@
+who,gear,attack,charge,missile,armour,skill,morale,note
+elves,sword,1,0,0,0,0,0,
+elves,bow,0,0,1,0,0,0,
+dwarves,axe,1,0,0,0,0,0,
+dwarves,throwaxe,0,0,1,0,0,0,
+dwarves,xbow,0,0,1,0,0,0,
+northmen,axe,1,0,0,0,0,0,
+easterlings,bow,0,0,1,0,0,0,horse archers
+commonwealth,sword,1,0,0,0,0,0,
+eneidain,sword,1,0,0,0,0,0,
+daemons,axe,1,0,0,0,0,0,
+beastmen,axe,1,0,0,0,0,0,
+beastmen,mace,1,0,0,0,0,0,
+Rohan,mounted,0,1,0,0,0,0,horse people
+Rohan,lance,1,0,0,0,0,0,
+Éothéod,mounted,0,1,0,0,0,0,
+Dol Amroth,lance,1,0,0,0,0,0,
+Gondor,spear,1,0,0,0,0,0,
+Ithilien,bow,0,0,1,0,0,0,
+Lossarnach,twohand,1,0,0,0,0,0,axemen
+Adunaim,bow,0,0,1,0,0,0,
+Arnor,bow,0,0,1,0,0,0,rangers
+Dale,bow,0,0,1,0,0,0,
+Woodmen,axe,1,0,0,0,0,0,
+Woodmen,bow,0,0,1,0,0,0,
+Beornings,axe,1,0,0,0,0,0,
+Dunland,spear,1,0,0,0,0,0,
+Enedwaith,javelin,0,0,1,0,0,0,
+Silvan,axe,1,0,0,0,0,0,forest elves
+Galadhrim,bow,0,0,1,0,0,0,
+Noldor,sword,1,0,0,0,0,0,
+Eldar,lance,1,0,0,0,0,0,
+Norgebor,throwaxe,0,0,1,0,0,0,
+Svartalfar,axe,1,0,0,0,0,0,
+Altishar,pike,1,0,0,0,0,0,
+Lacon-Um,mace,1,0,0,0,0,0,
+Duergar,xbow,0,0,1,0,0,0,
+Snaga,javelin,0,0,1,0,0,0,
+Goblins,spear,1,0,0,0,0,0,
+Tanarukk,axe,1,0,0,0,0,0,
+Uruks,sword,1,0,0,0,0,0,
+Yrch,twohand,1,0,0,0,0,0,
+Gundabad Orcs,axe,1,0,0,0,0,0,
+Snow Orcs,twohand,1,0,0,0,0,0,
+Variags,mounted,0,1,0,0,0,0,
+Variags,bow,0,0,1,0,0,0,
+Rhun,lance,1,0,0,0,0,0,
+Balchoth,javelin,0,0,1,0,0,0,
+Harad,bow,0,0,1,0,0,0,
+Big Dudes,mace,1,0,0,0,0,0,
+Polish,lance,1,0,0,0,0,0,hussars
+Hungarian,bow,0,0,1,0,0,0,
+Kievan,bow,0,0,1,0,0,0,
+Vladimir,bow,0,0,1,0,0,0,
+British,musket,0,0,1,0,0,0,Britonus guns
+Roman,javelin,0,0,1,0,0,0,pila
+Knightly Orders,lance,1,0,0,0,0,0,
+Outremer,lance,1,0,0,0,0,0,
+Republican,pike,1,0,0,0,0,0,
+Cascadian,axe,1,0,0,0,0,0,
+English,bow,0,0,1,0,0,0,longbow
+Scottish,spear,1,0,0,0,0,0,schiltrom
+Genoese,xbow,0,0,1,0,0,0,
+Venetian,xbow,0,0,1,0,0,0,
+Austrian,polearm,1,0,0,0,0,0,
+Imperial,polearm,1,0,0,0,0,0,
+Bavarian,polearm,1,0,0,0,0,0,
+Imperium,polearm,1,0,0,0,0,0,landsknechts
+Papal,polearm,1,0,0,0,0,0,
+Norse,axe,1,0,0,0,0,0,
+Danish,axe,1,0,0,0,0,0,
+Byzantine,bow,0,0,1,0,0,0,
+Tatar,bow,0,0,1,0,0,0,
+Tatar,mounted,0,1,0,0,0,0,
+Kipchak,bow,0,0,1,0,0,0,
+Khwarazmian,bow,0,0,1,0,0,0,
+Volga Bulgar,bow,0,0,1,0,0,0,
+Cilician,bow,0,0,1,0,0,0,
+Karamanid,bow,0,0,1,0,0,0,
+Bulgarian,bow,0,0,1,0,0,0,
+Romanian,bow,0,0,1,0,0,0,
+Vlach,bow,0,0,1,0,0,0,
+Georgian,lance,1,0,0,0,0,0,
+Albanian,lance,1,0,0,0,0,0,stradioti
+Serbian,lance,1,0,0,0,0,0,
+French,lance,1,0,0,0,0,0,
+Castilian,lance,1,0,0,0,0,0,
+Almohadi,spear,1,0,0,0,0,0,
+Aragonese,xbow,0,0,1,0,0,0,Catalan crossbows
+Milanese,spear,1,0,0,0,0,0,
+Croatian,spear,1,0,0,0,0,0,
+Bohemian,xbow,0,0,1,0,0,0,crossbows and handguns
+Bohemian,musket,0,0,1,0,0,0,
+Pskovian,bow,0,0,1,0,0,0,same as Kievan
+Hungarian,cav,1,1,0,0,0,0,cavalry warfare
+Lithuanian,light_cav,1,0,0,0,1,0,light cavalry and light infantry
+Lithuanian,light_inf,1,0,0,0,1,0,
+Outremer,heavy_inf,0,0,0,1,1,0,heavy infantry
+Dol Amroth,cav,0,2,0,0,0,0,high-hitting cavalry
+Arnor,cav,1,1,0,0,0,0,heavy-hitting flankers
+Gondor,heavy_inf,0,0,0,1,1,0,heavy infantry and professionals
+Dale,light_cav,0,1,0,0,0,0,light cavalry
+Angmar,heavy_inf,0,0,0,1,0,0,heavy infantry
+Rohan,cav,1,0,0,0,0,0,even more horse-y
+Tatar,sword,1,0,0,0,0,0,the elves lean (stats stay human)

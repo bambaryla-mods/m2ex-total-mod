@@ -1,0 +1,12 @@
+value,attack,charge,armour,skill,morale,missile,note
+europeans,0,0,0,0,0,0,the vanilla people: zero line
+commonwealth,1,0,0,1,1,1,eneidain strength (story 2026-12-09)
+eneidain,1,0,0,1,1,1,
+elves,3,-1,0,3,2,3,
+dwarves,1,-2,1,2,3,0,
+northmen,0,1,0,-1,0,0,
+easterlings,0,0,0,0,0,0,
+orcs,0,1,0,-1,0,0,normal orcs = northmen level; the orc ladder is in nation.csv
+undead,-1,-1,0,-1,13,-2,morale far higher: undead should not break (no lock_morale: the fleeing-undead-die script)
+daemons,2,1,1,1,3,0,
+beastmen,2,2,0,-2,0,-1,

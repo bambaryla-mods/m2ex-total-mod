@@ -1,0 +1,6361 @@
+{
+ "nations": {
+  "Almohads": {
+   "id": "almohads",
+   "demonym": "Almohadi",
+   "regions": [
+    "Morocco",
+    "Maghreb"
+   ],
+   "medm_slot": "moors",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Almohadi Light Spears I",
+     "medm_source": "Andalusian Spearmen",
+     "note": "",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Almohadi Light Spears I",
+     "medm_source": "Andalusian Spearmen",
+     "note": "same model as Almohadi Light Spears I, given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": "Almohadi Light Spears I"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Almohadi Light Axes",
+     "medm_source": "Muttawi’a Footmen",
+     "note": "axes/maces",
+     "kind": "melee",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Almohadi Crossbows",
+     "medm_source": "Crossbow Militia",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Almohadi Light Horse I",
+     "medm_source": "Arab Cavalry",
+     "note": "",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Almohadi Medium Swords",
+     "medm_source": "Maghrebi Infantry",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Almohadi Light Spears II",
+     "medm_source": "Moorish Tribal Spearmen",
+     "note": "spare spear model given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Almohadi Light Spears I",
+     "medm_source": "Andalusian Spearmen",
+     "note": "same model as Almohadi Light Spears I, given a pike",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": "Almohadi Light Spears I"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Almohadi Light Horse II",
+     "medm_source": "Bedouin Cavalry",
+     "note": "light horse",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Almohadi Archers",
+     "medm_source": "Moorish Light Archers",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "Almohadi Javelin Horse",
+     "medm_source": "Desert Cavalry",
+     "note": "",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Almohadi Crossbows (Crossbowmen)",
+     "medm_source": "Crossbowmen",
+     "note": "unarmoured missile; shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Almohadi Heavy Swords I",
+     "medm_source": "Abid al-Makhzen",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Almohadi Medium Spears",
+     "medm_source": "Abaid al-Calipha Spearmen",
+     "note": "medium spears",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Almohadi Heavy Camels",
+     "medm_source": "Veiled Tuareg Camel Riders",
+     "note": "",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Almohadi Heavy Lancers I",
+     "medm_source": "Andalusian Noble Lancers",
+     "note": "",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Angevin England": {
+   "id": "angevin_england",
+   "demonym": "English",
+   "regions": [
+    "Wessex"
+   ],
+   "medm_slot": "england",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "English Light Spears",
+     "medm_source": "Spear Militia",
+     "note": "shared unit",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "English Light Spears (Peasant Infantry)",
+     "medm_source": "Peasant Infantry",
+     "note": "spare spear model given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "English Light Swords",
+     "medm_source": "Sergeant Swordsmen",
+     "note": "shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "English Archers (Levy Archers)",
+     "medm_source": "Levy Archers",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "English Light Horse",
+     "medm_source": "Hobilars",
+     "note": "",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "English Heavy Swords (Dismounted Mailed Knights)",
+     "medm_source": "Dismounted Mailed Knights",
+     "note": "heavy swords; shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "English Heavy Polearms",
+     "medm_source": "Billmen",
+     "note": "",
+     "kind": "halberd",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "English Light Spears (Long Spear Militia)",
+     "medm_source": "Long Spear Militia",
+     "note": "spare spear model given a pike; shared unit",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "English Light Horse (Mounted Sergeants)",
+     "medm_source": "Mounted Sergeants",
+     "note": "light horse; shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "English Archers",
+     "medm_source": "Longbowmen",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "English Crossbows",
+     "medm_source": "Latin Crossbowmen",
+     "note": "unarmoured missile; shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "English Heavy Swords",
+     "medm_source": "Armored Swordsmen",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "English Heavy Spears",
+     "medm_source": "Armored Sergeants",
+     "note": "shared unit",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "English Heavy Polearms (Halberd Militia)",
+     "medm_source": "Halberd Militia",
+     "note": "shared unit",
+     "kind": "halberd",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "English Heavy Horse",
+     "medm_source": "Merchant Cavalry Militia",
+     "note": "shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "English Heavy Lancers",
+     "medm_source": "English Knights",
+     "note": "",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Aragon": {
+   "id": "aragon",
+   "demonym": "Aragonese",
+   "regions": [
+    "Aragon"
+   ],
+   "medm_slot": "aragon",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Aragonese Light Spears",
+     "medm_source": "Spear Militia",
+     "note": "shared unit",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Aragonese Light Spears (Peasant Infantry)",
+     "medm_source": "Peasant Infantry",
+     "note": "spare spear model given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Aragonese Light Swords",
+     "medm_source": "Sergeant Swordsmen",
+     "note": "shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Aragonese Crossbows",
+     "medm_source": "Latin Crossbowmen",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Aragonese Light Horse",
+     "medm_source": "Mounted Sergeants",
+     "note": "shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Aragonese Heavy Swords (Feudal Foot Knights)",
+     "medm_source": "Feudal Foot Knights",
+     "note": "heavy swords; shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Aragonese Heavy Polearms",
+     "medm_source": "Halberd Militia",
+     "note": "shared unit",
+     "kind": "halberd",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Aragonese Light Spears (Long Spear Militia)",
+     "medm_source": "Long Spear Militia",
+     "note": "spare spear model given a pike; shared unit",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Aragonese Noble Court",
+     "medm_source": "General's Bodyguard",
+     "note": "heavy horse; shared unit; † not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Aragonese Archers",
+     "medm_source": "Levy Archers",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "Aragonese Mounted Crossbows",
+     "medm_source": "Mounted Crossbowmen",
+     "note": "shared unit",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Aragonese Crossbows (Crossbow Militia)",
+     "medm_source": "Crossbow Militia",
+     "note": "unarmoured missile; shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Aragonese Heavy Swords",
+     "medm_source": "Dismounted Mailed Knights",
+     "note": "shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Aragonese Heavy Spears",
+     "medm_source": "Armored Sergeants",
+     "note": "shared unit",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Aragonese Heavy Horse",
+     "medm_source": "Merchant Cavalry Militia",
+     "note": "shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Aragonese Heavy Lancers",
+     "medm_source": "Feudal Knights",
+     "note": "shared unit",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Bulgaria": {
+   "id": "bulgaria",
+   "demonym": "Bulgarian",
+   "regions": [
+    "Bulgaria"
+   ],
+   "medm_slot": "kwarezm",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Bulgarian Light Spears",
+     "medm_source": "Militia Spearmen",
+     "note": "shared unit",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Bulgarian Light Spears",
+     "medm_source": "Militia Spearmen",
+     "note": "same model as Bulgarian Light Spears, given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": "Bulgarian Light Spears"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Bulgarian Light Swords",
+     "medm_source": "Auxiliary",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Bulgarian Archers (Levy Archers)",
+     "medm_source": "Levy Archers",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Bulgarian Light Horse",
+     "medm_source": "Light Cavalry",
+     "note": "shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Bulgarian Heavy Swords II",
+     "medm_source": "Royal Foot Knights",
+     "note": "heavy swords",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Bulgarian Light Spears",
+     "medm_source": "Militia Spearmen",
+     "note": "same model as Bulgarian Light Spears, given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": "Bulgarian Light Spears"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Bulgarian Light Spears",
+     "medm_source": "Militia Spearmen",
+     "note": "same model as Bulgarian Light Spears, given a pike; shared unit",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": "Bulgarian Light Spears"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Bulgarian Heavy Horse Guard",
+     "medm_source": "Royal Guard",
+     "note": "reuses the Bulgarian Heavy Horse Guard model at another tier; † not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": "Bulgarian Heavy Horse Guard"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Bulgarian Archers",
+     "medm_source": "Bulgarian Brigands",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "Bulgarian Horse Archers",
+     "medm_source": "Horsearchers",
+     "note": "",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Bulgarian Archers",
+     "medm_source": "Bulgarian Brigands",
+     "note": "reuses the Bulgarian Archers model at another tier",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": "Bulgarian Archers"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Bulgarian Heavy Swords I",
+     "medm_source": "Bulgarian Heavy Infantry",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Bulgarian Medium Spears",
+     "medm_source": "Heavy Spearmen",
+     "note": "medium spears",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Bulgarian Heavy Horse Guard",
+     "medm_source": "Royal Guard",
+     "note": "† not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Bulgarian Heavy Lancers",
+     "medm_source": "Bulgarian Heavy Cavalry",
+     "note": "",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Byzantium": {
+   "id": "byzantium",
+   "demonym": "Byzantine",
+   "regions": [
+    "Thrace",
+    "Macedonia"
+   ],
+   "medm_slot": "byzantium",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Byzantine Light Spears I",
+     "medm_source": "Byzantine Longspearmen",
+     "note": "",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Byzantine Light Spears I",
+     "medm_source": "Byzantine Longspearmen",
+     "note": "same model as Byzantine Light Spears I, given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": "Byzantine Light Spears I"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Byzantine Light Swords",
+     "medm_source": "Armenian Conscripts",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Byzantine Archers II",
+     "medm_source": "Toxotai",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Byzantine Light Horse",
+     "medm_source": "Stratiotae",
+     "note": "",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Byzantine Heavy Swords II",
+     "medm_source": "Spartharii tou Vasileos",
+     "note": "heavy swords",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "Byzantine Medium Spears II",
+     "medm_source": "Guard Spearmen",
+     "note": "† not recruitable in MEDM",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Byzantine Light Spears II",
+     "medm_source": "Kontarioi",
+     "note": "spare spear model given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Byzantine Medium Spears III",
+     "medm_source": "Scoutatoi",
+     "note": "spare spear model given a pike",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Byzantine Heavy Horse Guard",
+     "medm_source": "Athanatoi",
+     "note": "heavy horse; † not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Byzantine Archers I",
+     "medm_source": "Tagmatic Archers",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "Byzantine Horse Archers",
+     "medm_source": "Skythikon",
+     "note": "",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Byzantine Crossbows",
+     "medm_source": "Gasmuli",
+     "note": "unarmoured missile",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Byzantine Heavy Swords I",
+     "medm_source": "Scoutatoi Swordsmen",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Byzantine Medium Spears I",
+     "medm_source": "Contaratoi",
+     "note": "medium spears",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Byzantine Heavy Horse",
+     "medm_source": "Pronoiaoi",
+     "note": "",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Byzantine Heavy Lancers II",
+     "medm_source": "Megaloallagitoi",
+     "note": "",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Cilicia": {
+   "id": "cilicia",
+   "demonym": "Cilician",
+   "regions": [
+    "Cappadocia"
+   ],
+   "medm_slot": "pisa",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Cilician Light Spears",
+     "medm_source": "Armenian Spearmen",
+     "note": "",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Cilician Light Spears",
+     "medm_source": "Armenian Spearmen",
+     "note": "same model as Cilician Light Spears, given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": "Cilician Light Spears"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Cilician Light Axes",
+     "medm_source": "Armenian Infantry",
+     "note": "axes/maces",
+     "kind": "melee",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Cilician Archers II",
+     "medm_source": "Armenian Archers",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Cilician Light Horse",
+     "medm_source": "Ayrudzi Cavalry",
+     "note": "",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Cilician Heavy Swords (Latin Foot Knights)",
+     "medm_source": "Latin Foot Knights",
+     "note": "heavy swords; shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Cilician Light Spears (Kholop Infantry)",
+     "medm_source": "Kholop Infantry",
+     "note": "spare spear model given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Cilician Light Spears (Militia Spearmen)",
+     "medm_source": "Militia Spearmen",
+     "note": "spare spear model given a pike; shared unit",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Cilician Light Horse",
+     "medm_source": "Ayrudzi Cavalry",
+     "note": "reuses the Cilician Light Horse model at another tier",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": "Cilician Light Horse"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Cilician Archers I",
+     "medm_source": "Archer Militia",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "Cilician Javelin Horse",
+     "medm_source": "Aspatak Skirmishers",
+     "note": "",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Cilician Crossbows",
+     "medm_source": "Latin Crossbowmen",
+     "note": "unarmoured missile; shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Cilician Heavy Swords",
+     "medm_source": "Heavy Cilician Swordsmen",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Cilician Medium Spears",
+     "medm_source": "Prussian Spearmen",
+     "note": "medium spears; shared unit; † not recruitable in MEDM",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Cilician Heavy Lancers II",
+     "medm_source": "Nakharar Lancers",
+     "note": "lancers without lances",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Cilician Heavy Lancers I",
+     "medm_source": "Dziavori",
+     "note": "",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Denmark": {
+   "id": "denmark",
+   "demonym": "Danish",
+   "regions": [
+    "Denmark"
+   ],
+   "medm_slot": "denmark",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Danish Light Spears",
+     "medm_source": "Liðsmenn",
+     "note": "",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Danish Light Spears (Peasant Infantry)",
+     "medm_source": "Peasant Infantry",
+     "note": "spare spear model given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Danish Heavy Swords",
+     "medm_source": "Dismounted Mailed Knights",
+     "note": "reuses the Danish Heavy Swords model at another tier; shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": "Danish Heavy Swords"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Danish Archers (Levy Archers)",
+     "medm_source": "Levy Archers",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Danish Light Horse",
+     "medm_source": "Scouts",
+     "note": "",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Danish Heavy Swords (Feudal Foot Knights)",
+     "medm_source": "Feudal Foot Knights",
+     "note": "heavy swords; shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Danish Light Spears (Spear Militia)",
+     "medm_source": "Spear Militia",
+     "note": "spare spear model given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Danish Light Spears (Long Spear Militia)",
+     "medm_source": "Long Spear Militia",
+     "note": "spare spear model given a pike; shared unit",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Danish Noble Court",
+     "medm_source": "General's Bodyguard",
+     "note": "heavy horse; shared unit; † not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Danish Archers",
+     "medm_source": "Norse Archers",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "Danish Mounted Crossbows",
+     "medm_source": "Mounted Crossbowmen",
+     "note": "shared unit",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Danish Crossbows",
+     "medm_source": "Latin Crossbowmen",
+     "note": "unarmoured missile; shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Danish Heavy Swords",
+     "medm_source": "Dismounted Mailed Knights",
+     "note": "shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Danish Heavy Spears",
+     "medm_source": "Armored Sergeants",
+     "note": "shared unit",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Danish Heavy Horse",
+     "medm_source": "Merchant Cavalry Militia",
+     "note": "shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Danish Heavy Lancers",
+     "medm_source": "Viking Karls",
+     "note": "",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "France": {
+   "id": "france",
+   "demonym": "French",
+   "regions": [
+    "Champagne",
+    "Burgundy"
+   ],
+   "medm_slot": "france",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "French Light Spears",
+     "medm_source": "Spear Militia",
+     "note": "shared unit",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "French Light Spears (Peasant Infantry)",
+     "medm_source": "Peasant Infantry",
+     "note": "spare spear model given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "French Light Swords",
+     "medm_source": "Sergeant Swordsmen",
+     "note": "shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "French Crossbows",
+     "medm_source": "Latin Crossbowmen",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "French Light Horse",
+     "medm_source": "Mounted Sergeants",
+     "note": "shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "French Heavy Swords (Feudal Foot Knights)",
+     "medm_source": "Feudal Foot Knights",
+     "note": "heavy swords; shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "French Heavy Polearms",
+     "medm_source": "Voulge Militia",
+     "note": "",
+     "kind": "halberd",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "French Light Spears (Long Spear Militia)",
+     "medm_source": "Long Spear Militia",
+     "note": "spare spear model given a pike; shared unit",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "French Noble Court",
+     "medm_source": "General's Bodyguard",
+     "note": "heavy horse; shared unit; † not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "French Archers",
+     "medm_source": "Levy Archers",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "French Crossbows (Crossbow Militia)",
+     "medm_source": "Crossbow Militia",
+     "note": "unarmoured missile; shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "French Heavy Swords",
+     "medm_source": "Dismounted Mailed Knights",
+     "note": "shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "French Heavy Spears",
+     "medm_source": "Armored Sergeants",
+     "note": "shared unit",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "French Heavy Horse",
+     "medm_source": "Merchant Cavalry Militia",
+     "note": "shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "French Heavy Lancers",
+     "medm_source": "Noble Knights",
+     "note": "",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Georgia": {
+   "id": "georgia",
+   "demonym": "Georgian",
+   "regions": [
+    "Georgia"
+   ],
+   "medm_slot": "timurids",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Georgian Light Spears",
+     "medm_source": "Kartlian Spearmen",
+     "note": "",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Georgian Light Spears",
+     "medm_source": "Kartlian Spearmen",
+     "note": "same model as Georgian Light Spears, given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": "Georgian Light Spears"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Georgian Light Axes",
+     "medm_source": "Svan Infantry",
+     "note": "axes/maces",
+     "kind": "melee",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Georgian Archers II",
+     "medm_source": "Monaspa Infantry",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Georgian Light Horse",
+     "medm_source": "Msakhureuli Cavalry",
+     "note": "",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Georgian Heavy Swords II",
+     "medm_source": "Khevsur Heavy Swordsmen",
+     "note": "heavy swords",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Georgian Light Spears",
+     "medm_source": "Kartlian Spearmen",
+     "note": "same model as Georgian Light Spears, given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": "Georgian Light Spears"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Georgian Light Spears",
+     "medm_source": "Kartlian Spearmen",
+     "note": "same model as Georgian Light Spears, given a pike",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": "Georgian Light Spears"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Georgian Heavy Horse Guard",
+     "medm_source": "Royal Monaspa Guard",
+     "note": "reuses the Georgian Heavy Horse Guard model at another tier; † not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": "Georgian Heavy Horse Guard"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Georgian Archers I",
+     "medm_source": "Metsikhovne Archers",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "Georgian Horse Archers",
+     "medm_source": "Kipchak Horse Archers",
+     "note": "shared unit",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Georgian Archers III",
+     "medm_source": "Svanian Hunters",
+     "note": "unarmoured missile",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Georgian Heavy Swords I",
+     "medm_source": "Dismounted Tadzreuli",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Georgian Medium Spears",
+     "medm_source": "Metiskhovne Spearmen",
+     "note": "medium spears",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Georgian Heavy Horse Guard",
+     "medm_source": "Royal Monaspa Guard",
+     "note": "† not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Georgian Heavy Lancers I",
+     "medm_source": "Aznauri Nobles",
+     "note": "",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "HRE": {
+   "id": "hre",
+   "demonym": "Imperial",
+   "regions": [
+    "Franconia"
+   ],
+   "medm_slot": "hre",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Imperial Light Spears",
+     "medm_source": "Spear Militia",
+     "note": "shared unit",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Imperial Light Spears (Peasant Infantry)",
+     "medm_source": "Peasant Infantry",
+     "note": "spare spear model given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Imperial Light Swords",
+     "medm_source": "Sergeant Swordsmen",
+     "note": "shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Imperial Crossbows",
+     "medm_source": "Latin Crossbowmen",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Imperial Light Horse",
+     "medm_source": "Mounted Sergeants",
+     "note": "shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Imperial Heavy Swords (Feudal Foot Knights)",
+     "medm_source": "Feudal Foot Knights",
+     "note": "heavy swords; shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "Imperial Medium Spears",
+     "medm_source": "Prussian Spearmen",
+     "note": "shared unit; † not recruitable in MEDM",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Imperial Heavy Polearms",
+     "medm_source": "Halberd Militia",
+     "note": "shared unit",
+     "kind": "halberd",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Imperial Light Spears (Long Spear Militia)",
+     "medm_source": "Long Spear Militia",
+     "note": "spare spear model given a pike; shared unit",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Imperial Noble Court",
+     "medm_source": "General's Bodyguard",
+     "note": "heavy horse; shared unit; † not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Imperial Archers",
+     "medm_source": "Levy Archers",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "Imperial Mounted Crossbows",
+     "medm_source": "Mounted Crossbowmen",
+     "note": "shared unit",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Imperial Crossbows (Crossbow Militia)",
+     "medm_source": "Crossbow Militia",
+     "note": "unarmoured missile; shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Imperial Heavy Swords",
+     "medm_source": "Dismounted Mailed Knights",
+     "note": "shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Imperial Heavy Spears",
+     "medm_source": "Armored Sergeants",
+     "note": "shared unit",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Imperial Heavy Horse",
+     "medm_source": "Merchant Cavalry Militia",
+     "note": "shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Imperial Heavy Lancers",
+     "medm_source": "Imperial Knights",
+     "note": "",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Hungary": {
+   "id": "hungary",
+   "demonym": "Hungarian",
+   "regions": [
+    "Hungary"
+   ],
+   "medm_slot": "hungary",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Hungarian Light Spears",
+     "medm_source": "Magyar Light Spearmen",
+     "note": "",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Hungarian Light Spears",
+     "medm_source": "Magyar Light Spearmen",
+     "note": "same model as Hungarian Light Spears, given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": "Hungarian Light Spears"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Hungarian Light Swords",
+     "medm_source": "Hungarian Infantry",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Hungarian Archers (Levy Archers)",
+     "medm_source": "Levy Archers",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Hungarian Horse Archers",
+     "medm_source": "Magyar Noble Horsemen",
+     "note": "mounted skirmishers",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Hungarian Heavy Swords (Feudal Foot Knights)",
+     "medm_source": "Feudal Foot Knights",
+     "note": "heavy swords; shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "Hungarian Medium Spears (Prussian Spearmen)",
+     "medm_source": "Prussian Spearmen",
+     "note": "shared unit; † not recruitable in MEDM",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Hungarian Light Spears (Spear Militia)",
+     "medm_source": "Spear Militia",
+     "note": "spare spear model given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Hungarian Light Spears (Sergeant Spearmen)",
+     "medm_source": "Sergeant Spearmen",
+     "note": "spare spear model given a pike; shared unit",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Hungarian Noble Court",
+     "medm_source": "General's Bodyguard",
+     "note": "heavy horse; shared unit; † not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Hungarian Archers",
+     "medm_source": "Székely Foot Archers",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Hungarian Crossbows",
+     "medm_source": "Latin Crossbowmen",
+     "note": "unarmoured missile; shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Hungarian Heavy Swords",
+     "medm_source": "Dismounted Mailed Knights",
+     "note": "shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Hungarian Medium Spears",
+     "medm_source": "Hungarian Heavy Sergeants",
+     "note": "medium spears; † not recruitable in MEDM",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Hungarian Heavy Horse",
+     "medm_source": "Merchant Cavalry Militia",
+     "note": "shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Hungarian Heavy Lancers",
+     "medm_source": "Magyar Cavalry",
+     "note": "",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Jerusalem": {
+   "id": "jerusalem",
+   "demonym": "Outremer",
+   "regions": [
+    "Judea"
+   ],
+   "medm_slot": "jerusalem",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Outremer Light Spears",
+     "medm_source": "Peasant Infantry",
+     "note": "shared unit",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Outremer Light Spears",
+     "medm_source": "Peasant Infantry",
+     "note": "same model as Outremer Light Spears, given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": "Outremer Light Spears"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Outremer Light Swords",
+     "medm_source": "Outremer Swordsmen",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Outremer Crossbows",
+     "medm_source": "Latin Crossbowmen",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Outremer Light Horse",
+     "medm_source": "Mounted Sergeants",
+     "note": "shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Outremer Heavy Swords II",
+     "medm_source": "Foot Knights of Jerusalem",
+     "note": "heavy swords",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Outremer Light Spears (Sergeant Spearmen)",
+     "medm_source": "Sergeant Spearmen",
+     "note": "spare spear model given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Outremer Light Spears",
+     "medm_source": "Peasant Infantry",
+     "note": "same model as Outremer Light Spears, given a pike; shared unit",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": "Outremer Light Spears"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Outremer Noble Court",
+     "medm_source": "General's Bodyguard",
+     "note": "reuses the Outremer Noble Court model at another tier; shared unit; † not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": "Outremer Noble Court"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Outremer Archers",
+     "medm_source": "Levy Archers",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Outremer Crossbows (Crossbow Militia)",
+     "medm_source": "Crossbow Militia",
+     "note": "unarmoured missile; shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Outremer Heavy Swords I",
+     "medm_source": "Foot Knights of Antioch",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Outremer Medium Spears",
+     "medm_source": "Jerusalem Guard",
+     "note": "medium spears",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Outremer Noble Court",
+     "medm_source": "General's Bodyguard",
+     "note": "shared unit; † not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Outremer Heavy Lancers I",
+     "medm_source": "Knights of Jerusalem",
+     "note": "",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Khwarazm": {
+   "id": "khwarazm",
+   "demonym": "Khwarazmian",
+   "regions": [
+    "Khorezm",
+    "Transoxiana"
+   ],
+   "medm_slot": "mongols",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Khwarazmian Light Spears I",
+     "medm_source": "Khwarazmian Neyzehdaran",
+     "note": "",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Khwarazmian Light Spears I",
+     "medm_source": "Khwarazmian Neyzehdaran",
+     "note": "same model as Khwarazmian Light Spears I, given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": "Khwarazmian Light Spears I"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Khwarazmian Light Swords",
+     "medm_source": "Khwarazmian Infantry",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Khwarazmian Archers II",
+     "medm_source": "Khwarazmian Tribal Archers",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Khwarazmian Light Horse",
+     "medm_source": "Tribal Turkoman Cavalry",
+     "note": "",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Khwarazmian Heavy Axes",
+     "medm_source": "Baltaci",
+     "note": "heavy axes/maces",
+     "kind": "melee",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Khwarazmian Light Spears II",
+     "medm_source": "Turkish Spearmen",
+     "note": "spare spear model given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Khwarazmian Light Spears",
+     "medm_source": "Kholop Infantry",
+     "note": "spare spear model given a pike; shared unit",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Khwarazmian Light Horse (Aldari)",
+     "medm_source": "Aldari",
+     "note": "light horse; shared unit; † not recruitable in MEDM",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Khwarazmian Archers I",
+     "medm_source": "Khwarazmian Guard Archers",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "Khwarazmian Horse Archers",
+     "medm_source": "Sipahi Horse Archers",
+     "note": "",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Khwarazmian Archers I",
+     "medm_source": "Khwarazmian Guard Archers",
+     "note": "reuses the Khwarazmian Archers I model at another tier",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": "Khwarazmian Archers I"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Khwarazmian Heavy Swords",
+     "medm_source": "Askar-i Khass",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Khwarazmian Light Spears I",
+     "medm_source": "Khwarazmian Neyzehdaran",
+     "note": "reuses the Khwarazmian Light Spears I model at another tier",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": "Khwarazmian Light Spears I"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Khwarazmian Heavy Horse I",
+     "medm_source": "Khwarazmian Elite Savaran",
+     "note": "",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Khwarazmian Heavy Lancers",
+     "medm_source": "Khwarazmian Ghulams",
+     "note": "",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Kievan Rus": {
+   "id": "kievan_rus",
+   "demonym": "Kievan",
+   "regions": [
+    "Ukraine"
+   ],
+   "medm_slot": "kievan_rus",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Kievan Light Spears",
+     "medm_source": "Rus Spear Militia",
+     "note": "",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Kievan Light Spears",
+     "medm_source": "Rus Spear Militia",
+     "note": "same model as Kievan Light Spears, given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": "Kievan Light Spears"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Kievan Light Axes",
+     "medm_source": "Junior Militia",
+     "note": "axes/maces; shared unit",
+     "kind": "melee",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Kievan Archers",
+     "medm_source": "Luchniki Foot Soldiers",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Kievan Light Horse",
+     "medm_source": "Light Cavalry",
+     "note": "shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Kievan Medium Axes",
+     "medm_source": "Posad Warriors",
+     "note": "axes/maces; shared unit",
+     "kind": "melee",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Kievan Light Spears",
+     "medm_source": "Rus Spear Militia",
+     "note": "same model as Kievan Light Spears, given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": "Kievan Light Spears"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Kievan Light Spears",
+     "medm_source": "Rus Spear Militia",
+     "note": "same model as Kievan Light Spears, given a pike",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": "Kievan Light Spears"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Kievan Heavy Horse",
+     "medm_source": "Heavy Boyars",
+     "note": "heavy horse; shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Kievan Crossbows",
+     "medm_source": "Crossbow Militia",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "Kievan Horse Archers",
+     "medm_source": "Mercenary Bashkir cavalry",
+     "note": "† not recruitable in MEDM",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Kievan Archers (Slav Archers)",
+     "medm_source": "Slav Archers",
+     "note": "unarmoured missile; shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Kievan Heavy Axes",
+     "medm_source": "Scandinavian Guard",
+     "note": "axes/maces/greatswords",
+     "kind": "melee",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Kievan Medium Spears",
+     "medm_source": "Kievan Palace Guard",
+     "note": "medium spears",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Kievan Heavy Horse Guard",
+     "medm_source": "Knyaz Guard",
+     "note": "† not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Kievan Heavy Lancers",
+     "medm_source": "Druzhina",
+     "note": "shared unit",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Kipchaks": {
+   "id": "kipchaks",
+   "demonym": "Kipchak",
+   "regions": [
+    "Wild Fields"
+   ],
+   "medm_slot": "cumans",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Kipchak Light Spears I",
+     "medm_source": "Kosog Spearmen",
+     "note": "",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Kipchak Light Spears I",
+     "medm_source": "Kosog Spearmen",
+     "note": "same model as Kipchak Light Spears I, given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": "Kipchak Light Spears I"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Kipchak Light Swords",
+     "medm_source": "Slavic Border Raiders",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Kipchak Archers II",
+     "medm_source": "Cuman Noble Infantry",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Kipchak Light Horse",
+     "medm_source": "Cuman Lancers",
+     "note": "",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Kipchak Heavy Axes",
+     "medm_source": "Cuman Heavy Infantry",
+     "note": "heavy axes/maces",
+     "kind": "melee",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Kipchak Light Spears II",
+     "medm_source": "Slavic Spearmen",
+     "note": "spare spear model given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Kipchak Light Spears I",
+     "medm_source": "Kosog Spearmen",
+     "note": "same model as Kipchak Light Spears I, given a pike",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": "Kipchak Light Spears I"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Kipchak Light Horse (Aldari)",
+     "medm_source": "Aldari",
+     "note": "light horse; shared unit; † not recruitable in MEDM",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Kipchak Archers I",
+     "medm_source": "Cuman Light Archers",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "Kipchak Horse Archers",
+     "medm_source": "Bek’s Riders",
+     "note": "",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Kipchak Archers I",
+     "medm_source": "Cuman Light Archers",
+     "note": "reuses the Kipchak Archers I model at another tier",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": "Kipchak Archers I"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Kipchak Heavy Swords",
+     "medm_source": "Druzhina Mercenaries",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Kipchak Medium Spears",
+     "medm_source": "Heavy Foot Lancers",
+     "note": "medium spears",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Kipchak Heavy Horse Guard",
+     "medm_source": "Khagan Bodyguards",
+     "note": "† not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Kipchak Heavy Lancers",
+     "medm_source": "Bekh Druzhina",
+     "note": "",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "León-Castile": {
+   "id": "leon_castile",
+   "demonym": "Castilian",
+   "regions": [
+    "Leon"
+   ],
+   "medm_slot": "spain",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Castilian Light Spears",
+     "medm_source": "Spear Militia",
+     "note": "shared unit",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Castilian Light Spears (Peasant Infantry)",
+     "medm_source": "Peasant Infantry",
+     "note": "spare spear model given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Castilian Light Swords",
+     "medm_source": "Sergeant Swordsmen",
+     "note": "shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Castilian Crossbows",
+     "medm_source": "Latin Crossbowmen",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Castilian Mounted Crossbows",
+     "medm_source": "Mounted Crossbowmen",
+     "note": "mounted skirmishers; shared unit",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Castilian Heavy Swords (Dismounted Mailed Knights)",
+     "medm_source": "Dismounted Mailed Knights",
+     "note": "heavy swords; shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Castilian Heavy Polearms",
+     "medm_source": "Halberd Militia",
+     "note": "shared unit",
+     "kind": "halberd",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Castilian Light Spears (Long Spear Militia)",
+     "medm_source": "Long Spear Militia",
+     "note": "spare spear model given a pike; shared unit",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Castilian Noble Court",
+     "medm_source": "General's Bodyguard",
+     "note": "heavy horse; shared unit; † not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Castilian Archers",
+     "medm_source": "Levy Archers",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "Castilian Javelin Horse",
+     "medm_source": "Jinetes",
+     "note": "shared unit",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Castilian Crossbows (Crossbow Militia)",
+     "medm_source": "Crossbow Militia",
+     "note": "unarmoured missile; shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Castilian Heavy Swords",
+     "medm_source": "Foot Knights of Santiago",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Castilian Medium Spears",
+     "medm_source": "Sergeants of the Order of Santiago",
+     "note": "medium spears",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Castilian Heavy Horse",
+     "medm_source": "Merchant Cavalry Militia",
+     "note": "shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Castilian Heavy Lancers",
+     "medm_source": "Knights of Santiago",
+     "note": "",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Lithuania": {
+   "id": "lithuania",
+   "demonym": "Lithuanian",
+   "regions": [
+    "Lithuania"
+   ],
+   "medm_slot": "lithuania",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Lithuanian Light Spears",
+     "medm_source": "Baltic Spearmen",
+     "note": "",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Lithuanian Light Spears (Kholop Infantry)",
+     "medm_source": "Kholop Infantry",
+     "note": "spare spear model given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Lithuanian Light Axes",
+     "medm_source": "Lithuanian Axemen",
+     "note": "axes/maces",
+     "kind": "melee",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Lithuanian Archers (Levy Archers)",
+     "medm_source": "Levy Archers",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Lithuanian Light Horse",
+     "medm_source": "Ducal Cavalry",
+     "note": "",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Lithuanian Heavy Swords II",
+     "medm_source": "Lithuanian Regular Swordsmen",
+     "note": "heavy swords",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Lithuanian Medium Spears II",
+     "medm_source": "Lithuanian Regular Spearmen",
+     "note": "spare spear model given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Lithuanian Light Spears (Spear Militia)",
+     "medm_source": "Spear Militia",
+     "note": "spare spear model given a pike; shared unit",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Lithuanian Heavy Horse II",
+     "medm_source": "Lithuanian Noble Cavalry",
+     "note": "heavy horse",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Lithuanian Archers",
+     "medm_source": "Ruthenian Archers",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "Lithuanian Javelin Horse",
+     "medm_source": "Noble Sons Cavalry",
+     "note": "",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Lithuanian Crossbows",
+     "medm_source": "Crossbow Militia",
+     "note": "unarmoured missile; shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Lithuanian Heavy Swords I",
+     "medm_source": "Lithuanian Noble infantry",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Lithuanian Medium Spears I",
+     "medm_source": "Followers of Perkunas",
+     "note": "medium spears",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Lithuanian Heavy Horse I",
+     "medm_source": "Dievas' Guard",
+     "note": "",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Lithuanian Heavy Lancers",
+     "medm_source": "Lithuanian Regular Cavalry",
+     "note": "",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Milan": {
+   "id": "milan",
+   "demonym": "Milanese",
+   "regions": [
+    "Milano"
+   ],
+   "medm_slot": "portugal",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Milanese Light Spears",
+     "medm_source": "Long Spear Militia",
+     "note": "shared unit",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Milanese Light Spears (Urban Spear Militia)",
+     "medm_source": "Urban Spear Militia",
+     "note": "spare spear model given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Milanese Light Swords",
+     "medm_source": "Sergeant Swordsmen",
+     "note": "shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Milanese Archers",
+     "medm_source": "Levy Archers",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Milanese Light Horse",
+     "medm_source": "Mounted Sergeants",
+     "note": "shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Milanese Heavy Swords (Feudal Foot Knights)",
+     "medm_source": "Feudal Foot Knights",
+     "note": "heavy swords; shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Milanese Light Spears (Peasant Infantry)",
+     "medm_source": "Peasant Infantry",
+     "note": "spare spear model given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Milanese Light Spears (Sergeant Spearmen)",
+     "medm_source": "Sergeant Spearmen",
+     "note": "spare spear model given a pike; shared unit",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Milanese Noble Court",
+     "medm_source": "General's Bodyguard",
+     "note": "heavy horse; shared unit; † not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Milanese Crossbows",
+     "medm_source": "Lombard Pavise Crossbowmen",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "Milanese Mounted Crossbows",
+     "medm_source": "Mounted Crossbowmen",
+     "note": "shared unit",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Milanese Crossbows (Latin Crossbowmen)",
+     "medm_source": "Latin Crossbowmen",
+     "note": "unarmoured missile; shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Milanese Heavy Swords",
+     "medm_source": "Dismounted Mailed Knights",
+     "note": "shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Milanese Heavy Spears",
+     "medm_source": "Armored Sergeants",
+     "note": "shared unit",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Milanese Heavy Horse",
+     "medm_source": "Merchant Cavalry Militia",
+     "note": "shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Milanese Heavy Lancers",
+     "medm_source": "Feudal Knights",
+     "note": "shared unit",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Norway": {
+   "id": "norway",
+   "demonym": "Norse",
+   "regions": [
+    "Norway"
+   ],
+   "medm_slot": "norway",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Norse Light Spears",
+     "medm_source": "Landevearnmenn",
+     "note": "",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Norse Light Spears",
+     "medm_source": "Landevearnmenn",
+     "note": "same model as Norse Light Spears, given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": "Norse Light Spears"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Norse Heavy Swords",
+     "medm_source": "King's Hirdsmen",
+     "note": "reuses the Norse Heavy Swords model at another tier",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": "Norse Heavy Swords"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Norse Crossbows II",
+     "medm_source": "Skjoldborgs Crossbowmen",
+     "note": "† not recruitable in MEDM",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Norse Javelin Horse",
+     "medm_source": "Svenner",
+     "note": "mounted skirmishers",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Norse Heavy Axes I",
+     "medm_source": "Atgeirmenn",
+     "note": "heavy axes/maces",
+     "kind": "melee",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Norse Light Spears (Kholop Infantry)",
+     "medm_source": "Kholop Infantry",
+     "note": "spare spear model given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Norse Light Spears",
+     "medm_source": "Landevearnmenn",
+     "note": "same model as Norse Light Spears, given a pike",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": "Norse Light Spears"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "—",
+     "medm_source": "",
+     "note": "nothing suitable",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Norse Crossbows I",
+     "medm_source": "Landvarnarmenn Crossbows",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Norse Archers",
+     "medm_source": "Levy Archers",
+     "note": "unarmoured missile; shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Norse Heavy Swords",
+     "medm_source": "King's Hirdsmen",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Norse Medium Spears",
+     "medm_source": "Skjöldborgsmenn",
+     "note": "medium spears",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Norse Heavy Lancers",
+     "medm_source": "Huscarls",
+     "note": "reuses the Norse Heavy Lancers model at another tier",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": "Norse Heavy Lancers"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Norse Heavy Lancers",
+     "medm_source": "Huscarls",
+     "note": "",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Portugal": {
+   "id": "portugal",
+   "demonym": "Portuguese",
+   "regions": [
+    "Portugal"
+   ],
+   "medm_slot": "ptgl",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Portuguese Light Spears",
+     "medm_source": "Spear Militia",
+     "note": "shared unit",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Portuguese Light Spears (Sergeant Spearmen)",
+     "medm_source": "Sergeant Spearmen",
+     "note": "spare spear model given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Portuguese Light Swords",
+     "medm_source": "Sergeant Swordsmen",
+     "note": "shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Portuguese Crossbows",
+     "medm_source": "Latin Crossbowmen",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Portuguese Mounted Crossbows",
+     "medm_source": "Mounted Crossbowmen",
+     "note": "mounted skirmishers; shared unit",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Portuguese Heavy Swords (Feudal Foot Knights)",
+     "medm_source": "Feudal Foot Knights",
+     "note": "heavy swords; shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Portuguese Light Spears (Long Spear Militia)",
+     "medm_source": "Long Spear Militia",
+     "note": "spare spear model given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Portuguese Light Spears (Peasant Infantry)",
+     "medm_source": "Peasant Infantry",
+     "note": "spare spear model given a pike; shared unit",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Portuguese Noble Court",
+     "medm_source": "General's Bodyguard",
+     "note": "heavy horse; shared unit; † not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Portuguese Archers",
+     "medm_source": "Levy Archers",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "Portuguese Javelin Horse",
+     "medm_source": "Jinetes",
+     "note": "shared unit",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Portuguese Crossbows (Crossbow Militia)",
+     "medm_source": "Crossbow Militia",
+     "note": "unarmoured missile; shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Portuguese Heavy Swords",
+     "medm_source": "Dismounted Mailed Knights",
+     "note": "shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Portuguese Light Spears",
+     "medm_source": "Spear Militia",
+     "note": "reuses the Portuguese Light Spears model at another tier; shared unit",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": "Portuguese Light Spears"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Portuguese Heavy Horse",
+     "medm_source": "Merchant Cavalry Militia",
+     "note": "shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Portuguese Heavy Lancers",
+     "medm_source": "Feudal Knights",
+     "note": "shared unit",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Pskov": {
+   "id": "pskov",
+   "demonym": "Pskovian",
+   "regions": [
+    "Novgorod"
+   ],
+   "medm_slot": "russia",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Pskovian Light Spears",
+     "medm_source": "Slavic Spear Militia",
+     "note": "",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Pskovian Light Spears",
+     "medm_source": "Slavic Spear Militia",
+     "note": "same model as Pskovian Light Spears, given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": "Pskovian Light Spears"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Pskovian Light Axes",
+     "medm_source": "Junior Militia",
+     "note": "axes/maces; shared unit",
+     "kind": "melee",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Pskovian Archers",
+     "medm_source": "Luchniki Foot Soldiers",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Pskovian Light Horse",
+     "medm_source": "Light Cavalry",
+     "note": "shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Pskovian Medium Axes",
+     "medm_source": "Militia Axemen",
+     "note": "axes/maces",
+     "kind": "melee",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Pskovian Light Spears (Kholop Infantry)",
+     "medm_source": "Kholop Infantry",
+     "note": "spare spear model given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Pskovian Light Spears",
+     "medm_source": "Slavic Spear Militia",
+     "note": "same model as Pskovian Light Spears, given a pike",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": "Pskovian Light Spears"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Pskovian Heavy Horse (Senior mounted militia)",
+     "medm_source": "Senior mounted militia",
+     "note": "heavy horse; shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Pskovian Crossbows",
+     "medm_source": "Crossbow Militia",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "Pskovian Horse Archers",
+     "medm_source": "Luchniki",
+     "note": "shared unit",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Pskovian Archers (Slav Archers)",
+     "medm_source": "Slav Archers",
+     "note": "unarmoured missile; shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Pskovian Heavy Swords",
+     "medm_source": "Foot Druzhina",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Pskovian Medium Spears",
+     "medm_source": "Novgorod Home Guard",
+     "note": "medium spears",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Pskovian Heavy Horse",
+     "medm_source": "Heavy Boyars",
+     "note": "shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Pskovian Heavy Lancers",
+     "medm_source": "Druzhina",
+     "note": "shared unit",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Scotland": {
+   "id": "scotland",
+   "demonym": "Scottish",
+   "regions": [
+    "Scotland"
+   ],
+   "medm_slot": "scotland",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Scottish Light Spears",
+     "medm_source": "Scots Spearmen",
+     "note": "",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Scottish Light Spears (Spear Militia)",
+     "medm_source": "Spear Militia",
+     "note": "spare spear model given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Scottish Light Swords",
+     "medm_source": "Sergeant Swordsmen",
+     "note": "shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Scottish Archers (Levy Archers)",
+     "medm_source": "Levy Archers",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Scottish Light Horse",
+     "medm_source": "Border Horse",
+     "note": "",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Scottish Heavy Swords (Feudal Foot Knights)",
+     "medm_source": "Feudal Foot Knights",
+     "note": "heavy swords; shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Scottish Heavy Polearms",
+     "medm_source": "Halberd Militia",
+     "note": "shared unit",
+     "kind": "halberd",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Scottish Pikes",
+     "medm_source": "Scots Pikemen",
+     "note": "",
+     "kind": "pike",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Scottish Noble Court",
+     "medm_source": "General's Bodyguard",
+     "note": "heavy horse; shared unit; † not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Scottish Archers",
+     "medm_source": "Noble Highland Archers",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Scottish Crossbows",
+     "medm_source": "Latin Crossbowmen",
+     "note": "unarmoured missile; shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Scottish Heavy Swords",
+     "medm_source": "Dismounted Mailed Knights",
+     "note": "shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Scottish Light Spears",
+     "medm_source": "Scots Spearmen",
+     "note": "reuses the Scottish Light Spears model at another tier",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": "Scottish Light Spears"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Scottish Heavy Horse",
+     "medm_source": "Merchant Cavalry Militia",
+     "note": "shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Scottish Heavy Lancers",
+     "medm_source": "Feudal Knights",
+     "note": "shared unit",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Serbia": {
+   "id": "serbia",
+   "demonym": "Serbian",
+   "regions": [
+    "Serbia"
+   ],
+   "medm_slot": "teutonic_order",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Serbian Light Spears",
+     "medm_source": "Serbian Spearmen",
+     "note": "",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Serbian Light Spears",
+     "medm_source": "Serbian Spearmen",
+     "note": "same model as Serbian Light Spears, given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": "Serbian Light Spears"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Serbian Light Axes",
+     "medm_source": "Northern Axemen Militia",
+     "note": "axes/maces",
+     "kind": "melee",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Serbian Archers (Levy Archers)",
+     "medm_source": "Levy Archers",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Serbian Light Horse II",
+     "medm_source": "Vlastelcici",
+     "note": "",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Serbian Heavy Axes",
+     "medm_source": "Vlastela Guard",
+     "note": "heavy axes/maces",
+     "kind": "melee",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Serbian Light Spears (Spear Militia)",
+     "medm_source": "Spear Militia",
+     "note": "spare spear model given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Serbian Light Spears",
+     "medm_source": "Serbian Spearmen",
+     "note": "same model as Serbian Light Spears, given a pike",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": "Serbian Light Spears"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Serbian Light Horse I",
+     "medm_source": "Albanian Cavalry",
+     "note": "light horse; † not recruitable in MEDM",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Serbian Archers",
+     "medm_source": "Bashtinik Archers",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "Serbian Javelin Horse",
+     "medm_source": "Mounted Acritae",
+     "note": "",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Serbian Archers",
+     "medm_source": "Bashtinik Archers",
+     "note": "reuses the Serbian Archers model at another tier",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": "Serbian Archers"
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Serbian Heavy Swords",
+     "medm_source": "Dismounted Serbian Knights",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Serbian Medium Spears",
+     "medm_source": "Bashtinik Voynic",
+     "note": "medium spears",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Serbian Noble Court",
+     "medm_source": "General's Bodyguard",
+     "note": "shared unit; † not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Serbian Heavy Lancers I",
+     "medm_source": "Serbian Knights",
+     "note": "",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Sicily": {
+   "id": "sicily",
+   "demonym": "Sicilian",
+   "regions": [
+    "Sicily"
+   ],
+   "medm_slot": "sicily",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Sicilian Light Spears",
+     "medm_source": "Long Spear Militia",
+     "note": "shared unit",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Sicilian Light Spears (Sergeant Spearmen)",
+     "medm_source": "Sergeant Spearmen",
+     "note": "spare spear model given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Sicilian Light Swords",
+     "medm_source": "Sergeant Swordsmen",
+     "note": "shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Sicilian Crossbows",
+     "medm_source": "Mercenary Pavise Crossbowmen",
+     "note": "† not recruitable in MEDM",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Sicilian Light Horse",
+     "medm_source": "Mounted Sergeants",
+     "note": "shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Sicilian Heavy Swords (Dismounted Mailed Knights)",
+     "medm_source": "Dismounted Mailed Knights",
+     "note": "heavy swords; shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Sicilian Heavy Polearms",
+     "medm_source": "Halberd Militia",
+     "note": "shared unit",
+     "kind": "halberd",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Sicilian Light Spears (Peasant Infantry)",
+     "medm_source": "Peasant Infantry",
+     "note": "spare spear model given a pike; shared unit",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Sicilian Noble Court",
+     "medm_source": "General's Bodyguard",
+     "note": "heavy horse; shared unit; † not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Sicilian Archers",
+     "medm_source": "Muslim Archers",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "Sicilian Mounted Crossbows",
+     "medm_source": "Mounted Crossbowmen",
+     "note": "shared unit",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Sicilian Archers (Levy Archers)",
+     "medm_source": "Levy Archers",
+     "note": "unarmoured missile; shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Sicilian Heavy Swords",
+     "medm_source": "Sicilio-Norman Foot Knights",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Sicilian Heavy Spears",
+     "medm_source": "Armored Sergeants",
+     "note": "shared unit",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Sicilian Heavy Horse",
+     "medm_source": "Cavalry Militia",
+     "note": "shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Sicilian Heavy Lancers",
+     "medm_source": "Sicilio-Norman Knights",
+     "note": "",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Toulouse": {
+   "id": "toulouse",
+   "demonym": "Toulousian",
+   "regions": [
+    "Occitania"
+   ],
+   "medm_slot": "toul",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Toulousian Light Spears II",
+     "medm_source": "Milice de Toulouse",
+     "note": "",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Toulousian Light Spears II",
+     "medm_source": "Milice de Toulouse",
+     "note": "same model as Toulousian Light Spears II, given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": "Toulousian Light Spears II"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Toulousian Light Axes",
+     "medm_source": "Toulousain Footmen",
+     "note": "axes/maces",
+     "kind": "melee",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Toulousian Crossbows",
+     "medm_source": "Toulousain Crossbowmen",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Toulousian Light Horse",
+     "medm_source": "Toulousain Horsemen",
+     "note": "",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Toulousian Heavy Swords II",
+     "medm_source": "Dismounted Comital Knights",
+     "note": "heavy swords",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Toulousian Light Spears III",
+     "medm_source": "Toulousain Spear Sergeants",
+     "note": "spare spear model given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Toulousian Light Spears I",
+     "medm_source": "Garrison Sergeants",
+     "note": "spare spear model given a pike; † not recruitable in MEDM",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Toulousian Heavy Horse Guard",
+     "medm_source": "Comital Knights of Toulouse",
+     "note": "reuses the Toulousian Heavy Horse Guard model at another tier; † not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": "Toulousian Heavy Horse Guard"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Toulousian Archers",
+     "medm_source": "Basque Archers",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "Toulousian Mounted Crossbows",
+     "medm_source": "Mounted Crossbowmen",
+     "note": "shared unit",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Toulousian Archers (Levy Archers)",
+     "medm_source": "Levy Archers",
+     "note": "unarmoured missile; shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Toulousian Heavy Swords I",
+     "medm_source": "Chevaliers à Pied de Toulouse",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Toulousian Medium Spears",
+     "medm_source": "Brabançons",
+     "note": "medium spears",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Toulousian Heavy Horse Guard",
+     "medm_source": "Comital Knights of Toulouse",
+     "note": "† not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Toulousian Heavy Lancers I",
+     "medm_source": "Chevaliers de Toulouse",
+     "note": "",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Venice": {
+   "id": "venice",
+   "demonym": "Venetian",
+   "regions": [
+    "Emilia-Romagna"
+   ],
+   "medm_slot": "venice",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Venetian Light Spears",
+     "medm_source": "Long Spear Militia",
+     "note": "shared unit",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Venetian Light Spears (Peasant Infantry)",
+     "medm_source": "Peasant Infantry",
+     "note": "spare spear model given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Venetian Light Swords",
+     "medm_source": "Saxon Conscripts",
+     "note": "shared unit; † not recruitable in MEDM",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Venetian Archers",
+     "medm_source": "Levy Archers",
+     "note": "shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Venetian Light Horse",
+     "medm_source": "Mounted Sergeants",
+     "note": "shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Venetian Heavy Swords (Feudal Foot Knights)",
+     "medm_source": "Feudal Foot Knights",
+     "note": "heavy swords; shared unit",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Venetian Heavy Polearms",
+     "medm_source": "Halberd Militia",
+     "note": "shared unit",
+     "kind": "halberd",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Venetian Medium Spears",
+     "medm_source": "Lanceri",
+     "note": "spare spear model given a pike",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Venetian Noble Court",
+     "medm_source": "General's Bodyguard",
+     "note": "heavy horse; shared unit; † not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Venetian Crossbows",
+     "medm_source": "Balestrieri",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "Venetian Mounted Crossbows",
+     "medm_source": "Mounted Crossbowmen",
+     "note": "shared unit",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Venetian Crossbows (Latin Crossbowmen)",
+     "medm_source": "Latin Crossbowmen",
+     "note": "unarmoured missile; shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Venetian Heavy Swords",
+     "medm_source": "Communal Infantry",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Venetian Heavy Spears",
+     "medm_source": "Armored Sergeants",
+     "note": "shared unit",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Venetian Heavy Horse",
+     "medm_source": "Cavalry Militia",
+     "note": "shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Venetian Heavy Lancers",
+     "medm_source": "Feudal Knights",
+     "note": "shared unit",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Vladimir-Suzdal": {
+   "id": "vladimir_suzdal",
+   "demonym": "Vladimir",
+   "regions": [
+    "Muscovy"
+   ],
+   "medm_slot": "vlad",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Vladimir Light Spears",
+     "medm_source": "Garrison Militia",
+     "note": "† not recruitable in MEDM",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Vladimir Heavy Spears",
+     "medm_source": "Vladimir Posad Guard",
+     "note": "same model as Vladimir Heavy Spears, given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": "Vladimir Heavy Spears"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Vladimir Light Axes",
+     "medm_source": "Militia Footmen",
+     "note": "axes/maces",
+     "kind": "melee",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Vladimir Archers II",
+     "medm_source": "Posad Archers",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Vladimir Javelin Horse",
+     "medm_source": "Boyar Sons",
+     "note": "mounted skirmishers",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Vladimir Heavy Maces",
+     "medm_source": "Gridny",
+     "note": "heavy axes/maces",
+     "kind": "melee",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Vladimir Medium Spears",
+     "medm_source": "Vladimir Ratniki",
+     "note": "spare spear model given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Vladimir Light Spears (Spear Militia)",
+     "medm_source": "Spear Militia",
+     "note": "spare spear model given a pike; shared unit",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Vladimir Heavy Horse",
+     "medm_source": "Cavalry Militia",
+     "note": "heavy horse; shared unit",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Vladimir Archers I",
+     "medm_source": "Junior Druzhina Archers",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "Vladimir Horse Archers",
+     "medm_source": "Junior Mounted Druzhina",
+     "note": "",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Vladimir Archers III",
+     "medm_source": "Suzdal Levy Archers",
+     "note": "unarmoured missile",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Vladimir Heavy Swords",
+     "medm_source": "Dismounted Druzhina",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Vladimir Heavy Spears",
+     "medm_source": "Vladimir Posad Guard",
+     "note": "",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Vladimir Heavy Horse Guard",
+     "medm_source": "Knyaz's Bodyguard",
+     "note": "† not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Vladimir Heavy Lancers I",
+     "medm_source": "Boyars",
+     "note": "",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Volga Bulgharia": {
+   "id": "volga_bulgharia",
+   "demonym": "Volga Bulgar",
+   "regions": [
+    "Tatarstan"
+   ],
+   "medm_slot": "turks",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Volga Bulgar Light Spears I",
+     "medm_source": "Mari Spearmen",
+     "note": "",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Volga Bulgar Light Spears I",
+     "medm_source": "Mari Spearmen",
+     "note": "same model as Volga Bulgar Light Spears I, given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": "Volga Bulgar Light Spears I"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Volga Bulgar Light Swords",
+     "medm_source": "Kypchak Light Infantry",
+     "note": "shared unit; † not recruitable in MEDM",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Volga Bulgar Archers II",
+     "medm_source": "Mari Light Archers",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Volga Bulgar Light Horse I",
+     "medm_source": "Mari Cavalry",
+     "note": "",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Volga Bulgar Heavy Axes",
+     "medm_source": "Ugrian Heavy Axemen",
+     "note": "heavy axes/maces",
+     "kind": "melee",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "Volga Bulgar Light Spears II",
+     "medm_source": "Urma Spearmen",
+     "note": "spare spear model given a halberd",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Volga Bulgar Light Spears I",
+     "medm_source": "Mari Spearmen",
+     "note": "same model as Volga Bulgar Light Spears I, given a pike",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": "Volga Bulgar Light Spears I"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Volga Bulgar Light Horse II",
+     "medm_source": "Urma Regular Cavalry",
+     "note": "light horse",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Volga Bulgar Archers I",
+     "medm_source": "Burta Infantry",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "Volga Bulgar Horse Archers",
+     "medm_source": "Hashum",
+     "note": "",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Volga Bulgar Heavy Archers",
+     "medm_source": "Kaves Infantry",
+     "note": "",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Volga Bulgar Heavy Swords",
+     "medm_source": "Kuvvat Heavy Infantry",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Volga Bulgar Medium Spears",
+     "medm_source": "Bulgar Armored Spearmen",
+     "note": "medium spears",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Volga Bulgar Heavy Horse Guard",
+     "medm_source": "Volga Bodyguard",
+     "note": "† not recruitable in MEDM; MEDM bodyguard",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Volga Bulgar Heavy Lancers",
+     "medm_source": "Jori Heavy Cavalry",
+     "note": "",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  },
+  "Poland": {
+   "id": "poland",
+   "demonym": "Polish",
+   "regions": [
+    "Prussia",
+    "Greater Poland",
+    "Lesser Poland"
+   ],
+   "medm_slot": "poland",
+   "slots": [
+    {
+     "tier": "Militia",
+     "slot": "Light Spearmen",
+     "optional": false,
+     "name": "Polish Light Spears",
+     "medm_source": "Spear Militia",
+     "note": "shared unit",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Halberdiers",
+     "optional": true,
+     "name": "Polish Light Spears",
+     "medm_source": "Spear Militia",
+     "note": "same model as Polish Light Spears, given a halberd; shared unit",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": "Polish Light Spears"
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Swords",
+     "optional": false,
+     "name": "Polish Light Infantry",
+     "medm_source": "Light Infantry",
+     "note": "parked Polish unit (2026-11-26)",
+     "kind": "skirm",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Archers",
+     "optional": false,
+     "name": "Polish Baltic Hunters",
+     "medm_source": "Baltic Hunters",
+     "note": "parked Polish unit (2026-11-26)",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Militia",
+     "slot": "Light Cavalry",
+     "optional": false,
+     "name": "Polish Piast Nobles",
+     "medm_source": "Piast Nobles",
+     "note": "parked Polish unit (2026-11-26)",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Swords",
+     "optional": false,
+     "name": "Polish Samogitia Heavy Infantry",
+     "medm_source": "Samogitia Heavy Infantry",
+     "note": "parked Polish unit (2026-11-26)",
+     "kind": "melee",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Spearmen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Halberds",
+     "optional": false,
+     "name": "—",
+     "medm_source": "Prussian Spearmen",
+     "note": "dropped 2026-11-26: the polearm conversion needs a MEDM merc texture SS6.3 lacks",
+     "kind": "spear",
+     "convert": "halberd",
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Pikes",
+     "optional": false,
+     "name": "Polish Light Spears",
+     "medm_source": "Spear Militia",
+     "note": "same model as Polish Light Spears, given a pike; shared unit",
+     "kind": "spear",
+     "convert": "pike",
+     "reuse_of": "Polish Light Spears"
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Cavalry",
+     "optional": false,
+     "name": "Polish Polish Retainers",
+     "medm_source": "Polish Retainers",
+     "note": "parked Polish unit (2026-11-26)",
+     "kind": "cav",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Archers or Crossbows",
+     "optional": false,
+     "name": "Polish Latin Crossbowmen",
+     "medm_source": "Latin Crossbowmen",
+     "note": "parked Polish unit (2026-11-26)",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Professional",
+     "slot": "Medium Mounted Ranged",
+     "optional": true,
+     "name": "Polish Strzelcy",
+     "medm_source": "Strzelcy",
+     "note": "parked Polish unit (2026-11-26)",
+     "kind": "mranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Elite Archers or Crossbows",
+     "optional": false,
+     "name": "Polish Crossbows (Crossbow Militia)",
+     "medm_source": "Crossbow Militia",
+     "note": "unarmoured missile; shared unit",
+     "kind": "ranged",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Swords",
+     "optional": false,
+     "name": "Polish Heavy Swords",
+     "medm_source": "Polish Foot Knights",
+     "note": "",
+     "kind": "sword",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Spearmen",
+     "optional": false,
+     "name": "Polish Medium Spears",
+     "medm_source": "Polish Heavy Spearmen",
+     "note": "medium spears",
+     "kind": "spear",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Halberds",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Pikemen",
+     "optional": true,
+     "name": "—",
+     "medm_source": "",
+     "note": "none (optional)",
+     "kind": null,
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (maces or swords)",
+     "optional": false,
+     "name": "Polish Polish Knights",
+     "medm_source": "Polish Knights",
+     "note": "parked Polish unit (2026-11-26)",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    },
+    {
+     "tier": "Elite",
+     "slot": "Heavy Cavalry (lances + swords)",
+     "optional": false,
+     "name": "Polish Heavy Lancers I",
+     "medm_source": "Polish Guard",
+     "note": "",
+     "kind": "lance",
+     "convert": null,
+     "reuse_of": null
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1610 @@
+{
+ "_doc": "mesh = SS6.3 units with byte-identical LOD0 mesh AND texture; mesh_only = same mesh, different texture; name = same display name",
+ "dac": {
+  "Uruk Bodyguard": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Uruk Bodyguards"
+   ]
+  },
+  "Blackroot Vale Archers": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Blackroot Archers"
+   ]
+  },
+  "Gondor Pikemen": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Gondor Pikemen"
+   ]
+  },
+  "Gondor Infantry": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Gondor Infantry"
+   ]
+  },
+  "Gondor Spearmen": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Gondor Spearmen"
+   ]
+  },
+  "Gondor Archers": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Gondor Archers"
+   ]
+  },
+  "Gondor Cavalry": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Gondor Cavalry"
+   ]
+  },
+  "Citadel Guard": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Kingsguard"
+   ]
+  },
+  "Guards of Osgiliath": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Osgiliath Pikemen"
+   ]
+  },
+  "Ithilien Rangers": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Ithilien Rangers"
+   ]
+  },
+  "Fountain Guard": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Fountain Guard"
+   ]
+  },
+  "Minas Ithil Guardians": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Minas Ithil Guardians"
+   ]
+  },
+  "Talon Knights": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Talon Knights"
+   ]
+  },
+  "Royal Swan-Guard": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Royal Swan-Guard"
+   ]
+  },
+  "Knights of the Silver Swan": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Knights of the Silver Swan"
+   ]
+  },
+  "Lumbermen": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Lumbermen"
+   ]
+  },
+  "Merchant Militia": {
+   "mesh": [
+    "Merchant Militia",
+    "Merchants"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Merchant Militia"
+   ]
+  },
+  "Fornost-Erain Knights": {
+   "mesh": [],
+   "mesh_only": [
+    "Arnor Bodyguard",
+    "Arnor Bodyguard1",
+    "Arnor Knights"
+   ],
+   "name": []
+  },
+  "Azrazair Raiders": {
+   "mesh": [
+    "Adunaim Cannon",
+    "Azrazair Raiders"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Azrazair Raiders"
+   ]
+  },
+  "Azrazair Archers": {
+   "mesh": [
+    "Azrazair Archers"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Corsair Archers"
+   ]
+  },
+  "Naru n'Aru Royal Guard": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Naru n'Aru Royal Guard"
+   ]
+  },
+  "Naru n'Aru Royal Guard Swap": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Naru n'Aru Royal Guard"
+   ]
+  },
+  "Rozadan Halberdiers Swap": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Rozadan Halberdiers"
+   ]
+  },
+  "Azrazair Warriors": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Azrazair Warriors"
+   ]
+  },
+  "Rozadan Footmen Swap": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Rozadan Footmen"
+   ]
+  },
+  "Azrazair Crossbowmen": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Azrazair Crossbowmen"
+   ]
+  },
+  "Abrazanim Nardutarik": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Abrazanim Nardutarik"
+   ]
+  },
+  "Abrazanim Nardubawib": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Abrazanim Nardubawib"
+   ]
+  },
+  "Azrazair Marines Swap": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Azrazair Marines"
+   ]
+  },
+  "Adunaim Armsmen Swap": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Adunaim Armsmen"
+   ]
+  },
+  "Ar-Pharazons Faithful": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Ar-Pharazons Faithful"
+   ]
+  },
+  "Naru n'Aru Royal Knights": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Naru n'Aru Royal Knights"
+   ]
+  },
+  "Naru n'Aru Household Guard Swap": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Naru n'Aru Household Guard"
+   ]
+  },
+  "Rohan Bodyguard": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "rohan bodyguards"
+   ]
+  },
+  "Eored Axemen": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Rohan Axemen"
+   ]
+  },
+  "Eorling Archers": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "archers"
+   ]
+  },
+  "Riddermark Axemen": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Special Axemen"
+   ]
+  },
+  "Helmingas": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "rohirrim archers"
+   ]
+  },
+  "Rivermen": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Rivermen"
+   ]
+  },
+  "Rhovanion Gadrauhts": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Rhovanion"
+   ]
+  },
+  "Dale Cavalry": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Dale Cavalry"
+   ]
+  },
+  "Dale Swordmasters": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Dale Swordmasters"
+   ]
+  },
+  "Athala Rangers": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Athala Rangers"
+   ]
+  },
+  "Barding Hird": {
+   "mesh": [
+    "Rozadan Halberdiers"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Barding Hird"
+   ]
+  },
+  "Earls": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Earls"
+   ]
+  },
+  "Aihwothiuda Horseguards": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Horseguards"
+   ]
+  },
+  "High Paladins": {
+   "mesh": [
+    "High Paladins"
+   ],
+   "mesh_only": [],
+   "name": []
+  },
+  "Thorn Bladesmen": {
+   "mesh": [
+    "Thorn Bladesmen"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Thorn Bladesmen"
+   ]
+  },
+  "Thorn Guard": {
+   "mesh": [
+    "Thorn Guard"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Thorn Guard"
+   ]
+  },
+  "Thorn Crossbowmen": {
+   "mesh": [
+    "Thorn Crossbowmen",
+    "Thorn Patrolers"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Thorn Crossbowmen"
+   ]
+  },
+  "Thorn Riders": {
+   "mesh": [
+    "Thorn Riders"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Thorn Riders"
+   ]
+  },
+  "Thorn Patrolers": {
+   "mesh": [
+    "Thorn Crossbowmen",
+    "Thorn Patrolers"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Thorn Patrolers"
+   ]
+  },
+  "Avari Spearmen": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Avari Spearmen"
+   ]
+  },
+  "Avari Shadows": {
+   "mesh": [
+    "Avari Shadows"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Avari Shadows"
+   ]
+  },
+  "Vintner-Court Knights": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Vintner-Court Knights"
+   ]
+  },
+  "Moriquendi Protectors": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Moriquendi Protectors"
+   ]
+  },
+  "Moriquendi Sentinels": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Moriquendi Sentinels"
+   ]
+  },
+  "Vintner-Court Paladins": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Vintner-Court Paladins"
+   ]
+  },
+  "Beorning Shapeshifters": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Beorning"
+   ]
+  },
+  "Beorning Axemen": {
+   "mesh": [
+    "Beorning Warriors"
+   ],
+   "mesh_only": [],
+   "name": []
+  },
+  "Eotheod Horsemen": {
+   "mesh": [
+    "Beorning Riders"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Beorning Riders"
+   ]
+  },
+  "Angmar Bodyguards": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Angmar Bodyguards"
+   ]
+  },
+  "Hillmen": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Hillmen"
+   ]
+  },
+  "Mount Gram Raiders": {
+   "mesh": [
+    "Mount Gram Raiders"
+   ],
+   "mesh_only": [],
+   "name": []
+  },
+  "Rhudaur Swordsmen": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Rhudaur Swords"
+   ]
+  },
+  "Angmarim Archers": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Angmarim Archers"
+   ]
+  },
+  "Mount Gram Marauders": {
+   "mesh": [
+    "Mount Gram Marauders"
+   ],
+   "mesh_only": [],
+   "name": []
+  },
+  "Darkblades": {
+   "mesh": [
+    "Darkblades"
+   ],
+   "mesh_only": [],
+   "name": []
+  },
+  "Clan Hunters": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Easterling Archers",
+    "Easterling Archers Mercs",
+    "Easterling Archers Mercs2"
+   ]
+  },
+  "Haradrim Spearmen": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Desert Spearmen"
+   ]
+  },
+  "Haradrim Archers": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Harad Archers",
+    "Harad Archers Mercs",
+    "Harad Archers Mercs2"
+   ]
+  },
+  "Southron Warband": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Southron Spearmen",
+    "Southron Spearmen Mercs",
+    "Southron Spearmen Mercs2"
+   ]
+  },
+  "Southron Pikemen": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Southron Pikemen"
+   ]
+  },
+  "Southron Archers": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Southron Archers"
+   ]
+  },
+  "Southron Lancers": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Southron Lancers"
+   ]
+  },
+  "Muhad Tribesmen": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Beastmaster"
+   ]
+  },
+  "Muhad Beastmasters": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Beastmaster Cav"
+   ]
+  },
+  "Hasharii Blades": {
+   "mesh": [
+    "Hasharii Blades"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Hasharii Blades"
+   ]
+  },
+  "Serpent Guard": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Serpent Guard"
+   ]
+  },
+  "Loke-Innas Rim": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Kataphracts"
+   ]
+  },
+  "Zenith Guard": {
+   "mesh": [
+    "Zenith Guard"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Zenith Guard"
+   ]
+  },
+  "Dwarven Labourers": {
+   "mesh": [
+    "Dwarven Labourers"
+   ],
+   "mesh_only": [],
+   "name": []
+  },
+  "Khazad Volunteers": {
+   "mesh": [
+    "Khazad Volunteers"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Khazad Volunteers"
+   ]
+  },
+  "Khazad Sentries": {
+   "mesh": [
+    "Khazad Sentries"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Khazad Sentries"
+   ]
+  },
+  "Dwarven Travellers": {
+   "mesh": [
+    "Dwarven Travellers"
+   ],
+   "mesh_only": [],
+   "name": []
+  },
+  "Legion Shieldguard": {
+   "mesh": [
+    "Legion Shieldguard"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Legion Shieldguard"
+   ]
+  },
+  "Legion Deeping Guard": {
+   "mesh": [
+    "Legion Deeping Guard"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Legion Deeping Guard"
+   ]
+  },
+  "Legion Hammerguard": {
+   "mesh": [
+    "Legion Hammerguard"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Legion Hammerguard"
+   ]
+  },
+  "Hithaeglir Beast Hunters": {
+   "mesh": [
+    "Hithaeglir Beast Hunters"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Hithaeglir Beast Hunters"
+   ]
+  },
+  "First Legion": {
+   "mesh": [
+    "First Legion"
+   ],
+   "mesh_only": [],
+   "name": [
+    "First Legion"
+   ]
+  },
+  "Blacklock Engineers": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Blacklock Engineers"
+   ]
+  },
+  "Khazad-dum Reclaimers": {
+   "mesh": [
+    "Khazad-dum Reclaimers"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Khazad-dum Reclaimers"
+   ]
+  },
+  "Sons of the Fallen": {
+   "mesh": [
+    "Sons of the Fallen"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Sons of the Fallen"
+   ]
+  },
+  "Khazad-dum Guardians": {
+   "mesh": [],
+   "mesh_only": [
+    "Khazad-dum Guardians"
+   ],
+   "name": [
+    "Khazad-dum Guardians"
+   ]
+  },
+  "Balins Guard": {
+   "mesh": [
+    "Balins Guard"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Balins Guard"
+   ]
+  },
+  "Tumunzahar Nobles": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Tumunzahar Nobles"
+   ]
+  },
+  "Merchant Cavalry": {
+   "mesh": [
+    "Merchant Militia",
+    "Merchants"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Merchant Cavalry"
+   ]
+  },
+  "Firebeard Warriors": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Firebeard Warriors"
+   ]
+  },
+  "Longbeard Crossbows": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Longbeard Crossbows"
+   ]
+  },
+  "Gabilgathol Guard": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Gabilgathol Guard"
+   ]
+  },
+  "Broadbeam Marksmen": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Broadbeam Marksmen"
+   ]
+  },
+  "Grimborn Reavers": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Grimborn Reavers"
+   ]
+  },
+  "Azaghals Tomb Protectors": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Azaghals Tomb Protectors"
+   ]
+  },
+  "Beleriand Honour Guard": {
+   "mesh": [
+    "Beleriand Honour Guard"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Beleriand Honour Guard"
+   ]
+  },
+  "Durins Guard": {
+   "mesh": [
+    "Durins Guard"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Durins Guard"
+   ]
+  },
+  "Erebor Infantry": {
+   "mesh": [
+    "Erebor Infantry"
+   ],
+   "mesh_only": [],
+   "name": []
+  },
+  "Erebor Axethrowers": {
+   "mesh": [
+    "Erebor Axethrowers"
+   ],
+   "mesh_only": [],
+   "name": []
+  },
+  "Iron Hills Mattocks": {
+   "mesh": [
+    "Iron Hills Mattocks"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Iron Hills Mattocks"
+   ]
+  },
+  "Stonefoot Spearmen": {
+   "mesh": [
+    "Stonefoot Spearmen"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Stonefoot Spearmen"
+   ]
+  },
+  "Stiffbeard Archers": {
+   "mesh": [
+    "Stiffbeard Archers"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Stiffbeard Archers"
+   ]
+  },
+  "Kings Axes": {
+   "mesh": [
+    "Kings Axes"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Kings Axes"
+   ]
+  },
+  "Kings Warriors": {
+   "mesh": [
+    "Kings Warriors"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Kings Warriors"
+   ]
+  },
+  "Kings Shields": {
+   "mesh": [
+    "Kings Shields"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Kings Shields"
+   ]
+  },
+  "Iron Guard": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Iron Guard"
+   ]
+  },
+  "Iron Fist Hammers": {
+   "mesh": [
+    "Iron Fist Hammers"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Iron Fist Hammers"
+   ]
+  },
+  "Axeguard of Erebor": {
+   "mesh": [
+    "Axeguard of Erebor"
+   ],
+   "mesh_only": [],
+   "name": []
+  },
+  "Iron Crossbowmen": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Iron Crossbowmen"
+   ]
+  },
+  "Hammers of Gundabad": {
+   "mesh": [
+    "Hammers of Gundabad"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Gundabad Hammers",
+    "Hammers of Gundabad"
+   ]
+  },
+  "Woodland Sentinels": {
+   "mesh": [
+    "Woodland Sentinels"
+   ],
+   "mesh_only": [],
+   "name": []
+  },
+  "Galadhrim Guards": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "aum Silvan Shieldsword"
+   ]
+  },
+  "Galadhrim Archers": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Elf Guard"
+   ]
+  },
+  "Noldorin Archers": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Lorien Archer"
+   ]
+  },
+  "Lindar Mariners": {
+   "mesh": [
+    "Lindar Mariners"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Lindar Mariners"
+   ]
+  },
+  "Lindon Longspears": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Lindon Longspears"
+   ]
+  },
+  "Sindar Spearmen": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Silvan Spear"
+   ]
+  },
+  "Sindar Axemen": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Mirkwood Stalkers"
+   ]
+  },
+  "Sindar Archers": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Elf Bodyguard",
+    "Silvan Archer"
+   ]
+  },
+  "Sauron": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Sauron Elephants",
+    "Sauron Elephants2"
+   ]
+  },
+  "Orc Raiders": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Mordor Orcs Crusade"
+   ]
+  },
+  "Morannon Guard": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Morannon Guard"
+   ]
+  },
+  "Orc Archers": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Mordor Archers Crusade"
+   ]
+  },
+  "Snaga Skirmishers": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Snaga Skirmishers",
+    "Snaga Skirmishers Mercs"
+   ]
+  },
+  "Snaga Stalkers": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Snaga Band",
+    "Snaga Band Mercs"
+   ]
+  },
+  "Snaga Archers": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Snaga Archers"
+   ]
+  },
+  "Goblin Infantry": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Goblin Orcs"
+   ]
+  },
+  "Goblin Archers": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Goblin Archers"
+   ]
+  },
+  "Warg Riders": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Goblin Wargs",
+    "Wargs"
+   ]
+  },
+  "Berserkers": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Berserkers"
+   ]
+  },
+  "Snow Trolls": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Snow Trolls"
+   ]
+  },
+  "Snow Trolls Garrison": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Snow Trolls"
+   ]
+  },
+  "Mumakil": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Mumakil"
+   ]
+  },
+  "Rhovanion Spearmen": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Rhovanion Spearmen"
+   ]
+  },
+  "Rhovanion Hunters": {
+   "mesh": [
+    "Rhovanion Hunters"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Rhovanion Hunters"
+   ]
+  },
+  "Rhovanion Riders": {
+   "mesh": [
+    "Rhovanion Rider"
+   ],
+   "mesh_only": [],
+   "name": []
+  },
+  "Amrothian Squires": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Amrothian Squires",
+    "Dol Amroth Squires"
+   ]
+  },
+  "Privateer Cavalry": {
+   "mesh": [
+    "Privateer Cavalry"
+   ],
+   "mesh_only": [],
+   "name": []
+  },
+  "Privateer Axemen": {
+   "mesh": [
+    "Privateer Cavalry"
+   ],
+   "mesh_only": [],
+   "name": []
+  },
+  "Orc Catapult": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Arnor Catapult",
+    "Dale Catapult",
+    "Dunland Catapult",
+    "Dwarf Catapult",
+    "Elves Catapult",
+    "Eriador Catapult",
+    "Gondor Catapult",
+    "Harad Catapult",
+    "High Elves Catapult",
+    "Isengard Catapult",
+    "Orcs Catapult",
+    "Rhun Catapult",
+    "Rohan Catapult",
+    "dol amroth Catapult"
+   ]
+  },
+  "Orc Ballista": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Arnor Ballista",
+    "Dale Ballista",
+    "Dunland Ballista",
+    "Dwarf Ballista",
+    "Elves Ballista",
+    "Eriador Ballista",
+    "Gondor Ballista",
+    "Harad Ballista",
+    "High Elves Ballista",
+    "Isengard Ballista",
+    "Mordor Ballista",
+    "Orcs Ballista",
+    "Rhun Ballista",
+    "Rohan Ballista",
+    "dol amroth Ballista"
+   ]
+  },
+  "Westron Ballista": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Arnor Ballista",
+    "Dale Ballista",
+    "Dunland Ballista",
+    "Dwarf Ballista",
+    "Elves Ballista",
+    "Eriador Ballista",
+    "Gondor Ballista",
+    "Harad Ballista",
+    "High Elves Ballista",
+    "Isengard Ballista",
+    "Mordor Ballista",
+    "Orcs Ballista",
+    "Rhun Ballista",
+    "Rohan Ballista",
+    "dol amroth Ballista"
+   ]
+  },
+  "Elven Ballista": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Arnor Ballista",
+    "Dale Ballista",
+    "Dunland Ballista",
+    "Dwarf Ballista",
+    "Elves Ballista",
+    "Eriador Ballista",
+    "Gondor Ballista",
+    "Harad Ballista",
+    "High Elves Ballista",
+    "Isengard Ballista",
+    "Mordor Ballista",
+    "Orcs Ballista",
+    "Rhun Ballista",
+    "Rohan Ballista",
+    "dol amroth Ballista"
+   ]
+  },
+  "Snaga Ballista": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Arnor Ballista",
+    "Dale Ballista",
+    "Dunland Ballista",
+    "Dwarf Ballista",
+    "Elves Ballista",
+    "Eriador Ballista",
+    "Gondor Ballista",
+    "Harad Ballista",
+    "High Elves Ballista",
+    "Isengard Ballista",
+    "Mordor Ballista",
+    "Orcs Ballista",
+    "Rhun Ballista",
+    "Rohan Ballista",
+    "dol amroth Ballista"
+   ]
+  },
+  "Snaga Catapult": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Arnor Catapult",
+    "Dale Catapult",
+    "Dunland Catapult",
+    "Dwarf Catapult",
+    "Elves Catapult",
+    "Eriador Catapult",
+    "Gondor Catapult",
+    "Harad Catapult",
+    "High Elves Catapult",
+    "Isengard Catapult",
+    "Orcs Catapult",
+    "Rhun Catapult",
+    "Rohan Catapult",
+    "dol amroth Catapult"
+   ]
+  },
+  "Angmar Ballista": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Arnor Ballista",
+    "Dale Ballista",
+    "Dunland Ballista",
+    "Dwarf Ballista",
+    "Elves Ballista",
+    "Eriador Ballista",
+    "Gondor Ballista",
+    "Harad Ballista",
+    "High Elves Ballista",
+    "Isengard Ballista",
+    "Mordor Ballista",
+    "Orcs Ballista",
+    "Rhun Ballista",
+    "Rohan Ballista",
+    "dol amroth Ballista"
+   ]
+  },
+  "Angmar Catapult": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Arnor Catapult",
+    "Dale Catapult",
+    "Dunland Catapult",
+    "Dwarf Catapult",
+    "Elves Catapult",
+    "Eriador Catapult",
+    "Gondor Catapult",
+    "Harad Catapult",
+    "High Elves Catapult",
+    "Isengard Catapult",
+    "Orcs Catapult",
+    "Rhun Catapult",
+    "Rohan Catapult",
+    "dol amroth Catapult"
+   ]
+  },
+  "Westron Catapult": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Arnor Catapult",
+    "Dale Catapult",
+    "Dunland Catapult",
+    "Dwarf Catapult",
+    "Elves Catapult",
+    "Eriador Catapult",
+    "Gondor Catapult",
+    "Harad Catapult",
+    "High Elves Catapult",
+    "Isengard Catapult",
+    "Orcs Catapult",
+    "Rhun Catapult",
+    "Rohan Catapult",
+    "dol amroth Catapult"
+   ]
+  },
+  "Elven Catapult": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Arnor Catapult",
+    "Dale Catapult",
+    "Dunland Catapult",
+    "Dwarf Catapult",
+    "Elves Catapult",
+    "Eriador Catapult",
+    "Gondor Catapult",
+    "Harad Catapult",
+    "High Elves Catapult",
+    "Isengard Catapult",
+    "Orcs Catapult",
+    "Rhun Catapult",
+    "Rohan Catapult",
+    "dol amroth Catapult"
+   ]
+  },
+  "Mordor Catapult": {
+   "mesh": [
+    "Mordor Catapult",
+    "Mountain Trolls"
+   ],
+   "mesh_only": [],
+   "name": [
+    "Mordor Catapult"
+   ]
+  },
+  "Umbar Trebuchet": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "Arnor Trebuchet",
+    "Gondor Trebuchet",
+    "dol amroth Trebuchet"
+   ]
+  },
+  "Dwarf Garrison": {
+   "mesh": [
+    "Erebor Infantry"
+   ],
+   "mesh_only": [],
+   "name": []
+  },
+  "Axeguard of Erebor Garrison": {
+   "mesh": [
+    "Axeguard of Erebor"
+   ],
+   "mesh_only": [],
+   "name": []
+  },
+  "Kings Warriors Garrison": {
+   "mesh": [
+    "Kings Warriors"
+   ],
+   "mesh_only": [],
+   "name": []
+  },
+  "Legion Deeping Guard Garrison": {
+   "mesh": [
+    "Legion Deeping Guard"
+   ],
+   "mesh_only": [],
+   "name": []
+  },
+  "Khazad-dum Guardians Garrison": {
+   "mesh": [],
+   "mesh_only": [
+    "Khazad-dum Guardians"
+   ],
+   "name": []
+  },
+  "Khazad-dum Reclaimers Garrison": {
+   "mesh": [
+    "Khazad-dum Reclaimers"
+   ],
+   "mesh_only": [],
+   "name": []
+  },
+  "Raven Helms of Cair Andros Garrison": {
+   "mesh": [],
+   "mesh_only": [
+    "Winged Swordsmen"
+   ],
+   "name": []
+  },
+  "Elven Ship": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "holk",
+    "holk Spawn"
+   ]
+  },
+  "Gondor Ship": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "caravel"
+   ]
+  },
+  "Elven Boat": {
+   "mesh": [],
+   "mesh_only": [],
+   "name": [
+    "cog",
+    "dromon"
+   ]
+  }
+ },
+ "ss_mesh": {
+  "Merchant Militia": [
+   "Merchant Militia",
+   "Merchant Cavalry"
+  ],
+  "Merchants": [
+   "Merchant Militia",
+   "Merchant Cavalry"
+  ],
+  "Adunaim Cannon": [
+   "Azrazair Raiders"
+  ],
+  "Azrazair Raiders": [
+   "Azrazair Raiders"
+  ],
+  "Azrazair Archers": [
+   "Azrazair Archers"
+  ],
+  "Rozadan Halberdiers": [
+   "Barding Hird"
+  ],
+  "High Paladins": [
+   "High Paladins"
+  ],
+  "Thorn Bladesmen": [
+   "Thorn Bladesmen"
+  ],
+  "Thorn Guard": [
+   "Thorn Guard"
+  ],
+  "Thorn Crossbowmen": [
+   "Thorn Crossbowmen",
+   "Thorn Patrolers"
+  ],
+  "Thorn Patrolers": [
+   "Thorn Crossbowmen",
+   "Thorn Patrolers"
+  ],
+  "Thorn Riders": [
+   "Thorn Riders"
+  ],
+  "Avari Shadows": [
+   "Avari Shadows"
+  ],
+  "Beorning Warriors": [
+   "Beorning Axemen"
+  ],
+  "Beorning Riders": [
+   "Eotheod Horsemen"
+  ],
+  "Mount Gram Raiders": [
+   "Mount Gram Raiders"
+  ],
+  "Mount Gram Marauders": [
+   "Mount Gram Marauders"
+  ],
+  "Darkblades": [
+   "Darkblades"
+  ],
+  "Hasharii Blades": [
+   "Hasharii Blades"
+  ],
+  "Zenith Guard": [
+   "Zenith Guard"
+  ],
+  "Dwarven Labourers": [
+   "Dwarven Labourers"
+  ],
+  "Khazad Volunteers": [
+   "Khazad Volunteers"
+  ],
+  "Khazad Sentries": [
+   "Khazad Sentries"
+  ],
+  "Dwarven Travellers": [
+   "Dwarven Travellers"
+  ],
+  "Legion Shieldguard": [
+   "Legion Shieldguard"
+  ],
+  "Legion Deeping Guard": [
+   "Legion Deeping Guard",
+   "Legion Deeping Guard Garrison"
+  ],
+  "Legion Hammerguard": [
+   "Legion Hammerguard"
+  ],
+  "Hithaeglir Beast Hunters": [
+   "Hithaeglir Beast Hunters"
+  ],
+  "First Legion": [
+   "First Legion"
+  ],
+  "Khazad-dum Reclaimers": [
+   "Khazad-dum Reclaimers",
+   "Khazad-dum Reclaimers Garrison"
+  ],
+  "Sons of the Fallen": [
+   "Sons of the Fallen"
+  ],
+  "Balins Guard": [
+   "Balins Guard"
+  ],
+  "Beleriand Honour Guard": [
+   "Beleriand Honour Guard"
+  ],
+  "Durins Guard": [
+   "Durins Guard"
+  ],
+  "Erebor Infantry": [
+   "Erebor Infantry",
+   "Dwarf Garrison"
+  ],
+  "Erebor Axethrowers": [
+   "Erebor Axethrowers"
+  ],
+  "Iron Hills Mattocks": [
+   "Iron Hills Mattocks"
+  ],
+  "Stonefoot Spearmen": [
+   "Stonefoot Spearmen"
+  ],
+  "Stiffbeard Archers": [
+   "Stiffbeard Archers"
+  ],
+  "Kings Axes": [
+   "Kings Axes"
+  ],
+  "Kings Warriors": [
+   "Kings Warriors",
+   "Kings Warriors Garrison"
+  ],
+  "Kings Shields": [
+   "Kings Shields"
+  ],
+  "Iron Fist Hammers": [
+   "Iron Fist Hammers"
+  ],
+  "Axeguard of Erebor": [
+   "Axeguard of Erebor",
+   "Axeguard of Erebor Garrison"
+  ],
+  "Hammers of Gundabad": [
+   "Hammers of Gundabad"
+  ],
+  "Woodland Sentinels": [
+   "Woodland Sentinels"
+  ],
+  "Lindar Mariners": [
+   "Lindar Mariners"
+  ],
+  "Rhovanion Hunters": [
+   "Rhovanion Hunters"
+  ],
+  "Rhovanion Rider": [
+   "Rhovanion Riders"
+  ],
+  "Privateer Cavalry": [
+   "Privateer Cavalry",
+   "Privateer Axemen"
+  ],
+  "Mordor Catapult": [
+   "Mordor Catapult"
+  ],
+  "Mountain Trolls": [
+   "Mordor Catapult"
+  ]
+ },
+ "ss_mesh_only": {
+  "Arnor Bodyguard": [
+   "Fornost-Erain Knights"
+  ],
+  "Arnor Bodyguard1": [
+   "Fornost-Erain Knights"
+  ],
+  "Arnor Knights": [
+   "Fornost-Erain Knights"
+  ],
+  "Khazad-dum Guardians": [
+   "Khazad-dum Guardians",
+   "Khazad-dum Guardians Garrison"
+  ],
+  "Winged Swordsmen": [
+   "Raven Helms of Cair Andros Garrison"
+  ]
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "Pittsburgh_Province": {
+  "level": "large_city",
+  "pop": 18000
+ },
+ "San_Antonio_Province": {
+  "level": "large_city",
+  "pop": 18000
+ },
+ "Salt_Lake_City_Province": {
+  "level": "large_city",
+  "pop": 18000
+ },
+ "Ottawa_Province": {
+  "level": "large_city",
+  "pop": 18000
+ },
+ "Boise_Province": {
+  "level": "city",
+  "pop": 10000
+ },
+ "Billings_Province": {
+  "level": "city",
+  "pop": 10000
+ },
+ "Calgary_Province": {
+  "level": "city",
+  "pop": 10000
+ },
+ "Edmonton_Province": {
+  "level": "city",
+  "pop": 10000
+ },
+ "Durango_Province": {
+  "level": "city",
+  "pop": 10000
+ },
+ "Chihuahua_Province": {
+  "level": "city",
+  "pop": 10000
+ },
+ "Bucaramanga_Province": {
+  "level": "city",
+  "pop": 10000
+ },
+ "Rapid_City_Province": {
+  "level": "large_town",
+  "pop": 5000
+ },
+ "Whitehorse_Province": {
+  "level": "large_town",
+  "pop": 5000
+ },
+ "Pasto_Province": {
+  "level": "large_town",
+  "pop": 5000
+ },
+ "Huanuco_Province": {
+  "level": "large_town",
+  "pop": 5000
+ },
+ "Santiago_de_Cuba_Province": {
+  "level": "city",
+  "pop": 10000
+ },
+ "San_Juan_Province": {
+  "level": "city",
+  "pop": 10000
+ },
+ "Cap_Haitien_Province": {
+  "level": "large_town",
+  "pop": 5000
+ }
+}

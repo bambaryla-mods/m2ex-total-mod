@@ -1,0 +1,360 @@
+# Units that share a body
+
+Written by `_session_tools/model_twins.py --apply`. Units in one group use the same body with other weapons (identical body mesh and a shared body texture) on at least one armour level, so the unit viewer shows what you pick on one of them as the guess on the others: armour and helmet for the levels with that body; class, training kind, homeland and nation when it is their first level.
+
+338 groups, 882 units. "x N levels" = the same units share N different bodies (one per armour level).
+
+## 9 units
+
+- Britonus Elite Legion Archers, Britonus Elite Legion Crossbowmen, Britonus Elite Legion Halberdiers, Britonus Elite Legion Handgunners, Britonus Elite Legion Heavy Cavalry, Britonus Elite Legion Infantry, Britonus Elite Legion Light Cavalry, Britonus Elite Legion Mounted Skirmishers, Britonus Elite Legion Spearmen (x 2 levels)
+- Britonus Professional Legion Archers, Britonus Professional Legion Crossbowmen, Britonus Professional Legion Halberdiers, Britonus Professional Legion Handgunners, Britonus Professional Legion Heavy Cavalry, Britonus Professional Legion Infantry, Britonus Professional Legion Light Cavalry, Britonus Professional Legion Mounted Skirmishers, Britonus Professional Legion Spearmen (x 3 levels)
+- Burgensis Elite Legion Archers, Burgensis Elite Legion Crossbowmen, Burgensis Elite Legion Halberdiers, Burgensis Elite Legion Handgunners, Burgensis Elite Legion Heavy Cavalry, Burgensis Elite Legion Infantry, Burgensis Elite Legion Light Cavalry, Burgensis Elite Legion Mounted Skirmishers, Burgensis Elite Legion Spearmen (x 2 levels)
+- Burgensis Professional Legion Archers, Burgensis Professional Legion Crossbowmen, Burgensis Professional Legion Halberdiers, Burgensis Professional Legion Handgunners, Burgensis Professional Legion Heavy Cavalry, Burgensis Professional Legion Infantry, Burgensis Professional Legion Light Cavalry, Burgensis Professional Legion Mounted Skirmishers, Burgensis Professional Legion Spearmen (x 3 levels)
+- Hunters' Order Bowmen, Hunters' Order Dismounted Knights, Hunters' Order Arquebusiers, Hunters' Order Halberdiers, Hunters' Order Knights, Hunters' Order Light Cavalry, Hunters' Order Spearmen, Hunters' Order Two-handers, Hunters' Order Crossbowmen
+- Polonus Elite Legion Archers, Polonus Elite Legion Crossbowmen, Polonus Elite Legion Halberdiers, Polonus Elite Legion Handgunners, Polonus Elite Legion Heavy Cavalry, Polonus Elite Legion Infantry, Polonus Elite Legion Light Cavalry, Polonus Elite Legion Mounted Skirmishers, Polonus Elite Legion Spearmen (x 2 levels)
+- Polonus Professional Legion Archers, Polonus Professional Legion Crossbowmen, Polonus Professional Legion Halberdiers, Polonus Professional Legion Handgunners, Polonus Professional Legion Heavy Cavalry, Polonus Professional Legion Infantry, Polonus Professional Legion Light Cavalry, Polonus Professional Legion Mounted Skirmishers, Polonus Professional Legion Spearmen (x 3 levels)
+- Romanus Elite Legion Archers, Romanus Elite Legion Crossbowmen, Romanus Elite Legion Halberdiers, Romanus Elite Legion Handgunners, Romanus Elite Legion Heavy Cavalry, Romanus Elite Legion Infantry, Romanus Elite Legion Light Cavalry, Romanus Elite Legion Mounted Skirmishers, Romanus Elite Legion Spearmen (x 2 levels)
+- Romanus Professional Legion Archers, Romanus Professional Legion Crossbowmen, Romanus Professional Legion Halberdiers, Romanus Professional Legion Handgunners, Romanus Professional Legion Heavy Cavalry, Romanus Professional Legion Infantry, Romanus Professional Legion Light Cavalry, Romanus Professional Legion Mounted Skirmishers, Romanus Professional Legion Spearmen (x 3 levels)
+## 8 units
+
+- Noldor Arquebusiers, Noldor Cannon, Noldor Horse Archers, Noldor Hunters, Noldor Swordmasters, Noldor Bowmen, Noldor Halberdiers, Noldor Shadowblades
+## 7 units
+
+- Eneidain Refugee Archers, Eneidain Refugee Crossbowmen, Eneidain Refugee Halberdiers, Eneidain Refugee Lancers, Eneidain Refugee Mounted Arquebusiers, Eneidain Refugee Swordsmen, Polish-Gondor Rifles
+- Lazarite Sergeant Bowmen, Lazarite Sergeant Arquebusiers, Lazarite Knights, Lazarite Sergeant Light Cavalry, Lazarite Sergeant Swordsmen, Lazarite Knight Two-handers, Lazarite Knight Crossbowmen
+## 6 units
+
+- Adunaim Ballista, Adunaim Cannon, Adunaim Catapult, Adunaim Trebuchet, Adunaim Professional Crossbowmen, Adunaim Militia Warriors
+- Romanus Ribault, Romanus Rocket Launcher, Infantry Auxilia, Romanus Cannon, Romanus Mortar, Romanus Serpentine
+- Britonus Serpentine, Support Infantry, Britonus Cannon, Britonus Mortar, Britonus Ribault, Britonus Rocket Launcher
+- Britonus Elite Legion Archers, Britonus Elite Legion Crossbowmen, Britonus Elite Legion Halberdiers, Britonus Elite Legion Handgunners, Britonus Elite Legion Infantry, Britonus Elite Legion Mounted Skirmishers
+- Britonus Militia Legion Archers, Britonus Militia Legion Crossbowmen, Britonus Militia Legion Halberdiers, Britonus Militia Legion Handgunners, Britonus Militia Legion Infantry, Britonus Militia Legion Mounted Skirmishers (x 3 levels)
+- Burgensis Elite Legion Archers, Burgensis Elite Legion Crossbowmen, Burgensis Elite Legion Halberdiers, Burgensis Elite Legion Handgunners, Burgensis Elite Legion Infantry, Burgensis Elite Legion Mounted Skirmishers
+- Burgensis Militia Legion Archers, Burgensis Militia Legion Crossbowmen, Burgensis Militia Legion Halberdiers, Burgensis Militia Legion Handgunners, Burgensis Militia Legion Infantry, Burgensis Militia Legion Mounted Skirmishers (x 3 levels)
+- Norgebor Mortar, Svartalf Bolt Thrower, Svartalf Cannon, Svartalf Flame Cannon, Svartalf Grudge Thrower, Svartalf Organ Gun
+- Lindon Professional Longbowmen, Lindon Elite Axeguard, Lindon Militia Shipwrights, Lindon Professional Horse Archers, Lindon Professional Spear Guard, Lindon Elite Wavebreakers (x 2 levels)
+- Polish Heavy Horse, Polish Heavy Swords, Polish Light Two-Handers, Polish Medium Horse, Polish Medium Swords, Polish Pikes
+- Polonus Elite Legion Archers, Polonus Elite Legion Crossbowmen, Polonus Elite Legion Halberdiers, Polonus Elite Legion Handgunners, Polonus Elite Legion Infantry, Polonus Elite Legion Mounted Skirmishers
+- Polonus Militia Legion Archers, Polonus Militia Legion Crossbowmen, Polonus Militia Legion Halberdiers, Polonus Militia Legion Handgunners, Polonus Militia Legion Infantry, Polonus Militia Legion Mounted Skirmishers (x 3 levels)
+- Haradrim Raiders, Southron Archers, Southron Lancers, Southron Pikemen, Southron Warband, Southron Warband
+- Romanus Elite Legion Archers, Romanus Elite Legion Crossbowmen, Romanus Elite Legion Halberdiers, Romanus Elite Legion Handgunners, Romanus Elite Legion Infantry, Romanus Elite Legion Mounted Skirmishers
+- Romanus Militia Legion Archers, Romanus Militia Legion Crossbowmen, Romanus Militia Legion Halberdiers, Romanus Militia Legion Handgunners, Romanus Militia Legion Infantry, Romanus Militia Legion Mounted Skirmishers (x 3 levels)
+## 5 units
+
+- Adunaim Elite Archers, Adunaim Elite Javelinmen, Adunaim Elite Armsmen, Adunaim Elite Guard Halberdiers, Adunaim Elite Phalanx
+- Altishar Labourers, Norgebor Axethrowers, Norgebor Infantry, Altishar-Luin Militia, Altishar Hold Guard
+- Eldar Serpentine, Eldar Foot Nobles, Eldar Spearmen, Eldar Cannon, Eldar Mounted Quendi
+- Eldar Smiths, Galadhrim Cannon, Galadhrim Rocket Launcher, Galadhrim Serpentine, Sindar Knights
+- Georgian Light Halberds, Georgian Light Horse, Georgian Light Spears, Georgian Medium Halberds, Georgian Pikes
+- Cardolan Arquebusiers, Cardolan Cannon, Cardolan Men-at-Arms, Cardolan Sharpshooters, Cardolan Spearmen
+- Knights of the Black Laurel, Foot Knights of the Black Laurel, Black Laurel Crossbowmen, Black Laurel Handgunners, Black Laurel Spearmen
+- Goblin Deep Pit Crossbows, Goblin Deep Pit Spears, Goblin Deep Pit Warg-Riders, Goblin Deep Pit Halberds, Heavy Goblin Infantry (x 2 levels)
+- Noldor Horse Archers, Noldor Swordmasters, Noldor Bowmen, Noldor Halberdiers, Noldor Shadowblades
+- Harad Mûmakil, Southron Archers, Southron Lancers, Southron Pikemen, Southron Warband
+- Hospitaller Dismounted Knights, Hospitaller Knight Halberdiers, Hospitaller Knights, Hospitaller Knight Two-handers, Hospitaller Knight Crossbowmen
+- Livonian Sergeant Bowmen, Livonian Sergeant Arquebusiers, Livonian Sergeant Light Cavalry, Livonian Sergeant Spearmen, Livonian Sergeant Swordsmen
+- Montesa Sergeant Bowmen, Montesa Sergeant Arquebusiers, Montesa Sergeant Light Cavalry, Montesa Sergeant Spearmen, Montesa Sergeant Swordsmen
+- Montesa Dismounted Knights, Montesa Knight Halberdiers, Montesa Knights, Montesa Knight Two-handers, Montesa Knight Crossbowmen
+- Red Cross Sergeant Bowmen, Red Cross Sergeant Arquebusiers, Red Cross Sergeant Light Cavalry, Red Cross Sergeant Spearmen, Red Cross Sergeant Swordsmen
+- Santiago Sergeant Bowmen, Santiago Sergeant Arquebusiers, Santiago Sergeant Light Cavalry, Santiago Sergeant Spearmen, Santiago Sergeant Swordsmen
+- Templar Sergeant Bowmen, Templar Sergeant Arquebusiers, Templar Sergeant Light Cavalry, Templar Sergeant Spearmen, Templar Sergeant Swordsmen
+- Templar Dismounted Knights, Templar Knight Halberdiers, Templar Knights, Templar Knight Two-handers, Templar Knight Crossbowmen
+- Polish Light Two-Handers, Polish Light Horse, Polish Medium Horse, Polish Medium Swords, Polish Pikes
+- Thorn Bladesmen, Thorn Crossbowmen, Thorn Guard, Thorn Patrolers, Thorn Riders
+- Volga Bulgar Light Archers, Volga Bulgar Light Halberds, Volga Bulgar Light Horse, Volga Bulgar Light Spears, Volga Bulgar Pikes
+- Wreck Carronade, Wreck Deck Gunners, Wreck Queen Bess, Wreck Zombie Firewater Mob, Wreck Zombie Gunners
+## 4 units
+
+- Arnor Arquebusiers, Eriador Volunteers, Eriador Ribault, Eriador Cannon
+- Easterling Cavalry, Rhûn Lôke-Lar Rim, Rhûn Lôke-Tudnas Rim, Rhûn Lôke-Hash Rim
+- Rhûn Lôke-Shah Rim, Rhûn Riflemen, Rhûn Dragonpikes, Rhûn Thûlkar Ironbound
+- Volunteer Spearmen, Volunteer Cavalry, Volunteer Infantry, Commonwealth Bodyguards (x 2 levels)
+- Dale Militia Longbowmen, Dale Ribault, Dale Cannon, Dale Militia Watchmen
+- Harad Dismounted Serpent Guard, Harad Serpent Archers, Harad Serpent Spearmen, Harad Serpent Guard
+- Dol Amroth Ballista, Dol Amroth Catapult, Dol Amroth Men at Arms, Dol Amroth Trebuchet
+- Dol Amroth Mortar, Dol Amroth Cavalry Militia, Dol Amroth Militia, Dol Amroth Cannon
+- Rhûn Clan Hunters, Baruun Hunters, Baruun Raiders, Rhûn Steppe Raiders
+- Ballista, Catapult, Axemen, Trebuchet
+- French Line Musketeers, French Mounted Arquebusiers, Toulousian Line Musketeers, Toulousian Mounted Arquebusiers
+- Georgian Light Halberds, Georgian Light Spears, Georgian Medium Halberds, Georgian Pikes
+- Goblin Infantry, Goblin Warg Riders, Goblin Band, Goblin Warg Scouts (x 2 levels)
+- Anduin Cannon, Beorning Defenders, Beorning Shieldbearers, Framsguard Axemen
+- Ondonti Arquebusiers, Ondonti Cannon, Ondonti Blackshield Archers, Ondonti Blackshield Warriors
+- Lindon Professional Arquebusiers, Lindon Militia Archers, Lindon Professional Axemen, Lindon Riders
+- Rohan Cannon, Rohan Peasant Militia, Rohan Militia Archers, Rohirrim Ribault
+- Sindar Cannon, Sindar Spearmen, Sindar Wardens, Sindar Serpentine
+- Yrch Cannon, Yrch Mortar, Yrch Mine, Yrch Fire Launcher
+- Kievan Light Halberds, Kievan Light Spears, Kievan Light Swords, Kievan Pikes
+- Kipchak Light Halberds, Kipchak Light Horse, Kipchak Light Spears, Kipchak Pikes
+- Noldor Lancers, Noldor Marchwardens, Noldor Champions, Noldor Mounted Rangers
+- Galadhrim Elite Knights, Galadhrim Elite Guards, Galadhrim Elite Swordsmen, Galadhrim Elite Axemen
+- Uruk Snaga Band, Uruk Snaga Host, Uruk Snaga Archers, Uruk Snaga Raiders
+- Oathkeeper Bowmen, Oathkeeper Arquebusiers, Oathkeeper Halberdiers, Oathkeeper Two-handers
+- Red Cross Dismounted Knights, Red Cross Knight Halberdiers, Red Cross Knights, Red Cross Knight Crossbowmen
+- Santiago Dismounted Knights, Santiago Knight Halberdiers, Santiago Knight Two-handers, Santiago Knight Crossbowmen (x 3 levels)
+- Outremer Light Archers, Outremer Light Halberds, Outremer Light Spears, Outremer Light Swords (x 2 levels)
+- Pskovian Light Halberds, Pskovian Light Spears, Pskovian Light Axes, Pskovian Pikes (x 2 levels)
+## 3 units
+
+- Almohadi Heavy Crossbows, Almohadi Heavy Spears, Almohadi Heavy Swords
+- Almohadi Light Halberds, Almohadi Light Spears, Almohadi Pikes
+- Angmar Ballista, Angmar Catapult, Angmarim Thralls
+- Aragonese Medium Crossbows, Outremer Heavy Crossbows, Venetian Heavy Crossbows (x 2 levels)
+- Eorling Archers, Eorling Militia, Eorling Axemen
+- Arnor Ballista, Arnor Catapult, Arnorian Archers
+- Arnor Sergeants, Arnor Trebuchet, Arnor Men at Arms
+- Arnor Sergeants, Arnor Infantry, Arnor Spearmen
+- Eldar Shieldbearers, Eldar Elite Archers, Eldar Guardians
+- Rohan Royal Kinsmen, Rohan Arquebusiers, Rohan Archers
+- Bohemian Heavy Axes, Bohemian Medium Spears, Bohemian Medium Swords (x 2 levels)
+- Eriador Archer Militia, Eriador Ballista, Eriador Catapult
+- Support Spearmen, Support Infantry, Support Cavalry
+- Britonus Militia Legion Heavy Cavalry, Britonus Militia Legion Light Cavalry, Britonus Militia Legion Spearmen (x 3 levels)
+- Burgensis Elite Legion Heavy Cavalry, Burgensis Elite Legion Light Cavalry, Burgensis Elite Legion Spearmen
+- Burgensis Militia Legion Heavy Cavalry, Burgensis Militia Legion Light Cavalry, Burgensis Militia Legion Spearmen (x 3 levels)
+- Gondor Cavalry Militia, Gondor Cavalry, Gondor Pikemen
+- Gondor Militia, Gondor Guardsmen, Gondor Territorial Cavalry
+- Dale Professional Arquebusiers, Dale Militia Longbowmen, Dale Professional Billmen
+- Dale Militia Longbowmen, Dale Professional Billmen, Dale Elite Spearmen
+- Eorling Spearmen, Dragon Boat, Rohan Mearas Horse Guards
+- Polonus Foot Knights, Polonus Knight Archers, Polonus Knight Halberdiers (x 2 levels)
+- Polonus Nobles, Noble Archers, Polonus Mounted Nobles
+- Harad Dismounted Serpent Guard, Harad Serpent Bodyguards, Harad Serpent Guard
+- Ballista, Catapult, Tribal Axemen
+- Norgebor Ballista, Norgebor Catapult, Rohan Dwarf Auxiliaries
+- Rhûn Clan Hunters, Rhûn Ballista, Rhûn Catapult
+- Eldar Lancers, Eldar Amanyar Pikes, Eldarinwë Tirno
+- Light Sindar Archers, Sindar Ballista, Sindar Catapult
+- Eldar Archers, Eldar Arquebusiers, Eldar Riders
+- English Light Horse, Toulousian Light Horse, Toulousian Light Swords
+- Goblin Spear Band, Goblin Ballista, Goblin Catapult
+- Gondor Ballista, Gondor Catapult, Gondor Trebuchet
+- Gondor Infantry, Gondor Citadel Guard, Gondor Marksmen
+- Uruk Slayers, Uruk Cannon, Uruk Raiders
+- Blue Crag Cannon, Spears of Rath, Swords of Rath
+- Lamedon Arquebusiers, Lamedon Cannon, Lamedon Clansmen
+- Lebennin Arquebusiers, Lebennin Cannon, Lebennin Spearmen
+- Rhûn Cannon, Rhûn Spearmen, Rhûn Warriors
+- Imperial Heavy Crossbows, Imperial Mounted Crossbows, Imperial Pikes
+- Imperial Ribault, Imperial Rocket Battery, Sigmarite Temple Handgunners
+- Yrch Ballista, Yrch Catapult, Yrch Archers
+- Kievan Light Halberds, Kievan Light Spears, Kievan Pikes
+- Lebennin Guardsmen, Lebennin Archers, Lebennin Swordsmen (x 2 levels)
+- Lacon-Um Legion Deeping Guard, Lacon-Um Legion Hammerguard, Lacon-Um Legion Shieldguard
+- Galadhrim Militia Sentinels, Sindar Sentries, Sindar Horse Archers
+- Black Uruk Warg-Riders, Uruk Halberds, Black Uruks
+- Galadhrim Elite Guards, Galadhrim Elite Swordsmen, Galadhrim Elite Axemen
+- Norgebor Iron Crossbowmen, Lacon-Um War-Goat Spearguard, Lacon-Um Legion Crossbows
+- Norgebor Iron Pikemen, Norgebor King's War-goat Hammerguard, Norgebor King's War-goat Spearguard
+- Thornland Lumbermen, Mocháini Touta, Thornland Bowmen
+- Yrch Hunting Pack, Yrch Tower Guard, Yrch Archers
+- Nomad Axemen, Nomad Horsemen, Nomad Warriors
+- Lindon Militia Archers, Lindon Professional Axemen, Lindon Riders
+- Ondonti Snaga Skirmishers, Ondonti Snaga Stalkers, Snaga Skirmishers
+- Warband Blades, Warband Host, Warband Sentries (x 2 levels)
+- Milanese Heavy Lancers, Neapolitan Heavy Lancers, Venetian Heavy Lancers
+- Uruk Halberds, Uruks, Uruk Archers
+- Norse Light Halberds, Norse Light Spears, Norse Pikes (x 2 levels)
+- Dawnguard Bowmen, Dawnguard Arquebusiers, Dawnguard Two-handers
+- Hospitaller Sergeant Light Cavalry, Hospitaller Sergeant Spearmen, Hospitaller Sergeant Swordsmen
+- Lazarite Dismounted Knights, Lazarite Knights, Lazarite Knight Two-handers
+- Oathkeeper Dismounted Knights, Oathkeeper Knights, Oathkeeper Light Cavalry
+- Teutonic Knights, Teutonic Sergeant Spearmen, Teutonic Knight Two-handers
+- Ostland Halberdiers, Ostland Mounted Swordsmen, Ostland Swordsmen
+- Outremer Archers, Outremer Medium Halberds, Outremer Medium Swords
+- Polish Heavy Horse, Polish Heavy Lancers, Polish Heavy Swords
+- Polonus Militia Legion Heavy Cavalry, Polonus Militia Legion Light Cavalry, Polonus Militia Legion Spearmen (x 3 levels)
+- Romanus Militia Legion Heavy Cavalry, Romanus Militia Legion Light Cavalry, Romanus Militia Legion Spearmen (x 3 levels)
+- Svartalf Quarrellers, Svartalf Thunderers, Thunderers (x 4 levels)
+- Thorn Bladesmen, Thorn Guard, Thorn Riders
+- Toulousian Heavy Horse, Toulousian Medium Horse, Toulousian Medium Swords
+- Undead Swords, Undead Mounted Axes, Undead Spears (x 2 levels)
+- Volga Bulgar Light Halberds, Volga Bulgar Light Spears, Volga Bulgar Pikes
+## 2 units
+
+- Albanian Medium Horse, Albanian Noble Court
+- Almohadi Archers, Almohadi Medium Halberds
+- Amrothian Archers, Dol Amroth Arquebusiers
+- Angmarim Cannon, Angmarim Arquebusiers
+- Aragonese Medium Horse, Aragonese Medium Swords
+- Eorling Archers, Rohirrim Archers
+- Arnor Bodyguards, Arnor Knights
+- Arnor Pikemen, Arnor Infantry
+- Eldar Shieldbearers, Eldar Elite Archers
+- Rhûn Lôke-Tudnas Rim, Rhûn Arquebusiers
+- Rohan Border Riders, Dismounted Éored Lancers
+- Austrian Heavy Crossbows, Bavarian Heavy Crossbows
+- Austrian Heavy Spears, Bohemian Light Spears
+- Austrian Medium Horse, Bohemian Light Horse
+- Austrian Mounted Crossbows, Bavarian Mounted Crossbows
+- Austrian Noble Court, Bohemian Noble Court
+- Moriquendi Spearmen, Moriquendi Warriors (x 2 levels)
+- Balchoth Tribesmen, Balchoth Tribesmen
+- Dale Household Marksmen, Dale Elite Marksmen
+- Dale Elite Hird, Dale Elite Earls
+- Harad Muhad Tribesmen, Harad Muhad Beastmasters
+- Goat Berserker Herd, Chieftain's Bodyguard
+- Bohemian Medium Lancers, Bohemian Heavy Spears
+- Bohemian Heavy Spears, Bohemian Heavy Horse
+- Bulgarian Heavy Lancers, Sicilian Heavy Horse
+- Army Handguns, Army Pikes
+- Town Watch, Wall Guard
+- Byzantine Heavy Swords, Byzantine Pikes
+- Byzantine Light Halberds, Byzantine Light Spears
+- Castilian Heavy Crossbows, Castilian Light Horse (x 2 levels)
+- Cilician Light Halberds, Cilician Light Spears (x 2 levels)
+- Gondor Cavalry Militia, Gondor Cavalry (x 2 levels)
+- Gondor Militia, Gondor Guardsmen
+- Dale Ballista, Dale Catapult
+- Dale Militia Cavalry, Dale Professional Swordsmen
+- Dale Militia Woodsmen, Dale Militia Yeomen
+- Danish Light Archers, Toulousian Heavy Archers
+- Danish Mounted Crossbows, Toulousian Mounted Crossbows (x 2 levels)
+- Haradrim Spearmen, Haradrim Archers
+- Polonus Nobles, Noble Archers (x 2 levels)
+- Rohan Dismounted Royal Guard, Rohan Royal Guard
+- Rhûn Dismounted Raiders, Rhûn Steppe Raiders
+- Dismounted Dol Amroth Squires, Dol Amroth Squires
+- Eldar Riflemen, Eldar Amanyar Pikes
+- Eldar Archers, Eldar Guardians
+- Wall Guard, Hold Guard (x 2 levels)
+- English Light Archers, Hungarian Light Archers
+- English Light Swords, English Medium Horse (x 2 levels)
+- Éored Heavy Lancers, Dismounted Éored Lancers (x 2 levels)
+- Norgebor Axethrowers, Norgebor Infantry
+- Altishar-Luin Militia, Altishar Longbeard Spearmen
+- Eriador Arquebusiers, Eriador Watchmen Bowguard
+- Sindar Riflemen, Sindar Guard Spearmen
+- Lacon-Um First Legion, Lacon-Um Zenith Guard
+- French Medium Crossbows, French Pikes
+- French Light Horse, French Light Swords (x 2 levels)
+- Georgian Archers, Georgian Heavy Spears
+- Gondor Archers, Gondor Arquebusiers
+- Gondor Archers, Gondor Veterans
+- Uruk Shrine Knights, Uruk Shrine Wards
+- Eriador Road Sentries, Eriador Road Guards
+- Angmarim Hold Guardians, Angmarim Northguard
+- Anduin Arquebusiers, Woodman Trackers
+- Blue Crag Arquebusiers, Bows of Rath
+- Thorn Arquebusiers, Vintner Court Bowguard
+- Lebennin Riflemen, Lebennin Marines
+- Lindon Cannon, Lindon Militia Spearmen
+- Galadhrim Elite Riflemen, Galadhrim Elite Pikemen
+- Harad Ballista, Harad Catapult
+- Hastati Bowmen, Hastati Maniple
+- Hell Axe Marauders, Hell Marauders (x 2 levels)
+- Hell Khornate Champions, Hell Khornate Knights
+- Hellforged Halberdiers, Hellforged Warriors (x 2 levels)
+- Eldar Ballista, Eldar Catapult
+- Eldar Light Swordsmen, Eldar Amanyar Riders
+- Eldar Riders, Eldar Amanyar Riders
+- Imperial Heavy Crossbows, Imperial Mounted Crossbows
+- Imperial Light Horse, Imperial Light Swords (x 2 levels)
+- Angmarim Iron Crown Longbowmen, Angmarim Iron Crown Warriors
+- Khwarazmian Heavy Archers, Khwarazmian Mounted Archers
+- Khwarazmian Heavy Spears, Khwarazmian Medium Halberds
+- Khwarazmian Light Horse, Khwarazmian Light Swords (x 2 levels)
+- Khwarazmian Medium Horse, Kipchak Medium Horse
+- Kipchak Light Archers, Kipchak Mounted Archers
+- Dol Amroth Swan Knights, Dol Amroth Swan-Guard
+- Dol Amroth Swan Knights, Dol Amroth Sea-ward Lancers
+- Lebennin Guardsmen, Lebennin Swordsmen
+- Lithuanian Heavy Swords, Lithuanian Medium Horse
+- Lithuanian Light Spears, Lithuanian Light Axes (x 2 levels)
+- Lithuanian Medium Halberds, Lithuanian Medium Swords
+- Galadhrim Militia Bowmen, Galadhrim Professional Rangers
+- Galadhrim Household Archers, Galadhrim Professional Horse Archers
+- Galadhrim Professional Arquebusiers, Galadhrim Professional Rangers
+- Axeguards of Lossarnach, Riders of Lossarnach (x 4 levels)
+- Eriador Lumbermen, Eriador Hunters
+- Rhudaur Pikemen, Rhudaur Warriors
+- Ondonti Black Hammerguard, Ondonti Black Pikeguard
+- Goblin Mountain Berserkers, Goblin Mountain Ironreavers
+- Ondonti Blackshield Warg-Riders, Ondonti Orc Avengers
+- Crag Axemen, Crag Warg Riders
+- Crag Slingers, Crag Snaga Slingers
+- Cardolan Men-at-Arms, Cardolan Spearmen
+- Noldor Sharpshooters, Noldor Oathsworn (x 2 levels)
+- Arnor Armsmen, Arnor Blademasters (x 3 levels)
+- Dunlending Longspears, Dunlending Raiders
+- Nandor Zweiguard, Nandor Axeguard
+- Noldor Lancers, Noldor Knights
+- Framsguard Axemen, Framsguard Spearmen
+- Fylani Herders, Fylani War Wagons
+- Noldor Spear Guard, Noldor Pikemen (x 2 levels)
+- Sindar Hin e-Daur, Sindar Horse Archers
+- Noldor Marchwardens, Noldor Mounted Rangers (x 2 levels)
+- Isen Enforcers, Isen Sentries
+- Galadhrim Professional Scouts, Galadhrim Militia Sentries (x 3 levels)
+- Noldor Swordsmen, Noldor Riders
+- Moriquendi Gladeriders, Moriquendi Gladeguard
+- Noldor Guardsmen, Noldor Spearmen
+- Uruk Snaga Host, Uruk Snaga Raiders
+- Rohan Peasant Militia, Rohan Militia Archers
+- Ondonti Orc Hunters, Ondonti Orc Fighters
+- Rhudaur Spearmen, Rhudaur Landsmenn (x 3 levels)
+- Rhûn Spearmen, Rhûn Warriors
+- Adunaim Elite Halberdiers, Adunaim Professional Footmen
+- Ondonti Snaga Archers, Goblin Snaga Archers
+- Ondonti Snow-Orc Raiders, Ondonti Snow-Orc Spears
+- Spears of Rath, Swords of Rath
+- Harad Troll-man Hunters, Harad Troll-man Warriors
+- Variag Bowmen, Variag Horse Archers
+- Eriador Watchmen Axeguard, Eriador Watchmen Swordguard
+- Wulfguard Axemen, Wulfguard Pikes (x 2 levels)
+- Eriador Merchant Militia, Eriador Merchants
+- Middenland Halberdiers, Middenland Swordsmen
+- Milanese Light Spears, Milanese Medium Swords (x 2 levels)
+- Uruk Snaga Archers, Uruk Snaga Bowmen
+- Troll Catapult, Uruk Mountain Trolls
+- Ondonti Mountain Marauders, Ondonti Mountain Raiders (x 2 levels)
+- Tanarukk Big 'Uns, Tanarukk Boar Big 'Uns
+- Neapolitan Heavy Horse, Papal Heavy Lancers
+- Neapolitan Light Horse, Neapolitan Medium Horse
+- Norse Light Halberds, Norse Light Spears
+- Northmen Legionnaires, Arquebus Maniple
+- Dawnguard Knights, Dawnguard Light Cavalry
+- Hospitaller Sergeant Bowmen, Hospitaller Sergeant Arquebusiers
+- Lazarite Knights, Lazarite Knight Two-handers
+- Teutonic Sergeant Bowmen, Teutonic Sergeant Arquebusiers
+- Teutonic Dismounted Knights, Teutonic Knight Two-handers
+- Teutonic Knight Halberdiers, Teutonic Sergeant Swordsmen (x 3 levels)
+- Ostland Great Cannon, Ostland Handgunners
+- Ostland Mounted Veterans, Ostland Veteran Swordsmen
+- Outremer Heavy Spears, Outremer Heavy Swords
+- Pospolite Ruszenie with Bows, Pospolite Ruszenie Mounted (x 2 levels)
+- Pospolite Ruszenie with Halberds, Pospolite Ruszenie with Swords (x 3 levels)
+- Polonus Knights, Polonus Mounted Nobles
+- Portuguese Archers, Sicilian Heavy Archers
+- Ballista, Catapult
+- Archer Auxilia, Handgun Auxilia (x 2 levels)
+- Romanian Medium Horse, Romanian Medium Infantry
+- Dol Amroth Sea-ward Footmen, Dol Amroth Sea-ward Spearmen (x 2 levels)
+- Serbian Light Halberds, Serbian Light Spears (x 2 levels)
+- Sigmarite Temple Halberdiers, Sigmarite Temple Swordsmen
+- Sindar Spearmen, Sindar Wardens
+- Stirland Halberdiers, Stirland Swordsmen
+- Svartalf Axemen, Svartalf Warriors (x 4 levels)
+- Svartalf Longbeard Axemen, Svartalf Longbeards (x 4 levels)
+- Svartalf Norse Quarrellers, Svartalf Norse Warriors
+- Tatar Light Horse, Tatar Light Spears
+- Thorn Crossbowmen, Thorn Patrolers
+- Tomb Skeleton Archers, Tomb Skeleton Horse Archers
+- Toulousian Light Halberds, Toulousian Light Spears
+- Toulousian Medium Halberds, Toulousian Pikes
+- Triarii Maniple, Triarii Handgunners
+- Undead Grave Guard Greatswords, Undead Grave Guard Halberdiers
+- Undead Skeleton Spearmen, Undead Skeleton Warriors (x 3 levels)
+- Goatmen Herd, Goatmen Spearmen Herd
+- Uruk Archers, Uruk Arquebusiers
+- Uruk Archers, Uruk Bodyguard
+- Yrch Warlord's Guard, Yrch Bloodplate Berserkers
+- Venetian Light Spears, Venetian Mounted Crossbows
+- Vintner Court Knights, Vintner Court Paladins (x 2 levels)
+- Vlach Heavy Archers, Vlach Medium Axes
+- Vlach Heavy Spears, Vlach Light Horse
+- Vladimir Archers, Vladimir Mounted Archers (x 2 levels)
+- Vladimir Heavy Spears, Vladimir Light Halberds (x 2 levels)
+- Vladimir Light Spears, Vladimir Pikes (x 2 levels)
+- Volga Bulgar Heavy Archers, Volga Bulgar Medium Swords
+- Volga Bulgar Medium Halberds, Volga Bulgar Medium Horse (x 2 levels)

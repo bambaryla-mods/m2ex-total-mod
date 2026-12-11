@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plugin guide - M2EX Total Mod scripts</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">M2EX Total Mod <span>scripts &amp; tools</span></a>
+<nav><a href="index.html">Overview</a><a href="plugin.html" class="on">Plugin guide</a><a href="modules.html">Modules</a><a href="tools.html">Tools guide</a><a href="catalog.html">Tool catalogue</a></nav></div></header>
+<main class="wrap">
+
+<h1>The M2EX plugin</h1>
+<p class="lead">M2EX runs two script engines: Quirrel (Gaijin's fork of Squirrel) with its own API and the daRg UI
+framework, and LuaJIT with an API compatible with EOP. SS6.3 uses Quirrel for nearly everything and Lua for one
+front-end panel. This page covers how the plugin is laid out, how it loads and how we test it, plus the engine
+behaviour that cost us time.</p>
+
+<ul class="toc">
+<li><a href="#loading">How M2EX finds the plugin</a></li>
+<li><a href="#layout">One module per feature</a></li>
+<li><a href="#core-ui">Core modules and UI modules</a></li>
+<li><a href="#lifecycle">Lifecycle</a></li>
+<li><a href="#saved">Saved data</a></li>
+<li><a href="#generated">Generated data modules</a></li>
+<li><a href="#testing">Testing loop</a></li>
+<li><a href="#docs">API documentation</a></li>
+<li><a href="#lua">The Lua plugin</a></li>
+<li><a href="#gotchas">Gotchas</a></li>
+</ul>
+
+<h2 id="loading">How M2EX finds the plugin</h2>
+<p>The game is launched with the mod's config file:</p>
+<pre><code>cd "&lt;game folder&gt;"
+start M2EX.exe @mods\SS6.3\default.cfg</code></pre>
+<p><code>default.cfg</code> names the mod folder (<code>[features] mod=mods/SS6.3</code>). M2EX then loads
+<code>&lt;mod&gt;/script/manifest.nut</code>, which names the plugin and its entry file:</p>
+<pre><code>// `name` keys this mod's persistent save data: never rename it.
+return {
+    name = "ss63"
+    entry = "main"
+    apiVersion = 1
+}</code></pre>
+<p><code>main.nut</code> runs after the base game's own <code>script/main.nut</code>. Modules are required by dotted
+name relative to <code>script/</code>: <code>require("ss63.util")</code> loads <code>script/ss63/util.nut</code>.</p>
+<div class="note"><p>The plugin <code>name</code> keys the data the plugin keeps in save games. If you rename it, existing
+saves lose that data.</p></div>
+
+<h2 id="layout">One module per feature</h2>
+<p>Each feature is its own file under <code>script/ss63/</code>, and <code>main.nut</code> requires each one inside
+its own <code>try</code>. A module that fails to compile or throws is logged and skipped, and the rest keep working.
+This matters more than it looks: <strong>if a plugin entry throws, M2EX takes down the whole script VM</strong>,
+the base game's HD UI included.</p>
+<pre><code>foreach (name in CORE_MODULES) {
+    try {
+        require(name)
+        println($"ss63: loaded [{name}]")
+    }
+    catch (e) {
+        fail($"ss63: FAILED [{name}] {e}")   // error() + println(), so it shows at any log level
+    }
+}</code></pre>
+
+<h2 id="core-ui">Core modules and UI modules</h2>
+<p><code>main.nut</code> keeps two lists.</p>
+<ul>
+<li><strong>Core modules</strong> (<code>CORE_MODULES</code>) are required at plugin load. They register event handlers
+  and nothing else at the top level. Plugin load happens during the engine's <em>DataBuild</em> phase, when
+  <code>game.campaign()</code> and similar calls throw.</li>
+<li><strong>UI modules</strong> (<code>UI_MODULES</code>) are required when the campaign map first opens. daRg's
+  constants (<code>ROBJ_*</code>, <code>FLOW_*</code> and so on) are compile-time names that exist only after the GUI is
+  up, so a UI module required at plugin load fails to compile.</li>
+</ul>
+<p>Each UI module returns <code>{ root }</code>, a full-screen daRg layer. daRg has one overlay root above the
+native UI, so <code>main.nut</code> installs a single root that holds every module's layer in list order:</p>
+<pre><code>let daRg = require("daRg")
+let scene = "gui_scene" in daRg ? daRg.gui_scene : ::gui_scene
+let { sw, sh } = daRg
+scene.setOverlayRoot(@() { size = [sw(100), sh(100)], children = all })</code></pre>
+<p>UI loading hangs on both <code>campaignMapLoaded</code> and the first <code>campaignTick</code>. After a console
+<code>script_reload</code>, <code>campaignMapLoaded</code> does not fire again, and the tick takes its place.
+Battle-only layers load on <code>battleTick</code>, because a custom battle started from the menu never opens the
+campaign map.</p>
+<p>Shared UI styling lives in <code>ss63/ui_kit.nut</code> (<code>px</code>, <code>makeTxt</code>,
+<code>makeBtn</code>). Because it uses daRg names, no core module may require it.</p>
+
+<h2 id="lifecycle">Lifecycle</h2>
+<ul>
+<li><code>campaignMapLoaded</code> fires on <em>every</em> strategy-map open, including each return from a battle.</li>
+<li>The script VM outlives a campaign. Exiting to the menu, starting a new campaign or loading a save does not reset
+  module-level variables. A "done once" flag therefore carries into the next campaign unless you reset it on
+  <code>unloadCampaign</code>.</li>
+<li><code>PostBattle</code> fires twice for some battles.</li>
+<li><code>campaignTick</code> handlers are called with no arguments. Write <code>function(...)</code>, not
+  <code>function(e)</code>, or every tick logs "wrong number of parameters".</li>
+<li>A reference to a dead object reads <code>valid = false</code> and null members. It never throws.</li>
+<li><code>events.on</code> throws on an unknown event name.</li>
+</ul>
+<p><a href="https://github.com/bambaryla-mods/m2ex-total-mod/blob/main/script/ss63/util.nut"><code>ss63/util.nut</code></a>
+wraps all of this so the modules don't each handle it themselves:</p>
+<table>
+<thead><tr><th>Helper</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><code>onMapReady(name, fn)</code></td><td>Runs <code>fn()</code> once per campaign, when its map first opens. Returning <code>false</code> retries on the next tick. Resets on <code>unloadCampaign</code>.</td></tr>
+<tr><td><code>onMapOpen(name, fn)</code></td><td>Runs <code>fn()</code> on every map open, including after a battle and after a <code>script_reload</code>.</td></tr>
+<tr><td><code>onBattleEnd(name, fn)</code></td><td>Calls <code>fn(battle)</code> once per battle, even though <code>PostBattle</code> can fire twice.</td></tr>
+<tr><td><code>mapUp()</code></td><td>True from a campaign's first map open until it is unloaded.</td></tr>
+<tr><td><code>saved(key, defaults)</code></td><td>A persistent table. See <a href="#saved">Saved data</a>.</td></tr>
+<tr><td><code>factionNamed</code>, <code>ownedProvinces</code></td><td>Small lookups used everywhere.</td></tr>
+</tbody>
+</table>
+
+<h2 id="saved">Saved data</h2>
+<p>Anything stored in <code>::persistent</code> is written into the save game under the plugin's name.
+<code>util.saved(key, defaults)</code> creates the table on first use and adds any field from <code>defaults</code>
+that an older save lacks, so you can add fields later without breaking old saves.</p>
+<p>Characters need stable keys. Most have no script label, and <code>fullName</code> changes whenever you rename
+someone. <code>CharacterRecord.label</code> is writable, so
+<a href="https://github.com/bambaryla-mods/m2ex-total-mod/blob/main/script/ss63/labels.nut"><code>ss63/labels.nut</code></a>
+gives each character a label and uses it as the key.</p>
+
+<h2 id="generated">Generated data modules</h2>
+<p>Many modules need large tables built from the game's text files: provinces and their outlines, recruitment
+groups, unit upgrade chains, name pools, mercenary pools. Those tables are not written by hand. A Python tool in
+<code>_session_tools/</code> reads the data files and writes a <code>*_data.nut</code> module, and the module's header
+names the tool:</p>
+<pre><code>// GENERATED by _session_tools/gen_realms.py from descr_regions.txt, map_regions.tga and descr_strat.txt.
+// Do not edit by hand ...</code></pre>
+<p>When the game data changes, re-run the tool instead of editing the table. The <a href="modules.html">module list</a>
+puts these files in their own group.</p>
+
+<h2 id="testing">Testing loop</h2>
+<p>Core modules compile at startup. UI modules compile only once the campaign map is up. Testing therefore means
+launching the game, loading a save and reading the log. We automated that:</p>
+<ol>
+<li><strong>Auto-load a save.</strong> <code>--script.run</code> runs a Lua file during DataBuild, before the menu
+  exists. <a href="https://github.com/bambaryla-mods/m2ex-total-mod/blob/main/script/dev/autoload_test.lua"><code>dev/autoload_test.lua</code></a>
+  waits about 120 frames in the per-frame <code>draw()</code> hook, then calls <code>M2TWEOP.loadGame(...)</code>.
+<pre><code>M2EX.exe @mods\SS6.3\default.cfg --script.run mods/SS6.3/script/dev/autoload_test.lua</code></pre>
+  Only one <code>--script.run</code> is honoured: the last one wins.</li>
+<li><strong>Drive the test from Quirrel.</strong> <code>main.nut</code> requires <code>ss63.dev_hooks</code> if the
+  file exists and stays quiet if it doesn't. Copy a hooks file from <code>script/dev/</code> to
+  <code>script/ss63/dev_hooks.nut</code>, run the test, then delete the copy.</li>
+<li><strong>Read the log.</strong> The current M2EX build writes <code>system.log.txt</code> in the game root and
+  ignores the cfg's <code>[log] to=</code>. At <code>level=* error</code>, <code>println</code> lines are hidden, so test
+  markers use <code>error()</code>.</li>
+</ol>
+<div class="note"><p>Messages tagged <code>[fatal]</code> appear on every launch (for example "Model blank doesn't have a primary
+weapon skeleton") and the game keeps running. Judge a launch by whether the process is still alive, not by
+searching the log for "fatal".</p></div>
+
+<h2 id="docs">API documentation</h2>
+<p>M2EX generates its own Quirrel API reference. Run it with the game folder as the working directory:</p>
+<pre><code>M2EX.exe --generate-script-docs "&lt;output folder&gt;"</code></pre>
+<p>It writes <code>m2/README.md</code>, <code>m2/squirrel/*.md</code>, <code>api.d.nut</code> and <code>eop.lua</code>.
+An exit code of 1 comes from a minor self-test and can be ignored. The command starts the game, so don't run it
+while you are playing. The Lua side follows the <a href="https://eop-labs.github.io/M2TWEOP-library/">EOP documentation</a>.
+Native UI element names are listed in the M2EX repository under
+<code>scripting/m2docs/available_ui_element_ids_strat.txt</code>.</p>
+
+<h2 id="lua">The Lua plugin</h2>
+<p>M2EX runs <code>&lt;mod&gt;/youneuoy_data/plugins/lua/luapluginscript.lua</code> on every launch. Ours only loads
+each feature file with <code>pcall(dofile, ...)</code>, the Lua version of the one-module-per-feature rule.</p>
+<p><a href="https://github.com/bambaryla-mods/m2ex-total-mod/blob/main/youneuoy_data/plugins/lua/start_panel.lua"><code>start_panel.lua</code></a>
+is a small ImGui window on the front end where the player picks a starting region. It shows how to pass a choice
+from Lua to Quirrel:</p>
+<ul>
+<li>The panel sets three event counters in <code>onNewGameLoaded</code>, which runs before Quirrel's
+  <code>newGameLoaded</code>. <code>script/ss63/start_move.nut</code> reads them there.</li>
+<li>Do not set a counter while the front end is showing. <code>setScriptCounter</code> crashes the engine there.</li>
+<li>The panel reads the candidate list from the same generated <code>.nut</code> data file that Quirrel uses, so the
+  list has only one source.</li>
+</ul>
+
+<h2 id="gotchas">Gotchas</h2>
+<h3>Quirrel</h3>
+<ul>
+<li><strong><code>delete</code> is forbidden</strong> ("Usage of 'delete' operator is forbidden"). Use
+  <code>t.$rawdelete(key)</code>.</li>
+<li><strong>Reserved and built-in names.</strong> <code>base</code> is a keyword: <code>{ base = 1 }</code> or
+  <code>x.base</code> fails with "expected 'IDENTIFIER'". A top-level <code>function persist()</code> clashes with a
+  built-in, and so does every module that requires it. <code>from</code> may be reserved too.</li>
+<li><strong>Top-level functions are locals.</strong> A function can only call functions declared above it, and any
+  use of a name declared later fails at compile time with "Unknown variable".</li>
+<li><strong>A line starting with <code>(</code></strong> right after a call is parsed as calling the result.</li>
+<li><strong>Scripted edits break strings.</strong> Edits made with Python or shell heredocs have put a real newline
+  inside a <code>"\n"</code> string more than once. Check every generated edit.</li>
+</ul>
+<h3>daRg UI</h3>
+<ul>
+<li><code>MapImage.makeTexture</code> returns a handle that daRg cannot draw (<code>Picture("tex:N")</code> is empty).
+  Draw images with <code>Picture("ui/....png")</code> (the path is relative to <code>data/</code> and goes through the
+  mod overlay), and put a <code>ROBJ_VECTOR_CANVAS</code> on top for shapes. <code>Picture</code> must be imported from
+  <code>"daRg"</code>.</li>
+<li>After a console <code>script_reload</code>, UI modules fail with "daRg not found" or "Unknown variable" because the
+  reload drops the daRg layer. Core modules still run. Judge UI code only after a clean launch.</li>
+</ul>
+<h3>Engine and API</h3>
+<ul>
+<li><code>game.isTileFree</code> returns false for every sea tile.</li>
+<li><code>game.setText(...)</code> changes text, but a character's <code>displayName</code> is cached until the
+  character changes, so set <code>displayName</code> as well.</li>
+<li>EDB <code>recruit_pool</code> requirements are evaluated only at pool updates (turn start), not when the recruitment
+  list is built. To filter recruitment live, draw your own grid with <code>queueRecruitmentOption</code> and
+  <code>recruitPool(j)</code>, as <code>recruit_filter.nut</code> does.</li>
+<li>The marriage offer event ("Bride Presented") reports <code>needsInput = true</code>, but
+  <code>ui.events.accept(id)</code> returns false for it, so it cannot be answered from script.</li>
+<li>M2EX treats unknown colours in <code>map_ground_types.tga</code> as fatal, where the old engine ignored them.</li>
+<li>Several of these behaviours were found by testing one build. Check them again after you update M2EX.</li>
+</ul>
+
+</main>
+<footer class="wrap"><a href="https://github.com/bambaryla-mods/m2ex-total-mod">Source on GitHub</a></footer>
+</body>
+</html>

@@ -1,0 +1,3 @@
+# Store files byte-for-byte. The game and M2EX read CRLF .nut/.txt files,
+# and several tools patch them in binary mode, so git must not convert line endings.
+* -text

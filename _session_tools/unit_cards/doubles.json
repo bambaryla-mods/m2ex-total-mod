@@ -1,0 +1,6073 @@
+[
+ {
+  "hash": "v2174",
+  "units": [
+   {
+    "type": "Aragonese Line Cavalry",
+    "dict": "Ll_Aragonese_Line_Cavalry",
+    "soldier": "ll_kirasir_new",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "9, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_senyera",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Aragonese_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_Aragonese_Line_Cavalry.tga"
+    ]
+   },
+   {
+    "type": "Castilian Line Cavalry",
+    "dict": "Ll_Castilian_Line_Cavalry",
+    "soldier": "ll_kirasir_new",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "9, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_castile_leon",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Castilian_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_Castilian_Line_Cavalry.tga"
+    ]
+   },
+   {
+    "type": "Portuguese Line Cavalry",
+    "dict": "Ll_Portuguese_Line_Cavalry",
+    "soldier": "ll_kirasir_new",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "9, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_portugal_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Portuguese_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_Portuguese_Line_Cavalry.tga"
+    ]
+   },
+   {
+    "type": "Danish Line Cavalry",
+    "dict": "Ll_Danish_Line_Cavalry",
+    "soldier": "ll_kirasir_new",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "9, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_denmark",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Danish_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_Danish_Line_Cavalry.tga"
+    ]
+   },
+   {
+    "type": "Norse Line Cavalry",
+    "dict": "Ll_Norse_Line_Cavalry",
+    "soldier": "ll_kirasir_new",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "9, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_norway_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Norse_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_Norse_Line_Cavalry.tga"
+    ]
+   },
+   {
+    "type": "Imperial Line Cavalry",
+    "dict": "Ll_Imperial_Line_Cavalry",
+    "soldier": "ll_kirasir_new",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "9, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_hre",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Imperial_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_Imperial_Line_Cavalry.tga"
+    ]
+   },
+   {
+    "type": "Austrian Line Cavalry",
+    "dict": "Ll_Austrian_Line_Cavalry",
+    "soldier": "ll_kirasir_new",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "9, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_austria_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Austrian_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_Austrian_Line_Cavalry.tga"
+    ]
+   },
+   {
+    "type": "Bavarian Line Cavalry",
+    "dict": "Ll_Bavarian_Line_Cavalry",
+    "soldier": "ll_kirasir_new",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "9, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_bavaria_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Bavarian_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_Bavarian_Line_Cavalry.tga"
+    ]
+   },
+   {
+    "type": "Bohemian Line Cavalry",
+    "dict": "Ll_Bohemian_Line_Cavalry",
+    "soldier": "ll_kirasir_new",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "9, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_bohemia_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Bohemian_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_Bohemian_Line_Cavalry.tga"
+    ]
+   },
+   {
+    "type": "Vlach Line Cavalry",
+    "dict": "Ll_Vlach_Line_Cavalry",
+    "soldier": "ll_kirasir_new",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "9, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_vlach_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Vlach_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_Vlach_Line_Cavalry.tga"
+    ]
+   },
+   {
+    "type": "Romanian Line Cavalry",
+    "dict": "Ll_Romanian_Line_Cavalry",
+    "soldier": "ll_kirasir_new",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "9, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_romania_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Romanian_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_Romanian_Line_Cavalry.tga"
+    ]
+   },
+   {
+    "type": "Hungarian Line Cavalry",
+    "dict": "Ll_Hungarian_Line_Cavalry",
+    "soldier": "ll_kirasir_new",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "9, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_hungary_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Hungarian_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_Hungarian_Line_Cavalry.tga"
+    ]
+   },
+   {
+    "type": "Karamanid Line Cavalry",
+    "dict": "Ll_Karamanid_Line_Cavalry",
+    "soldier": "ll_kirasir_new",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "9, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_karaman_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Karamanid_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_Karamanid_Line_Cavalry.tga"
+    ]
+   },
+   {
+    "type": "Tatar Line Cavalry",
+    "dict": "Ll_Tatar_Line_Cavalry",
+    "soldier": "ll_kirasir_new",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "9, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "bearer_tat_tatars_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Tatar_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_Tatar_Line_Cavalry.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v990",
+  "units": [
+   {
+    "type": "British Empire archers",
+    "dict": "Empire_archers_stir",
+    "soldier": "medm_peasant_archers",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "9, 0, quality_mass_bodkin_arrow, 200, 24, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "19, 3, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, free_upkeep_unit, stakes, extreme_range, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "bearer_enk_royal_banner_scotland",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Empire_archers_stir.tga",
+     "data\\ui\\units\\mercs\\#Empire_archers_stir.tga"
+    ]
+   },
+   {
+    "type": "Europa Levy Archers",
+    "dict": "Europa_Levy_Archers",
+    "soldier": "eur_peasant_archers_portugal",
+    "category": "infantry",
+    "class": "skirmish",
+    "factions": [
+     "europa",
+     "slave"
+    ],
+    "pri": "6, 1, peasant_arrow, 85, 40, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "1, 1, no, 0, 0, melee, melee_simple, piercing, knife, 45, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, foot_archers, start_skirmishing, free_upkeep_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_milan",
+    "files": [
+     "data\\ui\\units\\europa\\#Europa_Levy_Archers.tga"
+    ]
+   },
+   {
+    "type": "English Light Archers",
+    "dict": "Prot_English_Light_Archers",
+    "soldier": "prot_peasant_archers_england",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "9, 3, quality_mass_bodkin_arrow, 200, 24, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "17, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, free_upkeep_unit, stakes, extreme_range, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_royal_banner_england",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_English_Light_Archers.tga",
+     "data\\ui\\units\\mercs\\#Prot_English_Light_Archers.tga"
+    ]
+   },
+   {
+    "type": "Danish Light Archers",
+    "dict": "Prot_Danish_Light_Archers",
+    "soldier": "prot_peasant_archers_denmark",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "9, 3, quality_mass_bodkin_arrow, 200, 24, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "17, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, free_upkeep_unit, stakes, extreme_range, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_denmark",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Danish_Light_Archers.tga",
+     "data\\ui\\units\\mercs\\#Prot_Danish_Light_Archers.tga"
+    ]
+   },
+   {
+    "type": "French Archers",
+    "dict": "Prot_French_Archers",
+    "soldier": "prot_peasant_archers_france",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "12, 5, quality_mass_bodkin_arrow, 190, 30, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "19, 12, no, 0, 0, melee, melee_blade, slashing, axe, 90, 1",
+    "attr": "sea_faring, hide_forest, extreme_range, can_withdraw, start_not_skirmishing, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_france_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_French_Archers.tga",
+     "data\\ui\\units\\mercs\\#Prot_French_Archers.tga"
+    ]
+   },
+   {
+    "type": "Imperial Archers (HRE)",
+    "dict": "Prot_Imperial_Archers",
+    "soldier": "prot_peasant_archers_hre",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "12, 5, quality_mass_bodkin_arrow, 190, 30, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "19, 12, no, 0, 0, melee, melee_blade, slashing, axe, 90, 1",
+    "attr": "sea_faring, hide_forest, extreme_range, can_withdraw, start_not_skirmishing, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_hre",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Imperial_Archers.tga",
+     "data\\ui\\units\\mercs\\#Prot_Imperial_Archers.tga"
+    ]
+   },
+   {
+    "type": "Outremer Archers",
+    "dict": "Prot_Outremer_Archers",
+    "soldier": "prot_peasant_archers_jerusalem",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "12, 5, quality_mass_bodkin_arrow, 190, 30, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "19, 12, no, 0, 0, melee, melee_blade, slashing, axe, 90, 1",
+    "attr": "sea_faring, hide_forest, extreme_range, can_withdraw, start_not_skirmishing, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_jerusalem_crusader_states",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Outremer_Archers.tga",
+     "data\\ui\\units\\mercs\\#Prot_Outremer_Archers.tga"
+    ]
+   },
+   {
+    "type": "Milanese Light Archers",
+    "dict": "Prot_Milanese_Light_Archers",
+    "soldier": "prot_peasant_archers_portugal",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "9, 3, quality_mass_bodkin_arrow, 200, 24, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "17, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, free_upkeep_unit, stakes, extreme_range, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_milan",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Milanese_Light_Archers.tga",
+     "data\\ui\\units\\mercs\\#Prot_Milanese_Light_Archers.tga"
+    ]
+   },
+   {
+    "type": "Portuguese Archers",
+    "dict": "Prot_Portuguese_Archers",
+    "soldier": "prot_peasant_archers_ptgl",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "12, 5, quality_mass_bodkin_arrow, 190, 30, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "19, 12, no, 0, 0, melee, melee_blade, slashing, axe, 90, 1",
+    "attr": "sea_faring, hide_forest, extreme_range, can_withdraw, start_not_skirmishing, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_portugal_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Portuguese_Archers.tga",
+     "data\\ui\\units\\mercs\\#Prot_Portuguese_Archers.tga"
+    ]
+   },
+   {
+    "type": "Scottish Light Archers",
+    "dict": "Prot_Scottish_Light_Archers",
+    "soldier": "prot_peasant_archers_scotland",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "9, 3, quality_mass_bodkin_arrow, 200, 24, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "17, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, free_upkeep_unit, stakes, extreme_range, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_royal_banner_scotland",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Scottish_Light_Archers.tga",
+     "data\\ui\\units\\mercs\\#Prot_Scottish_Light_Archers.tga"
+    ]
+   },
+   {
+    "type": "Sicilian Heavy Archers",
+    "dict": "Prot_Sicilian_Heavy_Archers",
+    "soldier": "prot_peasant_archers_sicily",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 9, quality_mass_bodkin_arrow, 190, 30, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "24, 19, no, 0, 0, melee, melee_blade, slashing, axe, 90, 1",
+    "attr": "sea_faring, hide_forest, extreme_range, can_withdraw, start_not_skirmishing, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_sicily",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Sicilian_Heavy_Archers.tga",
+     "data\\ui\\units\\mercs\\#Prot_Sicilian_Heavy_Archers.tga"
+    ]
+   },
+   {
+    "type": "Toulousian Heavy Archers",
+    "dict": "Prot_Toulousian_Heavy_Archers",
+    "soldier": "prot_peasant_archers_toul",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 9, quality_mass_bodkin_arrow, 190, 30, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "24, 19, no, 0, 0, melee, melee_blade, slashing, axe, 90, 1",
+    "attr": "sea_faring, hide_forest, extreme_range, can_withdraw, start_not_skirmishing, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_toulouse",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Toulousian_Heavy_Archers.tga",
+     "data\\ui\\units\\mercs\\#Prot_Toulousian_Heavy_Archers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v254",
+  "units": [
+   {
+    "type": "Europa Catapult",
+    "dict": "Europa_Catapult",
+    "soldier": "europa_catapult_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "europa"
+    ],
+    "pri": "8, 4, no, 0, 0, melee, artillery_mechanical, piercing, sword, 15, 1",
+    "sec": "55, 3, catapult, 280, 30, siege_missile, artillery_mechanical, blunt, none, 25, 1",
+    "attr": "sea_faring, hardy, can_withdraw, artillery, legionary_name",
+    "mount": "",
+    "engine": "gondor_catapult",
+    "officer": "flag_knightfit_venice",
+    "files": [
+     "data\\ui\\units\\europa\\#Europa_Catapult.tga"
+    ]
+   },
+   {
+    "type": "Dwarf Catapult",
+    "dict": "Dwarf_Catapult",
+    "soldier": "Dwarf_Catapult_Crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "norgebor"
+    ],
+    "pri": "6, 3, no, 0, 0, melee, artillery_mechanical, slashing, axe, 30, 1",
+    "sec": "65, 3, catapult, 300, 30, siege_missile, artillery_mechanical, blunt, none, 25, 1",
+    "attr": "sea_faring, very_hardy, can_withdraw, artillery",
+    "mount": "",
+    "engine": "southern_catapult",
+    "officer": "dwarf_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\norgebor\\#Dwarf_Catapult.tga",
+     "data\\ui\\units\\mercs\\#Dwarf_Catapult.tga"
+    ]
+   },
+   {
+    "type": "Harad Catapult",
+    "dict": "Harad_Catapult",
+    "soldier": "harad_catapult_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "harad"
+    ],
+    "pri": "4, 2, no, 0, 0, melee, artillery_mechanical, piercing, sword, 30, 1",
+    "sec": "55, 3, catapult, 280, 30, siege_missile, artillery_mechanical, blunt, none, 25, 1",
+    "attr": "sea_faring, hardy, can_withdraw, artillery",
+    "mount": "",
+    "engine": "middle_eastern_catapult",
+    "officer": "harad_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\harad\\#Harad_Catapult.tga"
+    ]
+   },
+   {
+    "type": "Elves Catapult",
+    "dict": "Elves_Catapult",
+    "soldier": "elves_catapult_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "silvan"
+    ],
+    "pri": "9, 4, no, 0, 0, melee, artillery_mechanical, piercing, sword, 0, 1",
+    "sec": "55, 3, catapult, 280, 30, siege_missile, artillery_mechanical, blunt, none, 25, 1",
+    "attr": "sea_faring, very_hardy, can_withdraw, artillery",
+    "mount": "",
+    "engine": "greek_catapult",
+    "officer": "elves_catapult_crew",
+    "files": [
+     "data\\ui\\units\\silvan\\#Elves_Catapult.tga",
+     "data\\ui\\units\\mercs\\#Elves_Catapult.tga"
+    ]
+   },
+   {
+    "type": "Dale Catapult",
+    "dict": "Dale_Catapult",
+    "soldier": "dale_catapult_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "dale"
+    ],
+    "pri": "3, 1, no, 0, 0, melee, artillery_mechanical, slashing, axe, 60, 1",
+    "sec": "55, 3, catapult, 280, 30, siege_missile, artillery_mechanical, blunt, none, 25, 1",
+    "attr": "sea_faring, hardy, can_withdraw, artillery",
+    "mount": "",
+    "engine": "northern_catapult",
+    "officer": "banner_dale",
+    "files": [
+     "data\\ui\\units\\dale\\#Dale_Catapult.tga",
+     "data\\ui\\units\\mercs\\#Dale_Catapult.tga"
+    ]
+   },
+   {
+    "type": "Eriador Catapult",
+    "dict": "Eriador_Catapult",
+    "soldier": "eriador_catapult_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "eriador"
+    ],
+    "pri": "3, 1, no, 0, 0, melee, artillery_mechanical, slashing, axe, 60, 1",
+    "sec": "55, 3, catapult, 280, 30, siege_missile, artillery_mechanical, blunt, none, 25, 1",
+    "attr": "sea_faring, hardy, can_withdraw, artillery",
+    "mount": "",
+    "engine": "northern_catapult",
+    "officer": "banner_eriador",
+    "files": [
+     "data\\ui\\units\\eriador\\#Eriador_Catapult.tga",
+     "data\\ui\\units\\mercs\\#Eriador_Catapult.tga"
+    ]
+   },
+   {
+    "type": "Arnor Catapult",
+    "dict": "Arnor_Catapult",
+    "soldier": "arnor_catapult_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "arnor"
+    ],
+    "pri": "8, 4, no, 0, 0, melee, artillery_mechanical, piercing, sword, 15, 1",
+    "sec": "55, 3, catapult, 280, 30, siege_missile, artillery_mechanical, blunt, none, 25, 1",
+    "attr": "sea_faring, hardy, can_withdraw, artillery, no_custom, legionary_name",
+    "mount": "",
+    "engine": "northern_catapult",
+    "officer": "banner_arnor",
+    "files": [
+     "data\\ui\\units\\arnor\\#Arnor_Catapult.tga",
+     "data\\ui\\units\\mercs\\#Arnor_Catapult.tga"
+    ]
+   },
+   {
+    "type": "Rohan Catapult",
+    "dict": "Rohan_Catapult",
+    "soldier": "rohan_catapult_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "rohan",
+     "thorns"
+    ],
+    "pri": "3, 1, no, 0, 0, melee, artillery_mechanical, slashing, axe, 60, 1",
+    "sec": "55, 3, catapult, 280, 30, siege_missile, artillery_mechanical, blunt, none, 25, 1",
+    "attr": "sea_faring, hardy, can_withdraw, artillery",
+    "mount": "",
+    "engine": "northern_catapult",
+    "officer": "banner_rohan",
+    "files": [
+     "data\\ui\\units\\rohan\\#Rohan_Catapult.tga",
+     "data\\ui\\units\\thorns\\#Rohan_Catapult.tga",
+     "data\\ui\\units\\mercs\\#Rohan_Catapult.tga"
+    ]
+   },
+   {
+    "type": "Tomb Skull Catapult",
+    "dict": "Tomb_Skull_Catapult",
+    "soldier": "tomb_skeleton_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "undead"
+    ],
+    "pri": "5, 1, no, 0, 0, melee, melee_simple, slashing, axe, 25, 1",
+    "sec": "25, 1, catapult, 300, 20, siege_missile, artillery_gunpowder, blunt, none, 25, 1",
+    "attr": "sea_faring, can_withdraw, very_hardy",
+    "mount": "",
+    "engine": "gondor_catapult",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\undead\\#Tomb_Skull_Catapult.tga",
+     "data\\ui\\units\\mercs\\#Tomb_Skull_Catapult.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v219",
+  "units": [
+   {
+    "type": "cog",
+    "dict": "cog",
+    "soldier": "Peasants",
+    "category": "ship",
+    "class": "light",
+    "factions": [
+     "gondor",
+     "amroth"
+    ],
+    "pri": "5, 0, no, 0, 0, melee, melee_simple, slashing, none, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 25, 1",
+    "attr": "sea_faring, can_withdraw",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\gondor\\#cog.tga",
+     "data\\ui\\units\\amroth\\#cog.tga",
+     "data\\ui\\units\\mercs\\#cog.tga"
+    ]
+   },
+   {
+    "type": "dromon",
+    "dict": "dromon",
+    "soldier": "Peasants",
+    "category": "ship",
+    "class": "light",
+    "factions": [
+     "eldar"
+    ],
+    "pri": "7, 0, no, 0, 0, melee, melee_simple, slashing, none, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 25, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\eldar\\#dromon.tga",
+     "data\\ui\\units\\mercs\\#dromon.tga"
+    ]
+   },
+   {
+    "type": "holk",
+    "dict": "holk",
+    "soldier": "Peasants",
+    "category": "ship",
+    "class": "light",
+    "factions": [
+     "gondor",
+     "amroth"
+    ],
+    "pri": "10, 0, no, 0, 0, melee, melee_simple, slashing, none, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 25, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\gondor\\#holk.tga",
+     "data\\ui\\units\\amroth\\#holk.tga",
+     "data\\ui\\units\\mercs\\#holk.tga"
+    ]
+   },
+   {
+    "type": "caravel",
+    "dict": "caravel",
+    "soldier": "Peasants",
+    "category": "ship",
+    "class": "light",
+    "factions": [
+     "gondor",
+     "amroth"
+    ],
+    "pri": "15, 0, no, 0, 0, melee, melee_simple, slashing, none, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 25, 1",
+    "attr": "sea_faring, can_withdraw",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\gondor\\#caravel.tga",
+     "data\\ui\\units\\amroth\\#caravel.tga",
+     "data\\ui\\units\\mercs\\#caravel.tga"
+    ]
+   },
+   {
+    "type": "merc galley",
+    "dict": "merc_galley",
+    "soldier": "Peasants",
+    "category": "ship",
+    "class": "light",
+    "factions": [
+     "slave"
+    ],
+    "pri": "8, 0, no, 0, 0, melee, melee_simple, slashing, none, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 25, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\slave\\#merc_galley.tga"
+    ]
+   },
+   {
+    "type": "merc cog",
+    "dict": "merc_cog",
+    "soldier": "Peasants",
+    "category": "ship",
+    "class": "light",
+    "factions": [
+     "slave"
+    ],
+    "pri": "5, 0, no, 0, 0, melee, melee_simple, slashing, none, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 25, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\slave\\#merc_cog.tga"
+    ]
+   },
+   {
+    "type": "holk Spawn",
+    "dict": "holk_Spawn",
+    "soldier": "Peasants",
+    "category": "ship",
+    "class": "light",
+    "factions": [
+     "rhun",
+     "gondor",
+     "rohan",
+     "papal_states",
+     "galadhrim",
+     "eldar",
+     "dale",
+     "undead",
+     "silvan",
+     "eriador",
+     "yrch",
+     "goblins",
+     "uruks",
+     "ondonti",
+     "commonwealth",
+     "arnor",
+     "norgebor",
+     "thorns",
+     "harad",
+     "alpenluin",
+     "amroth",
+     "europa",
+     "forest",
+     "dominion",
+     "adunaim",
+     "laconum",
+     "imperium",
+     "tanarukk",
+     "slave"
+    ],
+    "pri": "10, 0, no, 0, 0, melee, melee_simple, slashing, none, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 25, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\gondor\\#holk_Spawn.tga",
+     "data\\ui\\units\\dale\\#holk_Spawn.tga",
+     "data\\ui\\units\\undead\\#holk_Spawn.tga",
+     "data\\ui\\units\\eriador\\#holk_Spawn.tga",
+     "data\\ui\\units\\ondonti\\#holk_Spawn.tga",
+     "data\\ui\\units\\commonwealth\\#holk_Spawn.tga",
+     "data\\ui\\units\\arnor\\#holk_Spawn.tga",
+     "data\\ui\\units\\thorns\\#holk_Spawn.tga",
+     "data\\ui\\units\\amroth\\#holk_Spawn.tga",
+     "data\\ui\\units\\europa\\#holk_Spawn.tga",
+     "data\\ui\\units\\forest\\#holk_Spawn.tga",
+     "data\\ui\\units\\dominion\\#holk_Spawn.tga",
+     "data\\ui\\units\\adunaim\\#holk_Spawn.tga",
+     "data\\ui\\units\\imperium\\#holk_Spawn.tga",
+     "data\\ui\\units\\tanarukk\\#holk_Spawn.tga",
+     "data\\ui\\units\\slave\\#holk_Spawn.tga",
+     "data\\ui\\units\\mercs\\#holk_Spawn.tga"
+    ]
+   },
+   {
+    "type": "tdp_ferry",
+    "dict": "tdp_ferry",
+    "soldier": "Peasants",
+    "category": "ship",
+    "class": "light",
+    "factions": [
+     "rhun",
+     "gondor",
+     "rohan",
+     "papal_states",
+     "galadhrim",
+     "eldar",
+     "dale",
+     "undead",
+     "silvan",
+     "eriador",
+     "yrch",
+     "goblins",
+     "uruks",
+     "ondonti",
+     "commonwealth",
+     "arnor",
+     "norgebor",
+     "thorns",
+     "harad",
+     "alpenluin",
+     "amroth",
+     "europa",
+     "forest",
+     "dominion",
+     "adunaim",
+     "laconum",
+     "imperium",
+     "tanarukk",
+     "slave"
+    ],
+    "pri": "1, 0, no, 0, 0, melee, melee_simple, slashing, none, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 25, 1",
+    "attr": "sea_faring, can_withdraw",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\undead\\#tdp_ferry.tga",
+     "data\\ui\\units\\ondonti\\#tdp_ferry.tga",
+     "data\\ui\\units\\commonwealth\\#tdp_ferry.tga",
+     "data\\ui\\units\\thorns\\#tdp_ferry.tga",
+     "data\\ui\\units\\amroth\\#tdp_ferry.tga",
+     "data\\ui\\units\\europa\\#tdp_ferry.tga",
+     "data\\ui\\units\\forest\\#tdp_ferry.tga",
+     "data\\ui\\units\\dominion\\#tdp_ferry.tga",
+     "data\\ui\\units\\adunaim\\#tdp_ferry.tga",
+     "data\\ui\\units\\imperium\\#tdp_ferry.tga",
+     "data\\ui\\units\\tanarukk\\#tdp_ferry.tga",
+     "data\\ui\\units\\slave\\#tdp_ferry.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2172",
+  "units": [
+   {
+    "type": "Aragonese Line Halberdiers",
+    "dict": "Ll_Aragonese_Line_Halberdiers",
+    "soldier": "ll_halberdier_1550",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "12, 1, no, 0, 0, melee, melee_blade, piercing, axe, 105, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_senyera",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Aragonese_Line_Halberdiers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Aragonese_Line_Halberdiers.tga"
+    ]
+   },
+   {
+    "type": "Castilian Line Halberdiers",
+    "dict": "Ll_Castilian_Line_Halberdiers",
+    "soldier": "ll_halberdier_1550",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "12, 1, no, 0, 0, melee, melee_blade, piercing, axe, 105, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_castile_leon",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Castilian_Line_Halberdiers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Castilian_Line_Halberdiers.tga"
+    ]
+   },
+   {
+    "type": "Portuguese Line Halberdiers",
+    "dict": "Ll_Portuguese_Line_Halberdiers",
+    "soldier": "ll_halberdier_1550",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "12, 1, no, 0, 0, melee, melee_blade, piercing, axe, 105, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_portugal_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Portuguese_Line_Halberdiers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Portuguese_Line_Halberdiers.tga"
+    ]
+   },
+   {
+    "type": "Danish Line Halberdiers",
+    "dict": "Ll_Danish_Line_Halberdiers",
+    "soldier": "ll_halberdier_1550",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "12, 1, no, 0, 0, melee, melee_blade, piercing, axe, 105, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_denmark",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Danish_Line_Halberdiers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Danish_Line_Halberdiers.tga"
+    ]
+   },
+   {
+    "type": "Norse Line Halberdiers",
+    "dict": "Ll_Norse_Line_Halberdiers",
+    "soldier": "ll_halberdier_1550",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "12, 1, no, 0, 0, melee, melee_blade, piercing, axe, 105, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_norway_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Norse_Line_Halberdiers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Norse_Line_Halberdiers.tga"
+    ]
+   },
+   {
+    "type": "Karamanid Line Halberdiers",
+    "dict": "Ll_Karamanid_Line_Halberdiers",
+    "soldier": "ll_halberdier_1550",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "12, 1, no, 0, 0, melee, melee_blade, piercing, axe, 105, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_karaman_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Karamanid_Line_Halberdiers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Karamanid_Line_Halberdiers.tga"
+    ]
+   },
+   {
+    "type": "Tatar Line Halberdiers",
+    "dict": "Ll_Tatar_Line_Halberdiers",
+    "soldier": "ll_halberdier_1550",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "12, 1, no, 0, 0, melee, melee_blade, piercing, axe, 105, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "bearer_tat_tatars_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Tatar_Line_Halberdiers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Tatar_Line_Halberdiers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v611",
+  "units": [
+   {
+    "type": "Adunaim Catapult",
+    "dict": "Adunaim_Catapult",
+    "soldier": "adunaim_catapult_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "adunaim"
+    ],
+    "pri": "8, 4, no, 0, 0, melee, artillery_mechanical, piercing, sword, 15, 1",
+    "sec": "55, 3, catapult, 280, 30, siege_missile, artillery_mechanical, blunt, none, 25, 1",
+    "attr": "sea_faring, hardy, can_withdraw, artillery, legionary_name",
+    "mount": "",
+    "engine": "gondor_catapult",
+    "officer": "banner_adunaim",
+    "files": [
+     "data\\ui\\units\\adunaim\\#Adunaim_Catapult.tga"
+    ]
+   },
+   {
+    "type": "High Elves Catapult",
+    "dict": "High_Elves_Catapult",
+    "soldier": "high_elves_catapult_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "eldar"
+    ],
+    "pri": "9, 4, no, 0, 0, melee, artillery_mechanical, piercing, sword, 0, 1",
+    "sec": "55, 3, catapult, 280, 30, siege_missile, artillery_mechanical, blunt, none, 25, 1",
+    "attr": "sea_faring, very_hardy, can_withdraw, artillery",
+    "mount": "",
+    "engine": "greek_catapult",
+    "officer": "highel_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\eldar\\#High_Elves_Catapult.tga",
+     "data\\ui\\units\\mercs\\#High_Elves_Catapult.tga"
+    ]
+   },
+   {
+    "type": "Rhun Catapult",
+    "dict": "Rhun_Catapult",
+    "soldier": "rhun_catapult_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "rhun"
+    ],
+    "pri": "4, 2, no, 0, 0, melee, artillery_mechanical, piercing, sword, 30, 1",
+    "sec": "55, 3, catapult, 280, 30, siege_missile, artillery_mechanical, blunt, none, 25, 1",
+    "attr": "sea_faring, hardy, can_withdraw, artillery",
+    "mount": "",
+    "engine": "middle_eastern_catapult",
+    "officer": "banner_rhun",
+    "files": [
+     "data\\ui\\units\\rhun\\#Rhun_Catapult.tga"
+    ]
+   },
+   {
+    "type": "Angmar Catapult",
+    "dict": "Angmar_Catapult",
+    "soldier": "dominion_catapult_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "dominion"
+    ],
+    "pri": "3, 1, no, 0, 0, melee, artillery_mechanical, slashing, axe, 60, 1",
+    "sec": "55, 3, catapult, 280, 30, siege_missile, artillery_mechanical, blunt, none, 25, 1",
+    "attr": "sea_faring, hardy, can_withdraw, artillery",
+    "mount": "",
+    "engine": "northern_catapult",
+    "officer": "banner_dominion",
+    "files": [
+     "data\\ui\\units\\dominion\\#Angmar_Catapult.tga"
+    ]
+   },
+   {
+    "type": "Tomb Casket of Souls",
+    "dict": "Tomb_Casket_of_Souls",
+    "soldier": "casket_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "undead"
+    ],
+    "pri": "10, 5, no, 0, 0, melee, melee_blade, slashing, sword, 25, 1",
+    "sec": "30, 1, catapult, 300, 42, siege_missile, artillery_gunpowder, blunt, none, 25, 1",
+    "attr": "sea_faring, can_withdraw, very_hardy, frighten_foot, frighten_mounted",
+    "mount": "",
+    "engine": "gondor_catapult",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\undead\\#Tomb_Casket_of_Souls.tga",
+     "data\\ui\\units\\mercs\\#Tomb_Casket_of_Souls.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v1182",
+  "units": [
+   {
+    "type": "Danish Mounted Crossbows",
+    "dict": "Prot_Danish_Mounted_Crossbows",
+    "soldier": "prot_mounted_crossbowmen_denmark",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 8, mounted_arquebus_bullet, 120, 15, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "11, 18, no, 0, 0, melee, melee_blade, piercing, spear, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "eorlingas horse",
+    "engine": "",
+    "officer": "flag_knightfit_denmark",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Danish_Mounted_Crossbows.tga",
+     "data\\ui\\units\\mercs\\#Prot_Danish_Mounted_Crossbows.tga"
+    ]
+   },
+   {
+    "type": "Imperial Mounted Crossbows",
+    "dict": "Prot_Imperial_Mounted_Crossbows",
+    "soldier": "prot_mounted_crossbowmen_hre",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 8, mounted_arquebus_bullet, 120, 15, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "11, 18, no, 0, 0, melee, melee_blade, piercing, spear, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "eorlingas horse",
+    "engine": "",
+    "officer": "flag_knightfit_hre",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Imperial_Mounted_Crossbows.tga",
+     "data\\ui\\units\\mercs\\#Prot_Imperial_Mounted_Crossbows.tga"
+    ]
+   },
+   {
+    "type": "Sicilian Mounted Crossbows",
+    "dict": "Prot_Sicilian_Mounted_Crossbows",
+    "soldier": "prot_mounted_crossbowmen_sicily",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 8, mounted_arquebus_bullet, 120, 15, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "11, 18, no, 0, 0, melee, melee_blade, piercing, spear, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "eorlingas horse",
+    "engine": "",
+    "officer": "flag_knightfit_sicily",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Sicilian_Mounted_Crossbows.tga",
+     "data\\ui\\units\\mercs\\#Prot_Sicilian_Mounted_Crossbows.tga"
+    ]
+   },
+   {
+    "type": "Toulousian Mounted Crossbows",
+    "dict": "Prot_Toulousian_Mounted_Crossbows",
+    "soldier": "prot_mounted_crossbowmen_toul",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 8, mounted_arquebus_bullet, 120, 15, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "11, 18, no, 0, 0, melee, melee_blade, piercing, spear, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "eorlingas horse",
+    "engine": "",
+    "officer": "flag_knightfit_toulouse",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Toulousian_Mounted_Crossbows.tga",
+     "data\\ui\\units\\mercs\\#Prot_Toulousian_Mounted_Crossbows.tga"
+    ]
+   },
+   {
+    "type": "Venetian Mounted Crossbows",
+    "dict": "Prot_Venetian_Mounted_Crossbows",
+    "soldier": "prot_mounted_crossbowmen_venice",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 8, mounted_arquebus_bullet, 120, 15, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "11, 18, no, 0, 0, melee, melee_blade, piercing, spear, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "eorlingas horse",
+    "engine": "",
+    "officer": "flag_knightfit_venice",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Venetian_Mounted_Crossbows.tga",
+     "data\\ui\\units\\mercs\\#Prot_Venetian_Mounted_Crossbows.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2173",
+  "units": [
+   {
+    "type": "Aragonese Mounted Arquebusiers",
+    "dict": "Ll_Aragonese_Mounted_Arquebusiers",
+    "soldier": "ll_dragoons_new",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, mounted_arquebus_bullet, 120, 15, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "8, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "fast pony",
+    "engine": "",
+    "officer": "flag_knightfit_senyera",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Aragonese_Mounted_Arquebusiers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Aragonese_Mounted_Arquebusiers.tga"
+    ]
+   },
+   {
+    "type": "Castilian Mounted Arquebusiers",
+    "dict": "Ll_Castilian_Mounted_Arquebusiers",
+    "soldier": "ll_dragoons_new",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, mounted_arquebus_bullet, 120, 15, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "8, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "fast pony",
+    "engine": "",
+    "officer": "flag_knightfit_castile_leon",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Castilian_Mounted_Arquebusiers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Castilian_Mounted_Arquebusiers.tga"
+    ]
+   },
+   {
+    "type": "Portuguese Mounted Arquebusiers",
+    "dict": "Ll_Portuguese_Mounted_Arquebusiers",
+    "soldier": "ll_dragoons_new",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, mounted_arquebus_bullet, 120, 15, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "8, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "fast pony",
+    "engine": "",
+    "officer": "flag_knightfit_portugal_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Portuguese_Mounted_Arquebusiers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Portuguese_Mounted_Arquebusiers.tga"
+    ]
+   },
+   {
+    "type": "Karamanid Mounted Arquebusiers",
+    "dict": "Ll_Karamanid_Mounted_Arquebusiers",
+    "soldier": "ll_dragoons_new",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, mounted_arquebus_bullet, 120, 15, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "8, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "fast pony",
+    "engine": "",
+    "officer": "flag_knightfit_karaman_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Karamanid_Mounted_Arquebusiers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Karamanid_Mounted_Arquebusiers.tga"
+    ]
+   },
+   {
+    "type": "Tatar Mounted Arquebusiers",
+    "dict": "Ll_Tatar_Mounted_Arquebusiers",
+    "soldier": "ll_dragoons_new",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, mounted_arquebus_bullet, 120, 15, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "8, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "fast pony",
+    "engine": "",
+    "officer": "bearer_tat_tatars_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Tatar_Mounted_Arquebusiers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Tatar_Mounted_Arquebusiers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v262",
+  "units": [
+   {
+    "type": "Gondor Trebuchet",
+    "dict": "Gondor_Trebuchet",
+    "soldier": "gondor_trebuchet_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "gondor"
+    ],
+    "pri": "8, 4, no, 0, 0, melee, artillery_mechanical, piercing, sword, 15, 1",
+    "sec": "55, 3, trebuchet, 320, 30, siege_missile, artillery_mechanical, blunt, none, 25, 1",
+    "attr": "sea_faring, hardy, can_withdraw, artillery, legionary_name",
+    "mount": "",
+    "engine": "gondor_trebuchet",
+    "officer": "banner_gondor",
+    "files": [
+     "data\\ui\\units\\gondor\\#Gondor_Trebuchet.tga",
+     "data\\ui\\units\\mercs\\#Gondor_Trebuchet.tga"
+    ]
+   },
+   {
+    "type": "Europa Trebuchet",
+    "dict": "Europa_Trebuchet",
+    "soldier": "europa_trebuchet_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "europa"
+    ],
+    "pri": "8, 4, no, 0, 0, melee, artillery_mechanical, piercing, sword, 15, 1",
+    "sec": "55, 3, trebuchet, 320, 30, siege_missile, artillery_mechanical, blunt, none, 25, 1",
+    "attr": "sea_faring, hardy, can_withdraw, artillery, legionary_name",
+    "mount": "",
+    "engine": "gondor_trebuchet",
+    "officer": "flag_knightfit_venice",
+    "files": [
+     "data\\ui\\units\\europa\\#Europa_Trebuchet.tga"
+    ]
+   },
+   {
+    "type": "Adunaim Trebuchet",
+    "dict": "Adunaim_Trebuchet",
+    "soldier": "adunaim_trebuchet_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "adunaim"
+    ],
+    "pri": "8, 4, no, 0, 0, melee, artillery_mechanical, piercing, sword, 15, 1",
+    "sec": "55, 3, trebuchet, 320, 30, siege_missile, artillery_mechanical, blunt, none, 25, 1",
+    "attr": "sea_faring, hardy, can_withdraw, artillery, legionary_name",
+    "mount": "",
+    "engine": "gondor_trebuchet",
+    "officer": "banner_adunaim",
+    "files": [
+     "data\\ui\\units\\adunaim\\#Adunaim_Trebuchet.tga"
+    ]
+   },
+   {
+    "type": "Arnor Trebuchet",
+    "dict": "Arnor_Trebuchet",
+    "soldier": "arnor_trebuchet_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "arnor"
+    ],
+    "pri": "8, 4, no, 0, 0, melee, artillery_mechanical, piercing, sword, 15, 1",
+    "sec": "55, 3, trebuchet, 320, 30, siege_missile, artillery_mechanical, blunt, none, 25, 1",
+    "attr": "sea_faring, hardy, can_withdraw, artillery, legionary_name",
+    "mount": "",
+    "engine": "northern_trebuchet",
+    "officer": "banner_arnor",
+    "files": [
+     "data\\ui\\units\\arnor\\#Arnor_Trebuchet.tga",
+     "data\\ui\\units\\mercs\\#Arnor_Trebuchet.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v293",
+  "units": [
+   {
+    "type": "Mordor Orcs Invasion",
+    "dict": "Mordor_Orcs_Invasion",
+    "soldier": "mordor_orcs",
+    "category": "infantry",
+    "class": "light",
+    "factions": [
+     "slave"
+    ],
+    "pri": "6, 2, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, mercenary_unit, is_peasant",
+    "mount": "",
+    "engine": "",
+    "officer": "mordor_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\slave\\#Mordor_Orcs_Invasion.tga",
+     "data\\ui\\units\\mercs\\#Mordor_Orcs_Invasion.tga"
+    ]
+   },
+   {
+    "type": "Mordor Orcs Super",
+    "dict": "Mordor_Orcs_Super",
+    "soldier": "mordor_orcs",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "slave"
+    ],
+    "pri": "99, 9, no, 0, 0, melee, melee_blade, piercing, sword, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, free_upkeep_unit, no_custom",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\slave\\#Mordor_Orcs_Super.tga",
+     "data\\ui\\units\\mercs\\#Mordor_Orcs_Super.tga"
+    ]
+   },
+   {
+    "type": "Mordor Orcs Mercs",
+    "dict": "Mordor_Orcs_Mercs",
+    "soldier": "mordor_orcs",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "uruks",
+     "papal_states"
+    ],
+    "pri": "6, 2, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, is_peasant, no_custom, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "mordor_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\uruks\\#Mordor_Orcs_Mercs.tga",
+     "data\\ui\\units\\papal_states\\#Mordor_Orcs_Mercs.tga",
+     "data\\ui\\units\\mercs\\#Mordor_Orcs_Mercs.tga"
+    ]
+   },
+   {
+    "type": "Mordor Orcs Crusade",
+    "dict": "Mordor_Orcs_Crusade",
+    "soldier": "mordor_orcs",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "slave"
+    ],
+    "pri": "6, 2, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, free_upkeep_unit, is_peasant, mercenary_unit, crusade_mercs, no_custom",
+    "mount": "",
+    "engine": "",
+    "officer": "mordor_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\slave\\#Mordor_Orcs_Crusade.tga",
+     "data\\ui\\units\\mercs\\#Mordor_Orcs_Crusade.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v739",
+  "units": [
+   {
+    "type": "Imperial Ribault",
+    "dict": "Imperial_Ribault",
+    "soldier": "arnor_cannon_crew_pap",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "imperium"
+    ],
+    "pri": "25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1",
+    "sec": "65, 3, ribault_shot, 150, 108, siege_missile, artillery_gunpowder, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannon, artillery, stakes",
+    "mount": "",
+    "engine": "monster_ribault",
+    "officer": "banner_imperium",
+    "files": [
+     "data\\ui\\units\\imperium\\#Imperial_Ribault.tga"
+    ]
+   },
+   {
+    "type": "Polonus Ribault",
+    "dict": "CWA_Polonus_Ribault",
+    "soldier": "cw_crew_polonus",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1",
+    "sec": "65, 3, ribault_shot, 150, 108, siege_missile, artillery_gunpowder, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes",
+    "mount": "",
+    "engine": "monster_ribault",
+    "officer": "flag_knight_rzeczpospolita",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#CWA_Polonus_Ribault.tga",
+     "data\\ui\\units\\mercs\\#CWA_Polonus_Ribault.tga"
+    ]
+   },
+   {
+    "type": "Britonus Ribault",
+    "dict": "CWA_Britonus_Ribault",
+    "soldier": "cw_crew_britonus",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1",
+    "sec": "65, 3, ribault_shot, 150, 108, siege_missile, artillery_gunpowder, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes",
+    "mount": "",
+    "engine": "monster_ribault",
+    "officer": "bearer_enk_britain",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#CWA_Britonus_Ribault.tga",
+     "data\\ui\\units\\mercs\\#CWA_Britonus_Ribault.tga"
+    ]
+   },
+   {
+    "type": "Arnor Ribault",
+    "dict": "Arnor_Ribault",
+    "soldier": "cw_crew_romanus",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1",
+    "sec": "65, 3, ribault_shot, 150, 108, siege_missile, artillery_gunpowder, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes",
+    "mount": "",
+    "engine": "monster_ribault",
+    "officer": "bearer_rv_romanus_3",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Arnor_Ribault.tga",
+     "data\\ui\\units\\mercs\\#Arnor_Ribault.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v1096",
+  "units": [
+   {
+    "type": "British Halberdmen",
+    "dict": "Halberdmen_stir",
+    "soldier": "medm_nspear_milit16",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "24, 6, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "bearer_enk_royal_banner_scotland",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Halberdmen_stir.tga",
+     "data\\ui\\units\\mercs\\#Halberdmen_stir.tga"
+    ]
+   },
+   {
+    "type": "English Light Spears",
+    "dict": "Prot_English_Light_Spears",
+    "soldier": "prot_nspear_milit16_england",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "4, 1, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_royal_banner_england",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_English_Light_Spears.tga",
+     "data\\ui\\units\\mercs\\#Prot_English_Light_Spears.tga"
+    ]
+   },
+   {
+    "type": "Portuguese Light Spears",
+    "dict": "Prot_Portuguese_Light_Spears",
+    "soldier": "prot_nspear_milit16_ptgl",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "4, 1, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_portugal_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Portuguese_Light_Spears.tga",
+     "data\\ui\\units\\mercs\\#Prot_Portuguese_Light_Spears.tga"
+    ]
+   },
+   {
+    "type": "Portuguese Heavy Spears",
+    "dict": "Prot_Portuguese_Heavy_Spears",
+    "soldier": "prot_nspear_milit16_ptgl",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "23, 7, no, 0, 0, melee, melee_blade, piercing, spear, 60, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_portugal_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Portuguese_Heavy_Spears.tga",
+     "data\\ui\\units\\mercs\\#Prot_Portuguese_Heavy_Spears.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2128",
+  "units": [
+   {
+    "type": "Imperial Line Halberdiers",
+    "dict": "Ll_Imperial_Line_Halberdiers",
+    "soldier": "ll_landsknehts1550_halberd",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "12, 1, no, 0, 0, melee, melee_blade, piercing, axe, 105, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_hre",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Imperial_Line_Halberdiers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Imperial_Line_Halberdiers.tga"
+    ]
+   },
+   {
+    "type": "Austrian Line Halberdiers",
+    "dict": "Ll_Austrian_Line_Halberdiers",
+    "soldier": "ll_landsknehts1550_halberd",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "12, 1, no, 0, 0, melee, melee_blade, piercing, axe, 105, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_austria_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Austrian_Line_Halberdiers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Austrian_Line_Halberdiers.tga"
+    ]
+   },
+   {
+    "type": "Bavarian Line Halberdiers",
+    "dict": "Ll_Bavarian_Line_Halberdiers",
+    "soldier": "ll_landsknehts1550_halberd",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "12, 1, no, 0, 0, melee, melee_blade, piercing, axe, 105, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_bavaria_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Bavarian_Line_Halberdiers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Bavarian_Line_Halberdiers.tga"
+    ]
+   },
+   {
+    "type": "Bohemian Line Halberdiers",
+    "dict": "Ll_Bohemian_Line_Halberdiers",
+    "soldier": "ll_landsknehts1550_halberd",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "12, 1, no, 0, 0, melee, melee_blade, piercing, axe, 105, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_bohemia_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Bohemian_Line_Halberdiers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Bohemian_Line_Halberdiers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2129",
+  "units": [
+   {
+    "type": "Imperial Mounted Pistoliers",
+    "dict": "Ll_Imperial_Mounted_Pistoliers",
+    "soldier": "ll_late_reiters4",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, pistol_bullet, 70, 10, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "8, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_hre",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Imperial_Mounted_Pistoliers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Imperial_Mounted_Pistoliers.tga"
+    ]
+   },
+   {
+    "type": "Austrian Mounted Pistoliers",
+    "dict": "Ll_Austrian_Mounted_Pistoliers",
+    "soldier": "ll_late_reiters4",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, pistol_bullet, 70, 10, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "8, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_austria_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Austrian_Mounted_Pistoliers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Austrian_Mounted_Pistoliers.tga"
+    ]
+   },
+   {
+    "type": "Bavarian Mounted Pistoliers",
+    "dict": "Ll_Bavarian_Mounted_Pistoliers",
+    "soldier": "ll_late_reiters4",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, pistol_bullet, 70, 10, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "8, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_bavaria_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Bavarian_Mounted_Pistoliers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Bavarian_Mounted_Pistoliers.tga"
+    ]
+   },
+   {
+    "type": "Bohemian Mounted Pistoliers",
+    "dict": "Ll_Bohemian_Mounted_Pistoliers",
+    "soldier": "ll_late_reiters4",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, pistol_bullet, 70, 10, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "8, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_bohemia_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Bohemian_Mounted_Pistoliers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Bohemian_Mounted_Pistoliers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2163",
+  "units": [
+   {
+    "type": "Georgian Line Musketeers",
+    "dict": "Ll_Georgian_Line_Musketeers",
+    "soldier": "ll_mtielebi",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "14, 8, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "bearer_gru_georgia_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Georgian_Line_Musketeers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Georgian_Line_Musketeers.tga"
+    ]
+   },
+   {
+    "type": "Cilician Line Musketeers",
+    "dict": "Ll_Cilician_Line_Musketeers",
+    "soldier": "ll_mtielebi",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "14, 8, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "bearer_gru_cilicia_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Cilician_Line_Musketeers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Cilician_Line_Musketeers.tga"
+    ]
+   },
+   {
+    "type": "Bulgarian Line Musketeers",
+    "dict": "Ll_Bulgarian_Line_Musketeers",
+    "soldier": "ll_mtielebi",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "14, 8, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_bulgaria_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Bulgarian_Line_Musketeers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Bulgarian_Line_Musketeers.tga"
+    ]
+   },
+   {
+    "type": "Serbian Line Musketeers",
+    "dict": "Ll_Serbian_Line_Musketeers",
+    "soldier": "ll_mtielebi",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "14, 8, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_serbia_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Serbian_Line_Musketeers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Serbian_Line_Musketeers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2164",
+  "units": [
+   {
+    "type": "Georgian Line Spearmen",
+    "dict": "Ll_Georgian_Line_Spearmen",
+    "soldier": "ll_shubosnebi",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "16, 6, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "bearer_gru_georgia_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Georgian_Line_Spearmen.tga",
+     "data\\ui\\units\\mercs\\#Ll_Georgian_Line_Spearmen.tga"
+    ]
+   },
+   {
+    "type": "Cilician Line Spearmen",
+    "dict": "Ll_Cilician_Line_Spearmen",
+    "soldier": "ll_shubosnebi",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "16, 6, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "bearer_gru_cilicia_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Cilician_Line_Spearmen.tga",
+     "data\\ui\\units\\mercs\\#Ll_Cilician_Line_Spearmen.tga"
+    ]
+   },
+   {
+    "type": "Bulgarian Line Spearmen",
+    "dict": "Ll_Bulgarian_Line_Spearmen",
+    "soldier": "ll_shubosnebi",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "16, 6, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_bulgaria_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Bulgarian_Line_Spearmen.tga",
+     "data\\ui\\units\\mercs\\#Ll_Bulgarian_Line_Spearmen.tga"
+    ]
+   },
+   {
+    "type": "Serbian Line Spearmen",
+    "dict": "Ll_Serbian_Line_Spearmen",
+    "soldier": "ll_shubosnebi",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "16, 6, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_serbia_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Serbian_Line_Spearmen.tga",
+     "data\\ui\\units\\mercs\\#Ll_Serbian_Line_Spearmen.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2165",
+  "units": [
+   {
+    "type": "Georgian Mounted Pistoliers",
+    "dict": "Ll_Georgian_Mounted_Pistoliers",
+    "soldier": "ll_rokis_spa",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 8, pistol_bullet, 70, 10, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "14, 8, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "fast pony",
+    "engine": "",
+    "officer": "bearer_gru_georgia_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Georgian_Mounted_Pistoliers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Georgian_Mounted_Pistoliers.tga"
+    ]
+   },
+   {
+    "type": "Cilician Mounted Pistoliers",
+    "dict": "Ll_Cilician_Mounted_Pistoliers",
+    "soldier": "ll_rokis_spa",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 8, pistol_bullet, 70, 10, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "14, 8, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "fast pony",
+    "engine": "",
+    "officer": "bearer_gru_cilicia_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Cilician_Mounted_Pistoliers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Cilician_Mounted_Pistoliers.tga"
+    ]
+   },
+   {
+    "type": "Bulgarian Mounted Pistoliers",
+    "dict": "Ll_Bulgarian_Mounted_Pistoliers",
+    "soldier": "ll_rokis_spa",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 8, pistol_bullet, 70, 10, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "14, 8, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "fast pony",
+    "engine": "",
+    "officer": "flag_knightfit_bulgaria_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Bulgarian_Mounted_Pistoliers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Bulgarian_Mounted_Pistoliers.tga"
+    ]
+   },
+   {
+    "type": "Serbian Mounted Pistoliers",
+    "dict": "Ll_Serbian_Mounted_Pistoliers",
+    "soldier": "ll_rokis_spa",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 8, pistol_bullet, 70, 10, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "14, 8, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "fast pony",
+    "engine": "",
+    "officer": "flag_knightfit_serbia_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Serbian_Mounted_Pistoliers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Serbian_Mounted_Pistoliers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2166",
+  "units": [
+   {
+    "type": "Georgian Line Cavalry",
+    "dict": "Ll_Georgian_Line_Cavalry",
+    "soldier": "ll_asnauri",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 8, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "11, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "bearer_gru_georgia_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Georgian_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_Georgian_Line_Cavalry.tga"
+    ]
+   },
+   {
+    "type": "Cilician Line Cavalry",
+    "dict": "Ll_Cilician_Line_Cavalry",
+    "soldier": "ll_asnauri",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 8, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "11, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "bearer_gru_cilicia_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Cilician_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_Cilician_Line_Cavalry.tga"
+    ]
+   },
+   {
+    "type": "Bulgarian Line Cavalry",
+    "dict": "Ll_Bulgarian_Line_Cavalry",
+    "soldier": "ll_asnauri",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 8, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "11, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_bulgaria_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Bulgarian_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_Bulgarian_Line_Cavalry.tga"
+    ]
+   },
+   {
+    "type": "Serbian Line Cavalry",
+    "dict": "Ll_Serbian_Line_Cavalry",
+    "soldier": "ll_asnauri",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 8, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "11, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_serbia_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Serbian_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_Serbian_Line_Cavalry.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v300",
+  "units": [
+   {
+    "type": "Easterling Archers",
+    "dict": "Easterling_Archers",
+    "soldier": "rhunea",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "rhun"
+    ],
+    "pri": "4, 6, quality_composite_arrow, 140, 30, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "8, 4, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, free_upkeep_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "banner_rhun",
+    "files": [
+     "data\\ui\\units\\rhun\\#Easterling_Archers.tga"
+    ]
+   },
+   {
+    "type": "Easterling Archers Mercs",
+    "dict": "Easterling_Archers_Mercs",
+    "soldier": "rhunea",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "slave"
+    ],
+    "pri": "7, 5, quality_composite_arrow, 140, 30, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "11, 3, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "rhun_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\slave\\#Easterling_Archers_Mercs.tga",
+     "data\\ui\\units\\mercs\\#Easterling_Archers_Mercs.tga"
+    ]
+   },
+   {
+    "type": "Easterling Archers Mercs2",
+    "dict": "Easterling_Archers_Mercs2",
+    "soldier": "rhunea",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "slave"
+    ],
+    "pri": "12, 7, quality_composite_arrow, 140, 30, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "16, 5, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, free_upkeep_unit, mercenary_unit, crusade_mercs, no_custom",
+    "mount": "",
+    "engine": "",
+    "officer": "rhun_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\slave\\#Easterling_Archers_Mercs2.tga",
+     "data\\ui\\units\\mercs\\#Easterling_Archers_Mercs2.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v294",
+  "units": [
+   {
+    "type": "Mordor Archers Invasion",
+    "dict": "Mordor_Archers_Invasion",
+    "soldier": "mordor_archers",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "slave"
+    ],
+    "pri": "1, 1, arrow, 110, 35, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "6, 2, no, 0, 0, melee, melee_blade, piercing, sword, 60, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, stakes, mercenary_unit, is_peasant",
+    "mount": "",
+    "engine": "",
+    "officer": "mordor_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\slave\\#Mordor_Archers_Invasion.tga",
+     "data\\ui\\units\\mercs\\#Mordor_Archers_Invasion.tga"
+    ]
+   },
+   {
+    "type": "Mordor Archers Mercs",
+    "dict": "Mordor_Archers_Mercs",
+    "soldier": "mordor_archers",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "uruks"
+    ],
+    "pri": "1, 1, arrow, 110, 35, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "6, 2, no, 0, 0, melee, melee_blade, piercing, sword, 60, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, stakes, is_peasant, no_custom",
+    "mount": "",
+    "engine": "",
+    "officer": "mordor_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\uruks\\#Mordor_Archers_Mercs.tga",
+     "data\\ui\\units\\mercs\\#Mordor_Archers_Mercs.tga"
+    ]
+   },
+   {
+    "type": "Mordor Archers Crusade",
+    "dict": "Mordor_Archers_Crusade",
+    "soldier": "mordor_archers",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "slave"
+    ],
+    "pri": "1, 1, arrow, 120, 35, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "6, 2, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, free_upkeep_unit, is_peasant, mercenary_unit, crusade_mercs, no_custom",
+    "mount": "",
+    "engine": "",
+    "officer": "mordor_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\slave\\#Mordor_Archers_Crusade.tga",
+     "data\\ui\\units\\mercs\\#Mordor_Archers_Crusade.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v797",
+  "units": [
+   {
+    "type": "Erebor Infantry",
+    "dict": "Erebor_Infantry",
+    "soldier": "dc_dwarven_warriors",
+    "category": "infantry",
+    "class": "light",
+    "factions": [
+     "norgebor",
+     "commonwealth"
+    ],
+    "pri": "18, 9, no, 0, 0, melee, melee_blade, slashing, axe, 40, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, very_hardy, can_withdraw, free_upkeep_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "dc_dwarf_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\norgebor\\#Erebor_Infantry.tga",
+     "data\\ui\\units\\commonwealth\\#Erebor_Infantry.tga",
+     "data\\ui\\units\\mercs\\#Erebor_Infantry.tga"
+    ]
+   },
+   {
+    "type": "Gabilgathol Guard",
+    "dict": "Gabilgathol_Guard",
+    "soldier": "dc_dwarven_warriors",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "alpenluin"
+    ],
+    "pri": "41, 32, no, 0, 0, melee, melee_blade, piercing, sword, 40, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, very_hardy, can_withdraw, free_upkeep_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "dc_dwarf_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\alpenluin\\#Gabilgathol_Guard.tga",
+     "data\\ui\\units\\mercs\\#Gabilgathol_Guard.tga"
+    ]
+   },
+   {
+    "type": "Dwarven Militia Mix",
+    "dict": "Dwarven_Militia_Mix",
+    "soldier": "dc_dwarven_warriors",
+    "category": "infantry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "18, 9, no, 0, 0, melee, melee_blade, slashing, axe, 40, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, very_hardy, can_withdraw, free_upkeep_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Dwarven_Militia_Mix.tga",
+     "data\\ui\\units\\slave\\#Dwarven_Militia_Mix.tga",
+     "data\\ui\\units\\mercs\\#Dwarven_Militia_Mix.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v642",
+  "units": [
+   {
+    "type": "Erebor Mortar",
+    "dict": "Erebor_Mortar",
+    "soldier": "norgebor_gun_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "norgebor",
+     "commonwealth"
+    ],
+    "pri": "25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "sec": "15, 5, mortar_shot, 300, 18, siege_missile, artillery_gunpowder, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, artillery, mercenary_unit, stakes",
+    "mount": "",
+    "engine": "empire_mortar",
+    "officer": "dwarf_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\norgebor\\#Erebor_Mortar.tga",
+     "data\\ui\\units\\commonwealth\\#Erebor_Mortar.tga",
+     "data\\ui\\units\\mercs\\#Erebor_Mortar.tga"
+    ]
+   },
+   {
+    "type": "Ered Luin Mortar",
+    "dict": "Ered_Luin_Mortar",
+    "soldier": "alpenluin_gun_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "alpenluin"
+    ],
+    "pri": "25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "sec": "15, 5, mortar_shot, 300, 18, siege_missile, artillery_gunpowder, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, artillery, mercenary_unit, stakes",
+    "mount": "",
+    "engine": "empire_mortar",
+    "officer": "dwarf_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\alpenluin\\#Ered_Luin_Mortar.tga",
+     "data\\ui\\units\\mercs\\#Ered_Luin_Mortar.tga"
+    ]
+   },
+   {
+    "type": "Khazad-dum Mortar",
+    "dict": "Khazad_dum_Mortar",
+    "soldier": "laconum_gun_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "laconum",
+     "commonwealth"
+    ],
+    "pri": "25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "sec": "15, 5, mortar_shot, 300, 18, siege_missile, artillery_gunpowder, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, artillery, mercenary_unit, stakes",
+    "mount": "",
+    "engine": "empire_mortar",
+    "officer": "dc_dwarf_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\laconum\\#Khazad_dum_Mortar.tga",
+     "data\\ui\\units\\commonwealth\\#Khazad_dum_Mortar.tga",
+     "data\\ui\\units\\mercs\\#Khazad_dum_Mortar.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v1160",
+  "units": [
+   {
+    "type": "British Swordsmen of Empire mounted",
+    "dict": "Swordsmen_of_Empire_mounted_stir",
+    "soldier": "medm_hobilars",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "18, 18, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "14, 1, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "eorlingas horse",
+    "engine": "",
+    "officer": "bearer_enk_royal_standard_uk",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Swordsmen_of_Empire_mounted_stir.tga",
+     "data\\ui\\units\\mercs\\#Swordsmen_of_Empire_mounted_stir.tga"
+    ]
+   },
+   {
+    "type": "English Light Horse",
+    "dict": "Prot_English_Light_Horse",
+    "soldier": "prot_hobilars_england",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "9, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "eorlingas horse",
+    "engine": "",
+    "officer": "flag_knightfit_royal_banner_england",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_English_Light_Horse.tga",
+     "data\\ui\\units\\mercs\\#Prot_English_Light_Horse.tga"
+    ]
+   },
+   {
+    "type": "Toulousian Light Horse",
+    "dict": "Prot_Toulousian_Light_Horse",
+    "soldier": "prot_hobilars_toul",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "9, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "eorlingas horse",
+    "engine": "",
+    "officer": "flag_knightfit_toulouse",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Toulousian_Light_Horse.tga",
+     "data\\ui\\units\\mercs\\#Prot_Toulousian_Light_Horse.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v1183",
+  "units": [
+   {
+    "type": "Aragonese Light Crossbows",
+    "dict": "Prot_Aragonese_Light_Crossbows",
+    "soldier": "prot_koj_armoured_sergeants_crossbowmen_aragon",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "9, 5, crossbow_bolt, 120, 25, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "17, 4, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, stakes",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_senyera",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Aragonese_Light_Crossbows.tga",
+     "data\\ui\\units\\mercs\\#Prot_Aragonese_Light_Crossbows.tga"
+    ]
+   },
+   {
+    "type": "Outremer Light Crossbows",
+    "dict": "Prot_Outremer_Light_Crossbows",
+    "soldier": "prot_koj_armoured_sergeants_crossbowmen_jerusalem",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "9, 2, crossbow_bolt, 120, 25, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "17, 4, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, stakes",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_jerusalem_crusader_states",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Outremer_Light_Crossbows.tga",
+     "data\\ui\\units\\mercs\\#Prot_Outremer_Light_Crossbows.tga"
+    ]
+   },
+   {
+    "type": "Venetian Heavy Crossbows",
+    "dict": "Prot_Venetian_Heavy_Crossbows",
+    "soldier": "prot_koj_armoured_sergeants_crossbowmen_venice",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "16, 9, steel_crossbow_bolt, 160, 25, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "28, 10, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, stakes",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_venice",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Venetian_Heavy_Crossbows.tga",
+     "data\\ui\\units\\mercs\\#Prot_Venetian_Heavy_Crossbows.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2139",
+  "units": [
+   {
+    "type": "Vlach Line Musketeers",
+    "dict": "Ll_Vlach_Line_Musketeers",
+    "soldier": "ll_hayduk_valah",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "14, 8, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_vlach_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Vlach_Line_Musketeers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Vlach_Line_Musketeers.tga"
+    ]
+   },
+   {
+    "type": "Romanian Line Musketeers",
+    "dict": "Ll_Romanian_Line_Musketeers",
+    "soldier": "ll_hayduk_valah",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "14, 8, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_romania_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Romanian_Line_Musketeers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Romanian_Line_Musketeers.tga"
+    ]
+   },
+   {
+    "type": "Hungarian Line Musketeers",
+    "dict": "Ll_Hungarian_Line_Musketeers",
+    "soldier": "ll_hayduk_valah",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "14, 8, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_hungary_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Hungarian_Line_Musketeers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Hungarian_Line_Musketeers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2140",
+  "units": [
+   {
+    "type": "Vlach Line Spearmen",
+    "dict": "Ll_Vlach_Line_Spearmen",
+    "soldier": "ll_voiniki",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "6, 1, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_vlach_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Vlach_Line_Spearmen.tga",
+     "data\\ui\\units\\mercs\\#Ll_Vlach_Line_Spearmen.tga"
+    ]
+   },
+   {
+    "type": "Romanian Line Spearmen",
+    "dict": "Ll_Romanian_Line_Spearmen",
+    "soldier": "ll_voiniki",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "6, 1, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_romania_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Romanian_Line_Spearmen.tga",
+     "data\\ui\\units\\mercs\\#Ll_Romanian_Line_Spearmen.tga"
+    ]
+   },
+   {
+    "type": "Hungarian Line Spearmen",
+    "dict": "Ll_Hungarian_Line_Spearmen",
+    "soldier": "ll_voiniki",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "6, 1, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_hungary_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Hungarian_Line_Spearmen.tga",
+     "data\\ui\\units\\mercs\\#Ll_Hungarian_Line_Spearmen.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2141",
+  "units": [
+   {
+    "type": "Vlach Mounted Arquebusiers",
+    "dict": "Ll_Vlach_Mounted_Arquebusiers",
+    "soldier": "ll_dorobant2",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, mounted_arquebus_bullet, 120, 15, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "8, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "fast pony",
+    "engine": "",
+    "officer": "flag_knightfit_vlach_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Vlach_Mounted_Arquebusiers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Vlach_Mounted_Arquebusiers.tga"
+    ]
+   },
+   {
+    "type": "Romanian Mounted Arquebusiers",
+    "dict": "Ll_Romanian_Mounted_Arquebusiers",
+    "soldier": "ll_dorobant2",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, mounted_arquebus_bullet, 120, 15, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "8, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "fast pony",
+    "engine": "",
+    "officer": "flag_knightfit_romania_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Romanian_Mounted_Arquebusiers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Romanian_Mounted_Arquebusiers.tga"
+    ]
+   },
+   {
+    "type": "Hungarian Mounted Arquebusiers",
+    "dict": "Ll_Hungarian_Mounted_Arquebusiers",
+    "soldier": "ll_dorobant2",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, mounted_arquebus_bullet, 120, 15, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "8, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "fast pony",
+    "engine": "",
+    "officer": "flag_knightfit_hungary_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Hungarian_Mounted_Arquebusiers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Hungarian_Mounted_Arquebusiers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v785",
+  "units": [
+   {
+    "type": "gondor light swordsmen",
+    "dict": "gondor_light_swordsmen",
+    "soldier": "gondor_light_swordsmen",
+    "category": "infantry",
+    "class": "light",
+    "factions": [
+     "gondor",
+     "commonwealth"
+    ],
+    "pri": "9, 0, no, 0, 0, melee, melee_blade, piercing, sword, 45, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, free_upkeep_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "banner_gondor",
+    "files": [
+     "data\\ui\\units\\gondor\\#gondor_light_swordsmen.tga",
+     "data\\ui\\units\\commonwealth\\#gondor_light_swordsmen.tga",
+     "data\\ui\\units\\mercs\\#gondor_light_swordsmen.tga"
+    ]
+   },
+   {
+    "type": "Dunedain Foot Soldiers A",
+    "dict": "Dunedain_Foot_Soldiers_A",
+    "soldier": "gondor_light_swordsmen_cw",
+    "category": "infantry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "17, 0, no, 0, 0, melee, melee_blade, piercing, sword, 45, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, free_upkeep_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Dunedain_Foot_Soldiers_A.tga",
+     "data\\ui\\units\\slave\\#Dunedain_Foot_Soldiers_A.tga",
+     "data\\ui\\units\\mercs\\#Dunedain_Foot_Soldiers_A.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v1693",
+  "units": [
+   {
+    "type": "Gondor Cavalry",
+    "dict": "Gondor_Cavalry",
+    "soldier": "gondor_cavalry",
+    "category": "cavalry",
+    "class": "heavy",
+    "factions": [
+     "gondor",
+     "commonwealth"
+    ],
+    "pri": "6, 8, no, 0, 0, melee, melee_blade, piercing, spear, 105, 1",
+    "sec": "14, 3, no, 0, 0, melee, melee_blade, piercing, sword, 45, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, can_formed_charge, knight, free_upkeep_unit, mercenary_unit, legionary_name",
+    "mount": "gondor horse",
+    "engine": "",
+    "officer": "banner_gondor",
+    "files": [
+     "data\\ui\\units\\gondor\\#Gondor_Cavalry.tga",
+     "data\\ui\\units\\commonwealth\\#Gondor_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Gondor_Cavalry.tga"
+    ]
+   },
+   {
+    "type": "cw_gondor_cavalry_militia",
+    "dict": "cw_gondor_cavalry_militia",
+    "soldier": "gondor_cavalry",
+    "category": "cavalry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "6, 8, no, 0, 0, melee, melee_blade, piercing, spear, 105, 1",
+    "sec": "14, 3, no, 0, 0, melee, melee_blade, piercing, sword, 45, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, can_formed_charge, knight, free_upkeep_unit, legionary_name",
+    "mount": "gondor horse",
+    "engine": "",
+    "officer": "banner_gondor",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#cw_gondor_cavalry_militia.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v778",
+  "units": [
+   {
+    "type": "warriors",
+    "dict": "warriors",
+    "soldier": "rohan_heavy_spearmen",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "rohan",
+     "commonwealth"
+    ],
+    "pri": "6, 7, no, 0, 0, melee, melee_blade, piercing, spear, 45, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, free_upkeep_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "banner_rohan",
+    "files": [
+     "data\\ui\\units\\rohan\\#warriors.tga",
+     "data\\ui\\units\\commonwealth\\#warriors.tga",
+     "data\\ui\\units\\mercs\\#warriors.tga"
+    ]
+   },
+   {
+    "type": "Northmen Heavy Infantry B",
+    "dict": "Northmen_Heavy_Infantry_B",
+    "soldier": "rohan_heavy_spearmen_pl",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "7, 9, no, 0, 0, melee, melee_blade, piercing, spear, 45, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, free_upkeep_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Northmen_Heavy_Infantry_B.tga",
+     "data\\ui\\units\\slave\\#Northmen_Heavy_Infantry_B.tga",
+     "data\\ui\\units\\mercs\\#Northmen_Heavy_Infantry_B.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v795",
+  "units": [
+   {
+    "type": "Elf Archer2",
+    "dict": "Elf_Archer2",
+    "soldier": "quendi_bow",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "eldar",
+     "commonwealth"
+    ],
+    "pri": "7, 1, elite_elven_arrow, 160, 30, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "14, 2, no, 0, 0, melee, melee_blade, piercing, sword, -15, 1",
+    "attr": "sea_faring, hide_forest, extreme_range, very_hardy, can_withdraw, free_upkeep_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "highel_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\eldar\\#Elf_Archer2.tga",
+     "data\\ui\\units\\commonwealth\\#Elf_Archer2.tga",
+     "data\\ui\\units\\mercs\\#Elf_Archer2.tga"
+    ]
+   },
+   {
+    "type": "Elven Archers",
+    "dict": "Elven_Archers",
+    "soldier": "quendi_bow",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "7, 1, elite_elven_arrow, 160, 30, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "14, 2, no, 0, 0, melee, melee_blade, piercing, sword, -15, 1",
+    "attr": "sea_faring, hide_forest, extreme_range, very_hardy, can_withdraw, free_upkeep_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Elven_Archers.tga",
+     "data\\ui\\units\\slave\\#Elven_Archers.tga",
+     "data\\ui\\units\\mercs\\#Elven_Archers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v780",
+  "units": [
+   {
+    "type": "Bardian Archers2",
+    "dict": "Bardian_Archers2",
+    "soldier": "bardian_archers",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "dale",
+     "commonwealth"
+    ],
+    "pri": "15, 0, elite_ranger_arrow, 160, 30, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "21, 14, no, 0, 0, melee, melee_blade, piercing, sword, 15, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, free_upkeep_unit, start_not_skirmishing, stakes, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "banner_dale",
+    "files": [
+     "data\\ui\\units\\dale\\#Bardian_Archers2.tga",
+     "data\\ui\\units\\commonwealth\\#Bardian_Archers2.tga",
+     "data\\ui\\units\\mercs\\#Bardian_Archers2.tga"
+    ]
+   },
+   {
+    "type": "Northmen Foot Archers",
+    "dict": "Northmen_Foot_Archers",
+    "soldier": "bardian_archers_pl",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "15, 0, elite_ranger_arrow, 160, 30, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "14, 9, no, 0, 0, melee, melee_blade, piercing, sword, 15, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, free_upkeep_unit, start_not_skirmishing, stakes, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Northmen_Foot_Archers.tga",
+     "data\\ui\\units\\slave\\#Northmen_Foot_Archers.tga",
+     "data\\ui\\units\\mercs\\#Northmen_Foot_Archers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v280",
+  "units": [
+   {
+    "type": "Bree Archer Militia",
+    "dict": "Bree_Archer_Militia",
+    "soldier": "bree_archers",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "eriador",
+     "commonwealth"
+    ],
+    "pri": "1, 4, arrow, 110, 40, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "5, 2, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, free_upkeep_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "banner_eriador",
+    "files": [
+     "data\\ui\\units\\eriador\\#Bree_Archer_Militia.tga",
+     "data\\ui\\units\\commonwealth\\#Bree_Archer_Militia.tga",
+     "data\\ui\\units\\mercs\\#Bree_Archer_Militia.tga"
+    ]
+   },
+   {
+    "type": "Bree Archer Militia Spawn",
+    "dict": "Bree_Archer_Militia_Spawn",
+    "soldier": "bree_archers",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "slave",
+     "eriador"
+    ],
+    "pri": "1, 4, arrow, 110, 40, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "5, 2, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, free_upkeep_unit, no_custom, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "banner_eriador",
+    "files": [
+     "data\\ui\\units\\slave\\#Bree_Archer_Militia_Spawn.tga",
+     "data\\ui\\units\\eriador\\#Bree_Archer_Militia_Spawn.tga",
+     "data\\ui\\units\\mercs\\#Bree_Archer_Militia_Spawn.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v787",
+  "units": [
+   {
+    "type": "Arnorian Archers",
+    "dict": "Arnorian_Archers",
+    "soldier": "arnorian_archers",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "arnor",
+     "commonwealth"
+    ],
+    "pri": "3, 6, militia_war_arrow, 110, 35, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "8, 4, no, 0, 0, melee, melee_blade, piercing, sword, 45, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, free_upkeep_unit, mercenary_unit, legionary_name",
+    "mount": "",
+    "engine": "",
+    "officer": "banner_arnor",
+    "files": [
+     "data\\ui\\units\\arnor\\#Arnorian_Archers.tga",
+     "data\\ui\\units\\commonwealth\\#Arnorian_Archers.tga",
+     "data\\ui\\units\\mercs\\#Arnorian_Archers.tga"
+    ]
+   },
+   {
+    "type": "Dunedain Foot Archers",
+    "dict": "Dunedain_Foot_Archers",
+    "soldier": "arnorian_archers",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "3, 6, militia_war_arrow, 110, 35, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "13, 7, no, 0, 0, melee, melee_blade, piercing, sword, 45, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, free_upkeep_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Dunedain_Foot_Archers.tga",
+     "data\\ui\\units\\slave\\#Dunedain_Foot_Archers.tga",
+     "data\\ui\\units\\mercs\\#Dunedain_Foot_Archers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v788",
+  "units": [
+   {
+    "type": "Arnorian Heavy Archers",
+    "dict": "Arnorian_Heavy_Archers",
+    "soldier": "arnorian_heavy_archers",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "arnor",
+     "commonwealth"
+    ],
+    "pri": "14, 12, quality_war_arrow, 190, 30, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "22, 10, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1",
+    "attr": "sea_faring, hide_forest, extreme_range, can_withdraw, stakes, free_upkeep_unit, cannot_skirmish, mercenary_unit, legionary_name",
+    "mount": "",
+    "engine": "",
+    "officer": "banner_arnor",
+    "files": [
+     "data\\ui\\units\\arnor\\#Arnorian_Heavy_Archers.tga",
+     "data\\ui\\units\\commonwealth\\#Arnorian_Heavy_Archers.tga",
+     "data\\ui\\units\\mercs\\#Arnorian_Heavy_Archers.tga"
+    ]
+   },
+   {
+    "type": "Dunedain Heavy Archers",
+    "dict": "Dunedain_Heavy_Archers",
+    "soldier": "arnorian_heavy_archers",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "14, 12, quality_war_arrow, 190, 30, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "19, 8, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1",
+    "attr": "sea_faring, hide_forest, extreme_range, can_withdraw, stakes, free_upkeep_unit, cannot_skirmish, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Dunedain_Heavy_Archers.tga",
+     "data\\ui\\units\\mercs\\#Dunedain_Heavy_Archers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v129",
+  "units": [
+   {
+    "type": "Arnor Knights",
+    "dict": "Arnor_Knights",
+    "soldier": "arnor_knights",
+    "category": "cavalry",
+    "class": "heavy",
+    "factions": [
+     "arnor",
+     "commonwealth"
+    ],
+    "pri": "17, 26, no, 0, 0, melee, melee_blade, piercing, spear, 90, 1",
+    "sec": "25, 12, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, can_formed_charge, knight, free_upkeep_unit, mercenary_unit, legionary_name",
+    "mount": "northern heavy horse",
+    "engine": "",
+    "officer": "banner_arnor",
+    "files": [
+     "data\\ui\\units\\arnor\\#Arnor_Knights.tga",
+     "data\\ui\\units\\commonwealth\\#Arnor_Knights.tga",
+     "data\\ui\\units\\mercs\\#Arnor_Knights.tga"
+    ]
+   },
+   {
+    "type": "Arnor Bodyguard",
+    "dict": "Arnor_Bodyguard",
+    "soldier": "arnor_knights",
+    "category": "cavalry",
+    "class": "heavy",
+    "factions": [
+     "arnor"
+    ],
+    "pri": "19, 29, no, 0, 0, melee, melee_blade, piercing, spear, 50, 1",
+    "sec": "27, 15, no, 0, 0, melee, melee_blade, piercing, sword, 15, 1",
+    "attr": "sea_faring, hide_forest, very_hardy, can_withdraw, can_formed_charge, knight, general_unit, legionary_name",
+    "mount": "northern heavy horse",
+    "engine": "",
+    "officer": "banner_arnor",
+    "files": [
+     "data\\ui\\units\\arnor\\#Arnor_Bodyguard.tga",
+     "data\\ui\\units\\mercs\\#Arnor_Bodyguard.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v171",
+  "units": [
+   {
+    "type": "Vampire skeleton",
+    "dict": "Vampire_skeleton",
+    "soldier": "Vampire_skeleton",
+    "category": "infantry",
+    "class": "light",
+    "factions": [
+     "undead",
+     "slave"
+    ],
+    "pri": "3, 0, no, 0, 0, melee, melee_simple, piercing, axe, 0, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, very_hardy, free_upkeep_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "tw_worm_cult",
+    "files": [
+     "data\\ui\\units\\undead\\#Vampire_skeleton.tga",
+     "data\\ui\\units\\slave\\#Vampire_skeleton.tga",
+     "data\\ui\\units\\mercs\\#Vampire_skeleton.tga"
+    ]
+   },
+   {
+    "type": "Vampire skeleton me",
+    "dict": "Vampire_skeleton_me",
+    "soldier": "Vampire_skeleton",
+    "category": "infantry",
+    "class": "light",
+    "factions": [
+     "uruks",
+     "slave"
+    ],
+    "pri": "3, 0, no, 0, 0, melee, melee_simple, piercing, axe, 0, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, very_hardy, free_upkeep_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "Warrior_of_chaos_of_Khorne",
+    "files": [
+     "data\\ui\\units\\uruks\\#Vampire_skeleton_me.tga",
+     "data\\ui\\units\\slave\\#Vampire_skeleton_me.tga",
+     "data\\ui\\units\\mercs\\#Vampire_skeleton_me.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v173",
+  "units": [
+   {
+    "type": "Grail knights",
+    "dict": "Grail_knights",
+    "soldier": "Black_knights",
+    "category": "cavalry",
+    "class": "heavy",
+    "factions": [
+     "undead",
+     "slave"
+    ],
+    "pri": "10, 21, no, 0, 0, melee, melee_blade, piercing, spear, 0, 1",
+    "sec": "21, 6, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, very_hardy, knight, frighten_foot, frighten_mounted, mercenary_unit",
+    "mount": "Grail skeleton horse",
+    "engine": "",
+    "officer": "Grail_knights",
+    "files": [
+     "data\\ui\\units\\undead\\#Grail_knights.tga",
+     "data\\ui\\units\\slave\\#Grail_knights.tga",
+     "data\\ui\\units\\mercs\\#Grail_knights.tga"
+    ]
+   },
+   {
+    "type": "Grail knights me",
+    "dict": "Grail_knights_me",
+    "soldier": "Black_knights",
+    "category": "cavalry",
+    "class": "heavy",
+    "factions": [
+     "uruks",
+     "slave"
+    ],
+    "pri": "10, 21, no, 0, 0, melee, melee_blade, piercing, spear, 0, 1",
+    "sec": "21, 6, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, very_hardy, knight, frighten_foot, frighten_mounted, mercenary_unit",
+    "mount": "Grail skeleton horse",
+    "engine": "",
+    "officer": "Grail_knights",
+    "files": [
+     "data\\ui\\units\\uruks\\#Grail_knights_me.tga",
+     "data\\ui\\units\\slave\\#Grail_knights_me.tga",
+     "data\\ui\\units\\mercs\\#Grail_knights_me.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v242",
+  "units": [
+   {
+    "type": "Isengard Catapult",
+    "dict": "Isengard_Catapult",
+    "soldier": "isengard_catapult_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "yrch"
+    ],
+    "pri": "7, 3, no, 0, 0, melee, artillery_mechanical, piercing, sword, 30, 1",
+    "sec": "55, 3, catapult, 280, 30, siege_missile, artillery_mechanical, blunt, none, 25, 1",
+    "attr": "sea_faring, very_hardy, can_withdraw, artillery",
+    "mount": "",
+    "engine": "eastern_catapult",
+    "officer": "isengard_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\yrch\\#Isengard_Catapult.tga"
+    ]
+   },
+   {
+    "type": "Orcs Catapult",
+    "dict": "Orcs_Catapult",
+    "soldier": "orcs_Catapult_Crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "goblins"
+    ],
+    "pri": "5, 2, no, 0, 0, melee, artillery_mechanical, piercing, sword, 30, 1",
+    "sec": "55, 3, catapult, 260, 30, siege_missile, artillery_mechanical, blunt, none, 25, 1",
+    "attr": "sea_faring, hardy, can_withdraw, artillery",
+    "mount": "",
+    "engine": "eastern_catapult",
+    "officer": "orcsmm_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\goblins\\#Orcs_Catapult.tga",
+     "data\\ui\\units\\mercs\\#Orcs_Catapult.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v247",
+  "units": [
+   {
+    "type": "Gondor Catapult",
+    "dict": "Gondor_Catapult",
+    "soldier": "gondor_catapult_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "gondor"
+    ],
+    "pri": "8, 4, no, 0, 0, melee, artillery_mechanical, piercing, sword, 15, 1",
+    "sec": "55, 3, catapult, 280, 30, siege_missile, artillery_mechanical, blunt, none, 25, 1",
+    "attr": "sea_faring, hardy, can_withdraw, artillery, legionary_name",
+    "mount": "",
+    "engine": "gondor_catapult",
+    "officer": "banner_gondor",
+    "files": [
+     "data\\ui\\units\\gondor\\#Gondor_Catapult.tga",
+     "data\\ui\\units\\mercs\\#Gondor_Catapult.tga"
+    ]
+   },
+   {
+    "type": "dol amroth Catapult",
+    "dict": "dol_amroth_Catapult",
+    "soldier": "dol_amroth_catapult_crew1",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "amroth"
+    ],
+    "pri": "8, 4, no, 0, 0, melee, artillery_mechanical, piercing, sword, 15, 1",
+    "sec": "55, 3, catapult, 280, 30, siege_missile, artillery_mechanical, blunt, none, 25, 1",
+    "attr": "sea_faring, hardy, can_withdraw, artillery, legionary_name",
+    "mount": "",
+    "engine": "gondor_catapult",
+    "officer": "banner_amroth",
+    "files": [
+     "data\\ui\\units\\amroth\\#dol_amroth_Catapult.tga",
+     "data\\ui\\units\\mercs\\#dol_amroth_Catapult.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v295",
+  "units": [
+   {
+    "type": "Corsairs Mercs",
+    "dict": "Corsairs_Mercs",
+    "soldier": "corsairs",
+    "category": "infantry",
+    "class": "light",
+    "factions": [
+     "slave"
+    ],
+    "pri": "19, 3, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "harad_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\slave\\#Corsairs_Mercs.tga",
+     "data\\ui\\units\\mercs\\#Corsairs_Mercs.tga"
+    ]
+   },
+   {
+    "type": "Corsairs Mercs2",
+    "dict": "Corsairs_Mercs2",
+    "soldier": "corsairs",
+    "category": "infantry",
+    "class": "light",
+    "factions": [
+     "slave",
+     "uruks"
+    ],
+    "pri": "18, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, free_upkeep_unit, mercenary_unit, crusade_mercs, no_custom",
+    "mount": "",
+    "engine": "",
+    "officer": "harad_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\slave\\#Corsairs_Mercs2.tga",
+     "data\\ui\\units\\mercs\\#Corsairs_Mercs2.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v296",
+  "units": [
+   {
+    "type": "Southron Spearmen Mercs",
+    "dict": "Southron_Spearmen_Mercs",
+    "soldier": "southron_spearmen",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "slave"
+    ],
+    "pri": "5, 7, no, 0, 0, melee, melee_blade, piercing, spear, 75, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "harad_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\slave\\#Southron_Spearmen_Mercs.tga",
+     "data\\ui\\units\\mercs\\#Southron_Spearmen_Mercs.tga"
+    ]
+   },
+   {
+    "type": "Southron Spearmen Mercs2",
+    "dict": "Southron_Spearmen_Mercs2",
+    "soldier": "southron_spearmen",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "slave",
+     "uruks"
+    ],
+    "pri": "10, 5, no, 0, 0, melee, melee_blade, piercing, spear, 75, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, free_upkeep_unit, mercenary_unit, crusade_mercs, no_custom",
+    "mount": "",
+    "engine": "",
+    "officer": "harad_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\slave\\#Southron_Spearmen_Mercs2.tga",
+     "data\\ui\\units\\mercs\\#Southron_Spearmen_Mercs2.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v297",
+  "units": [
+   {
+    "type": "Harad Archers Mercs",
+    "dict": "Harad_Archers_Mercs",
+    "soldier": "harad_archers",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "slave"
+    ],
+    "pri": "10, 2, arrow, 110, 40, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "14, 0, no, 0, 0, melee, melee_blade, piercing, sword, 45, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "harad_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\slave\\#Harad_Archers_Mercs.tga",
+     "data\\ui\\units\\mercs\\#Harad_Archers_Mercs.tga"
+    ]
+   },
+   {
+    "type": "Harad Archers Mercs2",
+    "dict": "Harad_Archers_Mercs2",
+    "soldier": "harad_archers",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "slave",
+     "uruks"
+    ],
+    "pri": "7, 2, arrow, 110, 40, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "11, 0, no, 0, 0, melee, melee_blade, piercing, sword, 45, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, free_upkeep_unit, mercenary_unit, crusade_mercs, no_custom",
+    "mount": "",
+    "engine": "",
+    "officer": "harad_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\slave\\#Harad_Archers_Mercs2.tga",
+     "data\\ui\\units\\mercs\\#Harad_Archers_Mercs2.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v299",
+  "units": [
+   {
+    "type": "Easterling Clansmen Mercs",
+    "dict": "Easterling_Clansmen_Mercs",
+    "soldier": "rhunec",
+    "category": "infantry",
+    "class": "light",
+    "factions": [
+     "slave"
+    ],
+    "pri": "11, 3, no, 0, 0, melee, melee_blade, piercing, sword, 45, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "rhun_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\slave\\#Easterling_Clansmen_Mercs.tga",
+     "data\\ui\\units\\mercs\\#Easterling_Clansmen_Mercs.tga"
+    ]
+   },
+   {
+    "type": "Easterling Clansmen Mercs2",
+    "dict": "Easterling_Clansmen_Mercs2",
+    "soldier": "rhunec",
+    "category": "infantry",
+    "class": "light",
+    "factions": [
+     "slave",
+     "uruks"
+    ],
+    "pri": "16, 5, no, 0, 0, melee, melee_blade, piercing, sword, 45, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, free_upkeep_unit, mercenary_unit, crusade_mercs, no_custom",
+    "mount": "",
+    "engine": "",
+    "officer": "rhun_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\slave\\#Easterling_Clansmen_Mercs2.tga",
+     "data\\ui\\units\\mercs\\#Easterling_Clansmen_Mercs2.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v806",
+  "units": [
+   {
+    "type": "Dwarven Travellers",
+    "dict": "Dwarven_Travellers",
+    "soldier": "dwarven_archers",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "alpenluin"
+    ],
+    "pri": "16, 0, quality_thrown_axe, 50, 2, thrown, missile_mechanical, piercing, none, 15, 1",
+    "sec": "21, 9, no, 0, 0, melee, melee_blade, slashing, axe, 40, 1",
+    "attr": "sea_faring, hide_forest, very_hardy, can_withdraw, free_upkeep_unit, start_not_skirmishing, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "dc_dwarf_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\alpenluin\\#Dwarven_Travellers.tga",
+     "data\\ui\\units\\mercs\\#Dwarven_Travellers.tga"
+    ]
+   },
+   {
+    "type": "Dwarven Archers Mix",
+    "dict": "Dwarven_Archers_Mix",
+    "soldier": "dwarven_archers",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "16, 0, quality_thrown_axe, 50, 2, thrown, missile_mechanical, piercing, none, 15, 1",
+    "sec": "21, 9, no, 0, 0, melee, melee_blade, slashing, axe, 40, 1",
+    "attr": "sea_faring, hide_forest, very_hardy, can_withdraw, free_upkeep_unit, start_not_skirmishing, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Dwarven_Archers_Mix.tga",
+     "data\\ui\\units\\slave\\#Dwarven_Archers_Mix.tga",
+     "data\\ui\\units\\mercs\\#Dwarven_Archers_Mix.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v802",
+  "units": [
+   {
+    "type": "Khazad-dum Guardians",
+    "dict": "Khazad_dum_Guardians",
+    "soldier": "dc_khazad_guard",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "laconum",
+     "commonwealth"
+    ],
+    "pri": "42, 21, no, 0, 0, melee, melee_blade, slashing, axe, 40, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, very_hardy, can_withdraw, free_upkeep_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "dc_dwarf_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\laconum\\#Khazad_dum_Guardians.tga",
+     "data\\ui\\units\\commonwealth\\#Khazad_dum_Guardians.tga",
+     "data\\ui\\units\\mercs\\#Khazad_dum_Guardians.tga"
+    ]
+   },
+   {
+    "type": "Dwarven Guardians Mix",
+    "dict": "Dwarven_Guardians_Mix",
+    "soldier": "dc_khazad_guard",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "42, 21, no, 0, 0, melee, melee_blade, slashing, axe, 40, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, very_hardy, can_withdraw, free_upkeep_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Dwarven_Guardians_Mix.tga",
+     "data\\ui\\units\\mercs\\#Dwarven_Guardians_Mix.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v799",
+  "units": [
+   {
+    "type": "Kings Shields",
+    "dict": "Kings_Shields",
+    "soldier": "dc_dwarven_pikemen",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "norgebor",
+     "commonwealth"
+    ],
+    "pri": "29, 17, no, 0, 0, melee, melee_blade, piercing, spear, 40, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, very_hardy, can_withdraw, free_upkeep_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "dc_dwarf_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\norgebor\\#Kings_Shields.tga",
+     "data\\ui\\units\\commonwealth\\#Kings_Shields.tga",
+     "data\\ui\\units\\mercs\\#Kings_Shields.tga"
+    ]
+   },
+   {
+    "type": "Dwarven Shieldwall Mix",
+    "dict": "Dwarven_Shieldwall_Mix",
+    "soldier": "dc_dwarven_pikemen",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "29, 17, no, 0, 0, melee, melee_blade, piercing, spear, 40, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, very_hardy, can_withdraw, free_upkeep_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Dwarven_Shieldwall_Mix.tga",
+     "data\\ui\\units\\slave\\#Dwarven_Shieldwall_Mix.tga",
+     "data\\ui\\units\\mercs\\#Dwarven_Shieldwall_Mix.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v804",
+  "units": [
+   {
+    "type": "Axeguard of Erebor",
+    "dict": "Axeguard_of_Erebor",
+    "soldier": "dc_warriors2",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "norgebor",
+     "commonwealth"
+    ],
+    "pri": "29, 0, quality_thrown_axe, 50, 2, thrown, missile_mechanical, piercing, spear, 0, 1",
+    "sec": "39, 27, no, 0, 0, melee, melee_blade, blunt, mace, 40, 1",
+    "attr": "sea_faring, hide_forest, very_hardy, can_withdraw, free_upkeep_unit, cannot_skirmish",
+    "mount": "",
+    "engine": "",
+    "officer": "dc_dwarf_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\norgebor\\#Axeguard_of_Erebor.tga",
+     "data\\ui\\units\\commonwealth\\#Axeguard_of_Erebor.tga",
+     "data\\ui\\units\\mercs\\#Axeguard_of_Erebor.tga"
+    ]
+   },
+   {
+    "type": "Dwarven Throwing Guard Mix",
+    "dict": "Dwarven_Throwing_Guard_Mix",
+    "soldier": "dc_warriors2",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "29, 0, quality_thrown_axe, 50, 2, thrown, missile_mechanical, piercing, spear, 0, 1",
+    "sec": "39, 27, no, 0, 0, melee, melee_blade, blunt, mace, 40, 1",
+    "attr": "sea_faring, hide_forest, very_hardy, can_withdraw, free_upkeep_unit, cannot_skirmish, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Dwarven_Throwing_Guard_Mix.tga",
+     "data\\ui\\units\\mercs\\#Dwarven_Throwing_Guard_Mix.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v798",
+  "units": [
+   {
+    "type": "Stonefoot Spearmen",
+    "dict": "Stonefoot_Spearmen",
+    "soldier": "dorwin_maa75",
+    "category": "infantry",
+    "class": "light",
+    "factions": [
+     "norgebor",
+     "commonwealth"
+    ],
+    "pri": "18, 9, no, 0, 0, melee, melee_blade, piercing, spear, 40, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, very_hardy, can_withdraw, free_upkeep_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "dc_dwarf_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\norgebor\\#Stonefoot_Spearmen.tga",
+     "data\\ui\\units\\commonwealth\\#Stonefoot_Spearmen.tga",
+     "data\\ui\\units\\mercs\\#Stonefoot_Spearmen.tga"
+    ]
+   },
+   {
+    "type": "Dwarven Spear Militia Mix",
+    "dict": "Dwarven_Spear_Militia_Mix",
+    "soldier": "dorwin_maa75",
+    "category": "infantry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "18, 9, no, 0, 0, melee, melee_blade, piercing, spear, 40, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, very_hardy, can_withdraw, free_upkeep_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Dwarven_Spear_Militia_Mix.tga",
+     "data\\ui\\units\\slave\\#Dwarven_Spear_Militia_Mix.tga",
+     "data\\ui\\units\\mercs\\#Dwarven_Spear_Militia_Mix.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v803",
+  "units": [
+   {
+    "type": "Hammers of Gundabad",
+    "dict": "DC_Gundabad_Hammers",
+    "soldier": "dc_gundabad_hammers",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "laconum",
+     "commonwealth"
+    ],
+    "pri": "43, 25, no, 0, 0, melee, melee_blade, blunt, mace, 40, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, very_hardy, can_withdraw, stakes, command, free_upkeep_unit, frighten_foot, frighten_mounted",
+    "mount": "",
+    "engine": "",
+    "officer": "dc_dwarf_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\laconum\\#DC_Gundabad_Hammers.tga",
+     "data\\ui\\units\\commonwealth\\#DC_Gundabad_Hammers.tga",
+     "data\\ui\\units\\mercs\\#DC_Gundabad_Hammers.tga"
+    ]
+   },
+   {
+    "type": "Dwarven Hammerguard Mix",
+    "dict": "Dwarven_Hammerguard_Mix",
+    "soldier": "dc_gundabad_hammers",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "43, 25, no, 0, 0, melee, melee_blade, blunt, mace, 40, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, very_hardy, can_withdraw, stakes, command, free_upkeep_unit, frighten_foot, frighten_mounted, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Dwarven_Hammerguard_Mix.tga",
+     "data\\ui\\units\\mercs\\#Dwarven_Hammerguard_Mix.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v535",
+  "units": [
+   {
+    "type": "European Foot Knights",
+    "dict": "European_Foot_Knights",
+    "soldier": "eu1_dismounted_armats0",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "15, 6, no, 0, 0, melee, melee_blade, piercing, sword, 15, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, free_upkeep_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "banner_europa",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#European_Foot_Knights.tga",
+     "data\\ui\\units\\mercs\\#European_Foot_Knights.tga"
+    ]
+   },
+   {
+    "type": "European Guard",
+    "dict": "European_Guard",
+    "soldier": "eu_dismounted_armats_aragon",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "europa"
+    ],
+    "pri": "17, 7, no, 0, 0, melee, melee_blade, piercing, sword, 15, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, free_upkeep_unit, general_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "banner_europa",
+    "files": [
+     "data\\ui\\units\\europa\\#European_Guard.tga",
+     "data\\ui\\units\\mercs\\#European_Guard.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v533",
+  "units": [
+   {
+    "type": "Imperial Greatswords",
+    "dict": "Imperial_Greatswords",
+    "soldier": "im_greatswords_hre",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "imperium"
+    ],
+    "pri": "19, 15, no, 0, 0, melee, melee_blade, slashing, sword, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 25, 1",
+    "attr": "sea_faring, can_withdraw, hide_forest, hardy",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\imperium\\#Imperial_Greatswords.tga",
+     "data\\ui\\units\\mercs\\#Imperial_Greatswords.tga"
+    ]
+   },
+   {
+    "type": "Imperial Guard",
+    "dict": "Imperial_Guard",
+    "soldier": "im_greatswords_hre",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "imperium"
+    ],
+    "pri": "14, 11, no, 0, 0, melee, melee_blade, slashing, sword, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 25, 1",
+    "attr": "sea_faring, can_withdraw, hide_forest, hardy, general_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "banner_imperium",
+    "files": [
+     "data\\ui\\units\\imperium\\#Imperial_Guard.tga",
+     "data\\ui\\units\\mercs\\#Imperial_Guard.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v534",
+  "units": [
+   {
+    "type": "Imperial Knights",
+    "dict": "Imperial_Knights",
+    "soldier": "im_knight_orden_bull_hre",
+    "category": "cavalry",
+    "class": "heavy",
+    "factions": [
+     "imperium"
+    ],
+    "pri": "16, 16, no, 0, 0, melee, melee_blade, piercing, spear, 25, 1",
+    "sec": "9, 6, no, 0, 0, melee, melee_blade, piercing, sword, 25, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, can_formed_charge",
+    "mount": "mixed imperial imperial knights",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\imperium\\#Imperial_Knights.tga",
+     "data\\ui\\units\\mercs\\#Imperial_Knights.tga"
+    ]
+   },
+   {
+    "type": "Imperial Knights Guard",
+    "dict": "Imperial_Knights_Guard",
+    "soldier": "im_knight_orden_bull_hre",
+    "category": "cavalry",
+    "class": "heavy",
+    "factions": [
+     "imperium"
+    ],
+    "pri": "21, 13, no, 0, 0, melee, melee_blade, piercing, spear, 25, 1",
+    "sec": "9, 6, no, 0, 0, melee, melee_blade, piercing, sword, 25, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, can_formed_charge, general_unit",
+    "mount": "mixed imperial imperial knights",
+    "engine": "",
+    "officer": "banner_imperium",
+    "files": [
+     "data\\ui\\units\\imperium\\#Imperial_Knights_Guard.tga",
+     "data\\ui\\units\\mercs\\#Imperial_Knights_Guard.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v673",
+  "units": [
+   {
+    "type": "Imperial Cannon",
+    "dict": "Imperial_Cannon",
+    "soldier": "im_empire_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "imperium"
+    ],
+    "pri": "25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1",
+    "sec": "65, 3, basilisk_shot, 425, 30, siege_missile, artillery_gunpowder, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannon, artillery, stakes",
+    "mount": "",
+    "engine": "basilisk",
+    "officer": "banner_imperium",
+    "files": [
+     "data\\ui\\units\\imperium\\#Imperial_Cannon.tga",
+     "data\\ui\\units\\mercs\\#Imperial_Cannon.tga"
+    ]
+   },
+   {
+    "type": "Ostland Great Cannon",
+    "dict": "Ostland_Great_Cannon",
+    "soldier": "arnor_cannon_crew_ost",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "imperium"
+    ],
+    "pri": "25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1",
+    "sec": "65, 3, basilisk_shot, 425, 30, siege_missile, artillery_gunpowder, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannon, artillery, stakes",
+    "mount": "",
+    "engine": "basilisk",
+    "officer": "banner_imperium",
+    "files": [
+     "data\\ui\\units\\imperium\\#Ostland_Great_Cannon.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v658",
+  "units": [
+   {
+    "type": "Imperial Mounted Swordsmen",
+    "dict": "Imperial_Mounted_Swordsmen",
+    "soldier": "imp_mounted_swordsmen0",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "imperium"
+    ],
+    "pri": "8, 11, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw",
+    "mount": "eorlingas horse",
+    "engine": "",
+    "officer": "banner_imperium",
+    "files": [
+     "data\\ui\\units\\imperium\\#Imperial_Mounted_Swordsmen.tga",
+     "data\\ui\\units\\mercs\\#Imperial_Mounted_Swordsmen.tga"
+    ]
+   },
+   {
+    "type": "Ostland Mounted Swordsmen",
+    "dict": "Ostland_Mounted_Swordsmen",
+    "soldier": "Swordsmen_of_Empire_ug3_ost",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "imperium"
+    ],
+    "pri": "7, 6, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw",
+    "mount": "eorlingas horse",
+    "engine": "",
+    "officer": "banner_imperium",
+    "files": [
+     "data\\ui\\units\\imperium\\#Ostland_Mounted_Swordsmen.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v707",
+  "units": [
+   {
+    "type": "Svartalf Thunderers",
+    "dict": "Svartalf_Thunderers",
+    "soldier": "sv_thunderers",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "svart"
+    ],
+    "pri": "22, 2, musket_bullet, 150, 14, missile, missile_gunpowder, piercing, none, musket_shot_set, 25, 1",
+    "sec": "13, 4, no, 0, 0, melee, melee_simple, slashing, axe, 25, 1",
+    "attr": "sea_faring, can_withdraw, hide_forest, hardy, gunpowder_unit, cannot_skirmish, free_upkeep_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\svart\\#Svartalf_Thunderers.tga",
+     "data\\ui\\units\\mercs\\#Svartalf_Thunderers.tga"
+    ]
+   },
+   {
+    "type": "Thunderers",
+    "dict": "Thunderers",
+    "soldier": "thunderers",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "20, 0, musket_bullet, 150, 14, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "22, 10, no, 0, 0, melee, melee_blade, slashing, axe, 75, 1",
+    "attr": "sea_faring, can_withdraw, hide_forest, hardy, gunpowder_unit, cannot_skirmish, free_upkeep_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "bearer_enk_january_uprising",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Thunderers.tga",
+     "data\\ui\\units\\mercs\\#Thunderers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v645",
+  "units": [
+   {
+    "type": "Rohirrim Ribault",
+    "dict": "Rohirrim_Ribault",
+    "soldier": "gun_rohan_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "rohan",
+     "commonwealth"
+    ],
+    "pri": "25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1",
+    "sec": "65, 3, ribault_shot, 150, 108, siege_missile, artillery_gunpowder, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes",
+    "mount": "",
+    "engine": "monster_ribault",
+    "officer": "banner_rohan",
+    "files": [
+     "data\\ui\\units\\rohan\\#Rohirrim_Ribault.tga",
+     "data\\ui\\units\\commonwealth\\#Rohirrim_Ribault.tga",
+     "data\\ui\\units\\mercs\\#Rohirrim_Ribault.tga"
+    ]
+   },
+   {
+    "type": "Eriador Ribault",
+    "dict": "Eriador_Ribault",
+    "soldier": "gun_eriador_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "eriador",
+     "commonwealth"
+    ],
+    "pri": "25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1",
+    "sec": "65, 3, ribault_shot, 150, 108, siege_missile, artillery_gunpowder, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes",
+    "mount": "",
+    "engine": "monster_ribault",
+    "officer": "banner_eriador",
+    "files": [
+     "data\\ui\\units\\eriador\\#Eriador_Ribault.tga",
+     "data\\ui\\units\\commonwealth\\#Eriador_Ribault.tga",
+     "data\\ui\\units\\mercs\\#Eriador_Ribault.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v845",
+  "units": [
+   {
+    "type": "Greystokes Cuirassers",
+    "dict": "Greystokes_Cuirassers",
+    "soldier": "medm_dismounted_mailed_knights9",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "40, 10, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "bearer_enk_royal_standard_uk",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Greystokes_Cuirassers.tga",
+     "data\\ui\\units\\mercs\\#Greystokes_Cuirassers.tga"
+    ]
+   },
+   {
+    "type": "English Medium Swords",
+    "dict": "Prot_English_Medium_Swords",
+    "soldier": "prot_dismounted_mailed_knights9_england",
+    "category": "infantry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "25, 19, no, 0, 0, melee, melee_blade, slashing, axe, 30, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, free_upkeep_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_royal_banner_england",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_English_Medium_Swords.tga",
+     "data\\ui\\units\\mercs\\#Prot_English_Medium_Swords.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v776",
+  "units": [
+   {
+    "type": "carlsson inf",
+    "dict": "carlsson_inf",
+    "soldier": "carlsson",
+    "category": "infantry",
+    "class": "light",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "12, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, hide_anywhere",
+    "mount": "",
+    "engine": "",
+    "officer": "northern_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#carlsson_inf.tga",
+     "data\\ui\\units\\mercs\\#carlsson_inf.tga"
+    ]
+   },
+   {
+    "type": "Volunteer Infantry BG",
+    "dict": "volunteer_infantry_bg",
+    "soldier": "carlsson",
+    "category": "infantry",
+    "class": "light",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "20, 4, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, hide_anywhere, general_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "northern_captain_early_flag",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#volunteer_infantry_bg.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v849",
+  "units": [
+   {
+    "type": "Europa Bowmen",
+    "dict": "Europa_Bowmen",
+    "soldier": "eur_longbowmen_england",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "europa",
+     "slave"
+    ],
+    "pri": "9, 1, mass_bodkin_arrow, 194, 30, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "3, 2, no, 0, 0, melee, melee_blade, piercing, sword, 45, 1",
+    "attr": "sea_faring, hide_forest, extreme_range, hardy, can_withdraw, foot_archers, stakes, stakes",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_royal_banner_england",
+    "files": [
+     "data\\ui\\units\\europa\\#Europa_Bowmen.tga"
+    ]
+   },
+   {
+    "type": "English Archers",
+    "dict": "Prot_English_Archers",
+    "soldier": "prot_longbowmen_england",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "12, 5, quality_mass_bodkin_arrow, 190, 30, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "19, 12, no, 0, 0, melee, melee_blade, slashing, axe, 90, 1",
+    "attr": "sea_faring, hide_forest, extreme_range, can_withdraw, start_not_skirmishing, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_royal_banner_england",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_English_Archers.tga",
+     "data\\ui\\units\\mercs\\#Prot_English_Archers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v958",
+  "units": [
+   {
+    "type": "English Pikes",
+    "dict": "Prot_English_Pikes",
+    "soldier": "prot_pike_militia_england_pike",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "10, 3, no, 0, 0, melee, melee_blade, piercing, spear, 45, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, mercenary_unit, pike",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_royal_banner_england",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_English_Pikes.tga",
+     "data\\ui\\units\\mercs\\#Prot_English_Pikes.tga"
+    ]
+   },
+   {
+    "type": "Imperial Pikes",
+    "dict": "Prot_Imperial_Pikes",
+    "soldier": "prot_pike_militia_hre_pike",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "10, 3, no, 0, 0, melee, melee_blade, piercing, spear, 45, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, mercenary_unit, pike",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_hre",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Imperial_Pikes.tga",
+     "data\\ui\\units\\mercs\\#Prot_Imperial_Pikes.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v942",
+  "units": [
+   {
+    "type": "Georgian Light Halberds",
+    "dict": "Prot_Georgian_Light_Halberds",
+    "soldier": "prot_ngeorgian_light_spearmen_timurids_halberd",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "12, 1, no, 0, 0, melee, melee_blade, piercing, axe, 105, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "bearer_gru_georgia_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Georgian_Light_Halberds.tga",
+     "data\\ui\\units\\mercs\\#Prot_Georgian_Light_Halberds.tga"
+    ]
+   },
+   {
+    "type": "Georgian Medium Halberds",
+    "dict": "Prot_Georgian_Medium_Halberds",
+    "soldier": "prot_ngeorgian_light_spearmen_timurids_halberd",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "25, 19, no, 0, 0, melee, melee_blade, piercing, spear, 45, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "bearer_gru_georgia_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Georgian_Medium_Halberds.tga",
+     "data\\ui\\units\\mercs\\#Prot_Georgian_Medium_Halberds.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v1036",
+  "units": [
+   {
+    "type": "Outremer Light Halberds",
+    "dict": "Prot_Outremer_Light_Halberds",
+    "soldier": "prot_peasants_jerusalem_halberd",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "12, 1, no, 0, 0, melee, melee_blade, piercing, axe, 105, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_jerusalem_crusader_states",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Outremer_Light_Halberds.tga",
+     "data\\ui\\units\\mercs\\#Prot_Outremer_Light_Halberds.tga"
+    ]
+   },
+   {
+    "type": "Castilian Light Halberds",
+    "dict": "Prot_Castilian_Light_Halberds",
+    "soldier": "prot_peasants_spain_halberd",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "12, 1, no, 0, 0, melee, melee_blade, piercing, axe, 105, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_castile_leon",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Castilian_Light_Halberds.tga",
+     "data\\ui\\units\\mercs\\#Prot_Castilian_Light_Halberds.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v1029",
+  "units": [
+   {
+    "type": "Khwarazmian Medium Horse",
+    "dict": "Prot_Khwarazmian_Medium_Horse",
+    "soldier": "prot_alan_aldary_mongols",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 8, no, 0, 0, melee, melee_blade, piercing, spear, 60, 1",
+    "sec": "11, 9, no, 0, 0, melee, melee_blade, piercing, sword, 15, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, can_formed_charge, knight, free_upkeep_unit, mercenary_unit",
+    "mount": "northern heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_khwarazm",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Khwarazmian_Medium_Horse.tga",
+     "data\\ui\\units\\mercs\\#Prot_Khwarazmian_Medium_Horse.tga"
+    ]
+   },
+   {
+    "type": "Kipchak Medium Horse",
+    "dict": "Prot_Kipchak_Medium_Horse",
+    "soldier": "prot_alan_aldary_cumans",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 8, no, 0, 0, melee, melee_blade, piercing, spear, 60, 1",
+    "sec": "11, 9, no, 0, 0, melee, melee_blade, piercing, sword, 15, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, can_formed_charge, knight, free_upkeep_unit, mercenary_unit",
+    "mount": "northern heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_kipchaks",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Kipchak_Medium_Horse.tga",
+     "data\\ui\\units\\mercs\\#Prot_Kipchak_Medium_Horse.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v1094",
+  "units": [
+   {
+    "type": "Castilian Mounted Archers",
+    "dict": "Prot_Castilian_Mounted_Archers",
+    "soldier": "prot_jinetes_ug8_spain",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 8, mounted_arquebus_bullet, 120, 15, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "11, 18, no, 0, 0, melee, melee_blade, piercing, spear, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "eorlingas horse",
+    "engine": "",
+    "officer": "flag_knightfit_castile_leon",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Castilian_Mounted_Archers.tga",
+     "data\\ui\\units\\mercs\\#Prot_Castilian_Mounted_Archers.tga"
+    ]
+   },
+   {
+    "type": "Portuguese Mounted Archers",
+    "dict": "Prot_Portuguese_Mounted_Archers",
+    "soldier": "prot_jinetes_ug8_ptgl",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 8, mounted_arquebus_bullet, 120, 15, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "11, 18, no, 0, 0, melee, melee_blade, piercing, spear, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "eorlingas horse",
+    "engine": "",
+    "officer": "flag_knightfit_portugal_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Portuguese_Mounted_Archers.tga",
+     "data\\ui\\units\\mercs\\#Prot_Portuguese_Mounted_Archers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v1084",
+  "units": [
+   {
+    "type": "Norse Light Swords",
+    "dict": "Prot_Norse_Light_Swords",
+    "soldier": "prot_hirdmenn_norway",
+    "category": "infantry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "12, 1, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_norway_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Norse_Light_Swords.tga",
+     "data\\ui\\units\\mercs\\#Prot_Norse_Light_Swords.tga"
+    ]
+   },
+   {
+    "type": "Norse Heavy Swords",
+    "dict": "Prot_Norse_Heavy_Swords",
+    "soldier": "prot_hirdmenn_norway",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "26, 20, no, 0, 0, melee, melee_blade, piercing, sword, 15, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, free_upkeep_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_norway_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Norse_Heavy_Swords.tga",
+     "data\\ui\\units\\mercs\\#Prot_Norse_Heavy_Swords.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v1087",
+  "units": [
+   {
+    "type": "Norse Heavy Horse",
+    "dict": "Prot_Norse_Heavy_Horse",
+    "soldier": "prot_svennen_norway",
+    "category": "cavalry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "18, 20, no, 0, 0, melee, melee_blade, piercing, spear, 75, 1",
+    "sec": "30, 23, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, can_formed_charge, knight, free_upkeep_unit, mercenary_unit",
+    "mount": "mailed horse2",
+    "engine": "",
+    "officer": "flag_knightfit_norway_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Norse_Heavy_Horse.tga",
+     "data\\ui\\units\\mercs\\#Prot_Norse_Heavy_Horse.tga"
+    ]
+   },
+   {
+    "type": "Norse Heavy Lancers",
+    "dict": "Prot_Norse_Heavy_Lancers",
+    "soldier": "prot_svennen_norway",
+    "category": "cavalry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "18, 20, no, 0, 0, melee, melee_blade, piercing, spear, 75, 1",
+    "sec": "30, 23, no, 0, 0, melee, melee_blade, piercing, sword, 30, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, can_formed_charge, knight, free_upkeep_unit, mercenary_unit",
+    "mount": "mailed horse2",
+    "engine": "",
+    "officer": "flag_knightfit_norway_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Norse_Heavy_Lancers.tga",
+     "data\\ui\\units\\mercs\\#Prot_Norse_Heavy_Lancers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v1124",
+  "units": [
+   {
+    "type": "Scottish Light Spears",
+    "dict": "Prot_Scottish_Light_Spears",
+    "soldier": "prot_highland_spearmen_scotland",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "4, 1, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_royal_banner_scotland",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Scottish_Light_Spears.tga",
+     "data\\ui\\units\\mercs\\#Prot_Scottish_Light_Spears.tga"
+    ]
+   },
+   {
+    "type": "Scottish Heavy Spears",
+    "dict": "Prot_Scottish_Heavy_Spears",
+    "soldier": "prot_highland_spearmen_scotland",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "23, 7, no, 0, 0, melee, melee_blade, piercing, spear, 60, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_royal_banner_scotland",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Prot_Scottish_Heavy_Spears.tga",
+     "data\\ui\\units\\mercs\\#Prot_Scottish_Heavy_Spears.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v1614",
+  "units": [
+   {
+    "type": "gun_eriador_cannon",
+    "dict": "gun_eriador_cannon",
+    "soldier": "gun_eriador_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "eriador",
+     "commonwealth"
+    ],
+    "pri": "25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1",
+    "sec": "65, 3, basilisk_shot, 425, 30, siege_missile, artillery_gunpowder, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes",
+    "mount": "",
+    "engine": "basilisk",
+    "officer": "banner_arnor",
+    "files": [
+     "data\\ui\\units\\eriador\\#gun_eriador_cannon.tga",
+     "data\\ui\\units\\commonwealth\\#gun_eriador_cannon.tga",
+     "data\\ui\\units\\mercs\\#gun_eriador_cannon.tga"
+    ]
+   },
+   {
+    "type": "gun_rohan_cannon",
+    "dict": "gun_rohan_cannon",
+    "soldier": "gun_rohan_crew",
+    "category": "siege",
+    "class": "missile",
+    "factions": [
+     "rohan",
+     "commonwealth"
+    ],
+    "pri": "25, 3, no, 0, 0, melee, melee_blade, piercing, sword, 70, 1",
+    "sec": "65, 3, basilisk_shot, 425, 30, siege_missile, artillery_gunpowder, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannon, artillery, mercenary_unit, stakes",
+    "mount": "",
+    "engine": "basilisk",
+    "officer": "banner_rohan",
+    "files": [
+     "data\\ui\\units\\rohan\\#gun_rohan_cannon.tga",
+     "data\\ui\\units\\commonwealth\\#gun_rohan_cannon.tga",
+     "data\\ui\\units\\mercs\\#gun_rohan_cannon.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v1924",
+  "units": [
+   {
+    "type": "tw_dawnguard_regiment",
+    "dict": "tw_dawnguard_regiment",
+    "soldier": "tw_dawnguard",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "31, 11, no, 0, 0, melee, melee_blade, piercing, sword, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 25, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, free_upkeep_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#tw_dawnguard_regiment.tga"
+    ]
+   },
+   {
+    "type": "ord_dawnguard_dism",
+    "dict": "Ord_dawnguard_dism",
+    "soldier": "tw_dawnguard",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "31, 11, no, 0, 0, melee, melee_blade, piercing, sword, 15, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, free_upkeep_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ord_dawnguard_dism.tga",
+     "data\\ui\\units\\mercs\\#Ord_dawnguard_dism.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v1925",
+  "units": [
+   {
+    "type": "tw_dawnguard_regiment_crossbowmen",
+    "dict": "tw_dawnguard_regiment_crossbowmen",
+    "soldier": "tw_dawnguard_cb",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "21, 11, steel_crossbow_bolt, 175, 34, missile, missile_mechanical, piercing, none, 25, 1",
+    "sec": "6, 2, no, 0, 0, melee, melee_blade, piercing, sword, 25, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, crossbow, free_upkeep_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#tw_dawnguard_regiment_crossbowmen.tga"
+    ]
+   },
+   {
+    "type": "ord_dawnguard_xbow",
+    "dict": "Ord_dawnguard_xbow",
+    "soldier": "tw_dawnguard_cb",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "21, 11, steel_crossbow_bolt, 175, 34, missile, missile_mechanical, piercing, none, 25, 1",
+    "sec": "6, 2, no, 0, 0, melee, melee_blade, piercing, sword, 25, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, crossbow, free_upkeep_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ord_dawnguard_xbow.tga",
+     "data\\ui\\units\\mercs\\#Ord_dawnguard_xbow.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v1933",
+  "units": [
+   {
+    "type": "tw_hunters_order_infantry",
+    "dict": "tw_hunters_order_infantry",
+    "soldier": "tw_renegade_infantry",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "25, 9, no, 0, 0, melee, melee_blade, piercing, sword, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 25, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, free_upkeep_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#tw_hunters_order_infantry.tga"
+    ]
+   },
+   {
+    "type": "ord_hunters_dism",
+    "dict": "Ord_hunters_dism",
+    "soldier": "tw_renegade_infantry",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "31, 11, no, 0, 0, melee, melee_blade, piercing, sword, 15, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, free_upkeep_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ord_hunters_dism.tga",
+     "data\\ui\\units\\mercs\\#Ord_hunters_dism.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v1929",
+  "units": [
+   {
+    "type": "tw_hunters_order_archers",
+    "dict": "tw_hunters_order_archers",
+    "soldier": "tw_renegade_archers",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "13, 9, composite_arrow, 165, 26, missile, missile_mechanical, piercing, none, 25, 1",
+    "sec": "5, 2, no, 0, 0, melee, melee_blade, piercing, sword, 25, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, hardy, extreme_range, free_upkeep_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#tw_hunters_order_archers.tga"
+    ]
+   },
+   {
+    "type": "ord_hunters_bow",
+    "dict": "Ord_hunters_bow",
+    "soldier": "tw_renegade_archers",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "17, 8, composite_arrow, 165, 26, missile, missile_mechanical, piercing, none, 25, 1",
+    "sec": "5, 2, no, 0, 0, melee, melee_blade, piercing, sword, 25, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, hardy, extreme_range, free_upkeep_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ord_hunters_bow.tga",
+     "data\\ui\\units\\mercs\\#Ord_hunters_bow.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v1930",
+  "units": [
+   {
+    "type": "tw_hunters_order_mounted_skirmishers",
+    "dict": "tw_hunters_order_mounted_skirmishers",
+    "soldier": "tw_renegade_cavalry_skirmisher",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "20, 3, cav_javelin, 70, 7, thrown, missile_mechanical, piercing, spear, 25, 1",
+    "sec": "8, 6, no, 0, 0, melee, melee_blade, piercing, sword, 25, 1",
+    "attr": "sea_faring, can_withdraw, hide_forest, free_upkeep_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#tw_hunters_order_mounted_skirmishers.tga"
+    ]
+   },
+   {
+    "type": "ord_hunters_lcav",
+    "dict": "Ord_hunters_lcav",
+    "soldier": "tw_renegade_cavalry_skirmisher",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "18, 37, cav_javelin, 70, 7, thrown, missile_mechanical, piercing, spear, 25, 1",
+    "sec": "8, 6, no, 0, 0, melee, melee_blade, piercing, sword, 25, 1",
+    "attr": "sea_faring, can_withdraw, hide_forest, free_upkeep_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ord_hunters_lcav.tga",
+     "data\\ui\\units\\mercs\\#Ord_hunters_lcav.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v1942",
+  "units": [
+   {
+    "type": "tw_oathkeepers",
+    "dict": "tw_oathkeepers",
+    "soldier": "tw_knights_of_the_rim",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "31, 11, no, 0, 0, melee, melee_blade, piercing, sword, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 25, 1",
+    "attr": "sea_faring, hardy, can_withdraw, druid, knight, free_upkeep_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#tw_oathkeepers.tga"
+    ]
+   },
+   {
+    "type": "ord_oathkeepers_dism",
+    "dict": "Ord_oathkeepers_dism",
+    "soldier": "tw_knights_of_the_rim",
+    "category": "infantry",
+    "class": "heavy",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "31, 11, no, 0, 0, melee, melee_blade, piercing, sword, 15, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, free_upkeep_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ord_oathkeepers_dism.tga",
+     "data\\ui\\units\\mercs\\#Ord_oathkeepers_dism.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v1729",
+  "units": [
+   {
+    "type": "Austrian Mounted Crossbows",
+    "dict": "Rg_Austrian_Mounted_Crossbows",
+    "soldier": "rg_tsar_mounted_crossbowmen_austria",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 8, mounted_arquebus_bullet, 120, 15, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "11, 18, no, 0, 0, melee, melee_blade, piercing, spear, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "rg medium horse lancer and ha austria",
+    "engine": "",
+    "officer": "flag_knightfit_austria_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Rg_Austrian_Mounted_Crossbows.tga",
+     "data\\ui\\units\\mercs\\#Rg_Austrian_Mounted_Crossbows.tga"
+    ]
+   },
+   {
+    "type": "Bavarian Mounted Crossbows",
+    "dict": "Rg_Bavarian_Mounted_Crossbows",
+    "soldier": "rg_tsar_mounted_crossbowmen_bavaria",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "14, 8, mounted_arquebus_bullet, 120, 15, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "11, 18, no, 0, 0, melee, melee_blade, piercing, spear, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "rg medium horse lancer and ha bavaria",
+    "engine": "",
+    "officer": "flag_knightfit_bavaria_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Rg_Bavarian_Mounted_Crossbows.tga",
+     "data\\ui\\units\\mercs\\#Rg_Bavarian_Mounted_Crossbows.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v1730",
+  "units": [
+   {
+    "type": "Austrian Heavy Crossbows",
+    "dict": "Rg_Austrian_Heavy_Crossbows",
+    "soldier": "rg_tsar_austrian_heavy_crossbowmen_austria",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "16, 9, steel_crossbow_bolt, 160, 25, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "28, 10, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, stakes",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_austria_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Rg_Austrian_Heavy_Crossbows.tga",
+     "data\\ui\\units\\mercs\\#Rg_Austrian_Heavy_Crossbows.tga"
+    ]
+   },
+   {
+    "type": "Bavarian Heavy Crossbows",
+    "dict": "Rg_Bavarian_Heavy_Crossbows",
+    "soldier": "rg_tsar_austrian_heavy_crossbowmen_bavaria",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "16, 9, steel_crossbow_bolt, 160, 25, missile, missile_mechanical, piercing, none, 0, 1",
+    "sec": "28, 10, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, stakes",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_bavaria_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Rg_Bavarian_Heavy_Crossbows.tga",
+     "data\\ui\\units\\mercs\\#Rg_Bavarian_Heavy_Crossbows.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v1814",
+  "units": [
+   {
+    "type": "Neapolitan Arquebusiers",
+    "dict": "Rg_Neapolitan_Arquebusiers",
+    "soldier": "rg_tsar_italian_arquebusiers_naples",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "14, 8, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_naples_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Rg_Neapolitan_Arquebusiers.tga",
+     "data\\ui\\units\\mercs\\#Rg_Neapolitan_Arquebusiers.tga"
+    ]
+   },
+   {
+    "type": "Papal Heavy Handgunners",
+    "dict": "Rg_Papal_Heavy_Handgunners",
+    "soldier": "rg_tsar_italian_arquebusiers_papal_states",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 0, musket_bullet, 150, 10, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "14, 6, no, 0, 0, melee, melee_blade, piercing, spear, 25, 1",
+    "attr": "sea_faring, hide_forest, can_withdraw, cannot_skirmish, gunpowder_unit, gunmen, stakes, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_papal_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Rg_Papal_Heavy_Handgunners.tga",
+     "data\\ui\\units\\mercs\\#Rg_Papal_Heavy_Handgunners.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v1962",
+  "units": [
+   {
+    "type": "Romanus Militia Legion Light Cavalry",
+    "dict": "legion_romanus_militia_lcav",
+    "soldier": "leg_watch_lcav_red",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "12, 6, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw",
+    "mount": "fast pony",
+    "engine": "",
+    "officer": "bearer_rc_romanus_2",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#legion_romanus_militia_lcav.tga"
+    ]
+   },
+   {
+    "type": "Romanus Professional Legion Light Cavalry",
+    "dict": "legion_romanus_professional_lcav",
+    "soldier": "leg_hastati_lcav_red",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "21, 13, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw",
+    "mount": "fast pony",
+    "engine": "",
+    "officer": "bearer_rc_romanus_2",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#legion_romanus_professional_lcav.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v1989",
+  "units": [
+   {
+    "type": "Britonus Militia Legion Light Cavalry",
+    "dict": "legion_britonus_militia_lcav",
+    "soldier": "leg_watch_lcav_green",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "9, 13, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw",
+    "mount": "fast pony",
+    "engine": "",
+    "officer": "bearer_rc_royal_banner_england",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#legion_britonus_militia_lcav.tga"
+    ]
+   },
+   {
+    "type": "Britonus Professional Legion Light Cavalry",
+    "dict": "legion_britonus_professional_lcav",
+    "soldier": "leg_hastati_lcav_green",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth"
+    ],
+    "pri": "16, 25, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw",
+    "mount": "fast pony",
+    "engine": "",
+    "officer": "bearer_rc_royal_banner_england",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#legion_britonus_professional_lcav.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2171",
+  "units": [
+   {
+    "type": "Castilian Line Musketeers",
+    "dict": "Ll_Castilian_Line_Musketeers",
+    "soldier": "ll_musketir_kmz_spain",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "14, 8, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_castile_leon",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Castilian_Line_Musketeers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Castilian_Line_Musketeers.tga"
+    ]
+   },
+   {
+    "type": "Tatar Line Musketeers",
+    "dict": "Ll_Tatar_Line_Musketeers",
+    "soldier": "ll_musketir_kmz_aztecs",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "14, 8, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "bearer_tat_tatars_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Tatar_Line_Musketeers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Tatar_Line_Musketeers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2105",
+  "units": [
+   {
+    "type": "Danish Mounted Pistoliers",
+    "dict": "Ll_Danish_Mounted_Pistoliers",
+    "soldier": "ll_finnish_hackapelittas",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, pistol_bullet, 70, 10, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "8, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "fast pony",
+    "engine": "",
+    "officer": "flag_knightfit_denmark",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Danish_Mounted_Pistoliers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Danish_Mounted_Pistoliers.tga"
+    ]
+   },
+   {
+    "type": "Norse Mounted Pistoliers",
+    "dict": "Ll_Norse_Mounted_Pistoliers",
+    "soldier": "ll_finnish_hackapelittas",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, pistol_bullet, 70, 10, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "8, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "fast pony",
+    "engine": "",
+    "officer": "flag_knightfit_norway_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Norse_Mounted_Pistoliers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Norse_Mounted_Pistoliers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2111",
+  "units": [
+   {
+    "type": "French Line Musketeers",
+    "dict": "Ll_French_Line_Musketeers",
+    "soldier": "ll_king_musketir_foot",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "14, 8, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_france_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_French_Line_Musketeers.tga",
+     "data\\ui\\units\\mercs\\#Ll_French_Line_Musketeers.tga"
+    ]
+   },
+   {
+    "type": "Toulousian Line Musketeers",
+    "dict": "Ll_Toulousian_Line_Musketeers",
+    "soldier": "ll_king_musketir_foot",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "14, 8, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_toulouse",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Toulousian_Line_Musketeers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Toulousian_Line_Musketeers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2112",
+  "units": [
+   {
+    "type": "French Line Pikemen",
+    "dict": "Ll_French_Line_Pikemen",
+    "soldier": "ll_king_musketir_pike",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "6, 1, no, 0, 0, melee, melee_blade, piercing, spear, 45, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, mercenary_unit, pike",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_france_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_French_Line_Pikemen.tga",
+     "data\\ui\\units\\mercs\\#Ll_French_Line_Pikemen.tga"
+    ]
+   },
+   {
+    "type": "Toulousian Line Pikemen",
+    "dict": "Ll_Toulousian_Line_Pikemen",
+    "soldier": "ll_king_musketir_pike",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "6, 1, no, 0, 0, melee, melee_blade, piercing, spear, 45, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, hide_forest, hardy, can_withdraw, mercenary_unit, pike",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_toulouse",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Toulousian_Line_Pikemen.tga",
+     "data\\ui\\units\\mercs\\#Ll_Toulousian_Line_Pikemen.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2113",
+  "units": [
+   {
+    "type": "French Mounted Arquebusiers",
+    "dict": "Ll_French_Mounted_Arquebusiers",
+    "soldier": "ll_king_musketir",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, mounted_arquebus_bullet, 120, 15, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "8, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_france_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_French_Mounted_Arquebusiers.tga",
+     "data\\ui\\units\\mercs\\#Ll_French_Mounted_Arquebusiers.tga"
+    ]
+   },
+   {
+    "type": "Toulousian Mounted Arquebusiers",
+    "dict": "Ll_Toulousian_Mounted_Arquebusiers",
+    "soldier": "ll_king_musketir",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, mounted_arquebus_bullet, 120, 15, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "8, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_toulouse",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Toulousian_Mounted_Arquebusiers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Toulousian_Mounted_Arquebusiers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2114",
+  "units": [
+   {
+    "type": "French Line Cavalry",
+    "dict": "Ll_French_Line_Cavalry",
+    "soldier": "ll_king_musketir_cav",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "9, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_france_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_French_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_French_Line_Cavalry.tga"
+    ]
+   },
+   {
+    "type": "Toulousian Line Cavalry",
+    "dict": "Ll_Toulousian_Line_Cavalry",
+    "soldier": "ll_king_musketir_cav",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "9, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_toulouse",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Toulousian_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_Toulousian_Line_Cavalry.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2147",
+  "units": [
+   {
+    "type": "Kievan Line Musketeers",
+    "dict": "Ll_Kievan_Line_Musketeers",
+    "soldier": "ll_kozak_peh",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "14, 8, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_kievan_rus_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Kievan_Line_Musketeers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Kievan_Line_Musketeers.tga"
+    ]
+   },
+   {
+    "type": "Kipchak Line Musketeers",
+    "dict": "Ll_Kipchak_Line_Musketeers",
+    "soldier": "ll_kozak_peh",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "14, 8, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_kipchaks",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Kipchak_Line_Musketeers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Kipchak_Line_Musketeers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2148",
+  "units": [
+   {
+    "type": "Kievan Line Spearmen",
+    "dict": "Ll_Kievan_Line_Spearmen",
+    "soldier": "ll_storozhs_foot",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "6, 1, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_kievan_rus_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Kievan_Line_Spearmen.tga",
+     "data\\ui\\units\\mercs\\#Ll_Kievan_Line_Spearmen.tga"
+    ]
+   },
+   {
+    "type": "Kipchak Line Spearmen",
+    "dict": "Ll_Kipchak_Line_Spearmen",
+    "soldier": "ll_storozhs_foot",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "6, 1, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "flag_knightfit_kipchaks",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Kipchak_Line_Spearmen.tga",
+     "data\\ui\\units\\mercs\\#Ll_Kipchak_Line_Spearmen.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2149",
+  "units": [
+   {
+    "type": "Kievan Mounted Pistoliers",
+    "dict": "Ll_Kievan_Mounted_Pistoliers",
+    "soldier": "ll_kozak_kon",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, pistol_bullet, 70, 10, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "8, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "fast pony",
+    "engine": "",
+    "officer": "flag_knightfit_kievan_rus_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Kievan_Mounted_Pistoliers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Kievan_Mounted_Pistoliers.tga"
+    ]
+   },
+   {
+    "type": "Kipchak Mounted Pistoliers",
+    "dict": "Ll_Kipchak_Mounted_Pistoliers",
+    "soldier": "ll_kozak_kon",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, pistol_bullet, 70, 10, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "8, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "fast pony",
+    "engine": "",
+    "officer": "flag_knightfit_kipchaks",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Kipchak_Mounted_Pistoliers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Kipchak_Mounted_Pistoliers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2150",
+  "units": [
+   {
+    "type": "Kievan Line Cavalry",
+    "dict": "Ll_Kievan_Line_Cavalry",
+    "soldier": "ll_lancer",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "9, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_kievan_rus_user",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Kievan_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_Kievan_Line_Cavalry.tga"
+    ]
+   },
+   {
+    "type": "Kipchak Line Cavalry",
+    "dict": "Ll_Kipchak_Line_Cavalry",
+    "soldier": "ll_lancer",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "9, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "flag_knightfit_kipchaks",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Kipchak_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_Kipchak_Line_Cavalry.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2179",
+  "units": [
+   {
+    "type": "Pskovian Line Musketeers",
+    "dict": "Ll_Pskovian_Line_Musketeers",
+    "soldier": "ll_pischalnik_new",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "14, 8, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "bearer_don_pskov",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Pskovian_Line_Musketeers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Pskovian_Line_Musketeers.tga"
+    ]
+   },
+   {
+    "type": "Vladimir Line Musketeers",
+    "dict": "Ll_Vladimir_Line_Musketeers",
+    "soldier": "ll_pischalnik_new",
+    "category": "infantry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 0, musket_bullet, 100, 6, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "14, 8, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, cannot_skirmish, gunmen, gunpowder_unit, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "bearer_don_vladimir",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Vladimir_Line_Musketeers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Vladimir_Line_Musketeers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2180",
+  "units": [
+   {
+    "type": "Pskovian Line Spearmen",
+    "dict": "Ll_Pskovian_Line_Spearmen",
+    "soldier": "ll_don_udal_foot",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "6, 1, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "bearer_don_pskov",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Pskovian_Line_Spearmen.tga",
+     "data\\ui\\units\\mercs\\#Ll_Pskovian_Line_Spearmen.tga"
+    ]
+   },
+   {
+    "type": "Vladimir Line Spearmen",
+    "dict": "Ll_Vladimir_Line_Spearmen",
+    "soldier": "ll_don_udal_foot",
+    "category": "infantry",
+    "class": "spearmen",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "6, 1, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "0, 0, no, 0, 0, no, melee_simple, blunt, none, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "",
+    "engine": "",
+    "officer": "bearer_don_vladimir",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Vladimir_Line_Spearmen.tga",
+     "data\\ui\\units\\mercs\\#Ll_Vladimir_Line_Spearmen.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2181",
+  "units": [
+   {
+    "type": "Pskovian Mounted Arquebusiers",
+    "dict": "Ll_Pskovian_Mounted_Arquebusiers",
+    "soldier": "ll_reiterk_new",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, mounted_arquebus_bullet, 120, 15, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "8, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "bearer_don_pskov",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Pskovian_Mounted_Arquebusiers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Pskovian_Mounted_Arquebusiers.tga"
+    ]
+   },
+   {
+    "type": "Vladimir Mounted Arquebusiers",
+    "dict": "Ll_Vladimir_Mounted_Arquebusiers",
+    "soldier": "ll_reiterk_new",
+    "category": "cavalry",
+    "class": "missile",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, mounted_arquebus_bullet, 120, 15, missile, missile_gunpowder, piercing, none, musket_shot_set, 0, 1",
+    "sec": "8, 7, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit, gunpowder_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "bearer_don_vladimir",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Vladimir_Mounted_Arquebusiers.tga",
+     "data\\ui\\units\\mercs\\#Ll_Vladimir_Mounted_Arquebusiers.tga"
+    ]
+   }
+  ]
+ },
+ {
+  "hash": "v2182",
+  "units": [
+   {
+    "type": "Pskovian Line Cavalry",
+    "dict": "Ll_Pskovian_Line_Cavalry",
+    "soldier": "ll_reiterp_new",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "9, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "bearer_don_pskov",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Pskovian_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_Pskovian_Line_Cavalry.tga"
+    ]
+   },
+   {
+    "type": "Vladimir Line Cavalry",
+    "dict": "Ll_Vladimir_Line_Cavalry",
+    "soldier": "ll_reiterp_new",
+    "category": "cavalry",
+    "class": "light",
+    "factions": [
+     "commonwealth",
+     "slave"
+    ],
+    "pri": "8, 7, no, 0, 0, melee, melee_simple, piercing, spear, 25, 1",
+    "sec": "9, 2, no, 0, 0, melee, melee_blade, piercing, sword, 0, 1",
+    "attr": "sea_faring, can_withdraw, mercenary_unit",
+    "mount": "heavy horse",
+    "engine": "",
+    "officer": "bearer_don_vladimir",
+    "files": [
+     "data\\ui\\units\\commonwealth\\#Ll_Vladimir_Line_Cavalry.tga",
+     "data\\ui\\units\\mercs\\#Ll_Vladimir_Line_Cavalry.tga"
+    ]
+   }
+  ]
+ }
+]

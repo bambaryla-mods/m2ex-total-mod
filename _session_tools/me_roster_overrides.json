@@ -1,0 +1,154 @@
+{
+ "_doc": "User decisions on docs/ME_ROSTER_PROPOSAL.md; me_roster_proposal.py applies them before its own pairing. ss: per faction, SS6.3 display name -> {replace: DaC EDU type} | {keep: reason} | {top_upgrade: DaC EDU type} (keeps its own replace/keep too). keep_everywhere: SS6.3 display names never touched. dac_new: per faction, DaC EDU types (or regex with re:) forced to 'add as new'. clone_factions: factions whose Replace lines are built as CLONES (old unit kept, a copy on the DaC model added). exclude_dac: regex (on DaC name + type, lowercase, accents stripped) -> reason, dropped everywhere. dac_to_faction: regex -> SS6.3 faction whose section gets the DaC unit. ss_to_faction: SS6.3 display name -> faction section it is listed under. ss.<fac>.<unit>: clone_from_ss = the clone uses that SS6.3 unit's model; merge_into = this unit folds into that one. rename: regex -> replacement on display names (scope all or one faction). full_replace: factions whose SS6.3 units are ALL dropped and the whole DaC roster comes in. ownership_drop: SS6.3 unit -> factions that lose it. drop_ss_everywhere: SS6.3 units removed from every faction. delete_ss_units: SS6.3 EDU types to delete at build (ownerless leftovers). dac_owner: DaC EDU type -> the only SS6.3 faction that gets it as a NEW unit (model reuse elsewhere is still allowed).",
+ "keep_everywhere": {
+  "Númerrámar": "ship unit, don't change",
+  "Palarran": "ship unit, don't change",
+  "Alcarondas": "ship unit, don't change"
+ },
+ "ss": {
+  "gondor": {
+   "Citadel Guard Archers": {
+    "replace": "The White Company"
+   },
+   "Lebennin Spearmen": {
+    "keep": "user: Lebennin stays as is"
+   },
+   "Lebennin Archers": {
+    "keep": "user: Lebennin stays as is"
+   },
+   "Lebennin Swordsmen": {
+    "keep": "user: Lebennin stays as is"
+   },
+   "Pelargir Marines": {
+    "keep": "user: stays as is"
+   },
+   "Gondor Infantry": {
+    "top_upgrade": "Anorien Defenders"
+   },
+   "Riders of Lossarnach": {
+    "keep": "user: other Lossarnach units stay unreplaced"
+   },
+   "Axeguards of Lossarnach": {
+    "keep": "user: other Lossarnach units stay unreplaced"
+   },
+   "Lossarnach Nobles": {
+    "keep": "user: other Lossarnach units stay unreplaced"
+   },
+   "Axemen of Lossarnach": {
+    "replace": "Lossarnach Axemen"
+   },
+   "Gondor Guardsmen": {
+    "replace": "Territorial Guardsmen"
+   },
+   "Boromir's regiment": {
+    "keep": "user: stays separate"
+   }
+  },
+  "arnor": {
+   "Arnorian Heavy Archers": {
+    "clone_from_ss": "Sindar Hunters"
+   },
+   "Arnor Infantry": {
+    "clone_from_ss": "Eneidain Swords"
+   },
+   "Sindar Hunters": {
+    "merge_into": "Arnorian Heavy Archers"
+   },
+   "Eneidain Swords": {
+    "merge_into": "Arnor Infantry"
+   }
+  },
+  "eriador": {
+   "Ranger Volunteers": {
+    "replace": "Eriador Marksmen"
+   }
+  }
+ },
+ "dac_new": {
+  "gondor": [
+   "Riders of the Green Hills",
+   "re:^Boromir",
+   "Lamedon Champions"
+  ]
+ },
+ "clone_factions": {
+  "arnor": "user 2026-11-24: don't replace; clone each SS6.3 unit with the new model so both show side by side for comparison"
+ },
+ "exclude_dac": {
+  "hobbit|shirriff|bandobras|halfling": "user: no hobbits",
+  "eagle": "user: no eagles / creatures of that kind",
+  "skin-?changer|shapeshifter|beorning bear|bear warrior": "user: bear models look ridiculous",
+  "^tharbad thieves|thieves of tharbad": "user: stupid unit",
+  "\\bents?\\b|ent catapult|huorn|onodrim": "user: no ents",
+  "^darkblades": "user: checked in game, ignore (our Angmar already has it)",
+  "barrow.?wight": "user: Rhudaur drops the Barrow-wights",
+  "^khazad-dum guardians": "Claude call 2026-11-24 (user undecided): Lacon-Um keeps its own Khazad-dum Guardians; no second unit of that name"
+ },
+ "dac_to_faction": {
+  "^sworn ": "arnor"
+ },
+ "ss_to_faction": {
+  "Eneidain Swords": "arnor",
+  "Sindar Hunters": "arnor",
+  "Ranger Volunteers": "eriador"
+ },
+ "rename": [
+  {
+   "pattern": "D[uú]nedain",
+   "to": "Eneidain",
+   "scope": "all",
+   "note": "user: every Dunedain reference becomes Eneidain"
+  },
+  {
+   "pattern": "\\b(Avari|Elvellyn)\\b",
+   "to": "Moriquendi",
+   "scope": "thorns",
+   "note": "user: Moriquendi, Elvellyn and Avari units are all Moriquendi; their descriptions must say they are neither really Northmen nor Elves"
+  }
+ ],
+ "full_replace": {
+  "ondonti": "user 2026-11-24: Ondonti fully replaced by the DaC Gundabad roster; all mixed/human units dropped; pure orcs"
+ },
+ "ownership_drop": {
+  "Ranger Volunteers": [
+   "arnor"
+  ]
+ },
+ "drop_ss_everywhere": {
+  "Hillmen": "user: dropped from the mod entirely",
+  "Rhudaur Scouts": "user: dropped from the mod entirely"
+ },
+ "spawn_only": {
+  "dac": "drop",
+  "ss": "keep",
+  "note": "user 2026-11-24: not reviewed; DaC general/bodyguard units are not imported, SS6.3 spawn-only units stay as they are (generals and scripts need them)"
+ },
+ "delete_ss_units": {
+  "Rhudaur Swords": "user 2026-11-24: ownerless leftover human halves of the Ondonti mixed Hosts",
+  "Rhudaur Nobles": "user 2026-11-24: ownerless leftover human halves of the Ondonti mixed Hosts",
+  "Axemen of Rhudaur": "user 2026-11-24: ownerless leftover human halves of the Ondonti mixed Hosts",
+  "Rhudaur Archers": "user 2026-11-24: ownerless leftover human halves of the Ondonti mixed Hosts",
+  "Rhudaur Pikemen": "user 2026-11-24: ownerless leftover human halves of the Ondonti mixed Hosts",
+  "Beorning Riders": "user 2026-11-24: Lacon-Um Anduin units deleted; Anduin Vale uses the DaC versions",
+  "Beorning Warriors": "user 2026-11-24: Lacon-Um Anduin units deleted; Anduin Vale uses the DaC versions",
+  "Woodland Sentinels": "user 2026-11-24: Lacon-Um Anduin units deleted; Anduin Vale uses the DaC versions"
+ },
+ "dac_owner": {
+  "Farrhun Mercenaries": "rhun",
+  "Dunedain Scouts": "arnor",
+  "Eregion Smiths": "noldor",
+  "Mountain-Orc Hunters": "ondonti",
+  "Snaga Stalkers": "ondonti",
+  "Cave Troll Drummers": "ondonti",
+  "Raider Warband": "ondonti",
+  "Raider Skirmishers": "ondonti",
+  "Warg Marauders": "ondonti",
+  "Trolls": "goblins",
+  "Khazad War-Goat Spearguard": "laconum",
+  "King's Mounted Hammerguard": "norgebor",
+  "Blacklock Engineers": "norgebor",
+  "Dragonslayers": "laconum",
+  "Eotheod Horsemen": "anduin",
+  "Beorning Axemen": "anduin"
+ }
+}

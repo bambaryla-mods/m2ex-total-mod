@@ -1,0 +1,207 @@
+{
+ "new": [
+  {
+   "sett": "Kursk",
+   "prov": "Kursk_Province",
+   "disp": "Kursk",
+   "kind": "town",
+   "port": false,
+   "owner": "undead",
+   "pop": 500,
+   "centre": [
+    682.7758501185758,
+    142.0525055362046
+   ],
+   "rad": 4.5,
+   "_seed": [
+    142,
+    682
+   ],
+   "colour": [
+    55,
+    91,
+    215
+   ],
+   "seed": [
+    682,
+    142
+   ],
+   "main_donor": [
+    255,
+    198,
+    198
+   ],
+   "tiles": 1529
+  },
+  {
+   "sett": "Yelets",
+   "prov": "Yelets_Province",
+   "disp": "Yelets",
+   "kind": "town",
+   "port": false,
+   "owner": "undead",
+   "pop": 500,
+   "centre": [
+    721.0251589866875,
+    144.5673627552061
+   ],
+   "rad": 5,
+   "_seed": [
+    144,
+    721
+   ],
+   "colour": [
+    220,
+    141,
+    201
+   ],
+   "seed": [
+    721,
+    144
+   ],
+   "main_donor": [
+    177,
+    58,
+    83
+   ],
+   "tiles": 1928
+  },
+  {
+   "sett": "Poltava",
+   "prov": "Poltava_Province",
+   "disp": "Poltava",
+   "kind": "town",
+   "port": false,
+   "owner": "undead",
+   "pop": 500,
+   "centre": [
+    694.9284056079057,
+    176.2802203292573
+   ],
+   "rad": 5.5,
+   "_seed": [
+    176,
+    694
+   ],
+   "colour": [
+    96,
+    109,
+    77
+   ],
+   "seed": [
+    694,
+    176
+   ],
+   "main_donor": [
+    13,
+    38,
+    109
+   ],
+   "tiles": 1743
+  },
+  {
+   "sett": "Izium",
+   "prov": "Izium_Province",
+   "disp": "Izium",
+   "kind": "town",
+   "port": false,
+   "owner": "undead",
+   "pop": 500,
+   "centre": [
+    735.5945926747504,
+    180.1383896867459
+   ],
+   "rad": 6,
+   "_seed": [
+    180,
+    735
+   ],
+   "colour": [
+    224,
+    71,
+    70
+   ],
+   "seed": [
+    735,
+    180
+   ],
+   "main_donor": [
+    177,
+    170,
+    58
+   ],
+   "tiles": 2417
+  },
+  {
+   "sett": "Maghas",
+   "prov": "Maghas_Province",
+   "disp": "Alania",
+   "kind": "town",
+   "port": false,
+   "owner": "undead",
+   "pop": 500,
+   "centre": [
+    783.8425704044062,
+    246.58940939220068
+   ],
+   "rad": 5,
+   "_seed": [
+    246,
+    783
+   ],
+   "colour": [
+    126,
+    146,
+    208
+   ],
+   "seed": [
+    783,
+    246
+   ],
+   "main_donor": [
+    177,
+    170,
+    58
+   ],
+   "tiles": 1935
+  },
+  {
+   "sett": "Hormuz",
+   "prov": "Hormuz_Province",
+   "disp": "Moghistan",
+   "kind": "town",
+   "port": true,
+   "take_ports": true,
+   "owner": "undead",
+   "pop": 500,
+   "centre": [
+    970.0,
+    492.0
+   ],
+   "rad": 6.0,
+   "_seed": [
+    491,
+    969
+   ],
+   "colour": [
+    89,
+    223,
+    179
+   ],
+   "seed": [
+    969,
+    491
+   ],
+   "main_donor": [
+    80,
+    85,
+    24
+   ],
+   "tiles": 2665,
+   "port_tile": [
+    975,
+    496
+   ]
+  }
+ ]
+}

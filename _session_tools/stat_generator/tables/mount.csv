@@ -1,0 +1,11 @@
+value,attack,charge,armour,skill,morale,missile,note
+none,0,0,0,0,0,0,
+light,0,0,0,-2,1,0,ponies and light horses
+horse,0,1,0,-2,1,0,
+heavy,0,2,0,-2,2,0,heavy / mailed horse
+barded,0,3,0,-2,2,0,barded / armoured horse (vanilla best knights charge 8)
+warg,1,3,0,-1,1,0,
+boar,0,4,0,-1,1,0,
+camel,0,1,0,-2,1,0,
+goat,0,1,0,-1,1,0,
+beast,1,5,2,-1,2,0,chariots / elephants / spiders; armour = the animal's own (written to the mount armour line, not the crew)

@@ -1,0 +1,95 @@
+value,attack,charge,armour,skill,morale,missile,like,discipline,speed,hp,note
+Snaga,2,1,0,-1,0,-1,,,,,orc ladder: beastmen level (numerous; the slave tag makes them weak); men in override.csv
+Goblins,-1,0,0,0,-1,0,,,1.1,,normal orcs but weaker and faster
+Uruks,1,-1,0,2,1,1,,,,,orc ladder: bigger and badder = eneidain level (orc base = northmen level); men in override.csv
+Pale Orcs,,,,,,,Uruks,,,,bigger and badder
+Snow Orcs,,,,,,,Uruks,,,,bigger and badder
+Rath,,,,,,,Uruks,,,,bigger and badder (huge Scros)
+Black Uruks,,,,,,,Uruks,,,,bigger and badder
+Yrch,2,-1,0,3,1,1,,,,,orc ladder: Commonwealth level = eneidain stats with northmen numbers (the orc species men)
+Orsimer,,,,,,,Yrch,disciplined,,,the disciplined variant of the Yrch (CW orc refugees)
+Tanarukk,2,0,1,2,3,0,,,,,orc ladder: hell level (monster orcs); men in override.csv
+Orc-Men,-1,0,0,0,-1,0,,,,,trash peasants
+Cursed Followers,1,1,0,0,1,0,,,,,minor demons on their way to become Cursed Lords
+Cursed Lords,1,1,0,1,1,0,,,,,
+Daemon,3,2,1,0,3,0,,,,,
+Devils,2,1,1,1,2,0,,,,,
+Altishar,0,1,-1,0,0,0,,,1.1,,steppe dwarves: mobile and lighter
+Automatons,1,0,0,3,0,0,,,,2,magic and machine: few (override.csv) but devastating; lock_morale kept from the unit file
+Duergar,1,0,1,0,0,0,,,,,technology dwarves: better armour and sharper blades, no more skill; few (override.csv)
+Lacon-Um,0,0,1,0,2,0,,disciplined,,,hold the line
+Norgebor,1,1,0,0,0,0,,,1.05,,brutal and mobile
+Svartalfar,2,0,0,0,2,0,,,0.95,,high damage and morale, slow
+Harad,,,,,,,Rohan,,,,basically Rohan
+Variags,0,0,0,0,0,1,,,1.05,,mobile and ranged
+Balchoth,-1,0,0,0,-1,0,,,,,trash tribesmen
+Rhun,0,0,1,0,2,0,,disciplined,,,the Gondor of the east
+Big Dudes,5,3,2,-1,3,0,,,,,Harad troll-men
+Elven Thralls,-3,0,0,-3,3,0,,disciplined,,,mind-broken elves: militia damage and skill (cancels the elf lean)
+Elves,,,,,,,school,,,,CW elves: natives plain; refugees take their recruit school's row
+Galadhrim,-1,0,0,0,-2,1,,,,,least warlike: keep their distance and break sooner
+Moriquendi,,,,,,,lindon,,,,Lindon level (copies the lindon override's leans)
+Eldar,1,0,0,1,1,1,,,,,
+Dol Amroth,1,0,0,0,1,0,,,,,noble-adjacent; cavalry charge in speciality.csv
+Arnor,0,0,0,0,0,1,,,,,mobile and ranged; flankers in speciality.csv; men in override.csv
+Blackroot Vale,0,0,-1,2,0,0,,,,,more skill, less armour
+Ithilien,0,0,-1,2,0,0,,,,,more skill, less armour
+Lamedon,2,0,0,-1,0,0,,impetuous,,,brutal and less disciplined
+Lebennin,0,0,1,0,0,0,,disciplined,,,more discipline and better gear
+Lossarnach,0,0,1,0,0,0,,low,,,less discipline and better gear
+Pinnath Gelin,0,0,-1,0,0,0,,,1.1,,faster and less armoured
+Rhudaur,,,,,,,Lamedon,,,,like Lamedon with northmen numbers (override.csv)
+Burgher,,,,,,,,,,,vanilla-like: no speciality
+British,0,0,0,0,1,1,,,,,
+Cascadian,,,,,,,Roman,,,,freed by the CW: the Romanus way of war
+Commonwealth,0,0,0,0,-1,0,,,,,volunteers and levies: basic gear thrown into battle
+Knightly Orders,1,0,0,1,2,0,,,,,
+Polish,0,1,0,0,1,0,,,,,
+Roman,0,0,0,1,1,0,,disciplined,,,
+Yrch Stomper,0,0,1,0,0,0,,,,,
+Albanian,,,,,,,Polish,,,,
+Almohadi,,,,,,,Polish,,,,
+Bosnian,,,,,,,Polish,,,,
+Bulgarian,,,,,,,Polish,,,,
+Cilician,,,,,,,Polish,,,,
+Croatian,,,,,,,Polish,,,,
+French,,,,,,,Polish,,,,
+Georgian,,,,,,,Polish,,,,
+Karamanid,,,,,,,Polish,,,,
+Romanian,,,,,,,Polish,,,,
+Serbian,,,,,,,Polish,,,,
+Toulousian,,,,,,,Polish,,,,
+Vlach,,,,,,,Polish,,,,
+Volga Bulgar,,,,,,,Polish,,,,
+Byzantine,,,,,,,Roman,,,,
+Castilian,,,,,,,Roman,,,,
+Florentine,,,,,,,Roman,,,,
+Genoese,,,,,,,Roman,,,,
+Khwarazmian,,,,,,,Roman,,,,
+Milanese,,,,,,,Roman,,,,
+Neapolitan,,,,,,,Roman,,,,
+Papal,,,,,,,Roman,,,,
+Portuguese,,,,,,,Roman,,,,
+Sicilian,,,,,,,Roman,,,,
+Venetian,,,,,,,Roman,,,,
+Aragonese,,,,,,,Burgher,,,,
+Austrian,,,,,,,Burgher,,,,
+Bavarian,,,,,,,Burgher,,,,
+Kipchak,,,,,,,Burgher,,,,
+Danish,,,,,,,British,,,,
+English,,,,,,,British,,,,
+Norse,,,,,,,British,,,,
+Scottish,,,,,,,British,,,,
+Imperial,0,0,0,1,1,1,,disciplined,,,Roman + British hybrid
+Imperium,0,0,0,1,1,1,,disciplined,,,Roman + British hybrid
+Beornings,1,-1,0,2,1,1,,,,,eneidain level (= eneidain minus northmen); men in override.csv
+Éothéod,,,,,,,Rohan,,,,
+Dale,0,0,0,0,0,1,,,,,bows; light cavalry in speciality.csv
+Dunland,1,0,0,-1,0,0,,impetuous,,,the reckless charge
+Enedwaith,0,0,0,2,0,0,,normal,,,the Dunland professionals: they know how to fight
+Cardolan,1,0,0,0,2,0,,,,,nobles
+Rohan,0,2,0,0,1,0,,,,,very horse-y; cavalry attack in speciality.csv
+Draugr,2,0,0,0,0,0,,,,,great weapons (armour is in the tags)
+Tomb,1,0,0,0,0,0,,,,,good weapons
+Undead,-1,0,0,0,0,0,,,,,bad weapons
+Wreck,-1,0,0,0,0,0,,,,,bad weapons; slow as today

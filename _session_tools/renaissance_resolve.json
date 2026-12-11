@@ -1,0 +1,7780 @@
+[
+ {
+  "nation": "bohemia",
+  "disp": "Hussites",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [
+   "no unit_info card"
+  ],
+  "type": "Hussites",
+  "dict": "Hussites",
+  "category": "infantry",
+  "class": "missile",
+  "model": "Hussites",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "slave",
+  "ug_models": "Hussites",
+  "engine": null,
+  "models": [
+   {
+    "name": "Hussites",
+    "texfacs": [
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\slave\\#Hussites.tga",
+   null
+  ]
+ },
+ {
+  "nation": "bohemia",
+  "disp": "Hussite Pavise Gunners",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "projectile elite_early_arquebus_bullet not in SS6.3"
+  ],
+  "type": "Hussite Pavise Handgunners",
+  "dict": "Hussite_Pavise_Handgunners",
+  "category": "infantry",
+  "class": "skirmish",
+  "model": "hussite_pavise_handgunners",
+  "men": "60",
+  "officers": [
+   "hussite_officer",
+   "hussite_flag"
+  ],
+  "mount": null,
+  "ownership": "hungary, moldova, austria, bavaria, bohemia, slave",
+  "ug_models": "hussite_pavise_handgunners",
+  "engine": null,
+  "models": [
+   {
+    "name": "hussite_pavise_handgunners",
+    "texfacs": [
+     "merc",
+     "slave",
+     "hungary",
+     "moldova",
+     "austria",
+     "bavaria",
+     "bohemia"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Hussite_Pavise_Handgunners.tga",
+   "ui\\unit_info\\merc\\Hussite_Pavise_Handgunners_info.tga"
+  ]
+ },
+ {
+  "nation": "bohemia",
+  "disp": "Hussite Pavise Crossbowmen",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Hussite Pavise Crossbowmen",
+  "dict": "Hussite_Pavise_Crossbowmen",
+  "category": "infantry",
+  "class": "skirmish",
+  "model": "hussite_pavise_crossbowmen",
+  "men": "60",
+  "officers": [
+   "hussite_officer",
+   "hussite_flag"
+  ],
+  "mount": null,
+  "ownership": "hungary, moldova, austria, bavaria, bohemia, slave",
+  "ug_models": "hussite_pavise_crossbowmen",
+  "engine": null,
+  "models": [
+   {
+    "name": "hussite_pavise_crossbowmen",
+    "texfacs": [
+     "merc",
+     "slave",
+     "hungary",
+     "moldova",
+     "austria",
+     "bavaria",
+     "bohemia"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Hussite_Pavise_Crossbowmen.tga",
+   "ui\\unit_info\\merc\\Hussite_Pavise_Crossbowmen_info.tga"
+  ]
+ },
+ {
+  "nation": "hungary",
+  "disp": "Hussar Lancers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "mount 'medium horse lancer and ha' not in SS6.3 descr_mount"
+  ],
+  "type": "Hungarian Hussars",
+  "dict": "Hungarian_Hussars",
+  "category": "cavalry",
+  "class": "light",
+  "model": "hungarian_hussars",
+  "men": "24",
+  "officers": [
+   "northern_officer",
+   "northern_flag"
+  ],
+  "mount": "medium horse lancer and ha",
+  "ownership": "hungary, croatia, slave",
+  "ug_models": "hungarian_hussars",
+  "engine": null,
+  "models": [
+   {
+    "name": "hungarian_hussars",
+    "texfacs": [
+     "croatia",
+     "hungary",
+     "bohemia",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\croatia\\#Hungarian_Hussars.tga",
+   "ui\\unit_info\\hungary\\Hungarian_Hussars_info.tga"
+  ]
+ },
+ {
+  "nation": "hungary",
+  "disp": "Vitezi Heavy Horse Archers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "mount 'heavy horse lancer' not in SS6.3 descr_mount",
+   "projectile average_mounted_missile_composite_arrow not in SS6.3"
+  ],
+  "type": "Serbian Heavy Horse Archers",
+  "dict": "Serbian_Heavy_Horse_Archers",
+  "category": "cavalry",
+  "class": "missile",
+  "model": "serbian_heavy_horse_archers",
+  "men": "32",
+  "officers": [
+   "serbian_senior_officer_mounted",
+   "serbian_flag_mounted"
+  ],
+  "mount": "heavy horse lancer",
+  "ownership": "serbia, shadow_serbia, slave",
+  "ug_models": "serbian_heavy_horse_archers, serbian_heavy_horse_archers_ug1, serbian_heavy_horse_archers_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "serbian_heavy_horse_archers",
+    "texfacs": [
+     "serbia",
+     "shadow_serbia",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "serbian_heavy_horse_archers_ug1",
+    "texfacs": [
+     "serbia",
+     "shadow_serbia",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "serbian_heavy_horse_archers_ug1",
+    "texfacs": [
+     "serbia",
+     "shadow_serbia",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\serbia\\#Serbian_Heavy_Horse_Archers.tga",
+   "ui\\unit_info\\serbia\\Serbian_Heavy_Horse_Archers_info.tga"
+  ]
+ },
+ {
+  "nation": "hungary",
+  "disp": "Hajduks",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "projectile superior_heavy_crossbow_bolt not in SS6.3"
+  ],
+  "type": "Hajduks",
+  "dict": "Hajduks",
+  "category": "infantry",
+  "class": "skirmish",
+  "model": "hajduks",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "croatia, serbia, bosnia, ragusa, bulgaria, wallachia, moldova, albania, slave",
+  "ug_models": "hajduks",
+  "engine": null,
+  "models": [
+   {
+    "name": "hajduks",
+    "texfacs": [
+     "merc",
+     "slave",
+     "croatia",
+     "serbia",
+     "bosnia",
+     "ragusa",
+     "bulgaria",
+     "wallachia",
+     "moldova",
+     "albania"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Hajduks.tga",
+   "ui\\unit_info\\merc\\Hajduks_info.tga"
+  ]
+ },
+ {
+  "nation": "romania",
+  "disp": "Calarasi Horse Archers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "mount 'medium horse lancer and ha' not in SS6.3 descr_mount",
+   "projectile superior_mounted_composite_arrow not in SS6.3"
+  ],
+  "type": "moldova Calarasi Horse Archers",
+  "dict": "moldova_Calarasi_Horse_Archers",
+  "category": "cavalry",
+  "class": "skirmish",
+  "model": "moldova_calarasi_horse_archers",
+  "men": "32",
+  "officers": [
+   "romanian_officer",
+   "romanian_flag"
+  ],
+  "mount": "medium horse lancer and ha",
+  "ownership": "moldova, slave",
+  "ug_models": "moldova_calarasi_horse_archers, wallachia_calarasi_horse_archers_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "moldova_calarasi_horse_archers",
+    "texfacs": [
+     "moldova",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "wallachia_calarasi_horse_archers_ug1",
+    "texfacs": [
+     "wallachia",
+     "moldova",
+     "hungary",
+     "bohemia",
+     "serbia",
+     "shadow_serbia",
+     "bulgaria",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\moldova\\#moldova_Calarasi_Horse_Archers.tga",
+   "ui\\unit_info\\moldova\\moldova_Calarasi_Horse_Archers_info.tga"
+  ]
+ },
+ {
+  "nation": "romania",
+  "disp": "Boieri Noble Cavalry",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "mount 'heavy horse lancer' not in SS6.3 descr_mount"
+  ],
+  "type": "Boieri",
+  "dict": "Boieri",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "boieri_ug0",
+  "men": "24",
+  "officers": [
+   "romanian_officer",
+   "romanian_flag"
+  ],
+  "mount": "heavy horse lancer",
+  "ownership": "wallachia, moldova, slave",
+  "ug_models": "boieri_ug0, boieri_ug1, boieri_ug1, boieri_ug2",
+  "engine": null,
+  "models": [
+   {
+    "name": "boieri_ug0",
+    "texfacs": [
+     "wallachia",
+     "moldova",
+     "slave",
+     "tatars"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "boieri_ug1",
+    "texfacs": [
+     "wallachia",
+     "moldova",
+     "slave",
+     "tatars"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "boieri_ug1",
+    "texfacs": [
+     "wallachia",
+     "moldova",
+     "slave",
+     "tatars"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "boieri_ug2",
+    "texfacs": [
+     "wallachia",
+     "moldova",
+     "slave",
+     "tatars"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\moldova\\#Boieri.tga",
+   "ui\\unit_info\\moldova\\Boieri_info.tga"
+  ]
+ },
+ {
+  "nation": "romania",
+  "disp": "Plaiesi Archers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Plaiesi Archers",
+  "dict": "Plaiesi_Archers",
+  "category": "infantry",
+  "class": "skirmish",
+  "model": "plaiesi_archers",
+  "men": "60",
+  "officers": [
+   "romanian_officer",
+   "romanian_flag"
+  ],
+  "mount": null,
+  "ownership": "all, hungary, croatia, bosnia, ragusa, serbia, shadow_serbia, albania, bulgaria, moldova, tatars, byzantium, kantakouzenos, achaia, rhodes, ottoman, aydin, karaman, venice, milan, genoa, florence, papal_states, naples, trinacria, bohemia, austria, bavaria, switzerland, timurids",
+  "ug_models": "plaiesi_archers",
+  "engine": null,
+  "models": [
+   {
+    "name": "plaiesi_archers",
+    "texfacs": [
+     "merc",
+     "slave",
+     "hungary",
+     "croatia",
+     "bosnia",
+     "ragusa",
+     "serbia",
+     "shadow_serbia",
+     "albania",
+     "bulgaria",
+     "moldova",
+     "tatars",
+     "byzantium",
+     "kantakouzenos",
+     "achaia",
+     "rhodes",
+     "ottoman",
+     "aydin",
+     "karaman",
+     "venice",
+     "milan",
+     "genoa",
+     "florence",
+     "papal_states",
+     "naples",
+     "trinacria",
+     "bohemia",
+     "austria",
+     "bavaria",
+     "switzerland",
+     "timurids"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Plaiesi_Archers.tga",
+   "ui\\unit_info\\merc\\Plaiesi_Archers_info.tga"
+  ]
+ },
+ {
+  "nation": "poland",
+  "disp": "Greater Poland Guard",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Greater Poland Guard",
+  "dict": "greater_poland_guard",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "greater_poland_guard",
+  "men": "32",
+  "officers": [],
+  "mount": "barded horse",
+  "ownership": "portugal, sicily, slave",
+  "ug_models": "greater_poland_guard, greater_poland_guard_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "greater_poland_guard",
+    "texfacs": [
+     "portugal",
+     "sicily",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "greater_poland_guard_ug1",
+    "texfacs": [
+     "portugal",
+     "sicily",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\portugal\\#greater_poland_guard.tga",
+   "ui\\unit_info\\merc\\greater_poland_guard_info.tga"
+  ]
+ },
+ {
+  "nation": "poland",
+  "disp": "Silesian Mailed Swordsmen",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Silesian Mailed Swordsmen",
+  "dict": "silesian_mailed_swordsmen",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "silesian_mailed_swordsmen",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "venice, byzantium, slave",
+  "ug_models": "silesian_mailed_swordsmen, silesian_mailed_swordsmen_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "silesian_mailed_swordsmen",
+    "texfacs": [
+     "venice",
+     "byzantium",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "silesian_mailed_swordsmen_ug1",
+    "texfacs": [
+     "venice",
+     "byzantium",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\byzantium\\#silesian_mailed_swordsmen.tga",
+   "ui\\unit_info\\byzantium\\silesian_mailed_swordsmen_info.tga"
+  ]
+ },
+ {
+  "nation": "poland",
+  "disp": "Czersk Guard",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Czersk Guard",
+  "dict": "czersk_guard",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "czersk_guard",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "scotland",
+  "ug_models": "czersk_guard, czersk_guard_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "czersk_guard",
+    "texfacs": [
+     "scotland"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "czersk_guard_ug1",
+    "texfacs": [
+     "scotland"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\scotland\\#czersk_guard.tga",
+   "ui\\unit_info\\scotland\\czersk_guard_info.tga"
+  ]
+ },
+ {
+  "nation": "lithuania",
+  "disp": "Bajorija",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Szlachta",
+  "dict": "Szlachta",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "Szlachta",
+  "men": "32",
+  "officers": [],
+  "mount": "barded horse",
+  "ownership": "lithuania",
+  "ug_models": "Szlachta, Szlachta_ug1, Szlachta_ug2",
+  "engine": null,
+  "models": [
+   {
+    "name": "Szlachta",
+    "texfacs": [
+     "lithuania"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Szlachta_ug1",
+    "texfacs": [
+     "lithuania"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Szlachta_ug2",
+    "texfacs": [
+     "lithuania"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\lithuania\\#Szlachta.tga",
+   "ui\\unit_info\\lithuania\\Szlachta_info.tga"
+  ]
+ },
+ {
+  "nation": "lithuania",
+  "disp": "Giltine's Chosen",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Giltines Chosen",
+  "dict": "Giltines_Chosen",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "Giltines_Chosen",
+  "men": "44",
+  "officers": [
+   "noble_inf",
+   "Lithuanian_flag",
+   "Lithuanian_flag"
+  ],
+  "mount": null,
+  "ownership": "lithuania",
+  "ug_models": "ducal_ax2, ducal_ax2, ducal_ax2, ducal_ax2",
+  "engine": null,
+  "models": [
+   {
+    "name": "Giltines_Chosen",
+    "texfacs": [
+     "lithuania"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "ducal_ax2",
+    "texfacs": [
+     "lithuania",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "ducal_ax2",
+    "texfacs": [
+     "lithuania",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "ducal_ax2",
+    "texfacs": [
+     "lithuania",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "ducal_ax2",
+    "texfacs": [
+     "lithuania",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\lithuania\\#Giltines_Chosen.tga",
+   "ui\\unit_info\\lithuania\\Giltines_Chosen_info.tga"
+  ]
+ },
+ {
+  "nation": "lithuania",
+  "disp": "Samogitian Archers",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Samogitian Archers",
+  "dict": "samogitian_archers",
+  "category": "infantry",
+  "class": "missile",
+  "model": "samogitian_archers",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "lithuania, slave",
+  "ug_models": "samogitian_archers, samogitian_archers_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "samogitian_archers",
+    "texfacs": [
+     "lithuania",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "samogitian_archers_ug1",
+    "texfacs": [
+     "lithuania",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\lithuania\\#samogitian_archers.tga",
+   "ui\\unit_info\\lithuania\\samogitian_archers_info.tga"
+  ]
+ },
+ {
+  "nation": "ukraine",
+  "disp": "Cossack Musketeers",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Cossack Musketeers",
+  "dict": "Cossack_Musketeers",
+  "category": "infantry",
+  "class": "missile",
+  "model": "Cossack_Musketeers",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "russia, novgorod, papal_states, normans, saxons, moors, egypt, turks, timurids",
+  "ug_models": "Cossack_Musketeers, Cossack_Musketeers_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "Cossack_Musketeers",
+    "texfacs": [
+     "egypt",
+     "russia",
+     "timurids",
+     "moors",
+     "turks",
+     "normans",
+     "papal_states",
+     "saxons",
+     "novgorod"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Cossack_Musketeers_ug1",
+    "texfacs": [
+     "egypt",
+     "russia",
+     "timurids",
+     "moors",
+     "turks",
+     "normans",
+     "papal_states",
+     "saxons",
+     "novgorod"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\egypt\\#Cossack_Musketeers.tga",
+   "ui\\unit_info\\egypt\\Cossack_Musketeers_info.tga"
+  ]
+ },
+ {
+  "nation": "ukraine",
+  "disp": "Cossack Cavalry",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Cossack Cavalry",
+  "dict": "Cossack_Cavalry",
+  "category": "cavalry",
+  "class": "missile",
+  "model": "Cossack_Cavalry",
+  "men": "32",
+  "officers": [],
+  "mount": "fast pony",
+  "ownership": "russia, novgorod, papal_states, normans, saxons, moors, egypt, turks, timurids",
+  "ug_models": "Cossack_Cavalry, Cossack_Cavalry_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "Cossack_Cavalry",
+    "texfacs": [
+     "egypt",
+     "russia",
+     "timurids",
+     "moors",
+     "turks",
+     "normans",
+     "papal_states",
+     "saxons",
+     "novgorod"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Cossack_Cavalry_ug1",
+    "texfacs": [
+     "egypt",
+     "russia",
+     "timurids",
+     "moors",
+     "turks",
+     "normans",
+     "papal_states",
+     "saxons",
+     "novgorod"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\egypt\\#Cossack_Cavalry.tga",
+   "ui\\unit_info\\egypt\\Cossack_Cavalry_info.tga"
+  ]
+ },
+ {
+  "nation": "ukraine",
+  "disp": "Kievan Palace Guard",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Kievan Palace Guard",
+  "dict": "Kievan_Palace_Guard",
+  "category": "infantry",
+  "class": "spearmen",
+  "model": "Kievan_Palace_Guard",
+  "men": "72",
+  "officers": [
+   "Dismounted_Boyars",
+   "russian_royal_standard_bearer"
+  ],
+  "mount": null,
+  "ownership": "kievan_rus",
+  "ug_models": "kievian_spearel, kievian_spearel, kievian_spearel, kievian_spearel",
+  "engine": null,
+  "models": [
+   {
+    "name": "Kievan_Palace_Guard",
+    "texfacs": [
+     "russia",
+     "england",
+     "kievan_rus",
+     "venice",
+     "poland",
+     "hungary",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 7
+   },
+   {
+    "name": "kievian_spearel",
+    "texfacs": [
+     "kievan_rus",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "kievian_spearel",
+    "texfacs": [
+     "kievan_rus",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "kievian_spearel",
+    "texfacs": [
+     "kievan_rus",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "kievian_spearel",
+    "texfacs": [
+     "kievan_rus",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\kievan_rus\\#Kievan_Palace_Guard.tga",
+   "ui\\unit_info\\kievan_rus\\Kievan_Palace_Guard_info.tga"
+  ]
+ },
+ {
+  "nation": "russia",
+  "disp": "Russian Vityaz Cavalry",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "mount 'heavy horse charger' not in SS6.3 descr_mount"
+  ],
+  "type": "Russian Vityaz Cavalry",
+  "dict": "Russian_Vityaz_Cavalry",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "russian_vityaz_cavalry",
+  "men": "24",
+  "officers": [],
+  "mount": "heavy horse charger",
+  "ownership": "tatars, bulgaria, moldova, slave",
+  "ug_models": "russian_vityaz_cavalry, russian_vityaz_cavalry",
+  "engine": null,
+  "models": [
+   {
+    "name": "russian_vityaz_cavalry",
+    "texfacs": [
+     "merc",
+     "slave",
+     "tatars",
+     "bulgaria",
+     "moldova"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Russian_Vityaz_Cavalry.tga",
+   "ui\\unit_info\\merc\\Russian_Vityaz_Cavalry_info.tga"
+  ]
+ },
+ {
+  "nation": "russia",
+  "disp": "Novgorod Berdiche Axemen",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Novgorod Berdiche Axemen",
+  "dict": "novgorod_berdiche_axemen",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "novgorod_berdiche_axemen",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "novgorod",
+  "ug_models": "novgorod_berdiche_axemen, novgorod_berdiche_axemen_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "novgorod_berdiche_axemen",
+    "texfacs": [
+     "novgorod"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "novgorod_berdiche_axemen_ug1",
+    "texfacs": [
+     "novgorod"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\novgorod\\#novgorod_berdiche_axemen.tga",
+   "ui\\unit_info\\novgorod\\novgorod_berdiche_axemen_info.tga"
+  ]
+ },
+ {
+  "nation": "russia",
+  "disp": "Dvortsova Strazha Halberdiers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Bulgarian Guards",
+  "dict": "Bulgarian_Guards",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "varangian_guard",
+  "men": "60",
+  "officers": [
+   "bul_senior_officer",
+   "bul_flag"
+  ],
+  "mount": null,
+  "ownership": "bulgaria, slave",
+  "ug_models": "bulgarian_guards, bulgarian_guards_ug1, bulgarian_guards_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "varangian_guard",
+    "texfacs": [
+     "byzantium",
+     "kantakouzenos",
+     "slave",
+     "bosnia",
+     "serbia",
+     "shadow_serbia",
+     "bulgaria",
+     "wallachia",
+     "moldova",
+     "achaia",
+     "naples",
+     "trinacria",
+     "florence",
+     "switzerland",
+     "hungary",
+     "croatia",
+     "ragusa",
+     "albania",
+     "tatars",
+     "rhodes",
+     "ottoman",
+     "aydin",
+     "karaman",
+     "venice",
+     "milan",
+     "genoa",
+     "papal_states",
+     "bohemia",
+     "austria",
+     "bavaria",
+     "timurids"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "bulgarian_guards",
+    "texfacs": [
+     "bulgaria",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "bulgarian_guards_ug1",
+    "texfacs": [
+     "bulgaria",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "bulgarian_guards_ug1",
+    "texfacs": [
+     "bulgaria",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\bulgaria\\#Bulgarian_Guards.tga",
+   "ui\\unit_info\\bulgaria\\Bulgarian_Guards_info.tga"
+  ]
+ },
+ {
+  "nation": "teutonic",
+  "disp": "Teutonic Knights",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [
+   "mount 'mailed horse' not in SS6.3 descr_mount",
+   "no units card",
+   "no unit_info card"
+  ],
+  "type": "Teutonic Knights",
+  "dict": "Teutonic_Knights",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "Teutonic_Knights",
+  "men": "32",
+  "officers": [],
+  "mount": "mailed horse",
+  "ownership": "hre",
+  "ug_models": "Teutonic_Knights, Teutonic_Knights_ug1, Teutonic_Knights_ug2",
+  "engine": null,
+  "models": [
+   {
+    "name": "Teutonic_Knights",
+    "texfacs": [
+     "hre"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "Teutonic_Knights_ug1",
+    "texfacs": [
+     "hre"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Teutonic_Knights_ug2",
+    "texfacs": [
+     "hre"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   null,
+   null
+  ]
+ },
+ {
+  "nation": "teutonic",
+  "disp": "Order Halberdiers",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Order Halberdiers",
+  "dict": "order_halberdiers",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "order_halberdiers",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "teutonic_order, aztecs, slave",
+  "ug_models": "order_halberdiers, order_halberdiers_ug1, order_halberdiers_ug2",
+  "engine": null,
+  "models": [
+   {
+    "name": "order_halberdiers",
+    "texfacs": [
+     "aztecs",
+     "teutonic_order",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "order_halberdiers_ug1",
+    "texfacs": [
+     "aztecs",
+     "teutonic_order",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "order_halberdiers_ug2",
+    "texfacs": [
+     "aztecs",
+     "teutonic_order",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\aztecs\\#order_halberdiers.tga",
+   "ui\\unit_info\\aztecs\\order_halberdiers_info.tga"
+  ]
+ },
+ {
+  "nation": "teutonic",
+  "disp": "Sword Brethren",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Sword Brethren",
+  "dict": "Sword_Brethren",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "Sword_Brethren",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "teutonic_order, aztecs",
+  "ug_models": "Sword_Brethren, Sword_Brethren_ug1, Sword_Brethren_ug2",
+  "engine": null,
+  "models": [
+   {
+    "name": "Sword_Brethren",
+    "texfacs": [
+     "teutonic_order",
+     "aztecs"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Sword_Brethren_ug1",
+    "texfacs": [
+     "teutonic_order",
+     "aztecs"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Sword_Brethren_ug2",
+    "texfacs": [
+     "teutonic_order",
+     "aztecs"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\aztecs\\#Sword_Brethren.tga",
+   "ui\\unit_info\\aztecs\\Sword_Brethren_info.tga"
+  ]
+ },
+ {
+  "nation": "old_prussia",
+  "disp": "Prussian Horse Archers",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Prussian Horse Archers",
+  "dict": "prussian_horse_archers",
+  "category": "cavalry",
+  "class": "missile",
+  "model": "prussian_horse_archers",
+  "men": "32",
+  "officers": [],
+  "mount": "heavy horse",
+  "ownership": "prussia",
+  "ug_models": "prussian_horse_archers, prussian_horse_archers_ug1, prussian_horse_archers_ug2",
+  "engine": null,
+  "models": [
+   {
+    "name": "prussian_horse_archers",
+    "texfacs": [
+     "prussia"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "prussian_horse_archers_ug1",
+    "texfacs": [
+     "prussia"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "prussian_horse_archers_ug2",
+    "texfacs": [
+     "prussia"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\prussia\\#prussian_horse_archers.tga",
+   "ui\\unit_info\\prussia\\prussian_horse_archers_info.tga"
+  ]
+ },
+ {
+  "nation": "old_prussia",
+  "disp": "Prussian Heavy Axemen",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Prussian Heavy Axemen",
+  "dict": "prussian_heavy_axemen",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "prussian_heavy_axemen",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "prussia",
+  "ug_models": "prussian_heavy_axemen, prussian_heavy_axemen_ug1, prussian_heavy_axemen_ug2",
+  "engine": null,
+  "models": [
+   {
+    "name": "prussian_heavy_axemen",
+    "texfacs": [
+     "prussia"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "prussian_heavy_axemen_ug1",
+    "texfacs": [
+     "prussia"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "prussian_heavy_axemen_ug2",
+    "texfacs": [
+     "prussia"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\prussia\\#prussian_heavy_axemen.tga",
+   "ui\\unit_info\\prussia\\prussian_heavy_axemen_info.tga"
+  ]
+ },
+ {
+  "nation": "old_prussia",
+  "disp": "Sudovian Javelinmen",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Sudovian Javelinmen",
+  "dict": "sudovian_javelinmen",
+  "category": "infantry",
+  "class": "missile",
+  "model": "sudovian_javelinmen",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "lithuania, slave",
+  "ug_models": "sudovian_javelinmen, sudovian_javelinmen_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "sudovian_javelinmen",
+    "texfacs": [
+     "slave",
+     "merc",
+     "lithuania"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "sudovian_javelinmen_ug1",
+    "texfacs": [
+     "slave",
+     "merc",
+     "lithuania"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\lithuania\\#sudovian_javelinmen.tga",
+   "ui\\unit_info\\lithuania\\sudovian_javelinmen_info.tga"
+  ]
+ },
+ {
+  "nation": "livonia",
+  "disp": "Livonian Auxiliaries",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Livonian Auxiliaries",
+  "dict": "Livonian_Auxiliaries",
+  "category": "infantry",
+  "class": "missile",
+  "model": "Livonian_Auxillaries",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "teutonic_order, aztecs, slave",
+  "ug_models": "Livonian_Auxillaries, Livonian_Auxillaries_ug1, Livonian_Auxillaries_ug2",
+  "engine": null,
+  "models": [
+   {
+    "name": "Livonian_Auxillaries",
+    "texfacs": [
+     "slave",
+     "aztecs",
+     "merc",
+     "teutonic_order"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Livonian_Auxillaries_ug1",
+    "texfacs": [
+     "slave",
+     "aztecs",
+     "merc",
+     "teutonic_order"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Livonian_Auxillaries_ug2",
+    "texfacs": [
+     "slave",
+     "aztecs",
+     "merc",
+     "teutonic_order"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\aztecs\\#Livonian_Auxiliaries.tga",
+   "ui\\unit_info\\aztecs\\Livonian_Auxiliaries_info.tga"
+  ]
+ },
+ {
+  "nation": "livonia",
+  "disp": "Latvian Crossbowmen",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Lettish Crossbowmen",
+  "dict": "Lettish_Crossbowmen",
+  "category": "infantry",
+  "class": "missile",
+  "model": "Lettish_Crossbowmen",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "lithuania",
+  "ug_models": "Lettish_Crossbowmen, Lettish_Crossbowmen_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "Lettish_Crossbowmen",
+    "texfacs": [
+     "lithuania"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Lettish_Crossbowmen_ug1",
+    "texfacs": [
+     "lithuania"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\lithuania\\#Lettish_Crossbowmen.tga",
+   "ui\\unit_info\\lithuania\\Lettish_Crossbowmen_info.tga"
+  ]
+ },
+ {
+  "nation": "livonia",
+  "disp": "Estonian Rebels",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Estonian Rebels",
+  "dict": "Estonian_Rebels",
+  "category": "infantry",
+  "class": "spearmen",
+  "model": "Estonian_Rebels",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "lithuania, slave",
+  "ug_models": "Estonian_Rebels, Estonian_Rebels_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "Estonian_Rebels",
+    "texfacs": [
+     "slave",
+     "lithuania"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Estonian_Rebels_ug1",
+    "texfacs": [
+     "slave",
+     "lithuania"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\lithuania\\#Estonian_Rebels.tga",
+   "ui\\unit_info\\lithuania\\Estonian_Rebels_info.tga"
+  ]
+ },
+ {
+  "nation": "finland",
+  "disp": "Finnish Archers",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Finnish Archers",
+  "dict": "finnish_archers",
+  "category": "infantry",
+  "class": "missile",
+  "model": "finnish_archers",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "slave",
+  "ug_models": "finnish_archers",
+  "engine": null,
+  "models": [
+   {
+    "name": "finnish_archers",
+    "texfacs": [
+     "slave",
+     "merc"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\slave\\#finnish_archers.tga",
+   "ui\\unit_info\\merc\\finnish_archers_info.tga"
+  ]
+ },
+ {
+  "nation": "finland",
+  "disp": "Chude Militia",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Chude Militia",
+  "dict": "Chude_Militia",
+  "category": "infantry",
+  "class": "light",
+  "model": "Chude_Militia",
+  "men": "60",
+  "officers": [
+   "russian_royal_standard_bearer"
+  ],
+  "mount": null,
+  "ownership": "kievan_rus, slave",
+  "ug_models": "kievian_chudelt, kievian_chudelt, kievian_chudel2, kievian_chudel2",
+  "engine": null,
+  "models": [
+   {
+    "name": "Chude_Militia",
+    "texfacs": [
+     "slave",
+     "russia",
+     "kievan_rus",
+     "england",
+     "venice",
+     "hungary",
+     "poland"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 7
+   },
+   {
+    "name": "kievian_chudelt",
+    "texfacs": [
+     "kievan_rus",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "kievian_chudelt",
+    "texfacs": [
+     "kievan_rus",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "kievian_chudel2",
+    "texfacs": [
+     "kievan_rus",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "kievian_chudel2",
+    "texfacs": [
+     "kievan_rus",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\kievan_rus\\#Chude_Militia.tga",
+   "ui\\unit_info\\kievan_rus\\Chude_Militia_info.tga"
+  ]
+ },
+ {
+  "nation": "finland",
+  "disp": "Sami Axemen",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Sami Axemen",
+  "dict": "Sami_Axemen",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "Sami_Axemen",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "denmark, norway, england",
+  "ug_models": "Sami_Axemen, Sami_Axemen_ug1, Sami_Axemen_ug2",
+  "engine": null,
+  "models": [
+   {
+    "name": "Sami_Axemen",
+    "texfacs": [
+     "denmark",
+     "england",
+     "slave",
+     "norway"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Sami_Axemen_ug1",
+    "texfacs": [
+     "denmark",
+     "england",
+     "slave",
+     "norway"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Sami_Axemen_ug2",
+    "texfacs": [
+     "denmark",
+     "england",
+     "slave",
+     "norway"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\denmark\\#Sami_Axemen.tga",
+   "ui\\unit_info\\denmark\\Sami_Axemen_info.tga"
+  ]
+ },
+ {
+  "nation": "denmark",
+  "disp": "Danish Knights",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [
+   "mount 'mailed horse' not in SS6.3 descr_mount"
+  ],
+  "type": "Danish Knights",
+  "dict": "danish_knights",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "danish_knights",
+  "men": "32",
+  "officers": [],
+  "mount": "mailed horse",
+  "ownership": "denmark, slave",
+  "ug_models": "danish_knights, danish_knights_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "danish_knights",
+    "texfacs": [
+     "denmark",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "danish_knights_ug1",
+    "texfacs": [
+     "denmark",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\denmark\\#danish_knights.tga",
+   "ui\\unit_info\\denmark\\danish_knights_info.tga"
+  ]
+ },
+ {
+  "nation": "denmark",
+  "disp": "Zealand Swordsmen",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Zealand Swordsmen",
+  "dict": "zealand_swordsmen",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "zealand_swordsmen",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "denmark",
+  "ug_models": "zealand_swordsmen, zealand_swordsmen_ug1, zealand_swordsmen_ug2",
+  "engine": null,
+  "models": [
+   {
+    "name": "zealand_swordsmen",
+    "texfacs": [
+     "denmark"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "zealand_swordsmen_ug1",
+    "texfacs": [
+     "denmark"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "zealand_swordsmen_ug2",
+    "texfacs": [
+     "denmark"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\denmark\\#zealand_swordsmen.tga",
+   "ui\\unit_info\\denmark\\zealand_swordsmen_info.tga"
+  ]
+ },
+ {
+  "nation": "denmark",
+  "disp": "Skjoldborgs Crossbowmen",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Skjoldborgs Crossbowmen",
+  "dict": "Skjoldborgs_Crossbowmen",
+  "category": "infantry",
+  "class": "missile",
+  "model": "Lasboga_landvarnarmenn3",
+  "men": "42",
+  "officers": [],
+  "mount": null,
+  "ownership": "norway",
+  "ug_models": "Lasboga_Landvarnarmenn3, Lasboga_Landvarnarmenn3, Lasboga_Landvarnarmenn3",
+  "engine": null,
+  "models": [
+   {
+    "name": "Lasboga_landvarnarmenn3",
+    "texfacs": [
+     "norway",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Lasboga_Landvarnarmenn3",
+    "texfacs": [
+     "norway",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Lasboga_Landvarnarmenn3",
+    "texfacs": [
+     "norway",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Lasboga_Landvarnarmenn3",
+    "texfacs": [
+     "norway",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\norway\\#Skjoldborgs_Crossbowmen.tga",
+   "ui\\unit_info\\norway\\Skjoldborgs_Crossbowmen_info.tga"
+  ]
+ },
+ {
+  "nation": "sweden",
+  "disp": "Swedish Lancers",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Swedish Lancers",
+  "dict": "swedish_lancers",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "swedish_lancers",
+  "men": "32",
+  "officers": [],
+  "mount": "barded horse",
+  "ownership": "england",
+  "ug_models": "swedish_lancers, swedish_lancers_ug1, swedish_lancers_ug2",
+  "engine": null,
+  "models": [
+   {
+    "name": "swedish_lancers",
+    "texfacs": [
+     "england"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "swedish_lancers_ug1",
+    "texfacs": [
+     "england"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "swedish_lancers_ug2",
+    "texfacs": [
+     "england"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\england\\#swedish_lancers.tga",
+   "ui\\unit_info\\england\\swedish_lancers_info.tga"
+  ]
+ },
+ {
+  "nation": "sweden",
+  "disp": "Gotland Footmen",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Gotland Footmen",
+  "dict": "Gotland_Footmen",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "Gotland_Footmen",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "denmark, norway, england",
+  "ug_models": "Gotland_Footmen, Gotland_Footmen_ug1, Gotland_Footmen_ug2",
+  "engine": null,
+  "models": [
+   {
+    "name": "Gotland_Footmen",
+    "texfacs": [
+     "denmark",
+     "england",
+     "slave",
+     "norway"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Gotland_Footmen_ug1",
+    "texfacs": [
+     "denmark",
+     "england",
+     "slave",
+     "norway"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Gotland_Footmen_ug2",
+    "texfacs": [
+     "denmark",
+     "england",
+     "slave",
+     "norway"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\denmark\\#Gotland_Footmen.tga",
+   "ui\\unit_info\\denmark\\Gotland_Footmen_info.tga"
+  ]
+ },
+ {
+  "nation": "sweden",
+  "disp": "Swedish Knights",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [
+   "mount 'mailed horse' not in SS6.3 descr_mount"
+  ],
+  "type": "Swedish Knights",
+  "dict": "swedish_knights",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "swedish_knights",
+  "men": "32",
+  "officers": [],
+  "mount": "mailed horse",
+  "ownership": "england, slave",
+  "ug_models": "swedish_knights, swedish_knights_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "swedish_knights",
+    "texfacs": [
+     "england",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "swedish_knights_ug1",
+    "texfacs": [
+     "england",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\england\\#swedish_knights.tga",
+   "ui\\unit_info\\england\\swedish_knights_info.tga"
+  ]
+ },
+ {
+  "nation": "norway",
+  "disp": "Norwegian Knights",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [
+   "mount 'mailed horse' not in SS6.3 descr_mount"
+  ],
+  "type": "Norwegian Knights",
+  "dict": "norwegian_knights",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "norwegian_knights",
+  "men": "32",
+  "officers": [],
+  "mount": "mailed horse",
+  "ownership": "norway, slave",
+  "ug_models": "norwegian_knights, norwegian_knights_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "norwegian_knights",
+    "texfacs": [
+     "norway",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "norwegian_knights_ug1",
+    "texfacs": [
+     "norway",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\norway\\#norwegian_knights.tga",
+   "ui\\unit_info\\merc\\norwegian_knights_info.tga"
+  ]
+ },
+ {
+  "nation": "norway",
+  "disp": "Norwegian Archers",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Norwegian Archers",
+  "dict": "norwegian_archers",
+  "category": "infantry",
+  "class": "missile",
+  "model": "Free_Company_Longbowmen",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "norway, slave",
+  "ug_models": "norwegian_archers, norwegian_archers_ug1, norwegian_archers_ug2",
+  "engine": null,
+  "models": [
+   {
+    "name": "Free_Company_Longbowmen",
+    "texfacs": [
+     "merc"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "norwegian_archers",
+    "texfacs": [
+     "norway",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "norwegian_archers_ug1",
+    "texfacs": [
+     "norway",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "norwegian_archers_ug2",
+    "texfacs": [
+     "norway",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\norway\\#norwegian_archers.tga",
+   "ui\\unit_info\\merc\\norwegian_archers_info.tga"
+  ]
+ },
+ {
+  "nation": "norway",
+  "disp": "Atgeirmenn",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Atgeirmenn",
+  "dict": "Atgeirmenn",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "Atgeirmenn",
+  "men": "52",
+  "officers": [
+   "Stormenn2"
+  ],
+  "mount": null,
+  "ownership": "norway",
+  "ug_models": "Frelsir, Frelsir, Frelsir",
+  "engine": null,
+  "models": [
+   {
+    "name": "Atgeirmenn",
+    "texfacs": [
+     "norway",
+     "denmark"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 2
+   },
+   {
+    "name": "Frelsir",
+    "texfacs": [
+     "norway",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Frelsir",
+    "texfacs": [
+     "norway",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Frelsir",
+    "texfacs": [
+     "norway",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\norway\\#Atgeirmenn.tga",
+   "ui\\unit_info\\norway\\Atgeirmenn_info.tga"
+  ]
+ },
+ {
+  "nation": "hre",
+  "disp": "Gothic Knights",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Gothic Knights",
+  "dict": "Gothic_Knights",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "Gothic_Knights",
+  "men": "32",
+  "officers": [],
+  "mount": "armoured horse",
+  "ownership": "hre, milan, france",
+  "ug_models": "Gothic_Knights",
+  "engine": null,
+  "models": [
+   {
+    "name": "Gothic_Knights",
+    "texfacs": [
+     "hre",
+     "france",
+     "milan"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\france\\#Gothic_Knights.tga",
+   "ui\\unit_info\\france\\Gothic_Knights_info.tga"
+  ]
+ },
+ {
+  "nation": "hre",
+  "disp": "Knights With Hammers",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Knights With Hammers",
+  "dict": "knights_with_hammers",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "knights_with_hammers",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "spain",
+  "ug_models": "knights_with_hammers, knights_with_hammers_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "knights_with_hammers",
+    "texfacs": [
+     "spain"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "knights_with_hammers_ug1",
+    "texfacs": [
+     "spain"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\spain\\#knights_with_hammers.tga",
+   "ui\\unit_info\\spain\\knights_with_hammers_info.tga"
+  ]
+ },
+ {
+  "nation": "hre",
+  "disp": "Reiters",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [],
+  "type": "Reiters",
+  "dict": "Reiters",
+  "category": "cavalry",
+  "class": "missile",
+  "model": "Reiters",
+  "men": "32",
+  "officers": [],
+  "mount": "heavy horse",
+  "ownership": "hre, france",
+  "ug_models": "Reiters, Reiters_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "Reiters",
+    "texfacs": [
+     "hre",
+     "france"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Reiters_ug1",
+    "texfacs": [
+     "hre",
+     "france"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\france\\#Reiters.tga",
+   "ui\\unit_info\\france\\Reiters_info.tga"
+  ]
+ },
+ {
+  "nation": "switzerland",
+  "disp": "Reisläufer Pikemen",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Swiss Mercenary Pikemen",
+  "dict": "Swiss_Mercenary_Pikemen",
+  "category": "infantry",
+  "class": "spearmen",
+  "model": "swiss_mercenary_pikemen",
+  "men": "100",
+  "officers": [
+   "swiss_flagcarrier"
+  ],
+  "mount": null,
+  "ownership": "austria, bavaria, papal_states, hungary, venice, serbia, shadow_serbia, slave",
+  "ug_models": "swiss_mercenary_pikemen",
+  "engine": null,
+  "models": [
+   {
+    "name": "swiss_mercenary_pikemen",
+    "texfacs": [
+     "merc",
+     "slave",
+     "austria",
+     "bavaria",
+     "papal_states",
+     "hungary",
+     "venice",
+     "serbia",
+     "shadow_serbia"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Swiss_Mercenary_Pikemen.tga",
+   "ui\\unit_info\\merc\\Swiss_Mercenary_Pikemen_info.tga"
+  ]
+ },
+ {
+  "nation": "switzerland",
+  "disp": "Reisläufer Halberdiers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Swiss Mercenary Halberdiers",
+  "dict": "Swiss_Mercenary_Halberdiers",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "swiss_mercenary_halberdiers",
+  "men": "60",
+  "officers": [
+   "swiss_flagcarrier"
+  ],
+  "mount": null,
+  "ownership": "austria, bavaria, papal_states, hungary, venice, serbia, shadow_serbia, slave",
+  "ug_models": "swiss_mercenary_halberdiers",
+  "engine": null,
+  "models": [
+   {
+    "name": "swiss_mercenary_halberdiers",
+    "texfacs": [
+     "merc",
+     "slave",
+     "austria",
+     "bavaria",
+     "papal_states",
+     "hungary",
+     "venice",
+     "serbia",
+     "shadow_serbia"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Swiss_Mercenary_Halberdiers.tga",
+   "ui\\unit_info\\merc\\Swiss_Mercenary_Halberdiers_info.tga"
+  ]
+ },
+ {
+  "nation": "switzerland",
+  "disp": "Swiss Pavise Hookgunners",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "projectile superior_early_arquebus_bullet not in SS6.3"
+  ],
+  "type": "Swiss Pavise Hookgunners",
+  "dict": "Swiss_Pavise_Hookgunners",
+  "category": "infantry",
+  "class": "skirmish",
+  "model": "swiss_pavise_gunners",
+  "men": "48",
+  "officers": [
+   "swiss_officer",
+   "swiss_flagcarrier"
+  ],
+  "mount": null,
+  "ownership": "switzerland, slave",
+  "ug_models": "swiss_pavise_gunners, swiss_pavise_gunners_ug1, swiss_pavise_gunners_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "swiss_pavise_gunners",
+    "texfacs": [
+     "switzerland",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "swiss_pavise_gunners_ug1",
+    "texfacs": [
+     "switzerland",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "swiss_pavise_gunners_ug1",
+    "texfacs": [
+     "switzerland",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\switzerland\\#Swiss_Pavise_Hookgunners.tga",
+   "ui\\unit_info\\switzerland\\Swiss_Pavise_Hookgunners_info.tga"
+  ]
+ },
+ {
+  "nation": "low_countries",
+  "disp": "Flemish Pikemen",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Flemish Pikemen",
+  "dict": "Flemish_Pikemen",
+  "category": "infantry",
+  "class": "spearmen",
+  "model": "flemish_pikemen",
+  "men": "80",
+  "officers": [
+   "flemish_officer",
+   "flemish_flag"
+  ],
+  "mount": null,
+  "ownership": "austria, bavaria, switzerland, milan, genoa, florence, slave",
+  "ug_models": "flemish_pikemen, flemish_pikemen_ug1, flemish_pikemen_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "flemish_pikemen",
+    "texfacs": [
+     "merc",
+     "slave",
+     "austria",
+     "bavaria",
+     "switzerland",
+     "milan",
+     "genoa",
+     "florence"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "flemish_pikemen_ug1",
+    "texfacs": [
+     "merc",
+     "slave",
+     "austria",
+     "bavaria",
+     "switzerland",
+     "milan",
+     "genoa",
+     "florence"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "flemish_pikemen_ug1",
+    "texfacs": [
+     "merc",
+     "slave",
+     "austria",
+     "bavaria",
+     "switzerland",
+     "milan",
+     "genoa",
+     "florence"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Flemish_Pikemen.tga",
+   "ui\\unit_info\\merc\\Flemish_Pikemen_info.tga"
+  ]
+ },
+ {
+  "nation": "low_countries",
+  "disp": "Brabançons",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [
+   "model Brabansones_ug1 not in source modeldb",
+   "model Brabansones_ug1 not in source modeldb"
+  ],
+  "type": "Brabansones",
+  "dict": "Brabansones",
+  "category": "infantry",
+  "class": "spearmen",
+  "model": "Brabansones",
+  "men": "76",
+  "officers": [
+   "Brabansones_capitan",
+   "Brabansones_flag",
+   "Brabansones_flag"
+  ],
+  "mount": null,
+  "ownership": "toul",
+  "ug_models": "Brabansones, Brabansones, Brabansones_ug1, Brabansones_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "Brabansones",
+    "texfacs": [
+     "toul"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Brabansones.tga",
+   "ui\\unit_info\\toul\\Brabansones_info.tga"
+  ]
+ },
+ {
+  "nation": "low_countries",
+  "disp": "Burgundian Archers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "projectile superior_missile_longbow_arrow not in SS6.3"
+  ],
+  "type": "Burgundian Archers",
+  "dict": "Burgundian_Archers",
+  "category": "infantry",
+  "class": "missile",
+  "model": "burgundian_archers",
+  "men": "60",
+  "officers": [
+   "burgundian_officer",
+   "burgundian_flag"
+  ],
+  "mount": null,
+  "ownership": "florence, milan, genoa, switzerland, austria, bavaria, bohemia, slave",
+  "ug_models": "burgundian_archers, burgundian_archers_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "burgundian_archers",
+    "texfacs": [
+     "merc",
+     "slave",
+     "florence",
+     "milan",
+     "genoa",
+     "switzerland",
+     "austria",
+     "bavaria",
+     "bohemia"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "burgundian_archers_ug1",
+    "texfacs": [
+     "merc",
+     "slave",
+     "florence",
+     "milan",
+     "genoa",
+     "switzerland",
+     "austria",
+     "bavaria",
+     "bohemia"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Burgundian_Archers.tga",
+   "ui\\unit_info\\merc\\Burgundian_Archers_info.tga"
+  ]
+ },
+ {
+  "nation": "england",
+  "disp": "Billmen",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Billmen",
+  "dict": "Billmen",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "Janissary_Heavy_Inf",
+  "men": "60",
+  "officers": [
+   "kings_yeomen",
+   "english_captain_royal_flag"
+  ],
+  "mount": null,
+  "ownership": "england, slave",
+  "ug_models": "Billmen_ug1, Billmen_ug1, Billmen_ug2, Billmen_ug2",
+  "engine": null,
+  "models": [
+   {
+    "name": "Janissary_Heavy_Inf",
+    "texfacs": [
+     "rum"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 6
+   },
+   {
+    "name": "Billmen_ug1",
+    "texfacs": [
+     "england",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 2
+   },
+   {
+    "name": "Billmen_ug1",
+    "texfacs": [
+     "england",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 2
+   },
+   {
+    "name": "Billmen_ug2",
+    "texfacs": [
+     "england",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 2
+   },
+   {
+    "name": "Billmen_ug2",
+    "texfacs": [
+     "england",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 2
+   }
+  ],
+  "cards": [
+   "ui\\units\\england\\#Billmen.tga",
+   "ui\\unit_info\\england\\Billmen_info.tga"
+  ]
+ },
+ {
+  "nation": "england",
+  "disp": "Hobilars",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [
+   "mount 'pony' not in SS6.3 descr_mount"
+  ],
+  "type": "Hobilars",
+  "dict": "Hobilars",
+  "category": "cavalry",
+  "class": "light",
+  "model": "Hobilars",
+  "men": "28",
+  "officers": [
+   "Neavy_european_flag"
+  ],
+  "mount": "pony",
+  "ownership": "england, slave",
+  "ug_models": "Hobilars",
+  "engine": null,
+  "models": [
+   {
+    "name": "Hobilars",
+    "texfacs": [
+     "toul",
+     "england",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\england\\#Hobilars.tga",
+   "ui\\unit_info\\england\\Hobilars_info.tga"
+  ]
+ },
+ {
+  "nation": "england",
+  "disp": "White Company Men-at-Arms",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "English Men at Arms",
+  "dict": "English_Men_at_Arms",
+  "category": "infantry",
+  "class": "spearmen",
+  "model": "english_men_at_arms_ug0",
+  "men": "100",
+  "officers": [
+   "english_officer",
+   "english_flag"
+  ],
+  "mount": null,
+  "ownership": "florence, papal_states, slave",
+  "ug_models": "english_men_at_arms_ug0, english_men_at_arms_ug1, english_men_at_arms_ug1, english_men_at_arms_ug2",
+  "engine": null,
+  "models": [
+   {
+    "name": "english_men_at_arms_ug0",
+    "texfacs": [
+     "merc",
+     "slave",
+     "florence",
+     "papal_states"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "english_men_at_arms_ug1",
+    "texfacs": [
+     "merc",
+     "slave",
+     "florence",
+     "papal_states"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "english_men_at_arms_ug1",
+    "texfacs": [
+     "merc",
+     "slave",
+     "florence",
+     "papal_states"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "english_men_at_arms_ug2",
+    "texfacs": [
+     "merc",
+     "slave",
+     "florence",
+     "papal_states"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#English_Men_at_Arms.tga",
+   "ui\\unit_info\\merc\\English_Men_at_Arms_info.tga"
+  ]
+ },
+ {
+  "nation": "wales",
+  "disp": "Welsh Longbowmen",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Welsh Longbowmen",
+  "dict": "Welsh_Longbowmen",
+  "category": "infantry",
+  "class": "missile",
+  "model": "Welsh_Longbowmen",
+  "men": "48",
+  "officers": [
+   "english_captain6"
+  ],
+  "mount": null,
+  "ownership": "all",
+  "ug_models": "levies_longbowmen, levies_longbowmen",
+  "engine": null,
+  "models": [
+   {
+    "name": "Welsh_Longbowmen",
+    "texfacs": [
+     "slave",
+     "merc"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "levies_longbowmen",
+    "texfacs": [
+     "england",
+     "barons_alliance",
+     "merc",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "levies_longbowmen",
+    "texfacs": [
+     "england",
+     "barons_alliance",
+     "merc",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Welsh_Longbowmen.tga",
+   "ui\\unit_info\\merc\\Welsh_Longbowmen_info.tga"
+  ]
+ },
+ {
+  "nation": "scotland",
+  "disp": "Scots Pikemen",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Scots Pikemen",
+  "dict": "Scots_Pikemen",
+  "category": "infantry",
+  "class": "spearmen",
+  "model": "Heavy_Pike_Militia",
+  "men": "100",
+  "officers": [
+   "Neavy_european_flag"
+  ],
+  "mount": null,
+  "ownership": "scotland",
+  "ug_models": "heavy_pike_militia, heavy_pike_militia_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "Heavy_Pike_Militia",
+    "texfacs": [
+     "scotland"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "heavy_pike_militia",
+    "texfacs": [
+     "scotland"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "heavy_pike_militia_ug1",
+    "texfacs": [
+     "scotland"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   }
+  ],
+  "cards": [
+   "ui\\units\\scotland\\#Scots_Pikemen.tga",
+   "ui\\unit_info\\scotland\\Scots_Pikemen_info.tga"
+  ]
+ },
+ {
+  "nation": "scotland",
+  "disp": "Noble Highland Archers",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Scots Longbow",
+  "dict": "Scots_Longbow",
+  "category": "infantry",
+  "class": "missile",
+  "model": "noble_highland_archers",
+  "men": "50",
+  "officers": [
+   "Neavy_european_flag"
+  ],
+  "mount": null,
+  "ownership": "scotland",
+  "ug_models": "noble_highland_archer2, noble_highland_archer2",
+  "engine": null,
+  "models": [
+   {
+    "name": "noble_highland_archers",
+    "texfacs": [
+     "scotland"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "noble_highland_archer2",
+    "texfacs": [
+     "scotland",
+     "Ireland"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "noble_highland_archer2",
+    "texfacs": [
+     "scotland",
+     "Ireland"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   }
+  ],
+  "cards": [
+   "ui\\units\\scotland\\#Scots_Longbow.tga",
+   "ui\\unit_info\\scotland\\Scots_Longbow_info.tga"
+  ]
+ },
+ {
+  "nation": "scotland",
+  "disp": "Clansmen",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Highlanders",
+  "dict": "Highlanders",
+  "category": "infantry",
+  "class": "light",
+  "model": "Highlanders",
+  "men": "60",
+  "officers": [
+   "Neavy_european_flag"
+  ],
+  "mount": null,
+  "ownership": "scotland, slave",
+  "ug_models": "highlanders, highlanders",
+  "engine": null,
+  "models": [
+   {
+    "name": "Highlanders",
+    "texfacs": [
+     "scotland",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "highlanders",
+    "texfacs": [
+     "scotland",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "highlanders",
+    "texfacs": [
+     "scotland",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Highlanders.tga",
+   "ui\\unit_info\\merc\\Highlanders_info.tga"
+  ]
+ },
+ {
+  "nation": "ireland",
+  "disp": "Galloglaich",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Galloglaich Mercs",
+  "dict": "Galloglaich_Mercs",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "Galloglaich",
+  "men": "48",
+  "officers": [
+   "english_captain6"
+  ],
+  "mount": null,
+  "ownership": "slave, northern_european",
+  "ug_models": "Galloglaich, Galloglaich, Galloglaich",
+  "engine": null,
+  "models": [
+   {
+    "name": "Galloglaich",
+    "texfacs": [
+     "slave",
+     "merc",
+     "scotland",
+     "hebridean"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 4
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Galloglaich_Mercs.tga",
+   "ui\\unit_info\\merc\\Galloglaich_Mercs_info.tga"
+  ]
+ },
+ {
+  "nation": "ireland",
+  "disp": "Irish Kerns",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Irish Kerns",
+  "dict": "Irish_Kerns",
+  "category": "infantry",
+  "class": "skirmish",
+  "model": "Irish_Kerns",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "slave , all",
+  "ug_models": "tuathanach",
+  "engine": null,
+  "models": [
+   {
+    "name": "Irish_Kerns",
+    "texfacs": [
+     "scotland",
+     "slave",
+     "merc"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "tuathanach",
+    "texfacs": [
+     "scotland",
+     "hebridean",
+     "slave",
+     "merc"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 2
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Irish_Kerns.tga",
+   "ui\\unit_info\\merc\\Irish_Kerns_info.tga"
+  ]
+ },
+ {
+  "nation": "france",
+  "disp": "Gendarmes",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "mount 'european armoured horse charger' not in SS6.3 descr_mount"
+  ],
+  "type": "Gendarmes",
+  "dict": "Gendarmes",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "gendarmes",
+  "men": "32",
+  "officers": [],
+  "mount": "european armoured horse charger",
+  "ownership": "austria, bavaria, naples, rhodes, milan, achaia, hungary, trinacria, bohemia, slave",
+  "ug_models": "gendarmes",
+  "engine": null,
+  "models": [
+   {
+    "name": "gendarmes",
+    "texfacs": [
+     "achaia",
+     "austria",
+     "bavaria",
+     "naples",
+     "rhodes",
+     "milan",
+     "hungary",
+     "bohemia",
+     "trinacria",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\aragon\\#Gendarmes.tga",
+   "ui\\unit_info\\aragon\\Gendarmes_info.tga"
+  ]
+ },
+ {
+  "nation": "france",
+  "disp": "French Mounted Archers",
+  "src": "C",
+  "mod": "CRPFR",
+  "issues": [
+   "mount 'french heavy horse' not in SS6.3 descr_mount"
+  ],
+  "type": "Adv French Mounted Archers",
+  "dict": "Adv_French_Mounted_Archers",
+  "category": "cavalry",
+  "class": "missile",
+  "model": "adv_french_mounted_archers",
+  "men": "32",
+  "officers": [],
+  "mount": "french heavy horse",
+  "ownership": "teutonic_order, aztecs",
+  "ug_models": "adv_french_mounted_archers, adv_french_mounted_archers_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "adv_french_mounted_archers",
+    "texfacs": [
+     "teutonic_order"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "adv_french_mounted_archers_ug1",
+    "texfacs": [
+     "teutonic_order"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\aztecs\\#Adv_French_Mounted_Archers.tga",
+   "ui\\unit_info\\aztecs\\Adv_French_Mounted_Archers_info.tga"
+  ]
+ },
+ {
+  "nation": "france",
+  "disp": "Huissiers d'Armes Voulgiers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Huissiers dArmes",
+  "dict": "Huissiers_dArmes",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "huissiers_darmes",
+  "men": "60",
+  "officers": [
+   "italian_officer",
+   "italian_banner"
+  ],
+  "mount": null,
+  "ownership": "naples, slave",
+  "ug_models": "huissiers_darmes, huissiers_darmes_ug1, huissiers_darmes_ug2, huissiers_darmes_ug2",
+  "engine": null,
+  "models": [
+   {
+    "name": "huissiers_darmes",
+    "texfacs": [
+     "naples",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "huissiers_darmes_ug1",
+    "texfacs": [
+     "naples",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "huissiers_darmes_ug2",
+    "texfacs": [
+     "naples",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "huissiers_darmes_ug2",
+    "texfacs": [
+     "naples",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\naples\\#Huissiers_dArmes.tga",
+   "ui\\unit_info\\naples\\Huissiers_dArmes_info.tga"
+  ]
+ },
+ {
+  "nation": "occitania",
+  "disp": "Chevaliers de Toulouse",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Tercenary Frankish Knights",
+  "dict": "Tercenary_Frankish_Knights",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "Feudal_Knights",
+  "men": "24",
+  "officers": [
+   "General_Tolouse_Guard",
+   "Tolouse_flag",
+   "Tolouse_flag"
+  ],
+  "mount": "heavy horse",
+  "ownership": "toul",
+  "ug_models": "tercenary_frankish_knights, tercenary_frankish_knights, tercenary_frankish_knights, tercenary_frankish_knights",
+  "engine": null,
+  "models": [
+   {
+    "name": "Feudal_Knights",
+    "texfacs": [
+     "jerusalem",
+     "sicily",
+     "scotland",
+     "france",
+     "hre",
+     "denmark",
+     "spain",
+     "aragon",
+     "portugal",
+     "merc",
+     "pisa",
+     "venice",
+     "papal_states",
+     "hungary",
+     "poland"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "tercenary_frankish_knights",
+    "texfacs": [
+     "toul"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "tercenary_frankish_knights",
+    "texfacs": [
+     "toul"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "tercenary_frankish_knights",
+    "texfacs": [
+     "toul"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "tercenary_frankish_knights",
+    "texfacs": [
+     "toul"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   }
+  ],
+  "cards": [
+   "ui\\units\\toul\\#Tercenary_Frankish_Knights.tga",
+   "ui\\unit_info\\toul\\Tercenary_Frankish_Knights_info.tga"
+  ]
+ },
+ {
+  "nation": "occitania",
+  "disp": "Toulousain Crossbowmen",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Tercenary Crossbowmen",
+  "dict": "Tercenary_Crossbowmen",
+  "category": "infantry",
+  "class": "missile",
+  "model": "Crossbow_Militia",
+  "men": "50",
+  "officers": [],
+  "mount": null,
+  "ownership": "toul",
+  "ug_models": "Tercenary_Crossbowmen, Tercenary_Crossbowmen",
+  "engine": null,
+  "models": [
+   {
+    "name": "Crossbow_Militia",
+    "texfacs": [
+     "england",
+     "france",
+     "hre",
+     "denmark",
+     "spain",
+     "aragon",
+     "portugal",
+     "scotland",
+     "pisa",
+     "venice",
+     "ptgl",
+     "papal_states",
+     "slave",
+     "jerusalem",
+     "flanders",
+     "sicily",
+     "norway",
+     "teutonic_order",
+     "jerusalem",
+     "lithuania",
+     "hungary"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 11
+   },
+   {
+    "name": "Tercenary_Crossbowmen",
+    "texfacs": [
+     "toul"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "Tercenary_Crossbowmen",
+    "texfacs": [
+     "toul"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   }
+  ],
+  "cards": [
+   "ui\\units\\toul\\#Tercenary_Crossbowmen.tga",
+   "ui\\unit_info\\toul\\Tercenary_Crossbowmen_info.tga"
+  ]
+ },
+ {
+  "nation": "occitania",
+  "disp": "Provencal Voulgier Serjeants",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Neapolitan Voulgier Levy",
+  "dict": "Neapolitan_Voulgier_Levy",
+  "category": "infantry",
+  "class": "light",
+  "model": "neapolitan_voulgier_levy",
+  "men": "48",
+  "officers": [
+   "italian_officer",
+   "italian_banner"
+  ],
+  "mount": null,
+  "ownership": "naples, albania, switzerland, slave",
+  "ug_models": "neapolitan_voulgier_levy, neapolitan_voulgier_levy_ug1, neapolitan_voulgier_levy_ug2",
+  "engine": null,
+  "models": [
+   {
+    "name": "neapolitan_voulgier_levy",
+    "texfacs": [
+     "naples",
+     "switzerland",
+     "albania",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "neapolitan_voulgier_levy_ug1",
+    "texfacs": [
+     "naples",
+     "switzerland",
+     "albania",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "neapolitan_voulgier_levy_ug2",
+    "texfacs": [
+     "achaia",
+     "naples",
+     "switzerland",
+     "albania",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\naples\\#Neapolitan_Voulgier_Levy.tga",
+   "ui\\unit_info\\naples\\Neapolitan_Voulgier_Levy_info.tga"
+  ]
+ },
+ {
+  "nation": "castile",
+  "disp": "Jinetes",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Jinetes",
+  "dict": "Jinetes",
+  "category": "cavalry",
+  "class": "light",
+  "model": "Jinetes",
+  "men": "28",
+  "officers": [],
+  "mount": "fast pony",
+  "ownership": "ptgl, spain, aragon, slave",
+  "ug_models": "jinetes_ug8, jinetes_ug8, jinetes_ug8",
+  "engine": null,
+  "models": [
+   {
+    "name": "Jinetes",
+    "texfacs": [
+     "spain",
+     "aragon",
+     "portugal",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 4
+   },
+   {
+    "name": "jinetes_ug8",
+    "texfacs": [
+     "spain",
+     "aragon",
+     "ptgl",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "jinetes_ug8",
+    "texfacs": [
+     "spain",
+     "aragon",
+     "ptgl",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "jinetes_ug8",
+    "texfacs": [
+     "spain",
+     "aragon",
+     "ptgl",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   }
+  ],
+  "cards": [
+   "ui\\units\\aragon\\#Jinetes.tga",
+   "ui\\unit_info\\aragon\\Jinetes_info.tga"
+  ]
+ },
+ {
+  "nation": "castile",
+  "disp": "Rodeleros Swordsmen",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Rodeleros",
+  "dict": "Rodeleros",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "rodeleros",
+  "men": "60",
+  "officers": [
+   "spanish_officer",
+   "spanish_flag"
+  ],
+  "mount": null,
+  "ownership": "trinacria, slave",
+  "ug_models": "rodeleros",
+  "engine": null,
+  "models": [
+   {
+    "name": "rodeleros",
+    "texfacs": [
+     "achaia",
+     "slave",
+     "trinacria"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\athens\\#Rodeleros.tga",
+   "ui\\unit_info\\athens\\Rodeleros_info.tga"
+  ]
+ },
+ {
+  "nation": "castile",
+  "disp": "Knights of Santiago",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Knights of Santiago",
+  "dict": "Knights_of_Santiago",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "Knights_of_Santiago",
+  "men": "24",
+  "officers": [
+   "Captain_Santiago_flag",
+   "Captain_Santiago_flag"
+  ],
+  "mount": "heavy horse",
+  "ownership": "slave, spain",
+  "ug_models": "Knights_of_Santiago, Knights_of_Santiago, knights_of_santiago_ug1, knights_of_santiago_ug2",
+  "engine": null,
+  "models": [
+   {
+    "name": "Knights_of_Santiago",
+    "texfacs": [
+     "spain",
+     "aragon",
+     "portugal"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "knights_of_santiago_ug1",
+    "texfacs": [
+     "spain",
+     "aragon",
+     "portugal"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "knights_of_santiago_ug2",
+    "texfacs": [
+     "spain",
+     "aragon",
+     "portugal"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 3
+   }
+  ],
+  "cards": [
+   "ui\\units\\slave\\#Knights_of_Santiago.tga",
+   "ui\\unit_info\\ptgl\\Knights_of_Santiago_info.tga"
+  ]
+ },
+ {
+  "nation": "aragon",
+  "disp": "Almogavar Skirmishers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Almogavars",
+  "dict": "Almogavars",
+  "category": "infantry",
+  "class": "skirmish",
+  "model": "almogavar_skirmishers",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "serbia, achaia, florence, papal_states, ragusa, byzantium, kantakouzenos, trinacria, shadow_serbia, kantakouzenos, slave",
+  "ug_models": "almogavar_skirmishers",
+  "engine": null,
+  "models": [
+   {
+    "name": "almogavar_skirmishers",
+    "texfacs": [
+     "merc",
+     "slave",
+     "serbia",
+     "achaia",
+     "florence",
+     "papal_states",
+     "ragusa",
+     "byzantium",
+     "kantakouzenos",
+     "trinacria",
+     "shadow_serbia"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Almogavars.tga",
+   "ui\\unit_info\\merc\\Almogavars_info.tga"
+  ]
+ },
+ {
+  "nation": "aragon",
+  "disp": "Catalan Crossbowmen",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "projectile exceptional_steel_crossbow_bolt not in SS6.3"
+  ],
+  "type": "Catalan Crossbowmen",
+  "dict": "Catalan_Crossbowmen",
+  "category": "infantry",
+  "class": "skirmish",
+  "model": "catalan_crossbowmen",
+  "men": "48",
+  "officers": [
+   "spanish_officer",
+   "spanish_flag"
+  ],
+  "mount": null,
+  "ownership": "trinacria, slave",
+  "ug_models": "catalan_crossbowmen, catalan_crossbowmen",
+  "engine": null,
+  "models": [
+   {
+    "name": "catalan_crossbowmen",
+    "texfacs": [
+     "achaia",
+     "trinacria",
+     "byzantium",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\athens\\#Catalan_Crossbowmen.tga",
+   "ui\\unit_info\\athens\\Catalan_Crossbowmen_info.tga"
+  ]
+ },
+ {
+  "nation": "aragon",
+  "disp": "Catalan Knights",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "mount 'barded horse catalon' not in SS6.3 descr_mount"
+  ],
+  "type": "Catalan Knights Bodyguards",
+  "dict": "Catalan_Knights",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "catalan_knights_ug0",
+  "men": "9",
+  "officers": [],
+  "mount": "barded horse catalon",
+  "ownership": "trinacria, slave",
+  "ug_models": "catalan_knights_ug0, catalan_knights_ug1, catalan_knights_ug1, catalan_knights_ug2",
+  "engine": null,
+  "models": [
+   {
+    "name": "catalan_knights_ug0",
+    "texfacs": [
+     "trinacria",
+     "merc",
+     "slave",
+     "byzantium",
+     "achaia",
+     "kantakouzenos",
+     "serbia",
+     "bulgaria",
+     "albania",
+     "shadow_serbia"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "catalan_knights_ug1",
+    "texfacs": [
+     "trinacria",
+     "merc",
+     "slave",
+     "byzantium",
+     "achaia",
+     "kantakouzenos",
+     "serbia",
+     "bulgaria",
+     "albania",
+     "shadow_serbia"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "catalan_knights_ug1",
+    "texfacs": [
+     "trinacria",
+     "merc",
+     "slave",
+     "byzantium",
+     "achaia",
+     "kantakouzenos",
+     "serbia",
+     "bulgaria",
+     "albania",
+     "shadow_serbia"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "catalan_knights_ug2",
+    "texfacs": [
+     "trinacria",
+     "merc",
+     "slave",
+     "byzantium",
+     "achaia",
+     "kantakouzenos",
+     "serbia",
+     "bulgaria",
+     "albania",
+     "shadow_serbia"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Catalan_Knights.tga",
+   "ui\\unit_info\\merc\\Catalan_Knights_info.tga"
+  ]
+ },
+ {
+  "nation": "andalus",
+  "disp": "Andalusian Noble Lancers",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [
+   "mount 'bc scale horse' not in SS6.3 descr_mount"
+  ],
+  "type": "Granadine Lancers2",
+  "dict": "Granadine_Lancers2",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "Granadine_Lancers",
+  "men": "28",
+  "officers": [
+   "Flag_islam",
+   "ayubid_flag2_noble"
+  ],
+  "mount": "bc scale horse",
+  "ownership": "moors",
+  "ug_models": "granadine_lancer3, granadine_lancer3",
+  "engine": null,
+  "models": [
+   {
+    "name": "Granadine_Lancers",
+    "texfacs": [
+     "moors"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 6
+   },
+   {
+    "name": "granadine_lancer3",
+    "texfacs": [
+     "moors"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "granadine_lancer3",
+    "texfacs": [
+     "moors"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\moors\\#Granadine_Lancers2.tga",
+   "ui\\unit_info\\moors\\Granadine_Lancers2_info.tga"
+  ]
+ },
+ {
+  "nation": "andalus",
+  "disp": "Moorish Nobles",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Granadine Lancers",
+  "dict": "Granadine_Lancers",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "Granadine_Lancers",
+  "men": "12",
+  "officers": [
+   "ayubid_flag2_noble",
+   "ayubid_flag2_noble"
+  ],
+  "mount": "eastern armoured horse",
+  "ownership": "moors",
+  "ug_models": "me_bodyguar7, me_bodyguar7, me_bodyguar7",
+  "engine": null,
+  "models": [
+   {
+    "name": "Granadine_Lancers",
+    "texfacs": [
+     "moors"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 6
+   },
+   {
+    "name": "me_bodyguar7",
+    "texfacs": [
+     "moors",
+     "egypt",
+     "hedjaz",
+     "turks",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 4
+   },
+   {
+    "name": "me_bodyguar7",
+    "texfacs": [
+     "moors",
+     "egypt",
+     "hedjaz",
+     "turks",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 4
+   },
+   {
+    "name": "me_bodyguar7",
+    "texfacs": [
+     "moors",
+     "egypt",
+     "hedjaz",
+     "turks",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 4
+   }
+  ],
+  "cards": [
+   "ui\\units\\moors\\#Granadine_Lancers.tga",
+   "ui\\unit_info\\moors\\Granadine_Lancers_info.tga"
+  ]
+ },
+ {
+  "nation": "andalus",
+  "disp": "Moorish Light Archers",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Moor Archers",
+  "dict": "Moor_Archers",
+  "category": "infantry",
+  "class": "missile",
+  "model": "archer_militia_ug1",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "moors, slave",
+  "ug_models": "me_peasant_archer4, me_peasant_archer4",
+  "engine": null,
+  "models": [
+   {
+    "name": "archer_militia_ug1",
+    "texfacs": [
+     "england",
+     "slave",
+     "normans",
+     "scotland"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "me_peasant_archer4",
+    "texfacs": [
+     "egypt",
+     "turks",
+     "hedjaz",
+     "moors",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 3
+   },
+   {
+    "name": "me_peasant_archer4",
+    "texfacs": [
+     "egypt",
+     "turks",
+     "hedjaz",
+     "moors",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 3
+   }
+  ],
+  "cards": [
+   "ui\\units\\moors\\#Moor_Archers.tga",
+   "ui\\unit_info\\moors\\Moor_Archers_info.tga"
+  ]
+ },
+ {
+  "nation": "milan",
+  "disp": "Sforzeschi Knights",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "mount 'sforza barded horse' not in SS6.3 descr_mount"
+  ],
+  "type": "Sforzeschi Knights",
+  "dict": "Sforzeschi_Knights",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "italian_knights_ug1",
+  "men": "32",
+  "officers": [],
+  "mount": "sforza barded horse",
+  "ownership": "milan, venice, naples, achaia, slave",
+  "ug_models": "italian_knights_ug1, italian_knights_ug1, sforzeschi_knights_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "italian_knights_ug1",
+    "texfacs": [
+     "papal_states",
+     "florence",
+     "genoa",
+     "milan",
+     "naples",
+     "hungary",
+     "trinacria",
+     "venice",
+     "merc",
+     "slave",
+     "achaia"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "sforzeschi_knights_ug1",
+    "texfacs": [
+     "merc",
+     "slave",
+     "milan",
+     "venice",
+     "naples",
+     "achaia"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Sforzeschi_Knights.tga",
+   "ui\\unit_info\\merc\\Sforzeschi_Knights_info.tga"
+  ]
+ },
+ {
+  "nation": "milan",
+  "disp": "Ronconieri Milanesi",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Ronconieri Milanesi",
+  "dict": "Ronconieri_Milanesi",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "ronconieri_milanesi",
+  "men": "60",
+  "officers": [
+   "italian_officer",
+   "italian_banner"
+  ],
+  "mount": null,
+  "ownership": "milan, slave",
+  "ug_models": "ronconieri_milanesi, ronconieri_milanesi_ug1, ronconieri_milanesi_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "ronconieri_milanesi",
+    "texfacs": [
+     "milan",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "ronconieri_milanesi_ug1",
+    "texfacs": [
+     "milan",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "ronconieri_milanesi_ug1",
+    "texfacs": [
+     "milan",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\milan\\#Ronconieri_Milanesi.tga",
+   "ui\\unit_info\\milan\\Ronconieri_Milanesi_info.tga"
+  ]
+ },
+ {
+  "nation": "milan",
+  "disp": "Milanese Provisionati Arquebusiers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "projectile elite_late_arquebus_bullet not in SS6.3"
+  ],
+  "type": "Milanese Arquebusiers",
+  "dict": "Milanese_Arquebusiers",
+  "category": "infantry",
+  "class": "skirmish",
+  "model": "milan_arquebusiers",
+  "men": "60",
+  "officers": [],
+  "mount": null,
+  "ownership": "milan, slave",
+  "ug_models": "milan_arquebusiers",
+  "engine": null,
+  "models": [
+   {
+    "name": "milan_arquebusiers",
+    "texfacs": [
+     "milan",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\milan\\#Milanese_Arquebusiers.tga",
+   "ui\\unit_info\\milan\\Milanese_Arquebusiers_info.tga"
+  ]
+ },
+ {
+  "nation": "venice",
+  "disp": "Venetian Heavy Infantry",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Venetian Heavy Infantry",
+  "dict": "Venetian_Heavy_Infantry",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "Venetian_Heavy_Infantry",
+  "men": "58",
+  "officers": [
+   "Neavy_european_flag",
+   "Neavy_european_flag"
+  ],
+  "mount": null,
+  "ownership": "venice",
+  "ug_models": "Venetian_Heavy_Infantry, Venetian_Heavy_Infantry",
+  "engine": null,
+  "models": [
+   {
+    "name": "Venetian_Heavy_Infantry",
+    "texfacs": [
+     "venice",
+     "milan",
+     "papal_states",
+     "sicily"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 2
+   }
+  ],
+  "cards": [
+   "ui\\units\\slave\\#Venetian_Heavy_Infantry.tga",
+   "ui\\unit_info\\slave\\Venetian_Heavy_Infantry_info.tga"
+  ]
+ },
+ {
+  "nation": "venice",
+  "disp": "Arsenalotti Arbalestiers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "projectile superior_steel_crossbow_bolt not in SS6.3"
+  ],
+  "type": "Arsenalotti Crossbowmen",
+  "dict": "Arsenalotti_Crossbowmen",
+  "category": "infantry",
+  "class": "skirmish",
+  "model": "arsenalotti_crossbowmen",
+  "men": "60",
+  "officers": [
+   "italian_officer",
+   "italian_banner",
+   "ven_gonfaloniere"
+  ],
+  "mount": null,
+  "ownership": "venice, slave",
+  "ug_models": "arsenalotti_crossbowmen, arsenalotti_crossbowmen_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "arsenalotti_crossbowmen",
+    "texfacs": [
+     "venice",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "arsenalotti_crossbowmen_ug1",
+    "texfacs": [
+     "venice",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\venice\\#Arsenalotti_Crossbowmen.tga",
+   "ui\\unit_info\\venice\\Arsenalotti_Crossbowmen_info.tga"
+  ]
+ },
+ {
+  "nation": "venice",
+  "disp": "Fanti da Mar",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Fanti da Mar",
+  "dict": "Fanti_da_Mar",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "venetian_heavy_infantry",
+  "men": "60",
+  "officers": [
+   "italian_officer",
+   "ven_gonfaloniere",
+   "ven_gran_gonfaloniere"
+  ],
+  "mount": null,
+  "ownership": "venice, slave",
+  "ug_models": "venetian_heavy_infantry, venetian_heavy_infantry_ug1, venetian_heavy_infantry_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "venetian_heavy_infantry",
+    "texfacs": [
+     "venice",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "venetian_heavy_infantry_ug1",
+    "texfacs": [
+     "venice",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "venetian_heavy_infantry_ug1",
+    "texfacs": [
+     "venice",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\venice\\#Fanti_da_Mar.tga",
+   "ui\\unit_info\\venice\\Fanti_da_Mar_info.tga"
+  ]
+ },
+ {
+  "nation": "genoa",
+  "disp": "Genoese Pavise Arbalestiers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "projectile exceptional_steel_crossbow_bolt not in SS6.3"
+  ],
+  "type": "Genoese Pavise Crossbowmen",
+  "dict": "Genoese_Pavise_Crossbowmen",
+  "category": "infantry",
+  "class": "skirmish",
+  "model": "genoese_pavise_crossbowmen",
+  "men": "60",
+  "officers": [
+   "italian_officer",
+   "italian_banner"
+  ],
+  "mount": null,
+  "ownership": "genoa, slave",
+  "ug_models": "genoese_pavise_crossbowmen",
+  "engine": null,
+  "models": [
+   {
+    "name": "genoese_pavise_crossbowmen",
+    "texfacs": [
+     "genoa",
+     "achaia",
+     "merc",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\genoa\\#Genoese_Pavise_Crossbowmen.tga",
+   "ui\\unit_info\\genoa\\Genoese_Pavise_Crossbowmen_info.tga"
+  ]
+ },
+ {
+  "nation": "genoa",
+  "disp": "Genoese Marines",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Genoese Marines",
+  "dict": "Genoese_Marines",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "genoese_marines",
+  "men": "60",
+  "officers": [
+   "italian_officer",
+   "italian_banner"
+  ],
+  "mount": null,
+  "ownership": "genoa, slave",
+  "ug_models": "genoese_marines, genoese_marines, genoese_marines_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "genoese_marines",
+    "texfacs": [
+     "genoa",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "genoese_marines_ug1",
+    "texfacs": [
+     "genoa",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\genoa\\#Genoese_Marines.tga",
+   "ui\\unit_info\\genoa\\Genoese_Marines_info.tga"
+  ]
+ },
+ {
+  "nation": "genoa",
+  "disp": "Banner of Saint George",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "mount 'gothic armoured horse' not in SS6.3 descr_mount"
+  ],
+  "type": "Saint George Banner",
+  "dict": "Saint_George_Banner",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "stgeorge_banner",
+  "men": "32",
+  "officers": [
+   "stgeorge_officer",
+   "stgeorge_flag"
+  ],
+  "mount": "gothic armoured horse",
+  "ownership": "bavaria, austria, switzerland, croatia, slave",
+  "ug_models": "stgeorge_banner, french_knights_ug2_fall",
+  "engine": null,
+  "models": [
+   {
+    "name": "stgeorge_banner",
+    "texfacs": [
+     "wurttemberg",
+     "austria",
+     "bavaria",
+     "bohemia",
+     "croatia",
+     "switzerland",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "french_knights_ug2_fall",
+    "texfacs": [
+     "hungary",
+     "moldova",
+     "wallachia",
+     "poland",
+     "france",
+     "bohemia",
+     "croatia",
+     "austria",
+     "bavaria",
+     "wurttemberg",
+     "switzerland",
+     "merc",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\austria\\#Saint_George_Banner.tga",
+   "ui\\unit_info\\austria\\Saint_George_Banner_info.tga"
+  ]
+ },
+ {
+  "nation": "florence",
+  "disp": "Florentine Citizen Pikemen",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Florentine Citizen Pikemen",
+  "dict": "Florentine_Citizen_Pikemen",
+  "category": "infantry",
+  "class": "spearmen",
+  "model": "florentine_citizen_pikemen",
+  "men": "100",
+  "officers": [
+   "italian_officer",
+   "italian_banner"
+  ],
+  "mount": null,
+  "ownership": "florence, slave",
+  "ug_models": "florentine_citizen_pikemen",
+  "engine": null,
+  "models": [
+   {
+    "name": "florentine_citizen_pikemen",
+    "texfacs": [
+     "florence",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\florence\\#Florentine_Citizen_Pikemen.tga",
+   "ui\\unit_info\\florence\\Florentine_Citizen_Pikemen_info.tga"
+  ]
+ },
+ {
+  "nation": "florence",
+  "disp": "Pisan Archers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "projectile superior_missile_composite_arrow not in SS6.3"
+  ],
+  "type": "Pisan Archers",
+  "dict": "Pisan_Archers",
+  "category": "infantry",
+  "class": "missile",
+  "model": "pisan_archers",
+  "men": "48",
+  "officers": [
+   "italian_officer",
+   "pisan_banner"
+  ],
+  "mount": null,
+  "ownership": "florence, genoa, slave",
+  "ug_models": "pisan_archers, pisan_archers_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "pisan_archers",
+    "texfacs": [
+     "merc",
+     "slave",
+     "florence",
+     "genoa"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "pisan_archers_ug1",
+    "texfacs": [
+     "merc",
+     "slave",
+     "florence",
+     "genoa"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Pisan_Archers.tga",
+   "ui\\unit_info\\merc\\Pisan_Archers_info.tga"
+  ]
+ },
+ {
+  "nation": "florence",
+  "disp": "Sienese Handgunners",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "projectile elite_hand_gun_bullet not in SS6.3"
+  ],
+  "type": "Sienese Handgunners",
+  "dict": "Sienese_Handgunners",
+  "category": "infantry",
+  "class": "skirmish",
+  "model": "sienese_handgunners",
+  "men": "60",
+  "officers": [
+   "siena_banner"
+  ],
+  "mount": null,
+  "ownership": "venice, milan, genoa, florence, papal_states, naples, slave",
+  "ug_models": "sienese_handgunners",
+  "engine": null,
+  "models": [
+   {
+    "name": "sienese_handgunners",
+    "texfacs": [
+     "merc",
+     "slave",
+     "venice",
+     "milan",
+     "genoa",
+     "florence",
+     "papal_states",
+     "naples"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Sienese_Handgunners.tga",
+   "ui\\unit_info\\merc\\Sienese_Handgunners_info.tga"
+  ]
+ },
+ {
+  "nation": "papal",
+  "disp": "Papal Guard",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [
+   "no unit_info card"
+  ],
+  "type": "Papal Guard",
+  "dict": "Papal_Guard",
+  "category": "infantry",
+  "class": "spearmen",
+  "model": "Papal_Guard",
+  "men": "60",
+  "officers": [
+   "Neavy_european_flag",
+   "Neavy_european_flag"
+  ],
+  "mount": null,
+  "ownership": "papal_states",
+  "ug_models": "Papal_Guard, Papal_Guard_ug1, Papal_Guard_ug1, Papal_Guard_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "Papal_Guard",
+    "texfacs": [
+     "papal_states",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 2
+   },
+   {
+    "name": "Papal_Guard_ug1",
+    "texfacs": [
+     "papal_states",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Papal_Guard_ug1",
+    "texfacs": [
+     "papal_states",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Papal_Guard_ug1",
+    "texfacs": [
+     "papal_states",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\aragon\\#Papal_Guard.tga",
+   null
+  ]
+ },
+ {
+  "nation": "papal",
+  "disp": "Cohorta Pontifica Guard",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Cohorta Pontifica Guard",
+  "dict": "Cohorta_Pontifica_Guard",
+  "category": "infantry",
+  "class": "spearmen",
+  "model": "cohorta_pontifica_guard",
+  "men": "80",
+  "officers": [
+   "italian_officer",
+   "italian_banner"
+  ],
+  "mount": null,
+  "ownership": "papal_states, slave",
+  "ug_models": "cohorta_pontifica_guard, cohorta_pontifica_guard_ug1, cohorta_pontifica_guard_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "cohorta_pontifica_guard",
+    "texfacs": [
+     "papal_states",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "cohorta_pontifica_guard_ug1",
+    "texfacs": [
+     "papal_states",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "cohorta_pontifica_guard_ug1",
+    "texfacs": [
+     "papal_states",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\papal_states\\#Cohorta_Pontifica_Guard.tga",
+   "ui\\unit_info\\papal_states\\Cohorta_Pontifica_Guard_info.tga"
+  ]
+ },
+ {
+  "nation": "papal",
+  "disp": "Pontifical Swiss Guard",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Pontifical Swiss Guard",
+  "dict": "Pontifical_Swiss_Guard",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "pontifical_swiss_guard",
+  "men": "60",
+  "officers": [
+   "italian_officer",
+   "italian_banner"
+  ],
+  "mount": null,
+  "ownership": "papal_states",
+  "ug_models": "pontifical_swiss_guard",
+  "engine": null,
+  "models": [
+   {
+    "name": "pontifical_swiss_guard",
+    "texfacs": [
+     "papal_states"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\papal_states\\#Pontifical_Swiss_Guard.tga",
+   "ui\\unit_info\\papal_states\\Pontifical_Swiss_Guard_info.tga"
+  ]
+ },
+ {
+  "nation": "naples",
+  "disp": "Sicilio-Norman Knights",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Norman Knights",
+  "dict": "Norman_Knights",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "Norman_Knights",
+  "men": "24",
+  "officers": [
+   "Neavy_european_flag"
+  ],
+  "mount": "heavy horse",
+  "ownership": "sicily, slave",
+  "ug_models": "mounted_norman_knights_ug1, mounted_norman_knights_ug1, mounted_norman_knights_ug2, mounted_norman_knights_ug2",
+  "engine": null,
+  "models": [
+   {
+    "name": "Norman_Knights",
+    "texfacs": [
+     "sicily",
+     "england",
+     "merc",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 6
+   },
+   {
+    "name": "mounted_norman_knights_ug1",
+    "texfacs": [
+     "sicily",
+     "england",
+     "france",
+     "hre",
+     "spain",
+     "venice",
+     "milan",
+     "scotland",
+     "denmark",
+     "portugal",
+     "poland",
+     "hungary",
+     "papal_states",
+     "aragon",
+     "flanders",
+     "ireland",
+     "teutons",
+     "elo",
+     "norway",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 18
+   },
+   {
+    "name": "mounted_norman_knights_ug1",
+    "texfacs": [
+     "sicily",
+     "england",
+     "france",
+     "hre",
+     "spain",
+     "venice",
+     "milan",
+     "scotland",
+     "denmark",
+     "portugal",
+     "poland",
+     "hungary",
+     "papal_states",
+     "aragon",
+     "flanders",
+     "ireland",
+     "teutons",
+     "elo",
+     "norway",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 18
+   },
+   {
+    "name": "mounted_norman_knights_ug2",
+    "texfacs": [
+     "sicily",
+     "england",
+     "france",
+     "hre",
+     "spain",
+     "venice",
+     "milan",
+     "scotland",
+     "denmark",
+     "portugal",
+     "poland",
+     "hungary",
+     "papal_states",
+     "aragon",
+     "flanders",
+     "ireland",
+     "teutons",
+     "elo",
+     "norway",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 18
+   },
+   {
+    "name": "mounted_norman_knights_ug2",
+    "texfacs": [
+     "sicily",
+     "england",
+     "france",
+     "hre",
+     "spain",
+     "venice",
+     "milan",
+     "scotland",
+     "denmark",
+     "portugal",
+     "poland",
+     "hungary",
+     "papal_states",
+     "aragon",
+     "flanders",
+     "ireland",
+     "teutons",
+     "elo",
+     "norway",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 18
+   }
+  ],
+  "cards": [
+   "ui\\units\\sicily\\#Norman_Knights.tga",
+   "ui\\unit_info\\sicily\\Norman_Knights_info.tga"
+  ]
+ },
+ {
+  "nation": "naples",
+  "disp": "Sicilio-Norman Foot Knights",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Dismounted Norman Knights",
+  "dict": "Dismounted_Norman_Knights",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "Dismounted_Norman_Knights",
+  "men": "44",
+  "officers": [
+   "dismounted_norman_knights_ug2",
+   "Neavy_european_flag",
+   "Neavy_european_flag"
+  ],
+  "mount": null,
+  "ownership": "sicily",
+  "ug_models": "dismounted_norman_knights_ug1, dismounted_norman_knights_ug1, dismounted_norman_knights_ug2, dismounted_norman_knights_ug2",
+  "engine": null,
+  "models": [
+   {
+    "name": "Dismounted_Norman_Knights",
+    "texfacs": [
+     "sicily",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 4
+   },
+   {
+    "name": "dismounted_norman_knights_ug1",
+    "texfacs": [
+     "sicily",
+     "england",
+     "france",
+     "hre",
+     "spain",
+     "venice",
+     "milan",
+     "scotland",
+     "denmark",
+     "portugal",
+     "poland",
+     "hungary",
+     "papal_states",
+     "aragon",
+     "flanders",
+     "ireland",
+     "teutons",
+     "elo",
+     "norway",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 19
+   },
+   {
+    "name": "dismounted_norman_knights_ug1",
+    "texfacs": [
+     "sicily",
+     "england",
+     "france",
+     "hre",
+     "spain",
+     "venice",
+     "milan",
+     "scotland",
+     "denmark",
+     "portugal",
+     "poland",
+     "hungary",
+     "papal_states",
+     "aragon",
+     "flanders",
+     "ireland",
+     "teutons",
+     "elo",
+     "norway",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 19
+   },
+   {
+    "name": "dismounted_norman_knights_ug2",
+    "texfacs": [
+     "sicily",
+     "england",
+     "france",
+     "hre",
+     "spain",
+     "venice",
+     "milan",
+     "scotland",
+     "denmark",
+     "portugal",
+     "poland",
+     "hungary",
+     "papal_states",
+     "aragon",
+     "flanders",
+     "ireland",
+     "teutons",
+     "elo",
+     "norway",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 19
+   },
+   {
+    "name": "dismounted_norman_knights_ug2",
+    "texfacs": [
+     "sicily",
+     "england",
+     "france",
+     "hre",
+     "spain",
+     "venice",
+     "milan",
+     "scotland",
+     "denmark",
+     "portugal",
+     "poland",
+     "hungary",
+     "papal_states",
+     "aragon",
+     "flanders",
+     "ireland",
+     "teutons",
+     "elo",
+     "norway",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 19
+   }
+  ],
+  "cards": [
+   "ui\\units\\sicily\\#Dismounted_Norman_Knights.tga",
+   "ui\\unit_info\\sicily\\Dismounted_Norman_Knights_info.tga"
+  ]
+ },
+ {
+  "nation": "naples",
+  "disp": "Sicilian Javelineers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Sicilian Javelineers",
+  "dict": "Sicilian_Javelineers",
+  "category": "infantry",
+  "class": "skirmish",
+  "model": "sicilian_javelineers",
+  "men": "48",
+  "officers": [],
+  "mount": null,
+  "ownership": "all",
+  "ug_models": "sicilian_javelineers",
+  "engine": null,
+  "models": [
+   {
+    "name": "sicilian_javelineers",
+    "texfacs": [
+     "merc",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Sicilian_Javelineers.tga",
+   "ui\\unit_info\\merc\\Sicilian_Javelineers_info.tga"
+  ]
+ },
+ {
+  "nation": "croatia",
+  "disp": "Uskok Arquebusiers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "projectile superior_late_arquebus_bullet not in SS6.3"
+  ],
+  "type": "Uskok Arquebusiers",
+  "dict": "Uskok_Arquebusiers",
+  "category": "infantry",
+  "class": "skirmish",
+  "model": "uskok_arquebusiers",
+  "men": "60",
+  "officers": [],
+  "mount": null,
+  "ownership": "all, hungary, croatia, bosnia, ragusa, serbia, shadow_serbia, albania, bulgaria, wallachia, moldova, byzantium, kantakouzenos, achaia, rhodes, ottoman, aydin, karaman, tatars, venice, milan, genoa, florence, papal_states, naples, trinacria, bohemia, austria, bavaria, switzerland, timurids",
+  "ug_models": "uskok_arquebusiers",
+  "engine": null,
+  "models": [
+   {
+    "name": "uskok_arquebusiers",
+    "texfacs": [
+     "merc",
+     "slave",
+     "hungary",
+     "croatia",
+     "bosnia",
+     "ragusa",
+     "serbia",
+     "shadow_serbia",
+     "albania",
+     "bulgaria",
+     "wallachia",
+     "moldova",
+     "byzantium",
+     "kantakouzenos",
+     "achaia",
+     "rhodes",
+     "ottoman",
+     "aydin",
+     "karaman",
+     "tatars",
+     "venice",
+     "milan",
+     "genoa",
+     "florence",
+     "papal_states",
+     "naples",
+     "trinacria",
+     "bohemia",
+     "austria",
+     "bavaria",
+     "switzerland",
+     "timurids"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Uskok_Arquebusiers.tga",
+   "ui\\unit_info\\merc\\Uskok_Arquebusiers_info.tga"
+  ]
+ },
+ {
+  "nation": "croatia",
+  "disp": "Croatian Cuirassiers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "mount 'heavy horse lancer' not in SS6.3 descr_mount"
+  ],
+  "type": "Croatian Cuirassiers",
+  "dict": "Croatian_Cuirassiers",
+  "category": "cavalry",
+  "class": "light",
+  "model": "croatian_cuirassiers",
+  "men": "32",
+  "officers": [
+   "northern_officer",
+   "northern_flag"
+  ],
+  "mount": "heavy horse lancer",
+  "ownership": "croatia, austria, slave",
+  "ug_models": "croatian_cuirassiers",
+  "engine": null,
+  "models": [
+   {
+    "name": "croatian_cuirassiers",
+    "texfacs": [
+     "austria",
+     "croatia",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\austria\\#Croatian_Cuirassiers.tga",
+   "ui\\unit_info\\croatia\\Croatian_Cuirassiers_info.tga"
+  ]
+ },
+ {
+  "nation": "croatia",
+  "disp": "Oklopnici Halberdiers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Dalmatian Halberdiers",
+  "dict": "Dalmatian_Halberdiers",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "dalmatian_halberdiers",
+  "men": "60",
+  "officers": [
+   "northern_officer",
+   "northern_flag"
+  ],
+  "mount": null,
+  "ownership": "ragusa, croatia, bosnia, slave",
+  "ug_models": "dalmatian_halberdiers, dalmatian_halberdiers, dalmatian_halberdiers_ug1, dalmatian_halberdiers_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "dalmatian_halberdiers",
+    "texfacs": [
+     "croatia",
+     "ragusa",
+     "bosnia",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "dalmatian_halberdiers_ug1",
+    "texfacs": [
+     "croatia",
+     "ragusa",
+     "bosnia",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "dalmatian_halberdiers_ug1",
+    "texfacs": [
+     "croatia",
+     "ragusa",
+     "bosnia",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\bosnia\\#Dalmatian_Halberdiers.tga",
+   "ui\\unit_info\\ragusa\\Dalmatian_Halberdiers_info.tga"
+  ]
+ },
+ {
+  "nation": "bosnia",
+  "disp": "Bosnian Royal Guard",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Bosnian Royal Guard",
+  "dict": "Bosnian_Royal_Guard",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "bosnian_royal_guard",
+  "men": "60",
+  "officers": [
+   "bosnian_officer",
+   "bosnian_bannermen_primary",
+   "bosnian_bannermen_secondary1"
+  ],
+  "mount": null,
+  "ownership": "bosnia, slave",
+  "ug_models": "bosnian_royal_guard, bosnian_royal_guard, bosnian_royal_guard_ug1, bosnian_royal_guard_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "bosnian_royal_guard",
+    "texfacs": [
+     "bosnia",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "bosnian_royal_guard_ug1",
+    "texfacs": [
+     "bosnia",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "bosnian_royal_guard_ug1",
+    "texfacs": [
+     "bosnia",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\bosnia\\#Bosnian_Royal_Guard.tga",
+   "ui\\unit_info\\bosnia\\Bosnian_Royal_Guard_info.tga"
+  ]
+ },
+ {
+  "nation": "bosnia",
+  "disp": "Krajisnici Axemen",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Krajisnici",
+  "dict": "Krajisnici",
+  "category": "infantry",
+  "class": "light",
+  "model": "krajisnici_axemen",
+  "men": "48",
+  "officers": [
+   "serbian_junior_officer"
+  ],
+  "mount": null,
+  "ownership": "serbia, shadow_serbia, slave",
+  "ug_models": "krajisnici_axemen",
+  "engine": null,
+  "models": [
+   {
+    "name": "krajisnici_axemen",
+    "texfacs": [
+     "serbia",
+     "shadow_serbia",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\serbia\\#Krajisnici.tga",
+   "ui\\unit_info\\serbia\\Krajisnici_info.tga"
+  ]
+ },
+ {
+  "nation": "bosnia",
+  "disp": "Bosnian Crossbowmen",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "projectile average_crossbow_bolt not in SS6.3"
+  ],
+  "type": "Bosnian Crossbowmen",
+  "dict": "Bosnian_Crossbowmen",
+  "category": "infantry",
+  "class": "skirmish",
+  "model": "bosnian_crossbowmen",
+  "men": "48",
+  "officers": [
+   "bosnian_officer",
+   "bosnian_bannermen_primary",
+   "bosnian_bannermen_secondary2"
+  ],
+  "mount": null,
+  "ownership": "bosnia, slave",
+  "ug_models": "bosnian_crossbowmen",
+  "engine": null,
+  "models": [
+   {
+    "name": "bosnian_crossbowmen",
+    "texfacs": [
+     "bosnia",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\bosnia\\#Bosnian_Crossbowmen.tga",
+   "ui\\unit_info\\bosnia\\Bosnian_Crossbowmen_info.tga"
+  ]
+ },
+ {
+  "nation": "serbia",
+  "disp": "Vlastela",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Vlastela",
+  "dict": "Vlastela",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "Mailed_Knights",
+  "men": "24",
+  "officers": [
+   "serbian_junior_officer_mounted",
+   "serbian_flag"
+  ],
+  "mount": "heavy horse",
+  "ownership": "teutonic_order, slave",
+  "ug_models": "serbian_cavrder, serbian_cavrder, serbian_cavrde2, serbian_cavrde2",
+  "engine": null,
+  "models": [
+   {
+    "name": "Mailed_Knights",
+    "texfacs": [
+     "england",
+     "france",
+     "hre",
+     "denmark",
+     "spain",
+     "aragon",
+     "portugal",
+     "scotland",
+     "pisa",
+     "venice",
+     "timurids",
+     "papal_states",
+     "slave",
+     "merc",
+     "poland",
+     "sicily",
+     "norway",
+     "teutonic_order",
+     "jerusalem",
+     "lithuania",
+     "hungary"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "serbian_cavrder",
+    "texfacs": [
+     "teutonic_order",
+     "shadow_serbia",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "serbian_cavrder",
+    "texfacs": [
+     "teutonic_order",
+     "shadow_serbia",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "serbian_cavrde2",
+    "texfacs": [
+     "teutonic_order",
+     "shadow_serbia",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "serbian_cavrde2",
+    "texfacs": [
+     "teutonic_order",
+     "shadow_serbia",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   }
+  ],
+  "cards": [
+   "ui\\units\\slave\\#Vlastela.tga",
+   "ui\\unit_info\\slave\\Vlastela_info.tga"
+  ]
+ },
+ {
+  "nation": "serbia",
+  "disp": "Serbian Gusars",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "mount 'medium horse lancer and ha' not in SS6.3 descr_mount"
+  ],
+  "type": "Serbian Gusars",
+  "dict": "Serbian_Gusars",
+  "category": "cavalry",
+  "class": "light",
+  "model": "serbian_gusars",
+  "men": "24",
+  "officers": [
+   "serbian_late_officer_mounted",
+   "serbian_flag_mounted"
+  ],
+  "mount": "medium horse lancer and ha",
+  "ownership": "serbia, hungary, wallachia, moldova, shadow_serbia, slave",
+  "ug_models": "serbian_gusars",
+  "engine": null,
+  "models": [
+   {
+    "name": "serbian_gusars",
+    "texfacs": [
+     "serbia",
+     "shadow_serbia",
+     "hungary",
+     "bohemia",
+     "wallachia",
+     "moldova",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\serbia\\#Serbian_Gusars.tga",
+   "ui\\unit_info\\serbia\\Serbian_Gusars_info.tga"
+  ]
+ },
+ {
+  "nation": "serbia",
+  "disp": "Puskari Arquebusiers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "projectile average_arquebus_bullet not in SS6.3"
+  ],
+  "type": "Serbian Gunners",
+  "dict": "Serbian_Gunners",
+  "category": "infantry",
+  "class": "skirmish",
+  "model": "serbian_arquebusiers",
+  "men": "60",
+  "officers": [
+   "serbian_late_officer",
+   "serbian_flag"
+  ],
+  "mount": null,
+  "ownership": "serbia, albania, shadow_serbia, slave",
+  "ug_models": "serbian_arquebusiers",
+  "engine": null,
+  "models": [
+   {
+    "name": "serbian_arquebusiers",
+    "texfacs": [
+     "serbia",
+     "shadow_serbia",
+     "albania",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\serbia\\#Serbian_Gunners.tga",
+   "ui\\unit_info\\serbia\\Serbian_Gunners_info.tga"
+  ]
+ },
+ {
+  "nation": "bulgaria",
+  "disp": "Bolyars Noble Cavalry",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "mount 'heavy horse brawler' not in SS6.3 descr_mount"
+  ],
+  "type": "Bolyars",
+  "dict": "Bolyars",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "bulgarian_bolyars_ug0",
+  "men": "24",
+  "officers": [
+   "bul_senior_officer",
+   "bul_flag"
+  ],
+  "mount": "heavy horse brawler",
+  "ownership": "bulgaria, slave",
+  "ug_models": "bulgarian_bolyars_ug0, bulgarian_bolyars_ug1, bulgarian_bolyars_ug1, bulgarian_bolyars_ug2",
+  "engine": null,
+  "models": [
+   {
+    "name": "bulgarian_bolyars_ug0",
+    "texfacs": [
+     "bulgaria",
+     "slave",
+     "wallachia",
+     "moldova",
+     "shadow_serbia",
+     "serbia"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "bulgarian_bolyars_ug1",
+    "texfacs": [
+     "bulgaria",
+     "slave",
+     "wallachia",
+     "moldova",
+     "shadow_serbia",
+     "serbia"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "bulgarian_bolyars_ug1",
+    "texfacs": [
+     "bulgaria",
+     "slave",
+     "wallachia",
+     "moldova",
+     "shadow_serbia",
+     "serbia"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "bulgarian_bolyars_ug2",
+    "texfacs": [
+     "bulgaria",
+     "slave",
+     "moldova",
+     "wallachia",
+     "serbia",
+     "shadow_serbia"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\bulgaria\\#Bolyars.tga",
+   "ui\\unit_info\\bulgaria\\Bolyars_info.tga"
+  ]
+ },
+ {
+  "nation": "bulgaria",
+  "disp": "Zhelezoodezhdnitsi Heavy Macemen",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Bulgarian Heavy Infantry",
+  "dict": "Bulgarian_Heavy_Infantry",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "bulgarian_heavy_infantry",
+  "men": "60",
+  "officers": [
+   "bul_senior_officer",
+   "bul_flag"
+  ],
+  "mount": null,
+  "ownership": "bulgaria, slave",
+  "ug_models": "bulgarian_heavy_infantry, bulgarian_heavy_infantry_ug1, bulgarian_heavy_infantry_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "bulgarian_heavy_infantry",
+    "texfacs": [
+     "bulgaria",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "bulgarian_heavy_infantry_ug1",
+    "texfacs": [
+     "bulgaria",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "bulgarian_heavy_infantry_ug1",
+    "texfacs": [
+     "bulgaria",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\bulgaria\\#Bulgarian_Heavy_Infantry.tga",
+   "ui\\unit_info\\bulgaria\\Bulgarian_Heavy_Infantry_info.tga"
+  ]
+ },
+ {
+  "nation": "bulgaria",
+  "disp": "Samostreltsi Heavy Crossbowmen",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "projectile superior_heavy_crossbow_bolt not in SS6.3"
+  ],
+  "type": "Bulgarian Crossbowmen",
+  "dict": "Bulgarian_Crossbowmen",
+  "category": "infantry",
+  "class": "skirmish",
+  "model": "bulgarian_crossbowmen",
+  "men": "48",
+  "officers": [
+   "bul_senior_officer",
+   "bul_flag"
+  ],
+  "mount": null,
+  "ownership": "bulgaria, slave",
+  "ug_models": "bulgarian_crossbowmen, bulgarian_crossbowmen_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "bulgarian_crossbowmen",
+    "texfacs": [
+     "bulgaria",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "bulgarian_crossbowmen_ug1",
+    "texfacs": [
+     "bulgaria",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\bulgaria\\#Bulgarian_Crossbowmen.tga",
+   "ui\\unit_info\\bulgaria\\Bulgarian_Crossbowmen_info.tga"
+  ]
+ },
+ {
+  "nation": "albania",
+  "disp": "Stradiots",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "mount 'medium horse charger' not in SS6.3 descr_mount"
+  ],
+  "type": "Stradiots",
+  "dict": "Stradiots",
+  "category": "cavalry",
+  "class": "light",
+  "model": "stradiots",
+  "men": "24",
+  "officers": [
+   "albanian_officer"
+  ],
+  "mount": "medium horse charger",
+  "ownership": "albania, venice, naples, trinacria, ragusa, greek, achaia, slave, byzantium, kantakouzenos",
+  "ug_models": "stradiots",
+  "engine": null,
+  "models": [
+   {
+    "name": "stradiots",
+    "texfacs": [
+     "merc",
+     "slave",
+     "albania",
+     "venice",
+     "naples",
+     "trinacria",
+     "ragusa",
+     "achaia",
+     "byzantium",
+     "kantakouzenos"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Stradiots.tga",
+   "ui\\unit_info\\merc\\Stradiots_info.tga"
+  ]
+ },
+ {
+  "nation": "albania",
+  "disp": "Arvanite Heavy Lancers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "mount 'medium horse charger' not in SS6.3 descr_mount"
+  ],
+  "type": "Arvanite Heavy Lancers",
+  "dict": "Arvanite_Heavy_Lancers",
+  "category": "cavalry",
+  "class": "light",
+  "model": "arvanite_heavy_lancers",
+  "men": "24",
+  "officers": [
+   "albanian_officer"
+  ],
+  "mount": "medium horse charger",
+  "ownership": "albania, greek, serbia, mediterranean, slave, byzantium, kantakouzenos, achaia, rhodes, naples, trinacria",
+  "ug_models": "arvanite_heavy_lancers, arvanite_heavy_lancers_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "arvanite_heavy_lancers",
+    "texfacs": [
+     "albania",
+     "merc",
+     "slave",
+     "serbia",
+     "byzantium",
+     "kantakouzenos",
+     "achaia",
+     "rhodes",
+     "naples",
+     "trinacria"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "arvanite_heavy_lancers_ug1",
+    "texfacs": [
+     "merc",
+     "albania",
+     "slave",
+     "serbia",
+     "byzantium",
+     "kantakouzenos",
+     "achaia",
+     "rhodes",
+     "naples",
+     "trinacria"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\albania\\#Arvanite_Heavy_Lancers.tga",
+   "ui\\unit_info\\albania\\Arvanite_Heavy_Lancers_info.tga"
+  ]
+ },
+ {
+  "nation": "albania",
+  "disp": "Tosk Heavy Macemen",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Tosk Heavy Macemen",
+  "dict": "Tosk_Heavy_Macemen",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "paramonai_pezoi_guards",
+  "men": "60",
+  "officers": [
+   "albanian_officer"
+  ],
+  "mount": null,
+  "ownership": "albania",
+  "ug_models": "tosk_macemen_ug0, tosk_macemen_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "paramonai_pezoi_guards",
+    "texfacs": [
+     "byzantium",
+     "kantakouzenos",
+     "slave",
+     "albania"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "tosk_macemen_ug0",
+    "texfacs": [
+     "albania",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "tosk_macemen_ug1",
+    "texfacs": [
+     "albania",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\albania\\#Tosk_Heavy_Macemen.tga",
+   "ui\\unit_info\\albania\\Tosk_Heavy_Macemen_info.tga"
+  ]
+ },
+ {
+  "nation": "byzantium",
+  "disp": "Varangian Guard",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Varangian Guard",
+  "dict": "Varangian_Guard",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "Varangian_guard",
+  "men": "38",
+  "officers": [
+   "byzantine_infantry_officer",
+   "grek_flag",
+   "grek_flag"
+  ],
+  "mount": null,
+  "ownership": "byzantium",
+  "ug_models": "varangian_guard_ug2, varangian_guard_ug2, varangian_guard_ug3, varangian_guard_ug3",
+  "engine": null,
+  "models": [
+   {
+    "name": "Varangian_guard",
+    "texfacs": [
+     "byzantium",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "varangian_guard_ug2",
+    "texfacs": [
+     "byzantium",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "varangian_guard_ug2",
+    "texfacs": [
+     "byzantium",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "varangian_guard_ug3",
+    "texfacs": [
+     "byzantium",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "varangian_guard_ug3",
+    "texfacs": [
+     "byzantium",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\byzantium\\#Varangian_Guard.tga",
+   "ui\\unit_info\\byzantium\\Varangian_Guard_info.tga"
+  ]
+ },
+ {
+  "nation": "byzantium",
+  "disp": "Cretan Archers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "projectile elite_missile_composite_arrow not in SS6.3"
+  ],
+  "type": "Cretan Archers",
+  "dict": "Cretan_Archers",
+  "category": "infantry",
+  "class": "missile",
+  "model": "cretan_archers",
+  "men": "60",
+  "officers": [],
+  "mount": null,
+  "ownership": "rhodes, greek, venice, achaia, slave, byzantium, kantakouzenos",
+  "ug_models": "cretan_archers, cretan_archers",
+  "engine": null,
+  "models": [
+   {
+    "name": "cretan_archers",
+    "texfacs": [
+     "merc",
+     "slave",
+     "rhodes",
+     "venice",
+     "achaia",
+     "byzantium",
+     "kantakouzenos"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Cretan_Archers.tga",
+   "ui\\unit_info\\merc\\Cretan_Archers_info.tga"
+  ]
+ },
+ {
+  "nation": "byzantium",
+  "disp": "Menaulatoi Pikemen",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Menaulatoi Pikemen",
+  "dict": "Menaulatoi_Pikemen",
+  "category": "infantry",
+  "class": "spearmen",
+  "model": "menaulatoi_pikemen",
+  "men": "80",
+  "officers": [
+   "byzantine_officer_fall",
+   "byzantine_infantry_flag_fall"
+  ],
+  "mount": null,
+  "ownership": "byzantium, slave, kantakouzenos",
+  "ug_models": "menaulatoi_pikemen",
+  "engine": null,
+  "models": [
+   {
+    "name": "menaulatoi_pikemen",
+    "texfacs": [
+     "kantakouzenos",
+     "byzantium",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\byzantium\\#Menaulatoi_Pikemen.tga",
+   "ui\\unit_info\\byzantium\\Menaulatoi_Pikemen_info.tga"
+  ]
+ },
+ {
+  "nation": "ottomans",
+  "disp": "Janissary Arquebusiers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Janissary Arquebusiers",
+  "dict": "Janissary_Arquebusiers",
+  "category": "infantry",
+  "class": "skirmish",
+  "model": "janissary_arquebusiers",
+  "men": "60",
+  "officers": [
+   "turk_officer",
+   "turk_tugh"
+  ],
+  "mount": null,
+  "ownership": "ottoman, slave",
+  "ug_models": "janissary_arquebusiers",
+  "engine": null,
+  "models": [
+   {
+    "name": "janissary_arquebusiers",
+    "texfacs": [
+     "ottoman",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\ottoman\\#Janissary_Arquebusiers.tga",
+   "ui\\unit_info\\ottoman\\Janissary_Arquebusiers_info.tga"
+  ]
+ },
+ {
+  "nation": "ottomans",
+  "disp": "Kapikulu Sipahis",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "mount 'late eastern armoured horse brawler' not in SS6.3 descr_mount"
+  ],
+  "type": "Kapikulu Sipahis",
+  "dict": "Kapikulu_Sipahis",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "kapikulu_sipahis",
+  "men": "32",
+  "officers": [
+   "turk_officer",
+   "turk_tugh"
+  ],
+  "mount": "late eastern armoured horse brawler",
+  "ownership": "ottoman, slave",
+  "ug_models": "kapikulu_sipahis, kapikulu_sipahis",
+  "engine": null,
+  "models": [
+   {
+    "name": "kapikulu_sipahis",
+    "texfacs": [
+     "ottoman",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\ottoman\\#Kapikulu_Sipahis.tga",
+   "ui\\unit_info\\ottoman\\Kapikulu_Sipahis_info.tga"
+  ]
+ },
+ {
+  "nation": "ottomans",
+  "disp": "Humbaraji Grenadiers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Humbaraji Grenadiers",
+  "dict": "Humbaraji_Grenadiers",
+  "category": "infantry",
+  "class": "skirmish",
+  "model": "humbaraji_grenadiers",
+  "men": "16",
+  "officers": [
+   "turk_officer",
+   "turk_tugh"
+  ],
+  "mount": null,
+  "ownership": "ottoman, slave",
+  "ug_models": "humbaraji_grenadiers",
+  "engine": null,
+  "models": [
+   {
+    "name": "humbaraji_grenadiers",
+    "texfacs": [
+     "ottoman",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\ottoman\\#Humbaraji_Grenadiers.tga",
+   "ui\\unit_info\\ottoman\\Humbaraji_Grenadiers_info.tga"
+  ]
+ },
+ {
+  "nation": "georgia",
+  "disp": "Monaspa Lancers",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "georgian heavy lancers",
+  "dict": "georgian_heavy_lancers",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "georgian_heavy_lancers",
+  "men": "28",
+  "officers": [
+   "greek_captain_early_georg",
+   "greek_captain_early_georg"
+  ],
+  "mount": "heavy horse",
+  "ownership": "timurids",
+  "ug_models": "georgian_monasp_cavalryen, georgian_monasp_cavalryen, georgian_monasp_cavalryen, georgian_monasp_cavalryen",
+  "engine": null,
+  "models": [
+   {
+    "name": "georgian_heavy_lancers",
+    "texfacs": [
+     "timurids"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "georgian_monasp_cavalryen",
+    "texfacs": [
+     "timurids"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "georgian_monasp_cavalryen",
+    "texfacs": [
+     "timurids"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "georgian_monasp_cavalryen",
+    "texfacs": [
+     "timurids"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "georgian_monasp_cavalryen",
+    "texfacs": [
+     "timurids"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#georgian_heavy_lancers.tga",
+   "ui\\unit_info\\timurids\\georgian_heavy_lancers_info.tga"
+  ]
+ },
+ {
+  "nation": "georgia",
+  "disp": "Khevsur Heavy Swordsmen",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "georgian mandaturi",
+  "dict": "georgian_mandaturi",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "georgian_khevum_swordsmen",
+  "men": "48",
+  "officers": [
+   "ngeorgian_medium_swordsmen",
+   "greek_captain_early_georg"
+  ],
+  "mount": null,
+  "ownership": "timurids",
+  "ug_models": "georgian_khevum_swordsmen, georgian_khevum_swordsmen, georgian_khevum_swordsmen",
+  "engine": null,
+  "models": [
+   {
+    "name": "georgian_khevum_swordsmen",
+    "texfacs": [
+     "timurids",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#georgian_mandaturi.tga",
+   "ui\\unit_info\\timurids\\georgian_mandaturi_info.tga"
+  ]
+ },
+ {
+  "nation": "georgia",
+  "disp": "Svanian Hunters",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "georgian light archer",
+  "dict": "georgian_light_archer",
+  "category": "infantry",
+  "class": "missile",
+  "model": "georgian_svanin_archermen",
+  "men": "60",
+  "officers": [],
+  "mount": null,
+  "ownership": "timurids",
+  "ug_models": "georgian_svanin_archermen, georgian_svanin_archermen",
+  "engine": null,
+  "models": [
+   {
+    "name": "georgian_svanin_archermen",
+    "texfacs": [
+     "timurids",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#georgian_light_archer.tga",
+   "ui\\unit_info\\timurids\\georgian_light_archer_info.tga"
+  ]
+ },
+ {
+  "nation": "armenia",
+  "disp": "Nakharar Lancers",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [
+   "mount 'heavy horse marka' not in SS6.3 descr_mount"
+  ],
+  "type": "Nakharars Lancers",
+  "dict": "Nakharars_Lancers",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "Scholarii",
+  "men": "24",
+  "officers": [
+   "Georgia_flag",
+   "Georgia_flag"
+  ],
+  "mount": "heavy horse marka",
+  "ownership": "pisa",
+  "ug_models": "nakharars_lancers, nakharars_lancers, nakharars_lancers",
+  "engine": null,
+  "models": [
+   {
+    "name": "Scholarii",
+    "texfacs": [
+     "byzantium",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 2
+   },
+   {
+    "name": "nakharars_lancers",
+    "texfacs": [
+     "pisa",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "nakharars_lancers",
+    "texfacs": [
+     "pisa",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "nakharars_lancers",
+    "texfacs": [
+     "pisa",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\pisa\\#Nakharars_Lancers.tga",
+   "ui\\unit_info\\pisa\\Nakharars_Lancers_info.tga"
+  ]
+ },
+ {
+  "nation": "armenia",
+  "disp": "Royal Asbeds",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Armenian Cavalry",
+  "dict": "Armenian_Cavalry",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "Armenian_Cavalry",
+  "men": "10",
+  "officers": [
+   "Georgia_flag",
+   "Georgia_flag"
+  ],
+  "mount": "eastern armoured horse",
+  "ownership": "pisa, slave",
+  "ug_models": "sepuhhractoi, sepuhhractoi, sepuhhractoi",
+  "engine": null,
+  "models": [
+   {
+    "name": "Armenian_Cavalry",
+    "texfacs": [
+     "merc"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "sepuhhractoi",
+    "texfacs": [
+     "slave",
+     "pisa"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "sepuhhractoi",
+    "texfacs": [
+     "slave",
+     "pisa"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "sepuhhractoi",
+    "texfacs": [
+     "slave",
+     "pisa"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Armenian_Cavalry.tga",
+   "ui\\unit_info\\merc\\Armenian_Cavalry_info.tga"
+  ]
+ },
+ {
+  "nation": "armenia",
+  "disp": "Heavy Cilician Swordsmen",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Armenianh Infantry",
+  "dict": "Armenianh_Infantry",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "Spartharii_tou_Vasileos",
+  "men": "48",
+  "officers": [
+   "Georgia_flag",
+   "Georgia_flag"
+  ],
+  "mount": null,
+  "ownership": "pisa",
+  "ug_models": "armenianh_infantry, armenianh_infantry, armenianh_infantry",
+  "engine": null,
+  "models": [
+   {
+    "name": "Spartharii_tou_Vasileos",
+    "texfacs": [
+     "byzantium",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "armenianh_infantry",
+    "texfacs": [
+     "pisa",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "armenianh_infantry",
+    "texfacs": [
+     "pisa",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "armenianh_infantry",
+    "texfacs": [
+     "pisa",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\pisa\\#Armenianh_Infantry.tga",
+   "ui\\unit_info\\pisa\\Armenianh_Infantry_info.tga"
+  ]
+ },
+ {
+  "nation": "hospitallers",
+  "disp": "Knights Hospitaller",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Knights Hospitaller",
+  "dict": "Knights_Hospitaller",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "Knights_Hospitaller",
+  "men": "25",
+  "officers": [],
+  "mount": "heavy horse",
+  "ownership": "ptgl, hre, england, scotland, france, denmark, norway, venice, papal_states, sicily, poland, hungary, jerusalem, aragon, spain, portugal",
+  "ug_models": "koj_knights_hospitaller, koj_knights_hospitaller, koj_knights_hospitaller",
+  "engine": null,
+  "models": [
+   {
+    "name": "Knights_Hospitaller",
+    "texfacs": [
+     "england",
+     "scotland",
+     "france",
+     "denmark",
+     "milan",
+     "pisa",
+     "venice",
+     "papal_states",
+     "sicily",
+     "poland",
+     "hungary",
+     "knights_templar",
+     "norway",
+     "jerusalem"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 45
+   },
+   {
+    "name": "koj_knights_hospitaller",
+    "texfacs": [
+     "england",
+     "scotland",
+     "france",
+     "hre",
+     "denmark",
+     "spain",
+     "portugal",
+     "milan",
+     "venice",
+     "papal_states",
+     "sicily",
+     "poland",
+     "russia",
+     "hungary",
+     "byzantium",
+     "moors",
+     "egypt",
+     "turks",
+     "mongols",
+     "timurids",
+     "aztecs",
+     "slave",
+     "merc",
+     "normans"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 23
+   },
+   {
+    "name": "koj_knights_hospitaller",
+    "texfacs": [
+     "england",
+     "scotland",
+     "france",
+     "hre",
+     "denmark",
+     "spain",
+     "portugal",
+     "milan",
+     "venice",
+     "papal_states",
+     "sicily",
+     "poland",
+     "russia",
+     "hungary",
+     "byzantium",
+     "moors",
+     "egypt",
+     "turks",
+     "mongols",
+     "timurids",
+     "aztecs",
+     "slave",
+     "merc",
+     "normans"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 23
+   },
+   {
+    "name": "koj_knights_hospitaller",
+    "texfacs": [
+     "england",
+     "scotland",
+     "france",
+     "hre",
+     "denmark",
+     "spain",
+     "portugal",
+     "milan",
+     "venice",
+     "papal_states",
+     "sicily",
+     "poland",
+     "russia",
+     "hungary",
+     "byzantium",
+     "moors",
+     "egypt",
+     "turks",
+     "mongols",
+     "timurids",
+     "aztecs",
+     "slave",
+     "merc",
+     "normans"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 23
+   }
+  ],
+  "cards": [
+   "ui\\units\\jerusalem\\#Knights_Hospitaller.tga",
+   "ui\\unit_info\\merc\\Knights_Hospitaller_info.tga"
+  ]
+ },
+ {
+  "nation": "hospitallers",
+  "disp": "Hospitaller Foot Knights",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Dismounted Knights Hospitaller",
+  "dict": "Dismounted_Knights_Hospitaller",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "Dismounted_Knights_Hospitaller",
+  "men": "44",
+  "officers": [],
+  "mount": null,
+  "ownership": "ptgl, england, scotland, france, denmark, norway, venice, papal_states, sicily, poland, hungary, jerusalem, hre, aragon, spain, portugal, pisa",
+  "ug_models": "koj_knights_dismounted_hospitaler, koj_knights_dismounted_hospitaler, koj_knights_dismounted_hospitaler, koj_knights_dismounted_hospitaler",
+  "engine": null,
+  "models": [
+   {
+    "name": "Dismounted_Knights_Hospitaller",
+    "texfacs": [
+     "england",
+     "scotland",
+     "france",
+     "denmark",
+     "milan",
+     "pisa",
+     "venice",
+     "papal_states",
+     "sicily",
+     "poland",
+     "hungary",
+     "knights_templar",
+     "jerusalem",
+     "norway"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 45
+   },
+   {
+    "name": "koj_knights_dismounted_hospitaler",
+    "texfacs": [
+     "england",
+     "scotland",
+     "france",
+     "hre",
+     "denmark",
+     "spain",
+     "portugal",
+     "milan",
+     "venice",
+     "papal_states",
+     "sicily",
+     "poland",
+     "russia",
+     "hungary",
+     "byzantium",
+     "moors",
+     "egypt",
+     "turks",
+     "mongols",
+     "timurids",
+     "aztecs",
+     "slave",
+     "merc",
+     "normans"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 23
+   },
+   {
+    "name": "koj_knights_dismounted_hospitaler",
+    "texfacs": [
+     "england",
+     "scotland",
+     "france",
+     "hre",
+     "denmark",
+     "spain",
+     "portugal",
+     "milan",
+     "venice",
+     "papal_states",
+     "sicily",
+     "poland",
+     "russia",
+     "hungary",
+     "byzantium",
+     "moors",
+     "egypt",
+     "turks",
+     "mongols",
+     "timurids",
+     "aztecs",
+     "slave",
+     "merc",
+     "normans"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 23
+   },
+   {
+    "name": "koj_knights_dismounted_hospitaler",
+    "texfacs": [
+     "england",
+     "scotland",
+     "france",
+     "hre",
+     "denmark",
+     "spain",
+     "portugal",
+     "milan",
+     "venice",
+     "papal_states",
+     "sicily",
+     "poland",
+     "russia",
+     "hungary",
+     "byzantium",
+     "moors",
+     "egypt",
+     "turks",
+     "mongols",
+     "timurids",
+     "aztecs",
+     "slave",
+     "merc",
+     "normans"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 23
+   },
+   {
+    "name": "koj_knights_dismounted_hospitaler",
+    "texfacs": [
+     "england",
+     "scotland",
+     "france",
+     "hre",
+     "denmark",
+     "spain",
+     "portugal",
+     "milan",
+     "venice",
+     "papal_states",
+     "sicily",
+     "poland",
+     "russia",
+     "hungary",
+     "byzantium",
+     "moors",
+     "egypt",
+     "turks",
+     "mongols",
+     "timurids",
+     "aztecs",
+     "slave",
+     "merc",
+     "normans"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 23
+   }
+  ],
+  "cards": [
+   "ui\\units\\denmark\\#Dismounted_Knights_Hospitaller.tga",
+   "ui\\unit_info\\merc\\Dismounted_Knights_Hospitaller_info.tga"
+  ]
+ },
+ {
+  "nation": "egypt",
+  "disp": "Khassaki",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [
+   "mount 'bc full cat' not in SS6.3 descr_mount"
+  ],
+  "type": "Khassaki",
+  "dict": "Khassaki",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "Khassaki",
+  "men": "32",
+  "officers": [
+   "captain_mamluk_amir",
+   "Flag_islam",
+   "ayubid_flag2_noble"
+  ],
+  "mount": "bc full cat",
+  "ownership": "egypt",
+  "ug_models": "Royal_Mamluks_ug1, Royal_Mamluks_ug1, Royal_Mamluks_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "Khassaki",
+    "texfacs": [
+     "slave",
+     "milan",
+     "egypt",
+     "kwarezm"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 4
+   },
+   {
+    "name": "Royal_Mamluks_ug1",
+    "texfacs": [
+     "egypt"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "Royal_Mamluks_ug1",
+    "texfacs": [
+     "egypt"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "Royal_Mamluks_ug1",
+    "texfacs": [
+     "egypt"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   }
+  ],
+  "cards": [
+   "ui\\units\\egypt\\#Khassaki.tga",
+   "ui\\unit_info\\egypt\\Khassaki_info.tga"
+  ]
+ },
+ {
+  "nation": "egypt",
+  "disp": "Naffatun",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Naffatun",
+  "dict": "Naffatun",
+  "category": "infantry",
+  "class": "light",
+  "model": "Naffatun",
+  "men": "16",
+  "officers": [],
+  "mount": null,
+  "ownership": "egypt, milan, rum",
+  "ug_models": "Naffatun, Naffatun",
+  "engine": null,
+  "models": [
+   {
+    "name": "Naffatun",
+    "texfacs": [
+     "kwarezm",
+     "turks",
+     "rum",
+     "milan",
+     "egypt",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 3
+   }
+  ],
+  "cards": [
+   "ui\\units\\egypt\\#Naffatun.tga",
+   "ui\\unit_info\\egypt\\Naffatun_info.tga"
+  ]
+ },
+ {
+  "nation": "egypt",
+  "disp": "Tabardariyya",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Tabardariyya2",
+  "dict": "Tabardariyya2",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "Tabardariyya",
+  "men": "48",
+  "officers": [
+   "captain_mamluk_amir_infantry",
+   "ayubid_flag2_noble",
+   "ayubid_flag2_noble"
+  ],
+  "mount": null,
+  "ownership": "egypt",
+  "ug_models": "tabardariyya2, tabardariyya2, tabardariyya2",
+  "engine": null,
+  "models": [
+   {
+    "name": "Tabardariyya",
+    "texfacs": [
+     "milan",
+     "egypt"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 2
+   },
+   {
+    "name": "tabardariyya2",
+    "texfacs": [
+     "egypt"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "tabardariyya2",
+    "texfacs": [
+     "egypt"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "tabardariyya2",
+    "texfacs": [
+     "egypt"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\egypt\\#Tabardariyya2.tga",
+   "ui\\unit_info\\egypt\\Tabardariyya2_info.tga"
+  ]
+ },
+ {
+  "nation": "levant",
+  "disp": "Hashashim Mercenaries",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Hashishim Mercenaries",
+  "dict": "Hashishim_Mercenaries",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "Hashishim",
+  "men": "34",
+  "officers": [],
+  "mount": null,
+  "ownership": "all, slave, turks, rum, egypt, milan, moors",
+  "ug_models": "hashishi2, hashishi2, hashishi2",
+  "engine": null,
+  "models": [
+   {
+    "name": "Hashishim",
+    "texfacs": [
+     "moors",
+     "milan",
+     "egypt",
+     "turks",
+     "rum",
+     "kwarezm"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 15
+   },
+   {
+    "name": "hashishi2",
+    "texfacs": [
+     "moors",
+     "egypt",
+     "turks",
+     "hedjaz",
+     "slave",
+     "armenia",
+     "merc"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 6
+   },
+   {
+    "name": "hashishi2",
+    "texfacs": [
+     "moors",
+     "egypt",
+     "turks",
+     "hedjaz",
+     "slave",
+     "armenia",
+     "merc"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 6
+   },
+   {
+    "name": "hashishi2",
+    "texfacs": [
+     "moors",
+     "egypt",
+     "turks",
+     "hedjaz",
+     "slave",
+     "armenia",
+     "merc"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 6
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Hashishim_Mercenaries.tga",
+   "ui\\unit_info\\merc\\Hashishim_Mercenaries_info.tga"
+  ]
+ },
+ {
+  "nation": "levant",
+  "disp": "Faris Lancers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "mount 'medium horse charger' not in SS6.3 descr_mount"
+  ],
+  "type": "Faris Lancers",
+  "dict": "Faris_Lancers",
+  "category": "cavalry",
+  "class": "light",
+  "model": "faris_lancers",
+  "men": "24",
+  "officers": [
+   "turk_officer"
+  ],
+  "mount": "medium horse charger",
+  "ownership": "aydin, slave",
+  "ug_models": "faris_lancers",
+  "engine": null,
+  "models": [
+   {
+    "name": "faris_lancers",
+    "texfacs": [
+     "merc",
+     "slave",
+     "aydin"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Faris_Lancers.tga",
+   "ui\\unit_info\\merc\\Faris_Lancers_info.tga"
+  ]
+ },
+ {
+  "nation": "levant",
+  "disp": "Fityan Swordsmen",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [],
+  "type": "Fityan Swordsmen",
+  "dict": "Fityan_Swordsmen",
+  "category": "infantry",
+  "class": "light",
+  "model": "fityan_swordsmen",
+  "men": "60",
+  "officers": [
+   "turk_officer",
+   "turk_flag"
+  ],
+  "mount": null,
+  "ownership": "karaman, slave",
+  "ug_models": "fityan_swordsmen",
+  "engine": null,
+  "models": [
+   {
+    "name": "fityan_swordsmen",
+    "texfacs": [
+     "karaman",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\karaman\\#Fityan_Swordsmen.tga",
+   "ui\\unit_info\\karaman\\Fityan_Swordsmen_info.tga"
+  ]
+ },
+ {
+  "nation": "iraq",
+  "disp": "Hashem al-Calipha Guard",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "makuria padded spearmen",
+  "dict": "makuria_padded_spearmen",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "urban_militia_ug1",
+  "men": "48",
+  "officers": [
+   "Captain_arab_turks",
+   "Flag_islam",
+   "ayubid_flag2_noble"
+  ],
+  "mount": null,
+  "ownership": "moors, slave",
+  "ug_models": "urban_militia_ug1, urban_militia_ug1, urban_militia_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "urban_militia_ug1",
+    "texfacs": [
+     "moors"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\moors\\#makuria_padded_spearmen.tga",
+   "ui\\unit_info\\egypt\\makuria_padded_spearmen_info.tga"
+  ]
+ },
+ {
+  "nation": "iraq",
+  "disp": "Abna Heavy Spearmen",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "abbasid abna spearmen",
+  "dict": "abbasid_abna_spearmen",
+  "category": "infantry",
+  "class": "spearmen",
+  "model": "ME_Heavy_Spearmen",
+  "men": "74",
+  "officers": [
+   "arab_infantry_officer",
+   "Flag_islam",
+   "Flag_islam"
+  ],
+  "mount": null,
+  "ownership": "milan",
+  "ug_models": "Gaziyani_Spr, Gaziyani_Spr, Gaziyani_Spr",
+  "engine": null,
+  "models": [
+   {
+    "name": "ME_Heavy_Spearmen",
+    "texfacs": [
+     "kwarezm",
+     "turks",
+     "rum",
+     "egypt",
+     "milan",
+     "moors"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 6
+   },
+   {
+    "name": "Gaziyani_Spr",
+    "texfacs": [
+     "turks",
+     "fars",
+     "rum",
+     "timurids",
+     "spain",
+     "russia",
+     "milan",
+     "venice",
+     "slave",
+     "merc "
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Gaziyani_Spr",
+    "texfacs": [
+     "turks",
+     "fars",
+     "rum",
+     "timurids",
+     "spain",
+     "russia",
+     "milan",
+     "venice",
+     "slave",
+     "merc "
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "Gaziyani_Spr",
+    "texfacs": [
+     "turks",
+     "fars",
+     "rum",
+     "timurids",
+     "spain",
+     "russia",
+     "milan",
+     "venice",
+     "slave",
+     "merc "
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#abbasid_abna_spearmen.tga",
+   "ui\\unit_info\\milan\\abbasid_abna_spearmen_info.tga"
+  ]
+ },
+ {
+  "nation": "iraq",
+  "disp": "Askari Horse Archers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "mount 'heavy horse lancer' not in SS6.3 descr_mount",
+   "projectile superior_mounted_missile_composite_arrow not in SS6.3"
+  ],
+  "type": "Askari Horse Archers",
+  "dict": "Askari_Horse_Archers",
+  "category": "cavalry",
+  "class": "missile",
+  "model": "askari_horse_archers",
+  "men": "24",
+  "officers": [
+   "turk_officer",
+   "turk_tugh"
+  ],
+  "mount": "heavy horse lancer",
+  "ownership": "aydin, karaman, slave",
+  "ug_models": "askari_horse_archers, askari_horse_archers_ug1, askari_horse_archers_ug1",
+  "engine": null,
+  "models": [
+   {
+    "name": "askari_horse_archers",
+    "texfacs": [
+     "karaman",
+     "aydin",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "askari_horse_archers_ug1",
+    "texfacs": [
+     "karaman",
+     "aydin",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "askari_horse_archers_ug1",
+    "texfacs": [
+     "karaman",
+     "aydin",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\aydin\\#Askari_Horse_Archers.tga",
+   "ui\\unit_info\\aydin\\Askari_Horse_Archers_info.tga"
+  ]
+ },
+ {
+  "nation": "arabia",
+  "disp": "Bedouin Camel Riders",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Bedouin Camel Riders",
+  "dict": "Bedouin_Camel_Riders",
+  "category": "cavalry",
+  "class": "light",
+  "model": "Bedouin_Camel_Riders",
+  "men": "24",
+  "officers": [],
+  "mount": "camel",
+  "ownership": "slave, egypt, milan",
+  "ug_models": "Bedouin_Camel_Riders, Bedouin_Camel_Riders",
+  "engine": null,
+  "models": [
+   {
+    "name": "Bedouin_Camel_Riders",
+    "texfacs": [
+     "merc",
+     "hedjaz"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Bedouin_Camel_Riders.tga",
+   "ui\\unit_info\\merc\\Bedouin_Camel_Riders_info.tga"
+  ]
+ },
+ {
+  "nation": "arabia",
+  "disp": "Bedouin Cavalry",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [
+   "mount 'pony' not in SS6.3 descr_mount"
+  ],
+  "type": "Bedouin Cavalry",
+  "dict": "Bedouin_Cavalry",
+  "category": "cavalry",
+  "class": "light",
+  "model": "Bedouin_Cavalry",
+  "men": "28",
+  "officers": [
+   "Flag_islam",
+   "Flag_islam"
+  ],
+  "mount": "pony",
+  "ownership": "slave, moors",
+  "ug_models": "bedouin_cavalr5, bedouin_cavalr5",
+  "engine": null,
+  "models": [
+   {
+    "name": "Bedouin_Cavalry",
+    "texfacs": [
+     "kwarezm",
+     "scotland",
+     "france",
+     "hre",
+     "denmark",
+     "spain",
+     "portugal",
+     "milan",
+     "venice",
+     "papal_states",
+     "sicily",
+     "poland",
+     "russia",
+     "hungary",
+     "byzantium",
+     "moors",
+     "egypt",
+     "turks",
+     "mongols",
+     "timurids",
+     "aztecs",
+     "slave",
+     "merc",
+     "normans"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "bedouin_cavalr5",
+    "texfacs": [
+     "merc"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "bedouin_cavalr5",
+    "texfacs": [
+     "merc"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Bedouin_Cavalry.tga",
+   "ui\\unit_info\\merc\\Bedouin_Cavalry_info.tga"
+  ]
+ },
+ {
+  "nation": "arabia",
+  "disp": "Desert Archers",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Desert Archers",
+  "dict": "Desert_Archers",
+  "category": "infantry",
+  "class": "missile",
+  "model": "Desert_Archers",
+  "men": "60",
+  "officers": [],
+  "mount": null,
+  "ownership": "all",
+  "ug_models": "desert_archer7, desert_archer7",
+  "engine": null,
+  "models": [
+   {
+    "name": "Desert_Archers",
+    "texfacs": [
+     "kwarezm",
+     "scotland",
+     "france",
+     "hre",
+     "denmark",
+     "spain",
+     "portugal",
+     "milan",
+     "venice",
+     "papal_states",
+     "sicily",
+     "poland",
+     "russia",
+     "hungary",
+     "byzantium",
+     "moors",
+     "egypt",
+     "turks",
+     "mongols",
+     "timurids",
+     "aztecs",
+     "slave",
+     "merc",
+     "normans"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "desert_archer7",
+    "texfacs": [
+     "moors",
+     "egypt",
+     "slave",
+     "hedjaz",
+     "turks",
+     "merc"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 5
+   },
+   {
+    "name": "desert_archer7",
+    "texfacs": [
+     "moors",
+     "egypt",
+     "slave",
+     "hedjaz",
+     "turks",
+     "merc"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 5
+   }
+  ],
+  "cards": [
+   "ui\\units\\egypt\\#Desert_Archers.tga",
+   "ui\\unit_info\\merc\\Desert_Archers_info.tga"
+  ]
+ },
+ {
+  "nation": "maghreb",
+  "disp": "Abid al-Makhzen",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Dismounted Hasham",
+  "dict": "Dismounted_Hasham",
+  "category": "infantry",
+  "class": "heavy",
+  "model": "Hashishim",
+  "men": "48",
+  "officers": [
+   "Captain_arab_turks",
+   "Flag_islam",
+   "ayubid_flag2_noble"
+  ],
+  "mount": null,
+  "ownership": "moors, slave",
+  "ug_models": "nubian_swordmor, nubian_swordmor, nubian_swordmor",
+  "engine": null,
+  "models": [
+   {
+    "name": "Hashishim",
+    "texfacs": [
+     "moors",
+     "milan",
+     "egypt",
+     "turks",
+     "rum",
+     "kwarezm"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 15
+   },
+   {
+    "name": "nubian_swordmor",
+    "texfacs": [
+     "moors",
+     "turks",
+     "hedjaz",
+     "egypt",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 3
+   },
+   {
+    "name": "nubian_swordmor",
+    "texfacs": [
+     "moors",
+     "turks",
+     "hedjaz",
+     "egypt",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 3
+   },
+   {
+    "name": "nubian_swordmor",
+    "texfacs": [
+     "moors",
+     "turks",
+     "hedjaz",
+     "egypt",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 3
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Dismounted_Hasham.tga",
+   "ui\\unit_info\\moors\\Dismounted_Hasham_info.tga"
+  ]
+ },
+ {
+  "nation": "maghreb",
+  "disp": "Veiled Tuareg Camel Riders",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "makuria beja cavalry",
+  "dict": "makuria_beja_cavalry",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "makuria_beja_cavalry",
+  "men": "32",
+  "officers": [
+   "ayubid_flag2_noble"
+  ],
+  "mount": "camel",
+  "ownership": "slave, moors",
+  "ug_models": "tuareg_camel_spearmen3, tuareg_camel_spearmen3",
+  "engine": null,
+  "models": [
+   {
+    "name": "makuria_beja_cavalry",
+    "texfacs": [
+     "england",
+     "scotland",
+     "france",
+     "hre",
+     "denmark",
+     "spain",
+     "portugal",
+     "milan",
+     "venice",
+     "papal_states",
+     "sicily",
+     "poland",
+     "russia",
+     "hungary",
+     "byzantium",
+     "moors",
+     "egypt",
+     "turks",
+     "mongols",
+     "timurids",
+     "aztecs",
+     "slave",
+     "merc",
+     "normans"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "tuareg_camel_spearmen3",
+    "texfacs": [
+     "moors",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "tuareg_camel_spearmen3",
+    "texfacs": [
+     "moors",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\moors\\#makuria_beja_cavalry.tga",
+   "ui\\unit_info\\moors\\makuria_beja_cavalry_info.tga"
+  ]
+ },
+ {
+  "nation": "maghreb",
+  "disp": "Urma Regular Cavalry",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [],
+  "type": "Volga Crossbowmen",
+  "dict": "Volga_Crossbowmen",
+  "category": "cavalry",
+  "class": "light",
+  "model": "Polish_Retainers",
+  "men": "32",
+  "officers": [
+   "mastern_captain_early_flag"
+  ],
+  "mount": "heavy horse",
+  "ownership": "turks, slave",
+  "ug_models": "vol_militia_cros, vol_militia_cros, vol_militia_cros2, vol_militia_cros2",
+  "engine": null,
+  "models": [
+   {
+    "name": "Polish_Retainers",
+    "texfacs": [
+     "poland"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "vol_militia_cros",
+    "texfacs": [
+     "turks",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "vol_militia_cros",
+    "texfacs": [
+     "turks",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "vol_militia_cros2",
+    "texfacs": [
+     "turks",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "vol_militia_cros2",
+    "texfacs": [
+     "turks",
+     "slave"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\turks\\#Volga_Crossbowmen.tga",
+   "ui\\unit_info\\turks\\Volga_Crossbowmen_info.tga"
+  ]
+ },
+ {
+  "nation": "crusaders",
+  "disp": "Knights of Jerusalem",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [
+   "mount 'mailed horse' not in SS6.3 descr_mount"
+  ],
+  "type": "Knights of Jerusalem",
+  "dict": "Knights_of_Jerusalem",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "Knights_of_Jerusalem",
+  "men": "24",
+  "officers": [
+   "Neavy_european_flag",
+   "Neavy_european_flag"
+  ],
+  "mount": "mailed horse",
+  "ownership": "jerusalem",
+  "ug_models": "koj_BG, koj_BG, koj_BG, koj_BG",
+  "engine": null,
+  "models": [
+   {
+    "name": "Knights_of_Jerusalem",
+    "texfacs": [
+     "jerusalem"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 1
+   },
+   {
+    "name": "koj_BG",
+    "texfacs": [
+     "jerusalem"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "koj_BG",
+    "texfacs": [
+     "jerusalem"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "koj_BG",
+    "texfacs": [
+     "jerusalem"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   },
+   {
+    "name": "koj_BG",
+    "texfacs": [
+     "jerusalem"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\jerusalem\\#Knights_of_Jerusalem.tga",
+   "ui\\unit_info\\jerusalem\\Knights_of_Jerusalem_info.tga"
+  ]
+ },
+ {
+  "nation": "crusaders",
+  "disp": "Turcopoles Horse Archers",
+  "src": "T",
+  "mod": "Tsardoms-3.0",
+  "issues": [
+   "mount 'medium horse lancer and ha' not in SS6.3 descr_mount",
+   "projectile average_mounted_composite_arrow not in SS6.3"
+  ],
+  "type": "Turcopoles",
+  "dict": "Turcopoles",
+  "category": "cavalry",
+  "class": "skirmish",
+  "model": "turcopoles",
+  "men": "32",
+  "officers": [],
+  "mount": "medium horse lancer and ha",
+  "ownership": "rhodes, achaia, greek, slave, byzantium, kantakouzenos",
+  "ug_models": "turcopoles",
+  "engine": null,
+  "models": [
+   {
+    "name": "turcopoles",
+    "texfacs": [
+     "merc",
+     "slave",
+     "rhodes",
+     "achaia",
+     "byzantium",
+     "kantakouzenos"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 0
+   }
+  ],
+  "cards": [
+   "ui\\units\\mercs\\#Turcopoles.tga",
+   "ui\\unit_info\\merc\\Turcopoles_info.tga"
+  ]
+ },
+ {
+  "nation": "crusaders",
+  "disp": "Knights Templar",
+  "src": "M",
+  "mod": "MEDM_1185",
+  "issues": [
+   "mount 'order mailed horse2' not in SS6.3 descr_mount"
+  ],
+  "type": "Knights Templar",
+  "dict": "Knights_Templar",
+  "category": "cavalry",
+  "class": "heavy",
+  "model": "knights_templae",
+  "men": "24",
+  "officers": [
+   "templar_captain_early_royal",
+   "templar_captain_early_royal"
+  ],
+  "mount": "order mailed horse2",
+  "ownership": "ptgl, hre, england, scotland, france, denmark, norway, venice, papal_states, sicily, poland, hungary, jerusalem, aragon, spain, portugal",
+  "ug_models": "knights_templae, knights_templae, knights_templae",
+  "engine": null,
+  "models": [
+   {
+    "name": "knights_templae",
+    "texfacs": [
+     "england",
+     "norway",
+     "scotland",
+     "france",
+     "elo",
+     "denmark",
+     "milan",
+     "venice",
+     "papal_states",
+     "sicily",
+     "poland",
+     "hungary",
+     "ireland",
+     "merc"
+    ],
+    "skel_missing": [],
+    "files_not_in_mod": 13
+   }
+  ],
+  "cards": [
+   "ui\\units\\jerusalem\\#Knights_Templar.tga",
+   "ui\\unit_info\\merc\\Knights_Templar_info.tga"
+  ]
+ }
+]

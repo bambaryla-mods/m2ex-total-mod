@@ -1,0 +1,36 @@
+{
+ "new": [
+  {
+   "sett": "Florence",
+   "prov": "Florence_Province",
+   "disp": "Tuscany",
+   "kind": "town",
+   "port": false,
+   "pop": 2000,
+   "centre": [
+    719.5,
+    339.5
+   ],
+   "rad": 3.0,
+   "_seed": [
+    339,
+    719
+   ],
+   "colour": [
+    117,
+    135,
+    179
+   ],
+   "seed": [
+    719,
+    339
+   ],
+   "main_donor": [
+    157,
+    198,
+    13
+   ],
+   "tiles": 312
+  }
+ ]
+}

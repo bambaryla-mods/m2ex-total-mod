@@ -1,0 +1,1415 @@
+{
+ "_doc": "east strip provinces (2026-11-13). lon/lat -> tile by the strip projection. kind town|castle, level village|town|large_town|city. template = existing province whose descr_regions entry is copied.",
+ "passes": [
+  [
+   "Akhsikath",
+   "Kashgar"
+  ],
+  [
+   "Kurgan",
+   "Isker"
+  ]
+ ],
+ "new": [
+  {
+   "sett": "Merv",
+   "prov": "Merv_Province",
+   "disp": "Margiana",
+   "lon": 61.83,
+   "lat": 37.6,
+   "kind": "town",
+   "level": "large_town",
+   "pop": 4500,
+   "template": "Mashhad",
+   "res": [
+    "cotton",
+    "camels"
+   ],
+   "seed": [
+    1027,
+    420
+   ],
+   "colour": [
+    207,
+    149,
+    99
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "cotton",
+     1024,
+     241
+    ],
+    [
+     "camels",
+     1030,
+     240
+    ]
+   ],
+   "tiles": 1417,
+   "main_donor": [
+    56,
+    139,
+    23
+   ]
+  },
+  {
+   "sett": "Herat",
+   "prov": "Herat_Province",
+   "disp": "Herat",
+   "lon": 62.2,
+   "lat": 34.35,
+   "kind": "town",
+   "level": "large_town",
+   "pop": 4000,
+   "template": "Mashhad",
+   "res": [
+    "wine",
+    "dyes"
+   ],
+   "seed": [
+    1031,
+    469
+   ],
+   "colour": [
+    68,
+    91,
+    96
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "wine",
+     1037,
+     189
+    ],
+    [
+     "dyes",
+     1026,
+     188
+    ]
+   ],
+   "tiles": 1588,
+   "main_donor": [
+    56,
+    139,
+    23
+   ]
+  },
+  {
+   "sett": "Bukhara",
+   "prov": "Bukhara_Province",
+   "disp": "Sogdia",
+   "lon": 64.42,
+   "lat": 39.77,
+   "kind": "town",
+   "level": "city",
+   "pop": 8000,
+   "template": "Urgench",
+   "res": [
+    "cotton",
+    "textiles"
+   ],
+   "seed": [
+    1053,
+    388
+   ],
+   "colour": [
+    39,
+    114,
+    215
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "cotton",
+     1057,
+     266
+    ],
+    [
+     "textiles",
+     1051,
+     277
+    ]
+   ],
+   "tiles": 1985,
+   "main_donor": [
+    140,
+    48,
+    48
+   ]
+  },
+  {
+   "sett": "Samarkand",
+   "prov": "Samarkand_Province",
+   "disp": "Zarafshan",
+   "lon": 66.96,
+   "lat": 39.65,
+   "kind": "town",
+   "level": "city",
+   "pop": 9000,
+   "template": "Urgench",
+   "res": [
+    "silk",
+    "textiles"
+   ],
+   "seed": [
+    1079,
+    390
+   ],
+   "colour": [
+    153,
+    178,
+    130
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "silk",
+     1076,
+     275
+    ],
+    [
+     "textiles",
+     1075,
+     270
+    ]
+   ],
+   "tiles": 1511,
+   "main_donor": [
+    140,
+    48,
+    48
+   ]
+  },
+  {
+   "sett": "Tashkent",
+   "prov": "Tashkent_Province",
+   "disp": "Chach",
+   "lon": 69.24,
+   "lat": 41.3,
+   "kind": "town",
+   "level": "town",
+   "pop": 2500,
+   "template": "Urgench",
+   "res": [
+    "cotton",
+    "iron"
+   ],
+   "seed": [
+    1101,
+    367
+   ],
+   "colour": [
+    163,
+    134,
+    167
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "cotton",
+     1097,
+     293
+    ],
+    [
+     "iron",
+     1106,
+     302
+    ]
+   ],
+   "tiles": 1197,
+   "main_donor": [
+    140,
+    48,
+    48
+   ]
+  },
+  {
+   "sett": "Akhsikath",
+   "prov": "Akhsikath_Province",
+   "disp": "Ferghana",
+   "lon": 71.53,
+   "lat": 40.88,
+   "kind": "town",
+   "level": "town",
+   "pop": 2200,
+   "template": "Urgench",
+   "res": [
+    "silver",
+    "grain"
+   ],
+   "seed": [
+    1124,
+    371
+   ],
+   "colour": [
+    36,
+    82,
+    73
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "silver",
+     1120,
+     288
+    ],
+    [
+     "grain",
+     1125,
+     281
+    ]
+   ],
+   "tiles": 1645,
+   "main_donor": [
+    140,
+    48,
+    48
+   ]
+  },
+  {
+   "sett": "Balkh",
+   "prov": "Balkh_Province",
+   "disp": "Tokharistan",
+   "lon": 66.9,
+   "lat": 36.76,
+   "kind": "town",
+   "level": "town",
+   "pop": 2500,
+   "template": "Urgench",
+   "res": [
+    "grain",
+    "camels"
+   ],
+   "seed": [
+    1078,
+    433
+   ],
+   "colour": [
+    93,
+    150,
+    50
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "grain",
+     1072,
+     220
+    ],
+    [
+     "camels",
+     1080,
+     237
+    ]
+   ],
+   "tiles": 3243,
+   "main_donor": [
+    140,
+    48,
+    48
+   ]
+  },
+  {
+   "sett": "Kabul",
+   "prov": "Kabul_Province",
+   "disp": "Kabulistan",
+   "lon": 69.18,
+   "lat": 34.53,
+   "kind": "town",
+   "level": "town",
+   "pop": 2000,
+   "template": "Kerman",
+   "res": [
+    "silver",
+    "dyes"
+   ],
+   "seed": [
+    1101,
+    466
+   ],
+   "colour": [
+    203,
+    192,
+    156
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "silver",
+     1109,
+     193
+    ],
+    [
+     "dyes",
+     1100,
+     200
+    ]
+   ],
+   "tiles": 895,
+   "main_donor": [
+    80,
+    85,
+    24
+   ]
+  },
+  {
+   "sett": "Ghazni",
+   "prov": "Ghazni_Province",
+   "disp": "Zabulistan",
+   "lon": 68.42,
+   "lat": 33.55,
+   "kind": "castle",
+   "level": "large_town",
+   "pop": 3500,
+   "template": "Kerman",
+   "res": [
+    "slaves",
+    "gold"
+   ],
+   "seed": [
+    1093,
+    481
+   ],
+   "colour": [
+    130,
+    63,
+    78
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "slaves",
+     1092,
+     175
+    ],
+    [
+     "gold",
+     1099,
+     179
+    ]
+   ],
+   "tiles": 889,
+   "main_donor": [
+    80,
+    85,
+    24
+   ]
+  },
+  {
+   "sett": "Kandahar",
+   "prov": "Kandahar_Province",
+   "disp": "Arachosia",
+   "lon": 65.7,
+   "lat": 31.6,
+   "kind": "town",
+   "level": "town",
+   "pop": 1800,
+   "template": "Kerman",
+   "res": [
+    "wool",
+    "grain"
+   ],
+   "seed": [
+    1066,
+    509
+   ],
+   "colour": [
+    204,
+    69,
+    174
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "wool",
+     1073,
+     154
+    ],
+    [
+     "grain",
+     1070,
+     148
+    ]
+   ],
+   "tiles": 2198,
+   "main_donor": [
+    80,
+    85,
+    24
+   ]
+  },
+  {
+   "sett": "Zaranj",
+   "prov": "Zaranj_Province",
+   "disp": "Sistan",
+   "lon": 61.9,
+   "lat": 31.0,
+   "kind": "town",
+   "level": "town",
+   "pop": 1600,
+   "template": "Kerman",
+   "res": [
+    "grain"
+   ],
+   "seed": [
+    1028,
+    518
+   ],
+   "colour": [
+    144,
+    182,
+    64
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "grain",
+     1026,
+     149
+    ]
+   ],
+   "tiles": 1958,
+   "main_donor": [
+    80,
+    85,
+    24
+   ]
+  },
+  {
+   "sett": "Peshawar",
+   "prov": "Peshawar_Province",
+   "disp": "Gandhara",
+   "lon": 71.58,
+   "lat": 34.0,
+   "kind": "castle",
+   "level": "town",
+   "pop": 1800,
+   "template": "Kerman",
+   "res": [
+    "grain",
+    "sugar"
+   ],
+   "seed": [
+    1125,
+    474
+   ],
+   "colour": [
+    38,
+    49,
+    98
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "grain",
+     1126,
+     182
+    ],
+    [
+     "sugar",
+     1128,
+     185
+    ]
+   ],
+   "tiles": 1610,
+   "main_donor": [
+    80,
+    85,
+    24
+   ]
+  },
+  {
+   "sett": "Srinagar",
+   "prov": "Srinagar_Province",
+   "disp": "Kashmir",
+   "lon": 74.8,
+   "lat": 34.08,
+   "kind": "town",
+   "level": "town",
+   "pop": 1600,
+   "template": "Kerman",
+   "res": [
+    "wool",
+    "timber"
+   ],
+   "seed": [
+    1157,
+    473
+   ],
+   "colour": [
+    199,
+    51,
+    215
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "wool",
+     1152,
+     192
+    ],
+    [
+     "timber",
+     1149,
+     184
+    ]
+   ],
+   "tiles": 2010,
+   "main_donor": [
+    80,
+    85,
+    24
+   ]
+  },
+  {
+   "sett": "Lahore",
+   "prov": "Lahore_Province",
+   "disp": "Punjab",
+   "lon": 74.35,
+   "lat": 31.55,
+   "kind": "town",
+   "level": "large_town",
+   "pop": 5000,
+   "template": "Kerman",
+   "res": [
+    "textiles",
+    "cotton"
+   ],
+   "seed": [
+    1152,
+    510
+   ],
+   "colour": [
+    60,
+    51,
+    178
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "textiles",
+     1150,
+     144
+    ],
+    [
+     "cotton",
+     1156,
+     160
+    ]
+   ],
+   "tiles": 2201,
+   "main_donor": [
+    80,
+    85,
+    24
+   ]
+  },
+  {
+   "sett": "Multan",
+   "prov": "Multan_Province",
+   "disp": "Multan",
+   "lon": 71.47,
+   "lat": 30.2,
+   "kind": "town",
+   "level": "large_town",
+   "pop": 4500,
+   "template": "Kerman",
+   "res": [
+    "dyes",
+    "spices"
+   ],
+   "seed": [
+    1124,
+    530
+   ],
+   "colour": [
+    120,
+    52,
+    165
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "dyes",
+     1126,
+     127
+    ],
+    [
+     "spices",
+     1126,
+     139
+    ]
+   ],
+   "tiles": 2960,
+   "main_donor": [
+    80,
+    85,
+    24
+   ]
+  },
+  {
+   "sett": "Delhi",
+   "prov": "Delhi_Province",
+   "disp": "Hindustan",
+   "lon": 77.2,
+   "lat": 28.6,
+   "kind": "town",
+   "level": "large_town",
+   "pop": 5500,
+   "template": "Kerman",
+   "res": [
+    "spices",
+    "grain"
+   ],
+   "seed": [
+    1181,
+    554
+   ],
+   "colour": [
+    85,
+    166,
+    78
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "spices",
+     1184,
+     104
+    ],
+    [
+     "grain",
+     1175,
+     111
+    ]
+   ],
+   "tiles": 2456,
+   "main_donor": [
+    80,
+    85,
+    24
+   ]
+  },
+  {
+   "sett": "Mansura",
+   "prov": "Mansura_Province",
+   "disp": "Sindh",
+   "lon": 68.95,
+   "lat": 25.9,
+   "kind": "town",
+   "level": "town",
+   "pop": 2000,
+   "template": "Kerman",
+   "res": [
+    "cotton",
+    "sugar"
+   ],
+   "seed": [
+    1098,
+    594
+   ],
+   "colour": [
+    196,
+    93,
+    197
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "cotton",
+     1091,
+     72
+    ],
+    [
+     "sugar",
+     1101,
+     68
+    ]
+   ],
+   "tiles": 2019,
+   "main_donor": [
+    80,
+    85,
+    24
+   ]
+  },
+  {
+   "sett": "Debal",
+   "prov": "Debal_Province",
+   "disp": "Lower Sindh",
+   "lon": 67.6,
+   "lat": 24.75,
+   "kind": "town",
+   "level": "town",
+   "pop": 1800,
+   "template": "Hormuz",
+   "port": true,
+   "res": [
+    "fish",
+    "spices"
+   ],
+   "seed": [
+    1084,
+    610
+   ],
+   "colour": [
+    165,
+    110,
+    222
+   ],
+   "port_tile": [
+    1077,
+    609
+   ],
+   "res_tiles": [
+    [
+     "fish",
+     1088,
+     50
+    ],
+    [
+     "spices",
+     1086,
+     60
+    ]
+   ],
+   "tiles": 2708,
+   "main_donor": [
+    89,
+    223,
+    179
+   ]
+  },
+  {
+   "sett": "Kalat",
+   "prov": "Kalat_Province",
+   "disp": "Baluchistan",
+   "lon": 66.6,
+   "lat": 29.0,
+   "kind": "castle",
+   "level": "village",
+   "pop": 600,
+   "template": "Kerman",
+   "res": [
+    "camels",
+    "sulfur"
+   ],
+   "seed": [
+    1075,
+    548
+   ],
+   "colour": [
+    92,
+    174,
+    207
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "camels",
+     1081,
+     113
+    ],
+    [
+     "sulfur",
+     1073,
+     122
+    ]
+   ],
+   "tiles": 3288,
+   "main_donor": [
+    80,
+    85,
+    24
+   ]
+  },
+  {
+   "sett": "Ajmer",
+   "prov": "Ajmer_Province",
+   "disp": "Rajputana",
+   "lon": 74.63,
+   "lat": 26.45,
+   "kind": "castle",
+   "level": "town",
+   "pop": 1800,
+   "template": "Kerman",
+   "res": [
+    "marble"
+   ],
+   "seed": [
+    1155,
+    585
+   ],
+   "colour": [
+    187,
+    85,
+    181
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "marble",
+     1154,
+     71
+    ]
+   ],
+   "tiles": 4879,
+   "main_donor": [
+    80,
+    85,
+    24
+   ]
+  },
+  {
+   "sett": "Kannauj",
+   "prov": "Kannauj_Province",
+   "disp": "Doab",
+   "lon": 79.9,
+   "lat": 27.05,
+   "kind": "town",
+   "level": "town",
+   "pop": 2500,
+   "template": "Kerman",
+   "res": [
+    "ivory",
+    "sugar"
+   ],
+   "seed": [
+    1208,
+    577
+   ],
+   "colour": [
+    182,
+    205,
+    87
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "ivory",
+     1209,
+     87
+    ],
+    [
+     "sugar",
+     1205,
+     80
+    ]
+   ],
+   "tiles": 3466,
+   "main_donor": [
+    80,
+    85,
+    24
+   ]
+  },
+  {
+   "sett": "Kashgar",
+   "prov": "Kashgar_Province",
+   "disp": "Kashgaria",
+   "lon": 75.99,
+   "lat": 39.47,
+   "kind": "town",
+   "level": "town",
+   "pop": 2500,
+   "template": "Urgench",
+   "res": [
+    "silk",
+    "camels"
+   ],
+   "seed": [
+    1169,
+    393
+   ],
+   "colour": [
+    174,
+    146,
+    155
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "silk",
+     1178,
+     265
+    ],
+    [
+     "camels",
+     1169,
+     261
+    ]
+   ],
+   "tiles": 2825,
+   "main_donor": [
+    140,
+    48,
+    48
+   ]
+  },
+  {
+   "sett": "Khotan",
+   "prov": "Khotan_Province",
+   "disp": "Khotan",
+   "lon": 79.93,
+   "lat": 37.1,
+   "kind": "town",
+   "level": "town",
+   "pop": 1800,
+   "template": "Urgench",
+   "res": [
+    "gold",
+    "silk"
+   ],
+   "seed": [
+    1208,
+    428
+   ],
+   "colour": [
+    186,
+    117,
+    146
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "gold",
+     1209,
+     240
+    ],
+    [
+     "silk",
+     1201,
+     239
+    ]
+   ],
+   "tiles": 2242,
+   "main_donor": [
+    140,
+    48,
+    48
+   ]
+  },
+  {
+   "sett": "Aksu",
+   "prov": "Aksu_Province",
+   "disp": "Aksu",
+   "lon": 80.26,
+   "lat": 41.17,
+   "kind": "town",
+   "level": "village",
+   "pop": 800,
+   "template": "Urgench",
+   "res": [
+    "camels"
+   ],
+   "seed": [
+    1212,
+    368
+   ],
+   "colour": [
+    188,
+    155,
+    117
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "camels",
+     1213,
+     300
+    ]
+   ],
+   "tiles": 1913,
+   "main_donor": [
+    140,
+    48,
+    48
+   ]
+  },
+  {
+   "sett": "Balasagun",
+   "prov": "Balasagun_Province",
+   "disp": "Semirechye",
+   "lon": 75.25,
+   "lat": 42.75,
+   "kind": "town",
+   "level": "town",
+   "pop": 2000,
+   "template": "Urgench",
+   "res": [
+    "wool",
+    "furs"
+   ],
+   "seed": [
+    1161,
+    344
+   ],
+   "colour": [
+    198,
+    98,
+    147
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "wool",
+     1167,
+     317
+    ],
+    [
+     "furs",
+     1163,
+     320
+    ]
+   ],
+   "tiles": 2772,
+   "main_donor": [
+    140,
+    48,
+    48
+   ]
+  },
+  {
+   "sett": "Taraz",
+   "prov": "Taraz_Province",
+   "disp": "Talas",
+   "lon": 71.38,
+   "lat": 42.9,
+   "kind": "town",
+   "level": "town",
+   "pop": 1600,
+   "template": "Urgench",
+   "res": [
+    "silver",
+    "wool"
+   ],
+   "seed": [
+    1123,
+    342
+   ],
+   "colour": [
+    194,
+    223,
+    33
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "silver",
+     1121,
+     326
+    ],
+    [
+     "wool",
+     1119,
+     316
+    ]
+   ],
+   "tiles": 1917,
+   "main_donor": [
+    140,
+    48,
+    48
+   ]
+  },
+  {
+   "sett": "Otrar",
+   "prov": "Otrar_Province",
+   "disp": "Farab",
+   "lon": 68.3,
+   "lat": 42.85,
+   "kind": "town",
+   "level": "town",
+   "pop": 1800,
+   "template": "Urgench",
+   "res": [
+    "cotton",
+    "camels"
+   ],
+   "seed": [
+    1092,
+    343
+   ],
+   "colour": [
+    41,
+    203,
+    39
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "cotton",
+     1085,
+     314
+    ],
+    [
+     "camels",
+     1097,
+     312
+    ]
+   ],
+   "tiles": 2779,
+   "main_donor": [
+    140,
+    48,
+    48
+   ]
+  },
+  {
+   "sett": "Almaliq",
+   "prov": "Almaliq_Province",
+   "disp": "Ili",
+   "lon": 80.6,
+   "lat": 44.1,
+   "kind": "castle",
+   "level": "town",
+   "pop": 1500,
+   "template": "Urgench",
+   "res": [
+    "wool",
+    "iron"
+   ],
+   "seed": [
+    1215,
+    324
+   ],
+   "colour": [
+    72,
+    150,
+    132
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "wool",
+     1209,
+     338
+    ],
+    [
+     "iron",
+     1207,
+     331
+    ]
+   ],
+   "tiles": 3234,
+   "main_donor": [
+    140,
+    48,
+    48
+   ]
+  },
+  {
+   "sett": "Ulytau",
+   "prov": "Ulytau_Province",
+   "disp": "Saryarka",
+   "lon": 67.0,
+   "lat": 48.2,
+   "kind": "town",
+   "level": "village",
+   "pop": 700,
+   "template": "Sygnak",
+   "res": [
+    "tin",
+    "wool"
+   ],
+   "seed": [
+    1079,
+    264
+   ],
+   "colour": [
+    74,
+    181,
+    198
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "tin",
+     1078,
+     404
+    ],
+    [
+     "wool",
+     1079,
+     391
+    ]
+   ],
+   "tiles": 8510,
+   "main_donor": [
+    102,
+    202,
+    102
+   ]
+  },
+  {
+   "sett": "Yangikent",
+   "prov": "Yangikent_Province",
+   "disp": "Oghuz Steppe",
+   "lon": 62.3,
+   "lat": 45.3,
+   "kind": "town",
+   "level": "village",
+   "pop": 900,
+   "template": "Sygnak",
+   "res": [
+    "fish",
+    "camels"
+   ],
+   "seed": [
+    1032,
+    306
+   ],
+   "colour": [
+    62,
+    112,
+    58
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "fish",
+     1034,
+     346
+    ],
+    [
+     "camels",
+     1038,
+     358
+    ]
+   ],
+   "tiles": 2755,
+   "main_donor": [
+    102,
+    202,
+    102
+   ]
+  },
+  {
+   "sett": "Kurgan",
+   "prov": "Kurgan_Province",
+   "disp": "Tobol",
+   "lon": 65.3,
+   "lat": 55.4,
+   "kind": "castle",
+   "level": "village",
+   "pop": 600,
+   "template": "Embi",
+   "res": [
+    "furs",
+    "timber"
+   ],
+   "seed": [
+    1062,
+    157
+   ],
+   "colour": [
+    220,
+    154,
+    135
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "furs",
+     1052,
+     504
+    ],
+    [
+     "timber",
+     1058,
+     513
+    ]
+   ],
+   "tiles": 8049,
+   "main_donor": [
+    104,
+    160,
+    104
+   ]
+  },
+  {
+   "sett": "Isker",
+   "prov": "Isker_Province",
+   "disp": "Sibir",
+   "lon": 68.4,
+   "lat": 58.15,
+   "kind": "town",
+   "level": "village",
+   "pop": 500,
+   "template": "Embi",
+   "clear": true,
+   "res": [
+    "furs"
+   ],
+   "seed": [
+    1093,
+    116
+   ],
+   "colour": [
+    122,
+    103,
+    221
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "furs",
+     1095,
+     536
+    ]
+   ],
+   "tiles": 5138,
+   "main_donor": [
+    104,
+    160,
+    104
+   ]
+  },
+  {
+   "sett": "Kimak",
+   "prov": "Kimak_Province",
+   "disp": "Irtysh",
+   "lon": 77.5,
+   "lat": 51.0,
+   "kind": "town",
+   "level": "village",
+   "pop": 700,
+   "template": "Sygnak",
+   "res": [
+    "furs",
+    "gold"
+   ],
+   "seed": [
+    1184,
+    222
+   ],
+   "colour": [
+    48,
+    123,
+    48
+   ],
+   "port_tile": null,
+   "res_tiles": [
+    [
+     "furs",
+     1175,
+     435
+    ],
+    [
+     "gold",
+     1189,
+     445
+    ]
+   ],
+   "tiles": 9618,
+   "main_donor": [
+    102,
+    202,
+    102
+   ]
+  }
+ ]
+}

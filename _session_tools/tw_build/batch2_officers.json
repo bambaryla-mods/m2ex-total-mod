@@ -1,0 +1,284 @@
+[
+ [
+  "edu",
+  "Champion Knights of Tzeentch",
+  "attributes       sea_faring, can_withdraw, knight, general_unit, free_upkeep_unit, mercenary_unit",
+  "attributes       sea_faring, can_withdraw, knight, free_upkeep_unit, mercenary_unit"
+ ],
+ [
+  "edu",
+  "Champion Knights of Tzeentch",
+  "ownership        uruks",
+  "ownership        hell"
+ ],
+ [
+  "edu",
+  "Warrior of chaos of Nurgl",
+  "officer                         Warrior_of_chaos_of_Khorne",
+  "officer                         tw_worm_cult"
+ ],
+ [
+  "edu",
+  "Warrior of chaos of Nurgl",
+  "officer                         Warrior_of_chaos_of_Khorne",
+  "officer                         tw_worm_cult"
+ ],
+ [
+  "edu",
+  "Warrior of chaos of Nurgl",
+  "officer                         Warrior_of_chaos_of_Khorne",
+  "officer                         tw_worm_cult"
+ ],
+ [
+  "edu",
+  "Vampire skeleton khorne warrior",
+  "officer                         Warrior_of_chaos_of_Khorne",
+  "officer                         tw_worm_cult"
+ ],
+ [
+  "edu",
+  "Vampire skeleton khorne warrior",
+  "officer                         Warrior_of_chaos_of_Khorne",
+  "officer                         tw_worm_cult"
+ ],
+ [
+  "edu",
+  "Vampire skeleton khorne warrior",
+  "officer                         Warrior_of_chaos_of_Khorne",
+  "officer                         tw_worm_cult"
+ ],
+ [
+  "edu",
+  "Grave guard",
+  "officer                         Warrior_of_chaos_of_Khorne",
+  "officer                         tw_worm_cult"
+ ],
+ [
+  "edu",
+  "Grave guard",
+  "officer                         Warrior_of_chaos_of_Khorne",
+  "officer                         tw_worm_cult"
+ ],
+ [
+  "edu",
+  "Grave guard",
+  "officer                         Warrior_of_chaos_of_Khorne",
+  "officer                         tw_worm_cult"
+ ],
+ [
+  "edu",
+  "Vampire skeleton archer",
+  "officer                         Warrior_of_chaos_of_Khorne",
+  "officer                         tw_worm_cult"
+ ],
+ [
+  "edu",
+  "Vampire skeleton archer",
+  "officer                         Warrior_of_chaos_of_Khorne",
+  "officer                         tw_worm_cult"
+ ],
+ [
+  "edu",
+  "Vampire skeleton archer",
+  "officer                         Warrior_of_chaos_of_Khorne",
+  "officer                         tw_worm_cult"
+ ],
+ [
+  "edu",
+  "Vampire skeleton spears",
+  "officer                         Warrior_of_chaos_of_Khorne",
+  "officer                         tw_worm_cult"
+ ],
+ [
+  "edu",
+  "Vampire skeleton spears",
+  "officer                         Warrior_of_chaos_of_Khorne",
+  "officer                         tw_worm_cult"
+ ],
+ [
+  "edu",
+  "Vampire skeleton spears",
+  "officer                         Warrior_of_chaos_of_Khorne",
+  "officer                         tw_worm_cult"
+ ],
+ [
+  "edu",
+  "Vampire skeleton",
+  "officer          Warrior_of_chaos_of_Khorne",
+  "officer          tw_worm_cult"
+ ],
+ [
+  "edu",
+  "Vampire skeleton",
+  "officer          Warrior_of_chaos_of_Nurgl",
+  "officer          tw_worm_cult"
+ ],
+ [
+  "edu",
+  "Vampire skeleton",
+  "officer          Warrior_of_chaos_of_Nurgl",
+  "officer          tw_worm_cult"
+ ],
+ [
+  "edu",
+  "Hell Marauders",
+  "officer          cap_marauders",
+  "officer          tw_daedric_general"
+ ],
+ [
+  "edu",
+  "Hell Axe Marauders",
+  "officer          cap_marauders",
+  "officer          tw_daedric_general"
+ ],
+ [
+  "edu",
+  "Hellforged Warriors",
+  "officer          cap_warrior_of_chaos",
+  "officer          tw_daedric_general"
+ ],
+ [
+  "edu",
+  "Hellforged Halberdiers",
+  "officer          great_champion",
+  "officer          tw_daedric_general"
+ ],
+ [
+  "edu",
+  "Hellforged Chosen",
+  "officer          great_champion",
+  "officer          tw_daedric_general"
+ ],
+ [
+  "edu",
+  "Hell Khornate Champions",
+  "officer          champion_of_khorne",
+  "officer          tw_daedric_general"
+ ],
+ [
+  "edu",
+  "Hell Tzeentchi Champions",
+  "officer          champion_of_tzeentch_ug1",
+  "officer          tw_daedric_general"
+ ],
+ [
+  "edu",
+  "Hell Slaaneshi Champions",
+  "officer          champion_of_slaanesh",
+  "officer          tw_daedric_general"
+ ],
+ [
+  "edu",
+  "Hell Nurgle Champions",
+  "officer          champion_of_nurgl",
+  "officer          tw_daedric_general"
+ ],
+ [
+  "edu",
+  "Hell Guard",
+  "officer          great_champion",
+  "officer          tw_daedric_general"
+ ],
+ [
+  "edu",
+  "Hell Guard",
+  "attributes       sea_faring, can_withdraw, hide_forest, hardy, general_unit",
+  "attributes       sea_faring, can_withdraw, hide_forest, hardy"
+ ],
+ [
+  "edu",
+  "Hell Blood Guard",
+  "officer          champion_of_khorne_ug1",
+  "officer          tw_daedric_general"
+ ],
+ [
+  "edu",
+  "Hell Blood Guard",
+  "attributes       sea_faring, can_withdraw, hide_forest, hardy, general_unit, power_charge",
+  "attributes       sea_faring, can_withdraw, hide_forest, hardy, power_charge"
+ ],
+ [
+  "edu",
+  "Hell Bloodletters",
+  "officer          bloodletters",
+  "officer          tw_daedric_general"
+ ],
+ [
+  "edu",
+  "Hell Daemonettes",
+  "officer          daemonettes",
+  "officer          tw_daedric_general"
+ ],
+ [
+  "edu",
+  "Hell Horrors",
+  "officer          horrors_ug3",
+  "officer          tw_daedric_general"
+ ],
+ [
+  "edu",
+  "Hell Plaguebearers",
+  "officer          plaguebearers",
+  "officer          tw_daedric_general"
+ ],
+ [
+  "edu",
+  "Hell Marauder Horsemen",
+  "officer          cap_mounted_marauders",
+  "officer          tw_daedric_general"
+ ],
+ [
+  "edu",
+  "Undead Wight Guard",
+  "officer          wight_guard",
+  "officer          tw_worm_cult"
+ ],
+ [
+  "edu",
+  "Tomb Royal Guard",
+  "officer          casket_guard",
+  "officer          tw_worm_cult"
+ ],
+ [
+  "char",
+  "named character/undead",
+  "battle_model\tliche",
+  "battle_model\ttw_worm_cult"
+ ],
+ [
+  "char",
+  "named character/hell",
+  "battle_model\tWarrior_of_chaos_of_Khorne_bg",
+  "battle_model\ttw_daedric_general"
+ ],
+ [
+  "char",
+  "general/undead",
+  "battle_model\tliche",
+  "battle_model\ttw_worm_cult"
+ ],
+ [
+  "char",
+  "general/hell",
+  "battle_model\tdunland_captain",
+  "battle_model\ttw_daedric_general"
+ ],
+ [
+  "edu",
+  "Champion Knights of Tzeentch",
+  "officer                         Champion_Knights_of_Tzeentch",
+  "officer                         tw_daedric_general"
+ ],
+ [
+  "edu",
+  "Champion Knights of Tzeentch",
+  "officer                         Champion_Knights_of_Tzeentch",
+  "officer                         tw_daedric_general"
+ ],
+ [
+  "edu",
+  "Champion Knights of Tzeentch",
+  "officer                         Champion_Knights_of_Tzeentch",
+  "officer                         tw_daedric_general"
+ ]
+]

@@ -1,0 +1,11 @@
+value,attack,charge,armour,skill,morale,missile,note
+sword,0,0,0,1,0,0,a sword fences: +1 defence skill (user 2026-12-08)
+spear,0,0,0,0,0,0,
+pike,0,0,0,-1,0,0,pike blocks can not fence (user 2026-12-08)
+polearm,3,2,0,-1,0,0,halberd / bill / voulge / glaive: one line (user 2026-12-08)
+twohand,5,3,0,0,0,0,two-handed sword / axe / maul
+axe,0,1,0,0,0,0,punch comes from the unit file armour-piercing flag
+mace,0,1,0,0,0,0,punch comes from the unit file armour-piercing flag
+lance,0,2,0,0,0,0,cavalry spear
+knife,-2,-1,0,0,0,0,
+none,0,0,0,0,0,0,

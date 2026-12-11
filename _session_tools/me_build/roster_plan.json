@@ -1,0 +1,4528 @@
+{
+ "factions": {
+  "gondor": {
+   "replace": [
+    {
+     "ss_type": "gondor guardsmen",
+     "ss_name": "Gondor Guardsmen",
+     "dac_type": "Territorial Guardsmen",
+     "dac_name": "Territorial Guardsmen",
+     "clone": false
+    },
+    {
+     "ss_type": "Citadel Guard Archers",
+     "ss_name": "Citadel Guard Archers",
+     "dac_type": "The White Company",
+     "dac_name": "The White Company",
+     "clone": false
+    },
+    {
+     "ss_type": "Axemen of Lossarnach",
+     "ss_name": "Axemen of Lossarnach",
+     "dac_type": "Lossarnach Axemen",
+     "dac_name": "Lossarnach Axemen",
+     "clone": false
+    },
+    {
+     "ss_type": "Gondor Infantry",
+     "ss_name": "Gondor Infantry",
+     "dac_type": "Gondor Infantry",
+     "dac_name": "Gondor Infantry",
+     "clone": false
+    },
+    {
+     "ss_type": "Gondor Spearmen",
+     "ss_name": "Gondor Spearmen",
+     "dac_type": "Gondor Spearmen",
+     "dac_name": "Gondor Spearmen",
+     "clone": false
+    },
+    {
+     "ss_type": "Gondor Pikemen",
+     "ss_name": "Gondor Pikemen",
+     "dac_type": "Gondor Pikemen",
+     "dac_name": "Gondor Pikemen",
+     "clone": false
+    },
+    {
+     "ss_type": "Kingsguard",
+     "ss_name": "Citadel Guard",
+     "dac_type": "Citadel Guard",
+     "dac_name": "Citadel Guard",
+     "clone": false
+    },
+    {
+     "ss_type": "Fountain Guard",
+     "ss_name": "Fountain Guard",
+     "dac_type": "Fountain Guard",
+     "dac_name": "Fountain Guard",
+     "clone": false
+    },
+    {
+     "ss_type": "Minas Ithil Guardians",
+     "ss_name": "Minas Ithil Guardians",
+     "dac_type": "Minas Ithil Guardians",
+     "dac_name": "Minas Ithil Guardians",
+     "clone": false
+    },
+    {
+     "ss_type": "Osgiliath Pikemen",
+     "ss_name": "Guards of Osgiliath",
+     "dac_type": "Guards of Osgiliath",
+     "dac_name": "Guards of Osgiliath",
+     "clone": false
+    },
+    {
+     "ss_type": "Blackroot Archers",
+     "ss_name": "Blackroot Vale Archers",
+     "dac_type": "Blackroot Vale Archers",
+     "dac_name": "Blackroot Vale Archers",
+     "clone": false
+    },
+    {
+     "ss_type": "Gondor Archers",
+     "ss_name": "Gondor Archers",
+     "dac_type": "Gondor Archers",
+     "dac_name": "Gondor Archers",
+     "clone": false
+    },
+    {
+     "ss_type": "Ithilien Rangers",
+     "ss_name": "Ithilien Rangers",
+     "dac_type": "Ithilien Rangers",
+     "dac_name": "Ithilien Rangers",
+     "clone": false
+    },
+    {
+     "ss_type": "Gondor Cavalry",
+     "ss_name": "Gondor Cavalry",
+     "dac_type": "Gondor Cavalry",
+     "dac_name": "Gondor Cavalry",
+     "clone": false
+    },
+    {
+     "ss_type": "Knights Minas Tirith",
+     "ss_name": "Knights of Gondor",
+     "dac_type": "Knights of Anorien",
+     "dac_name": "Knights of Anórien",
+     "clone": false
+    },
+    {
+     "ss_type": "gondor light swordsmen",
+     "ss_name": "Gondor Levy Swordsmen",
+     "dac_type": "Territorial Swordsmen",
+     "dac_name": "Territorial Swordsmen",
+     "clone": false
+    },
+    {
+     "ss_type": "Axethrowers",
+     "ss_name": "Axethrowers",
+     "dac_type": "Anfalas Herdsmen",
+     "dac_name": "Anfalas Herdsmen",
+     "clone": false
+    },
+    {
+     "ss_type": "Master Rangers",
+     "ss_name": "Master Rangers of Ithilien",
+     "dac_type": "Anorien Wardens",
+     "dac_name": "Marksmen of Anórien",
+     "clone": false
+    },
+    {
+     "ss_type": "gondor yeomen archers",
+     "ss_name": "Gondor Yeomen Archers",
+     "dac_type": "Territorial Watchmen",
+     "dac_name": "Territorial Watchmen",
+     "clone": false
+    }
+   ],
+   "clone_ss": [],
+   "top_upgrade": [
+    {
+     "ss_type": "Gondor Infantry",
+     "ss_name": "Gondor Infantry",
+     "dac_type": "Anorien Defenders",
+     "dac_name": "Defenders of Anórien"
+    }
+   ],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Stewards Guards",
+     "dac_name": "Steward's Guard",
+     "name": "Steward's Guard",
+     "role": "melee",
+     "dac_slot": "sicily"
+    },
+    {
+     "dac_type": "Lamedon Clansmen",
+     "dac_name": "Lamedon Clansmen",
+     "name": "Lamedon Clansmen",
+     "role": "melee",
+     "dac_slot": "sicily"
+    },
+    {
+     "dac_type": "Lebennin Marines",
+     "dac_name": "Lebennin Marines",
+     "name": "Lebennin Marines",
+     "role": "spear",
+     "dac_slot": "sicily"
+    },
+    {
+     "dac_type": "Territorial Cavalry",
+     "dac_name": "Territorial Cavalry",
+     "name": "Territorial Cavalry",
+     "role": "cav light",
+     "dac_slot": "sicily"
+    },
+    {
+     "dac_type": "Ringlo Pikemen",
+     "dac_name": "Ringlo Pikemen",
+     "name": "Ringlo Pikemen",
+     "role": "pike",
+     "dac_slot": "sicily"
+    },
+    {
+     "dac_type": "Pinnath Gelin Footmen",
+     "dac_name": "Pinnath Gelin Footmen",
+     "name": "Pinnath Gelin Footmen",
+     "role": "melee",
+     "dac_slot": "sicily"
+    },
+    {
+     "dac_type": "Pinnath Gelin Cavalry",
+     "dac_name": "Pinnath Gelin Cavalry",
+     "name": "Pinnath Gelin Cavalry",
+     "role": "cav heavy",
+     "dac_slot": "sicily"
+    },
+    {
+     "dac_type": "Riders of the Green Hills",
+     "dac_name": "Riders of the Green Hills",
+     "name": "Riders of the Green Hills",
+     "role": "cav heavy",
+     "dac_slot": "sicily"
+    },
+    {
+     "dac_type": "Lamedon Champions",
+     "dac_name": "Lamedon Champions",
+     "name": "Lamedon Champions",
+     "role": "melee",
+     "dac_slot": "sicily"
+    },
+    {
+     "dac_type": "Lossarnach Household Guard",
+     "dac_name": "Lossarnach Household Guard",
+     "name": "Lossarnach Household Guard",
+     "role": "melee",
+     "dac_slot": "sicily"
+    },
+    {
+     "dac_type": "Ringlo House Guards",
+     "dac_name": "Ringlo House Guards",
+     "name": "Ringlo House Guards",
+     "role": "pike",
+     "dac_slot": "sicily"
+    },
+    {
+     "dac_type": "Boromir's Company",
+     "dac_name": "Boromir's Company",
+     "name": "Boromir's Company",
+     "role": "melee",
+     "dac_slot": "sicily"
+    },
+    {
+     "dac_type": "Osgiliath Veterans",
+     "dac_name": "Osgiliath Veterans",
+     "name": "Osgiliath Veterans",
+     "role": "bow",
+     "dac_slot": "sicily"
+    }
+   ]
+  },
+  "amroth": {
+   "replace": [
+    {
+     "ss_type": "Talon Knights",
+     "ss_name": "Talon Knights",
+     "dac_type": "Talon Knights",
+     "dac_name": "Talon Knights",
+     "clone": false
+    },
+    {
+     "ss_type": "Knights of the Silver Swan",
+     "ss_name": "Knights of the Silver Swan",
+     "dac_type": "Knights of the Silver Swan",
+     "dac_name": "Knights of the Silver Swan",
+     "clone": false
+    },
+    {
+     "ss_type": "Sea-ward Lancers",
+     "ss_name": "Sea-ward Lancers",
+     "dac_type": "Royal Swan-Guard",
+     "dac_name": "Royal Swan-Guard",
+     "clone": false
+    }
+   ],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": []
+  },
+  "arnor": {
+   "replace": [
+    {
+     "ss_type": "Arnorian Archers",
+     "ss_name": "Arnorian Archers",
+     "dac_type": "Sworn Archers",
+     "dac_name": "Sworn Archers",
+     "clone": true
+    },
+    {
+     "ss_type": "Dismounted Dunedain Knights",
+     "ss_name": "Dismounted Eneidain Knights",
+     "dac_type": "Arthedain Knights",
+     "dac_name": "Arthedain Knights",
+     "clone": true
+    },
+    {
+     "ss_type": "Dunedain Knights2",
+     "ss_name": "Knights of Annúminas",
+     "dac_type": "Fornost-Erain Knights",
+     "dac_name": "Fornost Knights",
+     "clone": true
+    },
+    {
+     "ss_type": "Arnor Pikemen",
+     "ss_name": "Arnor Pikemen",
+     "dac_type": "Arthedain Pikemen",
+     "dac_name": "Eriador Heavy Pikemen",
+     "clone": true
+    },
+    {
+     "ss_type": "Dismounted Arnor MAA",
+     "ss_name": "Arnor Men at Arms",
+     "dac_type": "Dismounted Fornost-Erain Knights",
+     "dac_name": "Fornost Men-at-Arms",
+     "clone": true
+    },
+    {
+     "ss_type": "Arnor Militia",
+     "ss_name": "Arnor Militia",
+     "dac_type": "Dunedain Wardens",
+     "dac_name": "Dúnedain Wardens",
+     "clone": true
+    },
+    {
+     "ss_type": "Arnor Sergeants",
+     "ss_name": "Arnor Sergeants",
+     "dac_type": "Sworn Horsemen",
+     "dac_name": "Sworn Horsemen",
+     "clone": true
+    },
+    {
+     "ss_type": "Troll Slayers",
+     "ss_name": "Eneidain Elite Rangers",
+     "dac_type": "Dunedain Troll Slayers",
+     "dac_name": "Dúnedain Troll-slayers",
+     "clone": true
+    },
+    {
+     "ss_type": "aum Arnor Dismounted Knights",
+     "ss_name": "Dismounted Arnor Knights",
+     "dac_type": "Grey Company",
+     "dac_name": "Grey Company",
+     "clone": true
+    },
+    {
+     "ss_type": "aum Arnor Heavy Archers",
+     "ss_name": "Hollow Steel Marksmen",
+     "dac_type": "Dunedain Rangers",
+     "dac_name": "Dúnedain Rangers",
+     "clone": true
+    }
+   ],
+   "clone_ss": [
+    {
+     "ss_type": "Arnorian Heavy Archers",
+     "ss_name": "Arnorian Heavy Archers",
+     "from_ss_type": "Woodland Hunters",
+     "from_ss_name": "Sindar Hunters"
+    },
+    {
+     "ss_type": "aum Arnor Heavy MAA",
+     "ss_name": "Arnor Infantry",
+     "from_ss_type": "BR Dunedain",
+     "from_ss_name": "Eneidain Swords"
+    }
+   ],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [
+    "Ranger Volunteers"
+   ],
+   "new": [
+    {
+     "dac_type": "Dunedain Volunteers",
+     "dac_name": "Dunedain Volunteers",
+     "name": "Eneidain Volunteers",
+     "role": "melee",
+     "dac_slot": "turks"
+    },
+    {
+     "dac_type": "Sworn Spearmen",
+     "dac_name": "Sworn Spearmen",
+     "name": "Sworn Spearmen",
+     "role": "pike",
+     "dac_slot": "turks"
+    },
+    {
+     "dac_type": "Sworn Defenders",
+     "dac_name": "Sworn Defenders",
+     "name": "Sworn Defenders",
+     "role": "melee",
+     "dac_slot": "turks"
+    },
+    {
+     "dac_type": "Dunedain Scouts",
+     "dac_name": "Dúnedain Scouts",
+     "name": "Eneidain Scouts",
+     "role": "cav missile",
+     "dac_slot": "turks"
+    },
+    {
+     "dac_type": "Dunedain Armsmen",
+     "dac_name": "Dúnedain Armsmen",
+     "name": "Eneidain Armsmen",
+     "role": "melee",
+     "dac_slot": "turks"
+    },
+    {
+     "dac_type": "Dunedain Blademasters",
+     "dac_name": "Dúnedain Blademasters",
+     "name": "Eneidain Blademasters",
+     "role": "melee",
+     "dac_slot": "turks"
+    },
+    {
+     "dac_type": "Dunedain Axemen",
+     "dac_name": "Dúnedain Axemen",
+     "name": "Eneidain Axemen",
+     "role": "melee",
+     "dac_slot": "turks"
+    },
+    {
+     "dac_type": "Sons of Numenor",
+     "dac_name": "Sons of Númenor",
+     "name": "Sons of Númenor",
+     "role": "melee",
+     "dac_slot": "turks"
+    },
+    {
+     "dac_type": "Annuminas Gateguards",
+     "dac_name": "Annúminas Gateguards",
+     "name": "Annúminas Gateguards",
+     "role": "pike",
+     "dac_slot": "turks"
+    },
+    {
+     "dac_type": "Dunedain Steelbowmen",
+     "dac_name": "Dúnedain Steelbowmen",
+     "name": "Eneidain Steelbowmen",
+     "role": "bow",
+     "dac_slot": "turks"
+    },
+    {
+     "dac_type": "Arthedain Royal Guard",
+     "dac_name": "Arthedain Royal Guard",
+     "name": "Arthedain Royal Guard",
+     "role": "cav heavy",
+     "dac_slot": "turks"
+    }
+   ]
+  },
+  "eriador": {
+   "replace": [
+    {
+     "ss_type": "Ranger Volunteers",
+     "ss_name": "Ranger Volunteers",
+     "dac_type": "Eriador Marksmen",
+     "dac_name": "Eriador Marksmen",
+     "clone": false
+    },
+    {
+     "ss_type": "Lumbermen",
+     "ss_name": "Lumbermen",
+     "dac_type": "Lumbermen",
+     "dac_name": "Lumbermen",
+     "clone": false
+    },
+    {
+     "ss_type": "Bree Archer Militia",
+     "ss_name": "Archer Militia",
+     "dac_type": "Archer Militia",
+     "dac_name": "Eriador Archer Militia",
+     "clone": false
+    },
+    {
+     "ss_type": "Greenway Guards",
+     "ss_name": "Greenway Sentries",
+     "dac_type": "Cardolan Riders",
+     "dac_name": "Cardolan Riders",
+     "clone": false
+    },
+    {
+     "ss_type": "Mounted Dunedain",
+     "ss_name": "Mounted Battle Ready Eneidain",
+     "dac_type": "Tharbad Riders",
+     "dac_name": "Cardolan Heavy Cavalry",
+     "clone": false
+    },
+    {
+     "ss_type": "Dunedain Rangers",
+     "ss_name": "Eneidain Rangers",
+     "dac_type": "Cardolan Sentinels",
+     "dac_name": "Cardolan Sentinels",
+     "clone": false
+    }
+   ],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Farmhand Pikemen",
+     "dac_name": "Farmhand Pikemen",
+     "name": "Farmhand Pikemen",
+     "role": "pike",
+     "dac_slot": "turks"
+    },
+    {
+     "dac_type": "Breeland Militia",
+     "dac_name": "Eriador Militia",
+     "name": "Eriador Militia",
+     "role": "melee",
+     "dac_slot": "turks"
+    },
+    {
+     "dac_type": "Ruffians",
+     "dac_name": "Ruffians",
+     "name": "Ruffians",
+     "role": "skirmisher",
+     "dac_slot": "turks"
+    },
+    {
+     "dac_type": "Watchmen Swordguard",
+     "dac_name": "Watchmen Swordguard",
+     "name": "Watchmen Swordguard",
+     "role": "melee",
+     "dac_slot": "turks"
+    },
+    {
+     "dac_type": "Watchmen Axeguard",
+     "dac_name": "Watchmen Axeguard",
+     "name": "Watchmen Axeguard",
+     "role": "melee",
+     "dac_slot": "turks"
+    },
+    {
+     "dac_type": "Cardolan Men-at-Arms",
+     "dac_name": "Cardolan Men-at-Arms",
+     "name": "Cardolan Men-at-Arms",
+     "role": "melee",
+     "dac_slot": "turks"
+    },
+    {
+     "dac_type": "Tharbad Tollkeepers",
+     "dac_name": "Cardolan Spearmen",
+     "name": "Cardolan Spearmen",
+     "role": "pike",
+     "dac_slot": "turks"
+    },
+    {
+     "dac_type": "Watchmen Bowguard",
+     "dac_name": "Watchmen Bowguard",
+     "name": "Watchmen Bowguard",
+     "role": "bow",
+     "dac_slot": "turks"
+    },
+    {
+     "dac_type": "Merchant Infantry",
+     "dac_name": "Merchant Infantry",
+     "name": "Merchant Infantry",
+     "role": "melee",
+     "dac_slot": "turks"
+    },
+    {
+     "dac_type": "Gate Keepers",
+     "dac_name": "Gate Keepers",
+     "name": "Gate Keepers",
+     "role": "crossbow",
+     "dac_slot": "turks"
+    },
+    {
+     "dac_type": "Eriador Protectors",
+     "dac_name": "Eriador Protectors",
+     "name": "Eriador Protectors",
+     "role": "melee",
+     "dac_slot": "turks"
+    },
+    {
+     "dac_type": "Cardolan Sharpshooters",
+     "dac_name": "Cardolan Sharpshooters",
+     "name": "Cardolan Sharpshooters",
+     "role": "crossbow",
+     "dac_slot": "turks"
+    },
+    {
+     "dac_type": "tharbad_warhammer",
+     "dac_name": "Tharbad Warhammers",
+     "name": "Tharbad Warhammers",
+     "role": "melee",
+     "dac_slot": "turks"
+    }
+   ]
+  },
+  "rohan": {
+   "replace": [
+    {
+     "ss_type": "Rohan Axemen",
+     "ss_name": "Eorling Axemen",
+     "dac_type": "Eored Axemen",
+     "dac_name": "Eorling Axemen",
+     "clone": false
+    },
+    {
+     "ss_type": "Special Axemen",
+     "ss_name": "Riddermark Axemen",
+     "dac_type": "Riddermark Axemen",
+     "dac_name": "Riddermark Axemen",
+     "clone": false
+    },
+    {
+     "ss_type": "archers",
+     "ss_name": "Eorling Archers",
+     "dac_type": "Eorling Archers",
+     "dac_name": "Eorling Archers",
+     "clone": false
+    },
+    {
+     "ss_type": "rohirrim archers",
+     "ss_name": "Helmingas",
+     "dac_type": "Helmingas",
+     "dac_name": "Helmingas",
+     "clone": false
+    },
+    {
+     "ss_type": "eorlingas",
+     "ss_name": "Éored Heavy Lancers",
+     "dac_type": "Eored Lancers",
+     "dac_name": "Éored Lancers",
+     "clone": false
+    },
+    {
+     "ss_type": "militia",
+     "ss_name": "Eorling Militia",
+     "dac_type": "Eorling Spearmen",
+     "dac_name": "Eorling Spearmen",
+     "clone": false
+    },
+    {
+     "ss_type": "warriors",
+     "ss_name": "Dismounted Éored Lancers",
+     "dac_type": "Eored Footmen",
+     "dac_name": "Éored Footmen",
+     "clone": false
+    },
+    {
+     "ss_type": "Rohan Horsearchers",
+     "ss_name": "Éored Horsearchers",
+     "dac_type": "Eored Skirmishers",
+     "dac_name": "Éored Skirmishers",
+     "clone": false
+    },
+    {
+     "ss_type": "Royal Guard",
+     "ss_name": "Royal Guard",
+     "dac_type": "King's Horseguard",
+     "dac_name": "King's Horseguard",
+     "clone": false
+    },
+    {
+     "ss_type": "aum Rohan Royal Horsearcher",
+     "ss_name": "Royal Kinsmen",
+     "dac_type": "Riders of the Fold",
+     "dac_name": "Riders of the Fold",
+     "clone": false
+    },
+    {
+     "ss_type": "dragon boat",
+     "ss_name": "Dragon Boat",
+     "dac_type": "Golden Hall Swordsmen",
+     "dac_name": "Mearas Champions",
+     "clone": false
+    },
+    {
+     "ss_type": "longboat",
+     "ss_name": "Longboat",
+     "dac_type": "Red Axemen of Westfold",
+     "dac_name": "Red Axemen of Westfold",
+     "clone": false
+    },
+    {
+     "ss_type": "rohan scouts",
+     "ss_name": "Scouts",
+     "dac_type": "Rohirrim",
+     "dac_name": "Rohirrim",
+     "clone": false
+    },
+    {
+     "ss_type": "rohirrim",
+     "ss_name": "Riddermark Skirmishers",
+     "dac_type": "Shieldmaidens of Rohan",
+     "dac_name": "Shieldmaidens of Rohan",
+     "clone": false
+    },
+    {
+     "ss_type": "Dismounted Eored Lancers",
+     "ss_name": "Eorling Swordsmen",
+     "dac_type": "Golden Hall Spearmen",
+     "dac_name": "Mearas Defenders",
+     "clone": false
+    }
+   ],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Peasant Militia",
+     "dac_name": "Peasant Militia",
+     "name": "Peasant Militia",
+     "role": "melee",
+     "dac_slot": "milan"
+    },
+    {
+     "dac_type": "Rohirrim Archers",
+     "dac_name": "Rohirrim Archers",
+     "name": "Rohirrim Archers",
+     "role": "cav missile",
+     "dac_slot": "milan"
+    },
+    {
+     "dac_type": "Eored Swordsmen",
+     "dac_name": "Éored Swordsmen",
+     "name": "Éored Swordsmen",
+     "role": "melee",
+     "dac_slot": "milan"
+    },
+    {
+     "dac_type": "Riddermark Cavalry",
+     "dac_name": "Riddermark Cavalry",
+     "name": "Riddermark Cavalry",
+     "role": "cav heavy",
+     "dac_slot": "milan"
+    },
+    {
+     "dac_type": "Guard of the Golden Hall",
+     "dac_name": "Guard of the Golden Hall",
+     "name": "Guard of the Golden Hall",
+     "role": "skirmisher",
+     "dac_slot": "milan"
+    },
+    {
+     "dac_type": "Guard of the Caves",
+     "dac_name": "Guard of the Caves",
+     "name": "Guard of the Caves",
+     "role": "melee",
+     "dac_slot": "milan"
+    },
+    {
+     "dac_type": "Royal Guard",
+     "dac_name": "Mearas Horse Guards",
+     "name": "Mearas Horse Guards",
+     "role": "cav heavy",
+     "dac_slot": "milan"
+    },
+    {
+     "dac_type": "The Red Shields of Erkenbrand",
+     "dac_name": "The Red Shields of Erkenbrand",
+     "name": "The Red Shields of Erkenbrand",
+     "role": "cav missile",
+     "dac_slot": "milan"
+    },
+    {
+     "dac_type": "Helm's Hammers",
+     "dac_name": "Helm's Hammers",
+     "name": "Helm's Hammers",
+     "role": "melee",
+     "dac_slot": "milan"
+    }
+   ]
+  },
+  "dale": {
+   "replace": [
+    {
+     "ss_type": "Rivermen",
+     "ss_name": "Rivermen",
+     "dac_type": "Rivermen",
+     "dac_name": "Rivermen",
+     "clone": false
+    },
+    {
+     "ss_type": "Rhovanion",
+     "ss_name": "Rhovanion Gadrauhts",
+     "dac_type": "Rhovanion Gadrauhts",
+     "dac_name": "Rhovanion Gadrauhts",
+     "clone": false
+    },
+    {
+     "ss_type": "Dale Swordmasters",
+     "ss_name": "Dale Swordmasters",
+     "dac_type": "Dale Swordmasters",
+     "dac_name": "Dale Swordmasters",
+     "clone": false
+    },
+    {
+     "ss_type": "Athala Rangers",
+     "ss_name": "Athala Rangers",
+     "dac_type": "Athala Rangers",
+     "dac_name": "Athala Rangers",
+     "clone": false
+    },
+    {
+     "ss_type": "Horseguards",
+     "ss_name": "Aihwothiuda Horseguards",
+     "dac_type": "Aihwothiuda Horseguards",
+     "dac_name": "Aihwothiuda Horseguards",
+     "clone": false
+    },
+    {
+     "ss_type": "Earls",
+     "ss_name": "Earls",
+     "dac_type": "Earls",
+     "dac_name": "Earls",
+     "clone": false
+    },
+    {
+     "ss_type": "Dale Cavalry",
+     "ss_name": "Dale Cavalry",
+     "dac_type": "Dale Cavalry",
+     "dac_name": "Dale Cavalry",
+     "clone": false
+    },
+    {
+     "ss_type": "Dale Longbowmen",
+     "ss_name": "Longbowmen",
+     "dac_type": "Dalian Longbowmen",
+     "dac_name": "Dalian Longbowmen",
+     "clone": false
+    },
+    {
+     "ss_type": "Bardian Archers2",
+     "ss_name": "Bardian Marksmen",
+     "dac_type": "Barding Marksmen",
+     "dac_name": "Barding Marksmen",
+     "clone": false
+    },
+    {
+     "ss_type": "Barding Hird",
+     "ss_name": "Barding Hird",
+     "dac_type": "Barons",
+     "dac_name": "Barons",
+     "clone": false
+    },
+    {
+     "ss_type": "Dalesmen",
+     "ss_name": "Dalesmen",
+     "dac_type": "Dalian Swordsmen",
+     "dac_name": "Dalian Swordsmen",
+     "clone": false
+    },
+    {
+     "ss_type": "Dismounted Earls",
+     "ss_name": "Dismounted Earls",
+     "dac_type": "Dalian Paladins",
+     "dac_name": "Dalian Paladins",
+     "clone": false
+    }
+   ],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Northmen Militia",
+     "dac_name": "Northman Militia",
+     "name": "Northman Militia",
+     "role": "melee",
+     "dac_slot": "scotland"
+    },
+    {
+     "dac_type": "Dalian Billmen",
+     "dac_name": "Dalian Billmen",
+     "name": "Dalian Billmen",
+     "role": "polearm",
+     "dac_slot": "scotland"
+    },
+    {
+     "dac_type": "Lake-town Pikemen",
+     "dac_name": "Lake-town Pikemen",
+     "name": "Lake-town Pikemen",
+     "role": "pike",
+     "dac_slot": "scotland"
+    },
+    {
+     "dac_type": "Hearthguard",
+     "dac_name": "Hearthguard",
+     "name": "Hearthguard",
+     "role": "bow",
+     "dac_slot": "scotland"
+    }
+   ]
+  },
+  "adunaim": {
+   "replace": [
+    {
+     "ss_type": "Rozadan Footmen",
+     "ss_name": "Rôzadan Footmen",
+     "dac_type": "Rozadan Footmen Swap",
+     "dac_name": "Rôzadan Footmen",
+     "clone": false
+    },
+    {
+     "ss_type": "Azrazair Warriors",
+     "ss_name": "Azrazâir Warriors",
+     "dac_type": "Azrazair Warriors",
+     "dac_name": "Azrazâir Warriors",
+     "clone": false
+    },
+    {
+     "ss_type": "Azrazair Crossbowmen",
+     "ss_name": "Azrazâir Crossbowmen",
+     "dac_type": "Azrazair Crossbowmen",
+     "dac_name": "Azrazâir Crossbowmen",
+     "clone": false
+    },
+    {
+     "ss_type": "Azrazair Marines",
+     "ss_name": "Azrazâir Marines",
+     "dac_type": "Azrazair Marines Swap",
+     "dac_name": "Azrazâir Marines",
+     "clone": false
+    },
+    {
+     "ss_type": "Abrazanim Nardubawib",
+     "ss_name": "Abrazanim Nardubawîb",
+     "dac_type": "Abrazanim Nardubawib",
+     "dac_name": "Abrazanim Nardubawîb",
+     "clone": false
+    },
+    {
+     "ss_type": "Abrazanim Nardutarik",
+     "ss_name": "Abrazanim Nardutârik",
+     "dac_type": "Abrazanim Nardutarik",
+     "dac_name": "Abrazanim Nardutârik",
+     "clone": false
+    },
+    {
+     "ss_type": "Adunaim Armsmen",
+     "ss_name": "Adûnâim Armsmen",
+     "dac_type": "Adunaim Armsmen Swap",
+     "dac_name": "Adûnâim Armsmen",
+     "clone": false
+    },
+    {
+     "ss_type": "Naru n'Aru Household Guard",
+     "ss_name": "Naru n'Aru Household Guard",
+     "dac_type": "Naru n'Aru Household Guard Swap",
+     "dac_name": "Naru n'Aru Household Guard",
+     "clone": false
+    },
+    {
+     "ss_type": "Naru n'Aru Royal Guard",
+     "ss_name": "Naru n'Aru Royal Guard",
+     "dac_type": "Naru n'Aru Royal Guard",
+     "dac_name": "Naru n´Aru Royal Guard",
+     "clone": false
+    },
+    {
+     "ss_type": "Ar-Pharazons Faithful",
+     "ss_name": "Ar-Pharazôn's Faithful",
+     "dac_type": "Ar-Pharazons Faithful",
+     "dac_name": "Ar-Pharazôn's Faithful",
+     "clone": false
+    },
+    {
+     "ss_type": "Naru n'Aru Royal Knights",
+     "ss_name": "Naru n'Aru Royal Knights",
+     "dac_type": "Naru n'Aru Royal Knights",
+     "dac_name": "Naru n'Aru Royal Knights",
+     "clone": false
+    },
+    {
+     "ss_type": "Rozadan Bowmen",
+     "ss_name": "Rôzadan Bowmen",
+     "dac_type": "Rozadan Bowmen Swap",
+     "dac_name": "Rôzadan Archers",
+     "clone": false
+    },
+    {
+     "ss_type": "Abrazanim Narduzagar",
+     "ss_name": "Abrazanim Narduzagar",
+     "dac_type": "Farrhun Mercenaries",
+     "dac_name": "Far-Rhûn Mercenaries",
+     "clone": false
+    }
+   ],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Belegaer Footmen",
+     "dac_name": "Belegaer Footmen",
+     "name": "Belegaer Footmen",
+     "role": "spear",
+     "dac_slot": "russia"
+    },
+    {
+     "dac_type": "Belegaer Pikemen",
+     "dac_name": "Belegaer Pikemen",
+     "name": "Belegaer Pikemen",
+     "role": "pike",
+     "dac_slot": "russia"
+    },
+    {
+     "dac_type": "Balaketh Axeguard",
+     "dac_name": "Balakêth Axeguard",
+     "name": "Balakêth Axeguard",
+     "role": "melee",
+     "dac_slot": "russia"
+    },
+    {
+     "dac_type": "Belegaer Archers",
+     "dac_name": "Belegaer Archers",
+     "name": "Belegaer Archers",
+     "role": "bow",
+     "dac_slot": "russia"
+    },
+    {
+     "dac_type": "Numenorean Shieldguard",
+     "dac_name": "Númenórean Shieldguard",
+     "name": "Númenórean Shieldguard",
+     "role": "spear",
+     "dac_slot": "russia"
+    },
+    {
+     "dac_type": "Numenorean Cohort",
+     "dac_name": "Númenórean Cohort",
+     "name": "Númenórean Cohort",
+     "role": "melee",
+     "dac_slot": "russia"
+    },
+    {
+     "dac_type": "Numenorean Marksmen",
+     "dac_name": "Númenórean Marksmen",
+     "name": "Númenórean Marksmen",
+     "role": "bow",
+     "dac_slot": "russia"
+    },
+    {
+     "dac_type": "Numenorean Vanguard",
+     "dac_name": "Númenórean Vanguard",
+     "name": "Númenórean Vanguard",
+     "role": "cav heavy",
+     "dac_slot": "russia"
+    },
+    {
+     "dac_type": "Alcarondas Legion",
+     "dac_name": "Alcarondas Legion",
+     "name": "Alcarondas Legion",
+     "role": "melee",
+     "dac_slot": "russia"
+    },
+    {
+     "dac_type": "Seafarers of Nindamos",
+     "dac_name": "Seafarers of Nindamos",
+     "name": "Seafarers of Nindamos",
+     "role": "skirmisher",
+     "dac_slot": "russia"
+    },
+    {
+     "dac_type": "Naru n'Aru Sentinels",
+     "dac_name": "Naru n´Aru Sentinels",
+     "name": "Naru n´Aru Sentinels",
+     "role": "melee",
+     "dac_slot": "russia"
+    },
+    {
+     "dac_type": "Adunaim Shadowbows",
+     "dac_name": "Adûnaim Shadowbows",
+     "name": "Adûnaim Shadowbows",
+     "role": "bow",
+     "dac_slot": "russia"
+    },
+    {
+     "dac_type": "Alcontaras Faithful",
+     "dac_name": "Alcarondas Faithful",
+     "name": "Alcarondas Faithful",
+     "role": "cav heavy",
+     "dac_slot": "russia"
+    },
+    {
+     "dac_type": "Melkor's Executioners",
+     "dac_name": "Melkor's Executioners",
+     "name": "Melkor's Executioners",
+     "role": "melee",
+     "dac_slot": "russia"
+    },
+    {
+     "dac_type": "Pharazim Swordmasters",
+     "dac_name": "Pharazim Swordmasters",
+     "name": "Pharazim Swordmasters",
+     "role": "melee",
+     "dac_slot": "russia"
+    },
+    {
+     "dac_type": "Royal Legion of Armenelos",
+     "dac_name": "Royal Legion of Armenelos",
+     "name": "Royal Legion of Armenelos",
+     "role": "melee",
+     "dac_slot": "russia"
+    },
+    {
+     "dac_type": "Melkor's Marksmen",
+     "dac_name": "Melkor's Marksmen",
+     "name": "Melkor's Marksmen",
+     "role": "bow",
+     "dac_slot": "russia"
+    },
+    {
+     "dac_type": "Azrazair Archers Swap",
+     "dac_name": "Azrazâir Archers",
+     "name": "Azrazâir Archers",
+     "role": "bow",
+     "dac_slot": "russia"
+    },
+    {
+     "dac_type": "Azrazair Raiders Swap",
+     "dac_name": "Azrazâir Boarding Pikes",
+     "name": "Azrazâir Boarding Pikes",
+     "role": "pike",
+     "dac_slot": "russia"
+    },
+    {
+     "dac_type": "Rozadan Halberdiers Swap",
+     "dac_name": "Rôzadan Halberdiers",
+     "name": "Rôzadan Halberdiers",
+     "role": "polearm",
+     "dac_slot": "russia"
+    },
+    {
+     "dac_type": "Abrazanim Narduzagar",
+     "dac_name": "Abrazanim Phalanx",
+     "name": "Abrazanim Phalanx",
+     "role": "pike",
+     "dac_slot": "russia"
+    },
+    {
+     "dac_type": "Abrazanim Halberdiers",
+     "dac_name": "Abrazanim Halberdiers",
+     "name": "Abrazanim Halberdiers",
+     "role": "polearm",
+     "dac_slot": "russia"
+    },
+    {
+     "dac_type": "Beruthiels Rangers SWAP",
+     "dac_name": "Alcrondras Sunderers",
+     "name": "Alcrondras Sunderers",
+     "role": "bow",
+     "dac_slot": "russia"
+    },
+    {
+     "dac_type": "Abrazanim Telemnarnarika",
+     "dac_name": "Abrazanim Telemnarnarîka",
+     "name": "Abrazanim Telemnarnarîka",
+     "role": "bow",
+     "dac_slot": "russia"
+    }
+   ]
+  },
+  "harad": {
+   "replace": [
+    {
+     "ss_type": "Desert Spearmen",
+     "ss_name": "Haradrim Spearmen",
+     "dac_type": "Haradrim Spearmen",
+     "dac_name": "Haradrim Spearmen",
+     "clone": false
+    },
+    {
+     "ss_type": "Southron Spearmen",
+     "ss_name": "Southron Warband",
+     "dac_type": "Southron Warband",
+     "dac_name": "Southron Warband",
+     "clone": false
+    },
+    {
+     "ss_type": "Southron Pikemen",
+     "ss_name": "Southron Pikemen",
+     "dac_type": "Southron Pikemen",
+     "dac_name": "Southron Pikemen",
+     "clone": false
+    },
+    {
+     "ss_type": "Beastmaster",
+     "ss_name": "Muhad Tribesmen",
+     "dac_type": "Muhad Tribesmen",
+     "dac_name": "Muhad Tribesmen",
+     "clone": false
+    },
+    {
+     "ss_type": "Harad Archers",
+     "ss_name": "Haradrim Archers",
+     "dac_type": "Haradrim Archers",
+     "dac_name": "Haradrim Archers",
+     "clone": false
+    },
+    {
+     "ss_type": "Southron Archers",
+     "ss_name": "Southron Archers",
+     "dac_type": "Southron Archers",
+     "dac_name": "Southron Archers",
+     "clone": false
+    },
+    {
+     "ss_type": "Southron Lancers",
+     "ss_name": "Southron Lancers",
+     "dac_type": "Southron Lancers",
+     "dac_name": "Southron Lancers",
+     "clone": false
+    },
+    {
+     "ss_type": "Beastmaster Cav",
+     "ss_name": "Muhad Beastmasters",
+     "dac_type": "Muhad Beastmasters",
+     "dac_name": "Muhad Beastmasters",
+     "clone": false
+    },
+    {
+     "ss_type": "Serpent Guard",
+     "ss_name": "Serpent Guard",
+     "dac_type": "Serpent Guard",
+     "dac_name": "Serpent Guard",
+     "clone": false
+    },
+    {
+     "ss_type": "Mumakil",
+     "ss_name": "Mûmakil",
+     "dac_type": "Mumakil",
+     "dac_name": "Mûmakil",
+     "clone": false
+    },
+    {
+     "ss_type": "Half Men",
+     "ss_name": "Troll-men of Harad",
+     "dac_type": "Troll-men Champions",
+     "dac_name": "Troll-man Champions",
+     "clone": false
+    },
+    {
+     "ss_type": "Dismounted Serpent Guard",
+     "ss_name": "Dismounted Serpent Guard",
+     "dac_type": "Serpent Bladesmen",
+     "dac_name": "Serpent Bladesmen",
+     "clone": false
+    },
+    {
+     "ss_type": "Corsairs",
+     "ss_name": "Corsairs",
+     "dac_type": "Muhad Warriors",
+     "dac_name": "Muhad Warriors",
+     "clone": false
+    },
+    {
+     "ss_type": "Hasharii",
+     "ss_name": "Hasharii",
+     "dac_type": "Muhad Berserkers",
+     "dac_name": "Muhad Berserkers",
+     "clone": false
+    },
+    {
+     "ss_type": "Corsair Archers",
+     "ss_name": "Corsair Archers",
+     "dac_type": "Hasharii Shadows",
+     "dac_name": "Hasharii Shadows",
+     "clone": false
+    }
+   ],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Muhad Beasttamers",
+     "dac_name": "Muhad Beasttamers",
+     "name": "Muhad Beasttamers",
+     "role": "pike",
+     "dac_slot": "spain"
+    },
+    {
+     "dac_type": "Serpent Spearmen",
+     "dac_name": "Serpent Spearmen",
+     "name": "Serpent Spearmen",
+     "role": "spear",
+     "dac_slot": "spain"
+    },
+    {
+     "dac_type": "Troll-men Warriors",
+     "dac_name": "Troll-man Warriors",
+     "name": "Troll-man Warriors",
+     "role": "monster",
+     "dac_slot": "spain"
+    },
+    {
+     "dac_type": "Troll-men Hunters",
+     "dac_name": "Troll-man Hunters",
+     "name": "Troll-man Hunters",
+     "role": "monster",
+     "dac_slot": "spain"
+    },
+    {
+     "dac_type": "Serpent Archers",
+     "dac_name": "Serpent Archers",
+     "name": "Serpent Archers",
+     "role": "cav missile",
+     "dac_slot": "spain"
+    },
+    {
+     "dac_type": "War Beasts of Harad",
+     "dac_name": "War Beasts of Harad",
+     "name": "War Beasts of Harad",
+     "role": "monster",
+     "dac_slot": "spain"
+    }
+   ]
+  },
+  "rhun": {
+   "replace": [
+    {
+     "ss_type": "Kataphracts",
+     "ss_name": "Lôke-Innas Rim",
+     "dac_type": "Loke-Innas Rim",
+     "dac_name": "Lôke-Innas Rim",
+     "clone": false
+    },
+    {
+     "ss_type": "Rhunnic Elite Archers",
+     "ss_name": "Lôke-Nar Rim",
+     "dac_type": "Loke-Nar Rim",
+     "dac_name": "Lôke-Rim Longbowmen",
+     "clone": false
+    },
+    {
+     "ss_type": "Rhunnic Elite Infantry",
+     "ss_name": "Lôke-Flag Rim",
+     "dac_type": "Loke-Rim Macemen",
+     "dac_name": "Lôke-Rim Macemen",
+     "clone": false
+    },
+    {
+     "ss_type": "Rhunnic Pikemen",
+     "ss_name": "Lôke-Gamp Rim",
+     "dac_type": "Loke-Rim Pikemen",
+     "dac_name": "Lôke-Rim Pikemen",
+     "clone": false
+    },
+    {
+     "ss_type": "aum Rhun Heavy Archer",
+     "ss_name": "Lôke-Tudnas Rim",
+     "dac_type": "Loke-Rim Archers",
+     "dac_name": "Lôke-Rim Archers",
+     "clone": false
+    },
+    {
+     "ss_type": "Easterling Archers",
+     "ss_name": "Clan Hunters",
+     "dac_type": "Khandish Hunters",
+     "dac_name": "Baruun Hunters",
+     "clone": false
+    },
+    {
+     "ss_type": "Variag Raiders",
+     "ss_name": "Variag Raiders",
+     "dac_type": "Khandish Raiders",
+     "dac_name": "Baruun Raiders",
+     "clone": false
+    },
+    {
+     "ss_type": "aum Rhun Cavalry",
+     "ss_name": "Easterling Cavalry",
+     "dac_type": "Loke-Rim Cavalry",
+     "dac_name": "Lôke-Rim Cavalry",
+     "clone": false
+    },
+    {
+     "ss_type": "Dismounted Variags",
+     "ss_name": "Dismounted Variags",
+     "dac_type": "Rhunnic Bowmen",
+     "dac_name": "Rhûnnic Bowmen",
+     "clone": false
+    },
+    {
+     "ss_type": "Easterling Clansmen",
+     "ss_name": "Clansmen",
+     "dac_type": "Fire-Guard",
+     "dac_name": "Fire-Guard",
+     "clone": false
+    },
+    {
+     "ss_type": "Halberdiers",
+     "ss_name": "Clan Guard",
+     "dac_type": "Loke-Rim Poleaxemen",
+     "dac_name": "Lôke-Rim Poleaxemen",
+     "clone": false
+    },
+    {
+     "ss_type": "Rhunnic Crossbowmen",
+     "ss_name": "Clan Crossbowmen",
+     "dac_type": "Loke-Rim Swordsmen",
+     "dac_name": "Lôke-Rim Swordsmen",
+     "clone": false
+    },
+    {
+     "ss_type": "Rhunnic Swordsmen",
+     "ss_name": "Clan Warriors",
+     "dac_type": "Khamul's Chosen",
+     "dac_name": "Khamûl’s Chosen",
+     "clone": false
+    },
+    {
+     "ss_type": "aum Rhun Eliteinf Sword",
+     "ss_name": "Lôke-Shah Rim",
+     "dac_type": "Darkhun Warcarvers",
+     "dac_name": "Dârkhûn Warcarvers",
+     "clone": false
+    },
+    {
+     "ss_type": "aum Rhun Inf Sword",
+     "ss_name": "Lôke-Hash Rim",
+     "dac_type": "Dragon-Wrath Shields",
+     "dac_name": "Dragon-Wrath Shields",
+     "clone": false
+    },
+    {
+     "ss_type": "Mounted Clanguard",
+     "ss_name": "Horse Guard",
+     "dac_type": "Dragon-Wrath Kataphracts",
+     "dac_name": "Dragon-Wrath Kataphracts",
+     "clone": false
+    }
+   ],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Rhunnic Spears",
+     "dac_name": "Rhûnnic Spearmen",
+     "name": "Rhûnnic Spearmen",
+     "role": "spear",
+     "dac_slot": "venice"
+    },
+    {
+     "dac_type": "Rhunnic Warriors",
+     "dac_name": "Rhûnnic Warriors",
+     "name": "Rhûnnic Warriors",
+     "role": "melee",
+     "dac_slot": "venice"
+    },
+    {
+     "dac_type": "Fang-Guard",
+     "dac_name": "Fang-Guard",
+     "name": "Fang-Guard",
+     "role": "spear",
+     "dac_slot": "venice"
+    },
+    {
+     "dac_type": "Claw-Guard",
+     "dac_name": "Claw-Guard",
+     "name": "Claw-Guard",
+     "role": "cav light",
+     "dac_slot": "venice"
+    },
+    {
+     "dac_type": "Loke-Rim Spearmen",
+     "dac_name": "Lôke-Rim Spearmen",
+     "name": "Lôke-Rim Spearmen",
+     "role": "spear",
+     "dac_slot": "venice"
+    },
+    {
+     "dac_type": "Loke-Scion Rim",
+     "dac_name": "Wardens of the Golden Sun",
+     "name": "Wardens of the Golden Sun",
+     "role": "spear",
+     "dac_slot": "venice"
+    },
+    {
+     "dac_type": "Kar's Chosen",
+     "dac_name": "Kar's Chosen",
+     "name": "Kar's Chosen",
+     "role": "bow",
+     "dac_slot": "venice"
+    },
+    {
+     "dac_type": "Kholad Emberguard",
+     "dac_name": "Kholad Emberguard",
+     "name": "Kholad Emberguard",
+     "role": "melee",
+     "dac_slot": "venice"
+    },
+    {
+     "dac_type": "Zaghur Hammerlance",
+     "dac_name": "Zaghûr Hammerlance",
+     "name": "Zaghûr Hammerlance",
+     "role": "cav heavy",
+     "dac_slot": "venice"
+    },
+    {
+     "dac_type": "Zarkhura Fangs",
+     "dac_name": "Zarkhura Fangs",
+     "name": "Zarkhura Fangs",
+     "role": "melee",
+     "dac_slot": "venice"
+    },
+    {
+     "dac_type": "Thulkar Ironbound",
+     "dac_name": "Thûlkar Ironbound",
+     "name": "Thûlkar Ironbound",
+     "role": "melee",
+     "dac_slot": "venice"
+    },
+    {
+     "dac_type": "Rhalkhun Dragonpikes",
+     "dac_name": "Rhâlkhûn Dragonpikes",
+     "name": "Rhâlkhûn Dragonpikes",
+     "role": "melee",
+     "dac_slot": "venice"
+    },
+    {
+     "dac_type": "Dragon-Wrath Swiftblades",
+     "dac_name": "Dragon-Wrath Swiftblades",
+     "name": "Dragon-Wrath Swiftblades",
+     "role": "melee",
+     "dac_slot": "venice"
+    },
+    {
+     "dac_type": "Dragons Wrath Guardians",
+     "dac_name": "Dragon-Wrath Guardians",
+     "name": "Dragon-Wrath Guardians",
+     "role": "spear",
+     "dac_slot": "venice"
+    },
+    {
+     "dac_type": "Daruk Khazarn",
+     "dac_name": "Daruk Khazarn",
+     "name": "Daruk Khazarn",
+     "role": "spear",
+     "dac_slot": "venice"
+    },
+    {
+     "dac_type": "Dragon-Wrath Crossbowmen",
+     "dac_name": "Dragon-Wrath Crossbowmen",
+     "name": "Dragon-Wrath Crossbowmen",
+     "role": "crossbow",
+     "dac_slot": "venice"
+    },
+    {
+     "dac_type": "Khamuls Shadowguard",
+     "dac_name": "Khamûl’s Shadowguard",
+     "name": "Khamûl’s Shadowguard",
+     "role": "melee",
+     "dac_slot": "venice"
+    },
+    {
+     "dac_type": "Khamuls Shadow Rangers",
+     "dac_name": "Khamûl’s Shadow Rangers",
+     "name": "Khamûl’s Shadow Rangers",
+     "role": "bow",
+     "dac_slot": "venice"
+    },
+    {
+     "dac_type": "Khamuls Shadowknights",
+     "dac_name": "Khamûl's Shadowknights",
+     "name": "Khamûl's Shadowknights",
+     "role": "cav heavy",
+     "dac_slot": "venice"
+    },
+    {
+     "dac_type": "Farrhun Mercenaries",
+     "dac_name": "Far-Rhûn Mercenaries",
+     "name": "Far-Rhûn Mercenaries",
+     "role": "spear",
+     "dac_slot": "venice"
+    }
+   ]
+  },
+  "thorns": {
+   "replace": [
+    {
+     "ss_type": "Athala Rangers",
+     "ss_name": "Athala Rangers",
+     "dac_type": "Athala Rangers",
+     "dac_name": "Athala Rangers",
+     "clone": false
+    },
+    {
+     "ss_type": "Vintner-Court Knights",
+     "ss_name": "Vintner Court Knights",
+     "dac_type": "Vintner-Court Knights",
+     "dac_name": "Vintner Court Knights",
+     "clone": false
+    },
+    {
+     "ss_type": "Vintner-Court Paladins",
+     "ss_name": "Vintner Court Paladins",
+     "dac_type": "Vintner-Court Paladins",
+     "dac_name": "Vintner Court Paladins",
+     "clone": false
+    },
+    {
+     "ss_type": "Regent Spearguard",
+     "ss_name": "Vintner Court Spearguard",
+     "dac_type": "Regent Spearguard",
+     "dac_name": "Regent Spearguard",
+     "clone": false
+    },
+    {
+     "ss_type": "Dorwinion Armsmen",
+     "ss_name": "Thornland Swordmasters",
+     "dac_type": "Avari Spearmen",
+     "dac_name": "Avari Spearmen",
+     "clone": false
+    },
+    {
+     "ss_type": "Dorwinion Infantry",
+     "ss_name": "Thornland Infantry",
+     "dac_type": "Elvellyn Vineguard",
+     "dac_name": "Elvellyn Vineguard",
+     "clone": false
+    },
+    {
+     "ss_type": "Vineyard Bowmen",
+     "ss_name": "Thornland Bowmen",
+     "dac_type": "Woodland Hunters",
+     "dac_name": "Woodland Hunters",
+     "clone": false
+    },
+    {
+     "ss_type": "Vineyard Levies",
+     "ss_name": "Thornland Levies",
+     "dac_type": "Regent Axeguard",
+     "dac_name": "Regent Axeguard",
+     "clone": false
+    },
+    {
+     "ss_type": "Regent Bowguard",
+     "ss_name": "Vintner Court Bowguard",
+     "dac_type": "Regent Bowguard",
+     "dac_name": "Regent Crossbow",
+     "clone": false
+    }
+   ],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [
+    {
+     "ss_type": "Avari Warriors",
+     "ss_name": "Avari Warriors",
+     "name": "Moriquendi Warriors"
+    },
+    {
+     "ss_type": "Avari Spearmen",
+     "ss_name": "Avari Spearmen",
+     "name": "Moriquendi Spearmen"
+    },
+    {
+     "ss_type": "Avari Shadows",
+     "ss_name": "Avari Shadows",
+     "name": "Moriquendi Shadows"
+    },
+    {
+     "ss_type": "Avari Naharim",
+     "ss_name": "Avari Naharim",
+     "name": "Moriquendi Naharim"
+    }
+   ],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Lumbermen",
+     "dac_name": "Lumbermen",
+     "name": "Lumbermen",
+     "role": "melee",
+     "dac_slot": "byzantium"
+    },
+    {
+     "dac_type": "Nandor Gladeguard",
+     "dac_name": "Avari Gladeguard",
+     "name": "Moriquendi Gladeguard",
+     "role": "melee",
+     "dac_slot": "byzantium"
+    },
+    {
+     "dac_type": "Nandor Glade Riders",
+     "dac_name": "Avari Gladeriders",
+     "name": "Moriquendi Gladeriders",
+     "role": "cav light",
+     "dac_slot": "byzantium"
+    },
+    {
+     "dac_type": "Elvellyn Infantry",
+     "dac_name": "Elvellyn Infantry",
+     "name": "Moriquendi Infantry",
+     "role": "melee",
+     "dac_slot": "byzantium"
+    },
+    {
+     "dac_type": "Moriquendi Protectors",
+     "dac_name": "Moriquendi Protectors",
+     "name": "Moriquendi Protectors",
+     "role": "pike",
+     "dac_slot": "byzantium"
+    },
+    {
+     "dac_type": "Moriquendi Glademasters",
+     "dac_name": "Moriquendi Glademasters",
+     "name": "Moriquendi Glademasters",
+     "role": "melee",
+     "dac_slot": "byzantium"
+    },
+    {
+     "dac_type": "Elvellyn Marksmen",
+     "dac_name": "Elvellyn Marksmen",
+     "name": "Moriquendi Marksmen",
+     "role": "bow",
+     "dac_slot": "byzantium"
+    },
+    {
+     "dac_type": "Moriquendi Sentinels",
+     "dac_name": "Moriquendi Sentinels",
+     "name": "Moriquendi Sentinels",
+     "role": "bow",
+     "dac_slot": "byzantium"
+    },
+    {
+     "dac_type": "Moriquendi Gladelords",
+     "dac_name": "Moriquendi Gladelords",
+     "name": "Moriquendi Gladelords",
+     "role": "cav heavy",
+     "dac_slot": "byzantium"
+    },
+    {
+     "dac_type": "Moriquendi Stalkers",
+     "dac_name": "Moriquendi Stalkers",
+     "name": "Moriquendi Stalkers",
+     "role": "cav missile",
+     "dac_slot": "byzantium"
+    },
+    {
+     "dac_type": "Elvellyn Hammerguard",
+     "dac_name": "Elvellyn Hammerguard",
+     "name": "Moriquendi Hammerguard",
+     "role": "melee",
+     "dac_slot": "byzantium"
+    }
+   ]
+  },
+  "dominion": {
+   "replace": [],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": []
+  },
+  "rhudaur": {
+   "replace": [],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Angmarim Levies",
+     "dac_name": "Thralls",
+     "name": "Thralls",
+     "role": "spear",
+     "dac_slot": "portugal"
+    },
+    {
+     "dac_type": "Rhudaur Savages",
+     "dac_name": "Rhudaur Savages",
+     "name": "Rhudaur Savages",
+     "role": "melee",
+     "dac_slot": "portugal"
+    },
+    {
+     "dac_type": "Hillmen",
+     "dac_name": "Hillmen",
+     "name": "Hillmen",
+     "role": "melee",
+     "dac_slot": "portugal"
+    },
+    {
+     "dac_type": "Rhudaur Huscarles",
+     "dac_name": "Rhudaur Huskarls",
+     "name": "Rhudaur Huskarls",
+     "role": "melee",
+     "dac_slot": "portugal"
+    },
+    {
+     "dac_type": "Rhudaur Spearmen",
+     "dac_name": "Rhudaur Spearmen",
+     "name": "Rhudaur Spearmen",
+     "role": "pike",
+     "dac_slot": "portugal"
+    },
+    {
+     "dac_type": "Rhudaur Warriors",
+     "dac_name": "Rhudaur Landsmenn",
+     "name": "Rhudaur Landsmenn",
+     "role": "skirmisher",
+     "dac_slot": "portugal"
+    },
+    {
+     "dac_type": "Angmarim Warriors",
+     "dac_name": "Angmarim Warriors",
+     "name": "Angmarim Warriors",
+     "role": "melee",
+     "dac_slot": "portugal"
+    },
+    {
+     "dac_type": "Angmarim Pikes",
+     "dac_name": "Angmarim Pikemen",
+     "name": "Angmarim Pikemen",
+     "role": "pike",
+     "dac_slot": "portugal"
+    },
+    {
+     "dac_type": "Rhudaur Swordsmen",
+     "dac_name": "Rhudaur Swordsmen",
+     "name": "Rhudaur Swordsmen",
+     "role": "melee",
+     "dac_slot": "portugal"
+    },
+    {
+     "dac_type": "Morholt Chosen",
+     "dac_name": "Warlord's Chosen",
+     "name": "Warlord's Chosen",
+     "role": "melee",
+     "dac_slot": "portugal"
+    },
+    {
+     "dac_type": "Black Hammerguard of Angmar",
+     "dac_name": "Black Hammerguard of Angmar",
+     "name": "Black Hammerguard of Angmar",
+     "role": "melee",
+     "dac_slot": "portugal"
+    },
+    {
+     "dac_type": "Black Pikeguard of Angmar",
+     "dac_name": "Black Pikeguard of Angmar",
+     "name": "Black Pikeguard of Angmar",
+     "role": "pike",
+     "dac_slot": "portugal"
+    },
+    {
+     "dac_type": "Angmarim Archers",
+     "dac_name": "Angmarim Archers",
+     "name": "Angmarim Archers",
+     "role": "bow",
+     "dac_slot": "portugal"
+    },
+    {
+     "dac_type": "Dreadguard",
+     "dac_name": "Dreadguard Of Carn-Dûm",
+     "name": "Dreadguard Of Carn-Dûm",
+     "role": "melee",
+     "dac_slot": "portugal"
+    },
+    {
+     "dac_type": "Angmar Shadowmaces",
+     "dac_name": "Angmar Shadowmaces",
+     "name": "Angmar Shadowmaces",
+     "role": "melee",
+     "dac_slot": "portugal"
+    },
+    {
+     "dac_type": "Angmar Shadowswords",
+     "dac_name": "Angmar Shadowswords",
+     "name": "Angmar Shadowswords",
+     "role": "melee",
+     "dac_slot": "portugal"
+    },
+    {
+     "dac_type": "Guardians of Carn Dum",
+     "dac_name": "Guardians of Carn Dûm",
+     "name": "Guardians of Carn Dûm",
+     "role": "cav heavy",
+     "dac_slot": "portugal"
+    },
+    {
+     "dac_type": "Witch-Realm Inquisitors",
+     "dac_name": "Witch-Realm Inquisitors",
+     "name": "Witch-Realm Inquisitors",
+     "role": "cav heavy",
+     "dac_slot": "portugal"
+    },
+    {
+     "dac_type": "Angmar Shadowguards",
+     "dac_name": "Angmar Shadowkights",
+     "name": "Angmar Shadowkights",
+     "role": "cav heavy",
+     "dac_slot": "portugal"
+    }
+   ]
+  },
+  "eldar": {
+   "replace": [
+    {
+     "ss_type": "Elven Smiths",
+     "ss_name": "Smiths of Eregion",
+     "dac_type": "Eregion Smiths",
+     "dac_name": "Eregion Smiths",
+     "clone": false
+    },
+    {
+     "ss_type": "Elf Archer3",
+     "ss_name": "Eldar Archers",
+     "dac_type": "Amanyar Archers",
+     "dac_name": "Amanyar Archers",
+     "clone": false
+    },
+    {
+     "ss_type": "rivendell spearmen",
+     "ss_name": "Noldor Guardians",
+     "dac_type": "Noldorin Defenders",
+     "dac_name": "Ñoldor Defenders",
+     "clone": false
+    },
+    {
+     "ss_type": "Eldar Cavalry",
+     "ss_name": "Eldar Lancers",
+     "dac_type": "Elderinwe Roquen",
+     "dac_name": "Eldarinwë Roquen",
+     "clone": false
+    },
+    {
+     "ss_type": "Elf Archer2",
+     "ss_name": "Light Archers",
+     "dac_type": "Bow Quendi",
+     "dac_name": "Bow Quendi",
+     "clone": false
+    },
+    {
+     "ss_type": "Elf Nobel",
+     "ss_name": "Nobles of Mithlond",
+     "dac_type": "Sword Quendi",
+     "dac_name": "Sword Quendi",
+     "clone": false
+    },
+    {
+     "ss_type": "Elf Sword",
+     "ss_name": "Eldar Swordsmen",
+     "dac_type": "Eregion Warriors",
+     "dac_name": "Eregion Warriors",
+     "clone": false
+    },
+    {
+     "ss_type": "Homeguard Warriors",
+     "ss_name": "Nórëtirno Warriors",
+     "dac_type": "GilGalads Company",
+     "dac_name": "Gil-galad's Company",
+     "clone": false
+    },
+    {
+     "ss_type": "Imladris Riders",
+     "ss_name": "Imladris Riders",
+     "dac_type": "Amanyar Rangers",
+     "dac_name": "Amanyar Rangers",
+     "clone": false
+    },
+    {
+     "ss_type": "Lindon Longspears",
+     "ss_name": "Lindon Longspears",
+     "dac_type": "Dunedain Wardens",
+     "dac_name": "Dúnedain Wardens",
+     "clone": false
+    },
+    {
+     "ss_type": "Elf Spear",
+     "ss_name": "Eldar Spearmen",
+     "dac_type": "Spear Quendi",
+     "dac_name": "Spear Quendi",
+     "clone": false
+    },
+    {
+     "ss_type": "High Sword",
+     "ss_name": "Light Swordsmen",
+     "dac_type": "Amanyar Swordmasters",
+     "dac_name": "Amanyar Swordmasters",
+     "clone": false
+    },
+    {
+     "ss_type": "aum Eldar Shieldsword",
+     "ss_name": "Eldar Shieldbearers",
+     "dac_type": "Noldorin Swords",
+     "dac_name": "Ñoldor Swords",
+     "clone": false
+    }
+   ],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Mounted Quendi",
+     "dac_name": "Mounted Quendi",
+     "name": "Mounted Quendi",
+     "role": "cav light",
+     "dac_slot": "saxons"
+    },
+    {
+     "dac_type": "Amanyar Pikes",
+     "dac_name": "Amanyar Pikes",
+     "name": "Amanyar Pikes",
+     "role": "pike",
+     "dac_slot": "saxons"
+    },
+    {
+     "dac_type": "Amanyar Riders",
+     "dac_name": "Amanyar Riders",
+     "name": "Amanyar Riders",
+     "role": "cav heavy",
+     "dac_slot": "saxons"
+    },
+    {
+     "dac_type": "Noldorin Veterans",
+     "dac_name": "Ñoldor Veterans",
+     "name": "Ñoldor Veterans",
+     "role": "melee",
+     "dac_slot": "saxons"
+    },
+    {
+     "dac_type": "Noldorin Archers",
+     "dac_name": "Ñoldor Archers",
+     "name": "Ñoldor Archers",
+     "role": "bow",
+     "dac_slot": "saxons"
+    },
+    {
+     "dac_type": "Elderinwe Tirno",
+     "dac_name": "Eldarinwë Tirno",
+     "name": "Eldarinwë Tirno",
+     "role": "pike",
+     "dac_slot": "saxons"
+    }
+   ]
+  },
+  "galadhrim": {
+   "replace": [
+    {
+     "ss_type": "Lorien Archer",
+     "ss_name": "Noldor Archers",
+     "dac_type": "Lorien Archers",
+     "dac_name": "Lórien Archers",
+     "clone": false
+    },
+    {
+     "ss_type": "Lorien Spear",
+     "ss_name": "Noldor Spearmen",
+     "dac_type": "Galadhrim Spearmen",
+     "dac_name": "Galadhrim Spearmen",
+     "clone": false
+    },
+    {
+     "ss_type": "Lothlorien Ranger",
+     "ss_name": "Rangers of Lothlórien",
+     "dac_type": "Lothlorien Marchwardens",
+     "dac_name": "Lothlórien Marchwardens",
+     "clone": false
+    },
+    {
+     "ss_type": "Silvan Heavy Swordsmen",
+     "ss_name": "Galadhrim Swords",
+     "dac_type": "Galadhrim Axemen",
+     "dac_name": "Galadhrim Axemen",
+     "clone": false
+    },
+    {
+     "ss_type": "Lorien Infantry",
+     "ss_name": "Noldor Sentinels",
+     "dac_type": "Eregion Smiths",
+     "dac_name": "Eregion Smiths",
+     "clone": false
+    },
+    {
+     "ss_type": "Elf Archer1",
+     "ss_name": "Haldir's regiment",
+     "dac_type": "Galadhrim Archers",
+     "dac_name": "Galadhrim Archers",
+     "clone": false
+    }
+   ],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Lorien Warders",
+     "dac_name": "Lórien Warders",
+     "name": "Lórien Warders",
+     "role": "spear",
+     "dac_slot": "ireland"
+    },
+    {
+     "dac_type": "Lorien Sentries",
+     "dac_name": "Lórien Sentries",
+     "name": "Lórien Sentries",
+     "role": "melee",
+     "dac_slot": "ireland"
+    },
+    {
+     "dac_type": "Gurdhinen",
+     "dac_name": "Gûrdhínen",
+     "name": "Gûrdhínen",
+     "role": "melee",
+     "dac_slot": "ireland"
+    },
+    {
+     "dac_type": "Lorien Scouts",
+     "dac_name": "Lórien Scouts",
+     "name": "Lórien Scouts",
+     "role": "cav light",
+     "dac_slot": "ireland"
+    },
+    {
+     "dac_type": "Sentinels of Cerin Amroth",
+     "dac_name": "Sentinels of Cerin Amroth",
+     "name": "Sentinels of Cerin Amroth",
+     "role": "melee",
+     "dac_slot": "ireland"
+    },
+    {
+     "dac_type": "Yavannas Chosen",
+     "dac_name": "Yavanna's Chosen",
+     "name": "Yavanna's Chosen",
+     "role": "spear",
+     "dac_slot": "ireland"
+    },
+    {
+     "dac_type": "Hitherbin",
+     "dac_name": "Hîtherbin",
+     "name": "Hîtherbin",
+     "role": "cav heavy",
+     "dac_slot": "ireland"
+    },
+    {
+     "dac_type": "Galadhrim Guards",
+     "dac_name": "Galadhrim Guards",
+     "name": "Galadhrim Guards",
+     "role": "melee",
+     "dac_slot": "ireland"
+    },
+    {
+     "dac_type": "Galadhrim Swordsmen",
+     "dac_name": "Galadhrim Swordsmen",
+     "name": "Galadhrim Swordsmen",
+     "role": "melee",
+     "dac_slot": "ireland"
+    },
+    {
+     "dac_type": "Galadhrim Cavalry",
+     "dac_name": "Galadhrim Mounted Company",
+     "name": "Galadhrim Mounted Company",
+     "role": "cav heavy",
+     "dac_slot": "ireland"
+    },
+    {
+     "dac_type": "Galadhrim_Horsearcher",
+     "dac_name": "Galadhrim Mounted Archers",
+     "name": "Galadhrim Mounted Archers",
+     "role": "cav missile",
+     "dac_slot": "ireland"
+    },
+    {
+     "dac_type": "Galadhrim Pikes",
+     "dac_name": "Guardians of Caras Galadhon",
+     "name": "Guardians of Caras Galadhon",
+     "role": "pike",
+     "dac_slot": "ireland"
+    },
+    {
+     "dac_type": "Berio I Ngelaidh",
+     "dac_name": "Berio I Ngelaidh",
+     "name": "Berio I Ngelaidh",
+     "role": "bow",
+     "dac_slot": "ireland"
+    },
+    {
+     "dac_type": "Gurveleg",
+     "dac_name": "Gûrveleg",
+     "name": "Gûrveleg",
+     "role": "bow",
+     "dac_slot": "ireland"
+    }
+   ]
+  },
+  "silvan": {
+   "replace": [
+    {
+     "ss_type": "Silvan Spear",
+     "ss_name": "Sindar Spearmen",
+     "dac_type": "Woodland Spearmen",
+     "dac_name": "Woodland Spearmen",
+     "clone": false
+    },
+    {
+     "ss_type": "Galadhrim Heavy Archers",
+     "ss_name": "Erynnor Guard Archers",
+     "dac_type": "Aredhirith",
+     "dac_name": "Aredhirith",
+     "clone": false
+    },
+    {
+     "ss_type": "Galadhrim Heavy Swordsmen",
+     "ss_name": "Erynnor Guard Swordsmen",
+     "dac_type": "Elvenking's Palace Guard",
+     "dac_name": "Nandor Palace Guard",
+     "clone": false
+    },
+    {
+     "ss_type": "Mirkwood Nobles",
+     "ss_name": "Sindar Nobles",
+     "dac_type": "Elvenkings Bowguard",
+     "dac_name": "Nandor Bowguard",
+     "clone": false
+    },
+    {
+     "ss_type": "Mirkwood Rangers",
+     "ss_name": "Sindar Rangers",
+     "dac_type": "Woodland Sentinels",
+     "dac_name": "Woodland Sentinels",
+     "clone": false
+    },
+    {
+     "ss_type": "Mirkwood Stalkers",
+     "ss_name": "Sindar Axemen",
+     "dac_type": "Maethyr i-Thewair",
+     "dac_name": "Maethyr i-Thewair",
+     "clone": false
+    },
+    {
+     "ss_type": "Silvan Archer",
+     "ss_name": "Sindar Archers",
+     "dac_type": "Woodland Scouts",
+     "dac_name": "Woodland Scouts",
+     "clone": false
+    },
+    {
+     "ss_type": "Silvan Axemen",
+     "ss_name": "Knights of Erynnor",
+     "dac_type": "Eregion Smiths",
+     "dac_name": "Eregion Smiths",
+     "clone": false
+    },
+    {
+     "ss_type": "Silvan Sword",
+     "ss_name": "Wardens of Erynnor",
+     "dac_type": "Woodland Warriors",
+     "dac_name": "Woodland Warriors",
+     "clone": false
+    },
+    {
+     "ss_type": "Galadhrim Heavy Spearmen",
+     "ss_name": "Erynnor Guard Spearmen",
+     "dac_type": "Elvenking's Spearguard",
+     "dac_name": "Nandor Spearguard",
+     "clone": false
+    },
+    {
+     "ss_type": "Mirkwood Forest Wardens",
+     "ss_name": "Sentries of Erynnor",
+     "dac_type": "Woodland Wardens",
+     "dac_name": "Woodland Wardens",
+     "clone": false
+    },
+    {
+     "ss_type": "Silvan Horsearchers",
+     "ss_name": "Erynnor Horsearchers",
+     "dac_type": "Arthirochon",
+     "dac_name": "Arthírochon",
+     "clone": false
+    }
+   ],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Elder Council",
+     "dac_name": "Elder Council",
+     "name": "Elder Council",
+     "role": "spear",
+     "dac_slot": "mongols"
+    },
+    {
+     "dac_type": "Elven Bow Stagriders",
+     "dac_name": "Hunters of Oromë",
+     "name": "Hunters of Oromë",
+     "role": "cav special",
+     "dac_slot": "mongols"
+    },
+    {
+     "dac_type": "Elvenkings Axeguard",
+     "dac_name": "Nandor Axeguard",
+     "name": "Nandor Axeguard",
+     "role": "melee",
+     "dac_slot": "mongols"
+    },
+    {
+     "dac_type": "Elvenking's Zweiguard",
+     "dac_name": "Nandor Zweiguard",
+     "name": "Nandor Zweiguard",
+     "role": "melee",
+     "dac_slot": "mongols"
+    },
+    {
+     "dac_type": "Hin e-Daur",
+     "dac_name": "Hin e-Daur",
+     "name": "Hin e-Daur",
+     "role": "bow",
+     "dac_slot": "mongols"
+    },
+    {
+     "dac_type": "Heavy Spear Stagriders",
+     "dac_name": "Nandor Stagriders",
+     "name": "Nandor Stagriders",
+     "role": "cav special",
+     "dac_slot": "mongols"
+    }
+   ]
+  },
+  "norgebor": {
+   "replace": [
+    {
+     "ss_type": "Iron Guard",
+     "ss_name": "Iron Guard",
+     "dac_type": "Iron Guard",
+     "dac_name": "Iron Guard",
+     "clone": false
+    },
+    {
+     "ss_type": "Dale Cavalry",
+     "ss_name": "Dale Cavalry",
+     "dac_type": "Dale Cavalry",
+     "dac_name": "Dale Cavalry",
+     "clone": false
+    }
+   ],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Blacklock Engineers",
+     "dac_name": "Blacklock Engineers",
+     "name": "Blacklock Engineers",
+     "role": "crossbow",
+     "dac_slot": "moors"
+    },
+    {
+     "dac_type": "Iron Pikemen",
+     "dac_name": "Iron Pikemen",
+     "name": "Iron Pikemen",
+     "role": "pike",
+     "dac_slot": "moors"
+    },
+    {
+     "dac_type": "Iron Crossbowmen",
+     "dac_name": "Iron Crossbowmen",
+     "name": "Iron Crossbowmen",
+     "role": "crossbow",
+     "dac_slot": "moors"
+    },
+    {
+     "dac_type": "King's Mounted Hammerguard",
+     "dac_name": "King's War-goat Hammerguard",
+     "name": "King's War-goat Hammerguard",
+     "role": "cav special",
+     "dac_slot": "moors"
+    },
+    {
+     "dac_type": "King's War-goat Spearguard",
+     "dac_name": "King's War-goat Spearguard",
+     "name": "King's War-goat Spearguard",
+     "role": "cav special",
+     "dac_slot": "moors"
+    },
+    {
+     "dac_type": "Legionaries of Erebor",
+     "dac_name": "Legionaries of Erebor",
+     "name": "Legionaries of Erebor",
+     "role": "melee",
+     "dac_slot": "moors"
+    }
+   ]
+  },
+  "alpenluin": {
+   "replace": [
+    {
+     "ss_type": "Broadbeam Marksmen",
+     "ss_name": "Broadbeam Marksmen",
+     "dac_type": "Broadbeam Marksmen",
+     "dac_name": "Broadbeam Marksmen",
+     "clone": false
+    },
+    {
+     "ss_type": "Longbeard Crossbows",
+     "ss_name": "Longbeard Crossbows",
+     "dac_type": "Longbeard Crossbows",
+     "dac_name": "Longbeard Crossbows",
+     "clone": false
+    },
+    {
+     "ss_type": "Azaghals Tomb Protectors",
+     "ss_name": "Azaghâl's Tomb Protectors",
+     "dac_type": "Azaghals Tomb Protectors",
+     "dac_name": "Azaghâl's Tomb Protectors",
+     "clone": false
+    },
+    {
+     "ss_type": "Firebeard Warriors",
+     "ss_name": "Firebeard Warriors",
+     "dac_type": "Firebeard Warriors",
+     "dac_name": "Firebeard Warriors",
+     "clone": false
+    },
+    {
+     "ss_type": "Gabilgathol Guard",
+     "ss_name": "Gabilgathol Guard",
+     "dac_type": "Gabilgathol Guard",
+     "dac_name": "Gabilgathol Guard",
+     "clone": false
+    },
+    {
+     "ss_type": "Grimborn Reavers",
+     "ss_name": "Grimborn Reavers",
+     "dac_type": "Grimborn Reavers",
+     "dac_name": "Grimborn Reavers",
+     "clone": false
+    },
+    {
+     "ss_type": "Ered Luin Militia",
+     "ss_name": "Altishar-Luin Militia",
+     "dac_type": "Ered Luin Militia",
+     "dac_name": "Ered Luin Militia",
+     "clone": false
+    },
+    {
+     "ss_type": "Ered Luin Pikemen",
+     "ss_name": "Altishar-Luin Pikemen",
+     "dac_type": "Ered Luin Militia Pikemen",
+     "dac_name": "Ered Luin Militia Pikemen",
+     "clone": false
+    },
+    {
+     "ss_type": "Ered Luin Scouts",
+     "ss_name": "Altishar-Luin Scouts",
+     "dac_type": "Ered Luin Scouts",
+     "dac_name": "Ered Luin Scouts",
+     "clone": false
+    },
+    {
+     "ss_type": "Longbeard Phalanx",
+     "ss_name": "Longbeard Phalanx",
+     "dac_type": "Longbeard Spearmen",
+     "dac_name": "Longbeard Spearmen",
+     "clone": false
+    },
+    {
+     "ss_type": "Dragonslayers",
+     "ss_name": "Dragonslayers of Ered-Mithrin",
+     "dac_type": "Gabilgathol Barukram",
+     "dac_name": "Gabilgathol Barukrâm",
+     "clone": false
+    },
+    {
+     "ss_type": "Longbeard Swordsmen",
+     "ss_name": "Longbeard Swordsmen",
+     "dac_type": "Ered Luin Militia Spearmen",
+     "dac_name": "Ered Luin Militia Spearmen",
+     "clone": false
+    }
+   ],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Longbeard Javelins",
+     "dac_name": "Longbeard Javelins",
+     "name": "Longbeard Javelins",
+     "role": "skirmisher",
+     "dac_slot": "hungary"
+    },
+    {
+     "dac_type": "Gabilgathol Pikemen",
+     "dac_name": "Gabilgathol Pikemen",
+     "name": "Gabilgathol Pikemen",
+     "role": "pike",
+     "dac_slot": "hungary"
+    },
+    {
+     "dac_type": "Eredluin_Boar_Riders",
+     "dac_name": "War Boars of the Blue Mountains",
+     "name": "War Boars of the Blue Mountains",
+     "role": "cav special",
+     "dac_slot": "hungary"
+    },
+    {
+     "dac_type": "Buzradum Ziraknazg",
+     "dac_name": "Buzra-dûm Ziraknazg",
+     "name": "Buzra-dûm Ziraknazg",
+     "role": "skirmisher",
+     "dac_slot": "hungary"
+    },
+    {
+     "dac_type": "Eredluin Elite Boar Riders",
+     "dac_name": "Durin's Warborn",
+     "name": "Durin's Warborn",
+     "role": "cav special",
+     "dac_slot": "hungary"
+    }
+   ]
+  },
+  "laconum": {
+   "replace": [],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Legion Crossbows",
+     "dac_name": "Legion Crossbows",
+     "name": "Legion Crossbows",
+     "role": "crossbow",
+     "dac_slot": "norway"
+    },
+    {
+     "dac_type": "Khazad War-Goat Spearguard",
+     "dac_name": "Khazad War-Goat Spearguard",
+     "name": "Khazad War-Goat Spearguard",
+     "role": "cav special",
+     "dac_slot": "norway"
+    },
+    {
+     "dac_type": "Dragonslayers",
+     "dac_name": "Dragonslayers",
+     "name": "Dragonslayers",
+     "role": "melee",
+     "dac_slot": "norway"
+    }
+   ]
+  },
+  "uruks": {
+   "replace": [
+    {
+     "ss_type": "Morannon Guard",
+     "ss_name": "Morannon Guard",
+     "dac_type": "Morannon Guard",
+     "dac_name": "Morannon Guard",
+     "clone": false
+    },
+    {
+     "ss_type": "Battle Trolls",
+     "ss_name": "Olog-Hai",
+     "dac_type": "Mordor Trolls",
+     "dac_name": "Unarmoured Olog-hai",
+     "clone": false
+    },
+    {
+     "ss_type": "Uruk Archers",
+     "ss_name": "Uruk Archers",
+     "dac_type": "Black Uruk Archers",
+     "dac_name": "Black Uruk Archers",
+     "clone": false
+    },
+    {
+     "ss_type": "Mordor Halberd",
+     "ss_name": "Uruk Halberds",
+     "dac_type": "Black Uruk Halberds",
+     "dac_name": "Black Uruk Halberds",
+     "clone": false
+    },
+    {
+     "ss_type": "2handed Orcs",
+     "ss_name": "Uruk Maulers",
+     "dac_type": "Orc Maulers",
+     "dac_name": "Orc Maulers",
+     "clone": false
+    },
+    {
+     "ss_type": "Mordor Archers",
+     "ss_name": "Uruk Archers",
+     "dac_type": "Orc Archers",
+     "dac_name": "Orc Archers",
+     "clone": false
+    },
+    {
+     "ss_type": "Mordor Orcs",
+     "ss_name": "Uruk Raiders",
+     "dac_type": "Orc Raiders",
+     "dac_name": "Orc Raiders",
+     "clone": false
+    },
+    {
+     "ss_type": "Morgul Uruks",
+     "ss_name": "Minas Morgul Guardians",
+     "dac_type": "Morgul Chosen",
+     "dac_name": "Morgul Chosen",
+     "clone": false
+    },
+    {
+     "ss_type": "Orc Band",
+     "ss_name": "Uruk Band",
+     "dac_type": "Black Uruk Spears",
+     "dac_name": "Black Uruk Spears",
+     "clone": false
+    },
+    {
+     "ss_type": "Mordor Uruks",
+     "ss_name": "Uruks",
+     "dac_type": "Desert Uruks",
+     "dac_name": "Desert Uruks",
+     "clone": false
+    },
+    {
+     "ss_type": "Dismounted Numenorians",
+     "ss_name": "Dismounted Black Númenóreans",
+     "dac_type": "Barad-dur Wardens",
+     "dac_name": "Barad-dûr Wardens",
+     "clone": false
+    },
+    {
+     "ss_type": "Grail knights",
+     "ss_name": "The Untouched of the Great Evil",
+     "dac_type": "Temple Knights",
+     "dac_name": "Temple Knights",
+     "clone": false
+    },
+    {
+     "ss_type": "Guldur Slayers",
+     "ss_name": "Guldur Slayers",
+     "dac_type": "Morannon Gathrak",
+     "dac_name": "Morannon Gâthrak",
+     "clone": false
+    },
+    {
+     "ss_type": "Mordor Orcs Illusion",
+     "ss_name": "Uruk Raiders",
+     "dac_type": "Morannon Mauburz",
+     "dac_name": "Morannon Mauburz",
+     "clone": false
+    },
+    {
+     "ss_type": "Mordor Orcs Mercs",
+     "ss_name": "Uruk Volunteers",
+     "dac_type": "Morannon Sharadurz",
+     "dac_name": "Morannon Shâradûrz",
+     "clone": false
+    },
+    {
+     "ss_type": "Uruk Bodyguards",
+     "ss_name": "Uruk Bodyguard",
+     "dac_type": "Morgul Durburz",
+     "dac_name": "Morgul Durbûrz",
+     "clone": false
+    },
+    {
+     "ss_type": "Mordor Scouts",
+     "ss_name": "Scouts",
+     "dac_type": "Morgul Krushurz",
+     "dac_name": "Morgul Krûshûrz",
+     "clone": false
+    },
+    {
+     "ss_type": "Vampire skeleton",
+     "ss_name": "The Dead Swords of the Great Evil",
+     "dac_type": "Black Uruks",
+     "dac_name": "Black Uruks",
+     "clone": false
+    },
+    {
+     "ss_type": "Vampire skeleton spears",
+     "ss_name": "The Dead Spears of the Great Evil",
+     "dac_type": "Farrhun Mercenaries",
+     "dac_name": "Far-Rhûn Mercenaries",
+     "clone": false
+    }
+   ],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Troll Drummers",
+     "dac_name": "Troll Drummers",
+     "name": "Troll Drummers",
+     "role": "monster",
+     "dac_slot": "england"
+    },
+    {
+     "dac_type": "Orc Band",
+     "dac_name": "Orc Band",
+     "name": "Orc Band",
+     "role": "melee",
+     "dac_slot": "england"
+    },
+    {
+     "dac_type": "Orc Host",
+     "dac_name": "Orc Host",
+     "name": "Orc Host",
+     "role": "melee",
+     "dac_slot": "england"
+    },
+    {
+     "dac_type": "Black Uruk Warg-Riders",
+     "dac_name": "Black Uruk Warg-Riders",
+     "name": "Black Uruk Warg-Riders",
+     "role": "cav special",
+     "dac_slot": "england"
+    },
+    {
+     "dac_type": "Desert Uruk Camel-Riders",
+     "dac_name": "Black Uruk Warg-Riders",
+     "name": "Black Uruk Warg-Riders",
+     "role": "cav special",
+     "dac_slot": "england"
+    },
+    {
+     "dac_type": "Temple Wards",
+     "dac_name": "Temple Wards",
+     "name": "Temple Wards",
+     "role": "melee",
+     "dac_slot": "england"
+    },
+    {
+     "dac_type": "Temple Marksmen",
+     "dac_name": "Temple Marksmen",
+     "name": "Temple Marksmen",
+     "role": "bow",
+     "dac_slot": "england"
+    },
+    {
+     "dac_type": "Melkor's Chosen",
+     "dac_name": "Melkor's Chosen",
+     "name": "Melkor's Chosen",
+     "role": "cav special",
+     "dac_slot": "england"
+    },
+    {
+     "dac_type": "Olog-hai",
+     "dac_name": "Armoured Olog-hai",
+     "name": "Armoured Olog-hai",
+     "role": "monster",
+     "dac_slot": "england"
+    },
+    {
+     "dac_type": "Great Beasts",
+     "dac_name": "Great Beasts",
+     "name": "Great Beasts",
+     "role": "monster",
+     "dac_slot": "england"
+    }
+   ]
+  },
+  "yrch": {
+   "replace": [
+    {
+     "ss_type": "Berserkers",
+     "ss_name": "Berserkers",
+     "dac_type": "Berserkers",
+     "dac_name": "Berserkers",
+     "clone": false
+    },
+    {
+     "ss_type": "Wargs",
+     "ss_name": "Warg Riders",
+     "dac_type": "Uruk-Hai Wargriders",
+     "dac_name": "Uruk-Hai Warg-Riders",
+     "clone": false
+    },
+    {
+     "ss_type": "Uruk Cleavers",
+     "ss_name": "Yrch Reavers",
+     "dac_type": "Uruk Reavers",
+     "dac_name": "Uruk Reavers",
+     "clone": false
+    },
+    {
+     "ss_type": "Uruk-Hai Archers",
+     "ss_name": "Yrch Archers",
+     "dac_type": "Uruk-hai Archers",
+     "dac_name": "Uruk-hai Archers",
+     "clone": false
+    },
+    {
+     "ss_type": "Uruk-Hai Infantry",
+     "ss_name": "Yrch Infantry",
+     "dac_type": "Uruk-hai Infantry",
+     "dac_name": "Uruk-hai Infantry",
+     "clone": false
+    },
+    {
+     "ss_type": "Uruk-Hai Raiders",
+     "ss_name": "Yrch Raiders",
+     "dac_type": "Uruk-hai Raiders",
+     "dac_name": "Uruk-hai Raiders",
+     "clone": false
+    },
+    {
+     "ss_type": "Uruk-Hai Pikemen",
+     "ss_name": "Yrch Pikemen",
+     "dac_type": "Uruk-hai Pikemen",
+     "dac_name": "Uruk-hai Pikemen",
+     "clone": false
+    },
+    {
+     "ss_type": "Uruk-Hai Bodyguards",
+     "ss_name": "Yrch Bodyguards",
+     "dac_type": "Nazg Hai",
+     "dac_name": "Nazg-hai",
+     "clone": false
+    },
+    {
+     "ss_type": "Uruk-Hai Crossbow",
+     "ss_name": "Yrch Crossbow",
+     "dac_type": "Armoured Berserkers",
+     "dac_name": "Bloodplate Berserkers",
+     "clone": false
+    },
+    {
+     "ss_type": "Dunlending Axemen",
+     "ss_name": "Dunlending Veterans",
+     "dac_type": "Orthanc Warden",
+     "dac_name": "Orthanc Wardens",
+     "clone": false
+    }
+   ],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Lurtz's Hunting Pack",
+     "dac_name": "Lurtz's Hunting Pack",
+     "name": "Lurtz's Hunting Pack",
+     "role": "bow",
+     "dac_slot": "france"
+    },
+    {
+     "dac_type": "Guard of the Hand",
+     "dac_name": "Guard of the Hand",
+     "name": "Guard of the Hand",
+     "role": "crossbow",
+     "dac_slot": "france"
+    },
+    {
+     "dac_type": "Orc-men Baneguard",
+     "dac_name": "Orc-Men Baneguard",
+     "name": "Orc-Men Baneguard",
+     "role": "spear",
+     "dac_slot": "france"
+    },
+    {
+     "dac_type": "Orc-men spearguard",
+     "dac_name": "Orc-Men Spearguard",
+     "name": "Orc-Men Spearguard",
+     "role": "spear",
+     "dac_slot": "france"
+    },
+    {
+     "dac_type": "Uruk-hai Spearguard",
+     "dac_name": "Uruk-hai Spearguard",
+     "name": "Uruk-hai Spearguard",
+     "role": "spear",
+     "dac_slot": "france"
+    },
+    {
+     "dac_type": "Uruk-hai Crossbow",
+     "dac_name": "Uruk-hai Crossbow",
+     "name": "Uruk-hai Crossbow",
+     "role": "crossbow",
+     "dac_slot": "france"
+    },
+    {
+     "dac_type": "Orthanc Guard",
+     "dac_name": "Orthanc Guard",
+     "name": "Orthanc Guard",
+     "role": "bow",
+     "dac_slot": "france"
+    },
+    {
+     "dac_type": "Champions of the White-Hand",
+     "dac_name": "Champions of the White-Hand",
+     "name": "Champions of the White-Hand",
+     "role": "cav special",
+     "dac_slot": "france"
+    },
+    {
+     "dac_type": "Trolls of the White Hand",
+     "dac_name": "Trolls of the White-Hand",
+     "name": "Trolls of the White-Hand",
+     "role": "monster",
+     "dac_slot": "france"
+    },
+    {
+     "dac_type": "Isengard Half-Trolls",
+     "dac_name": "Half-Trolls of the White-Hand",
+     "name": "Half-Trolls of the White-Hand",
+     "role": "monster",
+     "dac_slot": "france"
+    }
+   ]
+  },
+  "goblins": {
+   "replace": [
+    {
+     "ss_type": "Snaga Skirmishers",
+     "ss_name": "Snaga Skirmishers",
+     "dac_type": "Snaga Skirmishers",
+     "dac_name": "Snaga Skirmishers",
+     "clone": false
+    },
+    {
+     "ss_type": "Goblin Orcs",
+     "ss_name": "Goblin Infantry",
+     "dac_type": "Goblin Infantry",
+     "dac_name": "Goblin Infantry",
+     "clone": false
+    },
+    {
+     "ss_type": "Snaga Archers",
+     "ss_name": "Snaga Archers",
+     "dac_type": "Snaga Archers",
+     "dac_name": "Snaga Archers",
+     "clone": false
+    },
+    {
+     "ss_type": "Goblin Archers",
+     "ss_name": "Goblin Archers",
+     "dac_type": "Goblin Archers",
+     "dac_name": "Goblin Archers",
+     "clone": false
+    },
+    {
+     "ss_type": "Goblin Wargs",
+     "ss_name": "Warg Riders",
+     "dac_type": "Warg Riders",
+     "dac_name": "Warg Riders",
+     "clone": false
+    },
+    {
+     "ss_type": "Moria Archers",
+     "ss_name": "Heavy Goblin Archers",
+     "dac_type": "Black Pit Archers",
+     "dac_name": "Black Pit Archers",
+     "clone": false
+    },
+    {
+     "ss_type": "Moria Halberd",
+     "ss_name": "Heavy Goblin Halberd",
+     "dac_type": "Black Pit Halberd",
+     "dac_name": "Black Pit Halberd",
+     "clone": false
+    },
+    {
+     "ss_type": "Moria Orcs",
+     "ss_name": "Heavy Goblin Infantry",
+     "dac_type": "Black Pit Infantry",
+     "dac_name": "Black Pit Infantry",
+     "clone": false
+    }
+   ],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Goblin King",
+     "dac_name": "Goblin King",
+     "name": "Goblin King",
+     "role": "cav missile",
+     "dac_slot": "hre"
+    },
+    {
+     "dac_type": "Goblin Band",
+     "dac_name": "Goblin Band",
+     "name": "Goblin Band",
+     "role": "melee",
+     "dac_slot": "hre"
+    },
+    {
+     "dac_type": "Warg Scouts",
+     "dac_name": "Warg Scouts",
+     "name": "Warg Scouts",
+     "role": "cav special",
+     "dac_slot": "hre"
+    },
+    {
+     "dac_type": "Black Pit Spears",
+     "dac_name": "Black Pit Spears",
+     "name": "Black Pit Spears",
+     "role": "spear",
+     "dac_slot": "hre"
+    },
+    {
+     "dac_type": "Uruk Overseers",
+     "dac_name": "Uruk Overseers",
+     "name": "Uruk Overseers",
+     "role": "melee",
+     "dac_slot": "hre"
+    },
+    {
+     "dac_type": "Black Pit Crossbows",
+     "dac_name": "Black Pit Crossbows",
+     "name": "Black Pit Crossbows",
+     "role": "crossbow",
+     "dac_slot": "hre"
+    },
+    {
+     "dac_type": "Heavy Goblin Warg-riders",
+     "dac_name": "Black Pit Warg-Riders",
+     "name": "Black Pit Warg-Riders",
+     "role": "cav special",
+     "dac_slot": "hre"
+    },
+    {
+     "dac_type": "Mountain Uruks",
+     "dac_name": "Mountain Ironreavers",
+     "name": "Mountain Ironreavers",
+     "role": "melee",
+     "dac_slot": "hre"
+    },
+    {
+     "dac_type": "Mountain Deathspears",
+     "dac_name": "Mountain Spears",
+     "name": "Mountain Spears",
+     "role": "spear",
+     "dac_slot": "hre"
+    },
+    {
+     "dac_type": "Black Pit Berserkers",
+     "dac_name": "Mountain Berserkers",
+     "name": "Mountain Berserkers",
+     "role": "melee",
+     "dac_slot": "hre"
+    },
+    {
+     "dac_type": "Azogs Defilers",
+     "dac_name": "Azog's Defilers",
+     "name": "Azog's Defilers",
+     "role": "cav special",
+     "dac_slot": "hre"
+    },
+    {
+     "dac_type": "Trolls",
+     "dac_name": "Trolls",
+     "name": "Trolls",
+     "role": "monster",
+     "dac_slot": "hre"
+    },
+    {
+     "dac_type": "Cave Trolls",
+     "dac_name": "Cave Trolls",
+     "name": "Cave Trolls",
+     "role": "monster",
+     "dac_slot": "hre"
+    }
+   ]
+  },
+  "ondonti": {
+   "replace": [],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Warg Marauders",
+     "dac_name": "Warg Marauders",
+     "name": "Warg Marauders",
+     "role": "cav special",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Snaga Skirmishers",
+     "dac_name": "Snaga Skirmishers",
+     "name": "Snaga Skirmishers",
+     "role": "skirmisher",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Snaga Stalkers",
+     "dac_name": "Snaga Stalkers",
+     "name": "Snaga Stalkers",
+     "role": "melee",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Snaga Archers",
+     "dac_name": "Snaga Archers",
+     "name": "Snaga Archers",
+     "role": "bow",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Cave Troll Drummers",
+     "dac_name": "Cave Troll Drummers",
+     "name": "Cave Troll Drummers",
+     "role": "monster",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Mountain-Orc Hunters",
+     "dac_name": "Orc Fellers",
+     "name": "Orc Fellers",
+     "role": "melee",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Raider Skirmishers",
+     "dac_name": "Orc Hunters",
+     "name": "Orc Hunters",
+     "role": "skirmisher",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Raider Warband",
+     "dac_name": "Orc Fighters",
+     "name": "Orc Fighters",
+     "role": "melee",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Snow-Orc Raiders",
+     "dac_name": "Snow-Orc Raiders",
+     "name": "Snow-Orc Raiders",
+     "role": "melee",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Snow-Orc Spearmen",
+     "dac_name": "Snow-Orc Spears",
+     "name": "Snow-Orc Spears",
+     "role": "spear",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Snow-Orc Scouts",
+     "dac_name": "Snow-Orc Scouts",
+     "name": "Snow-Orc Scouts",
+     "role": "bow",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "White Wolves",
+     "dac_name": "White Wolves",
+     "name": "White Wolves",
+     "role": "cav special",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Blackshield Warband",
+     "dac_name": "Blackshield Warband",
+     "name": "Blackshield Warband",
+     "role": "spear",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Blackshield Warriors",
+     "dac_name": "Blackshield Warriors",
+     "name": "Blackshield Warriors",
+     "role": "melee",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Blackshield Halberds",
+     "dac_name": "Blackshield Halberds",
+     "name": "Blackshield Halberds",
+     "role": "polearm",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Blackshield Archers",
+     "dac_name": "Blackshield Archers",
+     "name": "Blackshield Archers",
+     "role": "bow",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Blackshield Warg Riders",
+     "dac_name": "Blackshield Warg-Riders",
+     "name": "Blackshield Warg-Riders",
+     "role": "cav special",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Orc Avengers",
+     "dac_name": "Orc Avengers",
+     "name": "Orc Avengers",
+     "role": "melee",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Pale Uruks",
+     "dac_name": "Pale Uruks",
+     "name": "Pale Uruks",
+     "role": "melee",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Pale Uruks Glaives",
+     "dac_name": "Pale Uruk Glaives",
+     "name": "Pale Uruk Glaives",
+     "role": "polearm",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Pale Uruks Spears",
+     "dac_name": "Pale Uruk Spears",
+     "name": "Pale Uruk Spears",
+     "role": "spear",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Wolfguard Champions",
+     "dac_name": "Wolfguard Champions",
+     "name": "Wolfguard Champions",
+     "role": "melee",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Wolfguard Sentinel",
+     "dac_name": "Wolfguard Sentinel",
+     "name": "Wolfguard Sentinel",
+     "role": "bow",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Deep Forge Reavers",
+     "dac_name": "Deep Forge Reavers",
+     "name": "Deep Forge Reavers",
+     "role": "melee",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Pale Uruks Archers",
+     "dac_name": "Pale Uruk Archers",
+     "name": "Pale Uruk Archers",
+     "role": "bow",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Warg Avengers",
+     "dac_name": "Warg Avengers",
+     "name": "Warg Avengers",
+     "role": "cav special",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Bolgs Champions",
+     "dac_name": "Bolg's Champions",
+     "name": "Bolg's Champions",
+     "role": "melee",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Half-Trolls",
+     "dac_name": "Half-trolls",
+     "name": "Half-trolls",
+     "role": "monster",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Armoured Half-Trolls",
+     "dac_name": "Armoured Half-Trolls",
+     "name": "Armoured Half-Trolls",
+     "role": "monster",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Savage Half-Trolls",
+     "dac_name": "Savage Half-Trolls",
+     "name": "Savage Half-Trolls",
+     "role": "monster",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Troll Avengers",
+     "dac_name": "Troll Avengers",
+     "name": "Troll Avengers",
+     "role": "monster",
+     "dac_slot": "gundabad"
+    },
+    {
+     "dac_type": "Snow Trolls",
+     "dac_name": "Snow Trolls",
+     "name": "Snow Trolls",
+     "role": "monster",
+     "dac_slot": "gundabad"
+    }
+   ]
+  },
+  "lindon": {
+   "replace": [],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Falas Lords",
+     "dac_name": "Falas Lords",
+     "name": "Falas Lords",
+     "role": "melee",
+     "dac_slot": "denmark"
+    },
+    {
+     "dac_type": "Lindar Guards",
+     "dac_name": "Lindar Guards",
+     "name": "Lindar Guards",
+     "role": "melee",
+     "dac_slot": "denmark"
+    },
+    {
+     "dac_type": "Lindar Mariners",
+     "dac_name": "Lindar Mariners",
+     "name": "Lindar Mariners",
+     "role": "skirmisher",
+     "dac_slot": "denmark"
+    },
+    {
+     "dac_type": "Lindon Longspears",
+     "dac_name": "Lindon Longspears",
+     "name": "Lindon Longspears",
+     "role": "pike",
+     "dac_slot": "denmark"
+    },
+    {
+     "dac_type": "Lindar Bowmen",
+     "dac_name": "Lindar Bowmen",
+     "name": "Lindar Bowmen",
+     "role": "bow",
+     "dac_slot": "denmark"
+    },
+    {
+     "dac_type": "Sindar Spearmen",
+     "dac_name": "Sindar Spearmen",
+     "name": "Sindar Spearmen",
+     "role": "spear",
+     "dac_slot": "denmark"
+    },
+    {
+     "dac_type": "Sindar Axemen",
+     "dac_name": "Sindar Axemen",
+     "name": "Sindar Axemen",
+     "role": "spear",
+     "dac_slot": "denmark"
+    },
+    {
+     "dac_type": "Sindar Archers",
+     "dac_name": "Sindar Archers",
+     "name": "Sindar Archers",
+     "role": "bow",
+     "dac_slot": "denmark"
+    },
+    {
+     "dac_type": "Sindar Riders",
+     "dac_name": "Sindar Riders",
+     "name": "Sindar Riders",
+     "role": "cav light",
+     "dac_slot": "denmark"
+    },
+    {
+     "dac_type": "Heavy Falathrim Axeguard",
+     "dac_name": "Mithlond Axeguard",
+     "name": "Mithlond Axeguard",
+     "role": "melee",
+     "dac_slot": "denmark"
+    },
+    {
+     "dac_type": "Heavy Falathrim Wavebreakers",
+     "dac_name": "Mithlond Wavebreakers",
+     "name": "Mithlond Wavebreakers",
+     "role": "melee",
+     "dac_slot": "denmark"
+    },
+    {
+     "dac_type": "Heavy Falathrim Shipwrights",
+     "dac_name": "Mithlond Shipwrights",
+     "name": "Mithlond Shipwrights",
+     "role": "skirmisher",
+     "dac_slot": "denmark"
+    },
+    {
+     "dac_type": "Heavy Falathrim Spears",
+     "dac_name": "Mithlond Sea Spears",
+     "name": "Mithlond Sea Spears",
+     "role": "spear",
+     "dac_slot": "denmark"
+    },
+    {
+     "dac_type": "Heavy Falathrim Archers",
+     "dac_name": "Mithlond Archers",
+     "name": "Mithlond Archers",
+     "role": "bow",
+     "dac_slot": "denmark"
+    },
+    {
+     "dac_type": "Heavy Falathrim Skirmishers",
+     "dac_name": "Falathrim Skirmishers",
+     "name": "Falathrim Skirmishers",
+     "role": "cav missile",
+     "dac_slot": "denmark"
+    },
+    {
+     "dac_type": "Mithlond Nobles",
+     "dac_name": "Mithlond Nobles",
+     "name": "Mithlond Nobles",
+     "role": "pike",
+     "dac_slot": "denmark"
+    },
+    {
+     "dac_type": "Lindon Chariot",
+     "dac_name": "Lindon Chariots",
+     "name": "Lindon Chariots",
+     "role": "cav special",
+     "dac_slot": "denmark"
+    },
+    {
+     "dac_type": "Eregion Warriors",
+     "dac_name": "Eregion Warriors",
+     "name": "Eregion Warriors",
+     "role": "melee",
+     "dac_slot": "denmark"
+    }
+   ]
+  },
+  "noldor": {
+   "replace": [],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Eregion Smiths",
+     "dac_name": "Eregion Smiths",
+     "name": "Eregion Smiths",
+     "role": "melee",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Mornhith Warriors",
+     "dac_name": "Mornhîth Warriors",
+     "name": "Mornhîth Warriors",
+     "role": "melee",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Gathring Shieldbearers",
+     "dac_name": "Gathring Shieldbearers",
+     "name": "Gathring Shieldbearers",
+     "role": "spear",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Daerbor Archers",
+     "dac_name": "Daerbor Archers",
+     "name": "Daerbor Archers",
+     "role": "bow",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Seregil Riders",
+     "dac_name": "Seregil Riders",
+     "name": "Seregil Riders",
+     "role": "cav light",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Dagnir Swordmasters",
+     "dac_name": "Dagnir Swordmasters",
+     "name": "Dagnir Swordmasters",
+     "role": "melee",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Shadowblades of Himring",
+     "dac_name": "Shadowblades of Himring",
+     "name": "Shadowblades of Himring",
+     "role": "melee",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Feanturi Halberdiers",
+     "dac_name": "Feanturi Halberdiers",
+     "name": "Feanturi Halberdiers",
+     "role": "polearm",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Doross Archers",
+     "dac_name": "Doross Archers",
+     "name": "Doross Archers",
+     "role": "bow",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Carinquar Riders",
+     "dac_name": "Carinquar Riders",
+     "name": "Carinquar Riders",
+     "role": "cav missile",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Celegorm Hunters",
+     "dac_name": "Hunters of Celegorm",
+     "name": "Hunters of Celegorm",
+     "role": "cav heavy",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Sentinels of Feanor",
+     "dac_name": "Sentinels of Fëanor",
+     "name": "Sentinels of Fëanor",
+     "role": "pike",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Ost-in-Edhil Champions",
+     "dac_name": "Ost-in-Edhil Champions",
+     "name": "Ost-in-Edhil Champions",
+     "role": "melee",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Guardians of Eregion",
+     "dac_name": "Guardians of Eregion",
+     "name": "Guardians of Eregion",
+     "role": "spear",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Hirneryn Marchwardens",
+     "dac_name": "Hirneryn Marchwardens",
+     "name": "Hirneryn Marchwardens",
+     "role": "bow",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Maglor Knights",
+     "dac_name": "Roqueni Magloro",
+     "name": "Roqueni Magloro",
+     "role": "cav heavy",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Ost-in-Edhil Rangers",
+     "dac_name": "Ost-in-Edhil Rangers",
+     "name": "Ost-in-Edhil Rangers",
+     "role": "cav missile",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Feanorian Lancers",
+     "dac_name": "Fëanorian Lancers",
+     "name": "Fëanorian Lancers",
+     "role": "cav heavy",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Noldorinwe Spearmen",
+     "dac_name": "Noldorinwë Spearmen",
+     "name": "Noldorinwë Spearmen",
+     "role": "spear",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Noldorinwe Guardians",
+     "dac_name": "Noldorinwë Guardians",
+     "name": "Noldorinwë Guardians",
+     "role": "melee",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Noldor Honourguard",
+     "dac_name": "Honourguard of the Elder House",
+     "name": "Honourguard of the Elder House",
+     "role": "melee",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Maedhros Oathsworn",
+     "dac_name": "Otorn Maitimo",
+     "name": "Otorn Maitimo",
+     "role": "melee",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Helevorn Pikemen",
+     "dac_name": "Shoreguard of Dor Caranthir",
+     "name": "Shoreguard of Dor Caranthir",
+     "role": "pike",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Alqualonde Accursed",
+     "dac_name": "Accursed of Alqualondë",
+     "name": "Accursed of Alqualondë",
+     "role": "melee",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Eregion Pikemen",
+     "dac_name": "Eregion Pikemen",
+     "name": "Eregion Pikemen",
+     "role": "pike",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Eregion Avengers",
+     "dac_name": "Eregion Avengers",
+     "name": "Eregion Avengers",
+     "role": "melee",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Reavers of the Dark Coast",
+     "dac_name": "Reavers of the Dark Coast",
+     "name": "Reavers of the Dark Coast",
+     "role": "melee",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Eregion Moon Guard",
+     "dac_name": "Moon Guard",
+     "name": "Moon Guard",
+     "role": "spear",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Noldorinwe Wardens",
+     "dac_name": "Noldorinwë Wardens",
+     "name": "Noldorinwë Wardens",
+     "role": "bow",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Carnil Sharpshooters",
+     "dac_name": "Carnil Sharpshooters",
+     "name": "Carnil Sharpshooters",
+     "role": "bow",
+     "dac_slot": "egypt"
+    },
+    {
+     "dac_type": "Vanda Etyangoldi",
+     "dac_name": "Vanda Etyangoldi",
+     "name": "Vanda Etyangoldi",
+     "role": "cav heavy",
+     "dac_slot": "egypt"
+    }
+   ]
+  },
+  "scros": {
+   "replace": [],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Blue Crag Blunt",
+     "dac_name": "Crag Snaga Maulers",
+     "name": "Crag Snaga Maulers",
+     "role": "melee",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Blue Crag Dual",
+     "dac_name": "Crag Snaga Ravagers",
+     "name": "Crag Snaga Ravagers",
+     "role": "melee",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Blue Crag Skirmishers",
+     "dac_name": "Crag Snaga Skirmishers",
+     "name": "Crag Snaga Skirmishers",
+     "role": "skirmisher",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Blue Crag Slingers",
+     "dac_name": "Crag Snaga Slingers",
+     "name": "Crag Snaga Slingers",
+     "role": "skirmisher",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Blue Crag Goblin Axes",
+     "dac_name": "Crag Goblin Axemen",
+     "name": "Crag Goblin Axemen",
+     "role": "melee",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Blue Crag Goblin Dual",
+     "dac_name": "Crag Goblin Ravagers",
+     "name": "Crag Goblin Ravagers",
+     "role": "melee",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Blue Crag Goblin Spears",
+     "dac_name": "Crag Goblin Spearmen",
+     "name": "Crag Goblin Spearmen",
+     "role": "spear",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Blue Crag Goblin Slingers",
+     "dac_name": "Crag Goblin Slingers",
+     "name": "Crag Goblin Slingers",
+     "role": "skirmisher",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Wolf Pack",
+     "dac_name": "Wolves",
+     "name": "Wolves",
+     "role": "cav special",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Blue Crag Warg Warriors",
+     "dac_name": "Rath Warg Warriors",
+     "name": "Rath Warg Warriors",
+     "role": "melee",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Blue Crag Warg Riders",
+     "dac_name": "Crag Goblin Warg Riders",
+     "name": "Crag Goblin Warg Riders",
+     "role": "cav special",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Swords of Rath",
+     "dac_name": "Swords of Rath",
+     "name": "Swords of Rath",
+     "role": "melee",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Spears of Rath",
+     "dac_name": "Spears of Rath",
+     "name": "Spears of Rath",
+     "role": "spear",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Bows of Rath",
+     "dac_name": "Bows of Rath",
+     "name": "Bows of Rath",
+     "role": "bow",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Blue Crag Orc Blunt",
+     "dac_name": "Iron Axes",
+     "name": "Iron Axes",
+     "role": "melee",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Blue Crag Berserkers",
+     "dac_name": "Iron Berserkers",
+     "name": "Iron Berserkers",
+     "role": "melee",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Blue Crag Orc Javs",
+     "dac_name": "Iron Javelin Throwers",
+     "name": "Iron Javelin Throwers",
+     "role": "melee",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Auroch Riders",
+     "dac_name": "Auroch Riders",
+     "name": "Auroch Riders",
+     "role": "cav heavy",
+     "dac_slot": "normans"
+    }
+   ]
+  },
+  "duergar": {
+   "replace": [],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Teraig Infantry",
+     "dac_name": "Teraig Swordsmen",
+     "name": "Teraig Swordsmen",
+     "role": "melee",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Teraig Halberds",
+     "dac_name": "Teraig Halberdiers",
+     "name": "Teraig Halberdiers",
+     "role": "polearm",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Teraig Slingers",
+     "dac_name": "Teraig Slingers",
+     "name": "Teraig Slingers",
+     "role": "skirmisher",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Dourhand Axemen",
+     "dac_name": "Dourhand Axemen",
+     "name": "Dourhand Axemen",
+     "role": "melee",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Dourhand Spears",
+     "dac_name": "Dourhand Spears",
+     "name": "Dourhand Spears",
+     "role": "spear",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Dourhand Crossbows",
+     "dac_name": "Dourhand Crossbows",
+     "name": "Dourhand Crossbows",
+     "role": "crossbow",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Dourhand Halberds",
+     "dac_name": "Dourhand Halberds",
+     "name": "Dourhand Halberds",
+     "role": "pike",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Dourhand Flails",
+     "dac_name": "Dourhand Elite Flails",
+     "name": "Dourhand Elite Flails",
+     "role": "melee",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Dourhand Elite Grenadiers",
+     "dac_name": "Dourhand Elite Grenadiers",
+     "name": "Dourhand Elite Grenadiers",
+     "role": "crossbow",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Dourhand Oxen Crossbows",
+     "dac_name": "Dourhand Oxen Crossbows",
+     "name": "Dourhand Oxen Crossbows",
+     "role": "cav missile",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Crag Trolls",
+     "dac_name": "Crag Mountain Trolls",
+     "name": "Crag Mountain Trolls",
+     "role": "monster",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Armoured Crag Trolls",
+     "dac_name": "Armoured Crag Mountain Trolls",
+     "name": "Armoured Crag Mountain Trolls",
+     "role": "monster",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Blue Crag Troll Hurlers",
+     "dac_name": "Crag Rock Hurlers",
+     "name": "Crag Rock Hurlers",
+     "role": "monster",
+     "dac_slot": "normans"
+    },
+    {
+     "dac_type": "Crag Siege Trolls",
+     "dac_name": "Crag Catapult Trolls",
+     "name": "Crag Catapult Trolls",
+     "role": "monster",
+     "dac_slot": "normans"
+    }
+   ]
+  },
+  "dunland": {
+   "replace": [],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Clan Axemen",
+     "dac_name": "Clan Axemen",
+     "name": "Clan Axemen",
+     "role": "melee",
+     "dac_slot": "aztecs"
+    },
+    {
+     "dac_type": "Clan Spearmen",
+     "dac_name": "Clan Spearmen",
+     "name": "Clan Spearmen",
+     "role": "spear",
+     "dac_slot": "aztecs"
+    },
+    {
+     "dac_type": "Clan Hunters",
+     "dac_name": "Clan Hunters",
+     "name": "Clan Hunters",
+     "role": "skirmisher",
+     "dac_slot": "aztecs"
+    },
+    {
+     "dac_type": "Frekkalingir Hill-Riders",
+     "dac_name": "Frekkalingir Hill-Riders",
+     "name": "Frekkalingir Hill-Riders",
+     "role": "cav light",
+     "dac_slot": "aztecs"
+    },
+    {
+     "dac_type": "Dunhird Berserkers",
+     "dac_name": "Dunhird Berserkers",
+     "name": "Dunhird Berserkers",
+     "role": "melee",
+     "dac_slot": "aztecs"
+    },
+    {
+     "dac_type": "Dunlending Longspears",
+     "dac_name": "Dunlending Longspears",
+     "name": "Dunlending Longspears",
+     "role": "pike",
+     "dac_slot": "aztecs"
+    },
+    {
+     "dac_type": "Dunlending Raiders",
+     "dac_name": "Dunlending Raiders",
+     "name": "Dunlending Raiders",
+     "role": "melee",
+     "dac_slot": "aztecs"
+    },
+    {
+     "dac_type": "Druedain Hunters",
+     "dac_name": "Drúedain Hunters",
+     "name": "Drúedain Hunters",
+     "role": "bow",
+     "dac_slot": "aztecs"
+    },
+    {
+     "dac_type": "Frekkalingir Harriers",
+     "dac_name": "Frekkalingir Harriers",
+     "name": "Frekkalingir Harriers",
+     "role": "cav light",
+     "dac_slot": "aztecs"
+    },
+    {
+     "dac_type": "Warband Host",
+     "dac_name": "Warband Host",
+     "name": "Warband Host",
+     "role": "spear",
+     "dac_slot": "aztecs"
+    },
+    {
+     "dac_type": "Warband Blades",
+     "dac_name": "Warband Blades",
+     "name": "Warband Blades",
+     "role": "melee",
+     "dac_slot": "aztecs"
+    },
+    {
+     "dac_type": "Dunhird Warriors",
+     "dac_name": "Dunhird Warriors",
+     "name": "Dunhird Warriors",
+     "role": "skirmisher",
+     "dac_slot": "aztecs"
+    },
+    {
+     "dac_type": "Dunhird Slayers",
+     "dac_name": "Dunhird Slayers",
+     "name": "Dunhird Slayers",
+     "role": "bow",
+     "dac_slot": "aztecs"
+    },
+    {
+     "dac_type": "Warband Sentries",
+     "dac_name": "Warband Sentries",
+     "name": "Warband Sentries",
+     "role": "crossbow",
+     "dac_slot": "aztecs"
+    },
+    {
+     "dac_type": "Frekkalingir Stalwarts",
+     "dac_name": "Frekkalingir Stalwarts",
+     "name": "Frekkalingir Stalwarts",
+     "role": "cav heavy",
+     "dac_slot": "aztecs"
+    },
+    {
+     "dac_type": "Wulfguard Axemen",
+     "dac_name": "Wulfguard Axemen",
+     "name": "Wulfguard Axemen",
+     "role": "melee",
+     "dac_slot": "aztecs"
+    },
+    {
+     "dac_type": "Wulfguard Pikes",
+     "dac_name": "Wulfguard Pikes",
+     "name": "Wulfguard Pikes",
+     "role": "pike",
+     "dac_slot": "aztecs"
+    },
+    {
+     "dac_type": "Isen Enforcers",
+     "dac_name": "Isen Enforcers",
+     "name": "Isen Enforcers",
+     "role": "melee",
+     "dac_slot": "aztecs"
+    },
+    {
+     "dac_type": "Isen Sentries",
+     "dac_name": "Isen Sentries",
+     "name": "Isen Sentries",
+     "role": "crossbow",
+     "dac_slot": "aztecs"
+    },
+    {
+     "dac_type": "Heralds of the Twofold King",
+     "dac_name": "Heralds of the Twofold King",
+     "name": "Heralds of the Twofold King",
+     "role": "cav missile",
+     "dac_slot": "aztecs"
+    },
+    {
+     "dac_type": "Saralainn Mercenaries",
+     "dac_name": "Saralainn Mercenaries",
+     "name": "Saralainn Mercenaries",
+     "role": "melee",
+     "dac_slot": "aztecs"
+    },
+    {
+     "dac_type": "Faolan Borderguard",
+     "dac_name": "Faolan Borderguards",
+     "name": "Faolan Borderguards",
+     "role": "spear",
+     "dac_slot": "teutonic_order"
+    },
+    {
+     "dac_type": "Mordag Fishermen",
+     "dac_name": "Mordag Fishermen",
+     "name": "Mordag Fishermen",
+     "role": "skirmisher",
+     "dac_slot": "teutonic_order"
+    },
+    {
+     "dac_type": "Mochaini Touta",
+     "dac_name": "Mocháini Touta",
+     "name": "Mocháini Touta",
+     "role": "melee",
+     "dac_slot": "teutonic_order"
+    },
+    {
+     "dac_type": "Keefei Huntsmen",
+     "dac_name": "Keefei Huntsmen",
+     "name": "Keefei Huntsmen",
+     "role": "bow",
+     "dac_slot": "teutonic_order"
+    },
+    {
+     "dac_type": "Liadan Billmen",
+     "dac_name": "Liadan Billmen",
+     "name": "Liadan Billmen",
+     "role": "polearm",
+     "dac_slot": "teutonic_order"
+    },
+    {
+     "dac_type": "Faolan Warriors",
+     "dac_name": "Faolan Warriors",
+     "name": "Faolan Warriors",
+     "role": "melee",
+     "dac_slot": "teutonic_order"
+    },
+    {
+     "dac_type": "Mordag Skirmishers",
+     "dac_name": "Mordag Skirmishers",
+     "name": "Mordag Skirmishers",
+     "role": "skirmisher",
+     "dac_slot": "teutonic_order"
+    },
+    {
+     "dac_type": "Fylani Herders",
+     "dac_name": "Fylani Herders",
+     "name": "Fylani Herders",
+     "role": "cav missile",
+     "dac_slot": "teutonic_order"
+    },
+    {
+     "dac_type": "Liadan Spearmen",
+     "dac_name": "Liadan Spearmen",
+     "name": "Liadan Spearmen",
+     "role": "spear",
+     "dac_slot": "teutonic_order"
+    },
+    {
+     "dac_type": "Dubhshith Elders",
+     "dac_name": "Dubhsìthe Elders",
+     "name": "Dubhsìthe Elders",
+     "role": "melee",
+     "dac_slot": "teutonic_order"
+    },
+    {
+     "dac_type": "Mochaini Ambaxtoi",
+     "dac_name": "Mocháini Ambaxtoi",
+     "name": "Mocháini Ambaxtoi",
+     "role": "melee",
+     "dac_slot": "teutonic_order"
+    },
+    {
+     "dac_type": "Fylani War Wagons",
+     "dac_name": "Fylani War Wagons",
+     "name": "Fylani War Wagons",
+     "role": "cav special",
+     "dac_slot": "teutonic_order"
+    },
+    {
+     "dac_type": "Enedwaith Guardsmen",
+     "dac_name": "Enedwaith Guardsmen",
+     "name": "Enedwaith Guardsmen",
+     "role": "melee",
+     "dac_slot": "teutonic_order"
+    },
+    {
+     "dac_type": "Tir Croicoill Cosantoiri",
+     "dac_name": "Tír Croícoille Cosantóirí",
+     "name": "Tír Croícoille Cosantóirí",
+     "role": "melee",
+     "dac_slot": "teutonic_order"
+    },
+    {
+     "dac_type": "Enedwaith Marksmen",
+     "dac_name": "Enedwaith Marksmen",
+     "name": "Enedwaith Marksmen",
+     "role": "bow",
+     "dac_slot": "teutonic_order"
+    },
+    {
+     "dac_type": "Dubhshith Foresters",
+     "dac_name": "Dubhsìthe Foresters",
+     "name": "Dubhsìthe Foresters",
+     "role": "bow",
+     "dac_slot": "teutonic_order"
+    },
+    {
+     "dac_type": "Enedwaith Cavalry",
+     "dac_name": "Enedwaith Cavalry",
+     "name": "Enedwaith Cavalry",
+     "role": "cav heavy",
+     "dac_slot": "teutonic_order"
+    }
+   ]
+  },
+  "variags": {
+   "replace": [],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Windriders of Khand",
+     "dac_name": "Windriders of Khand",
+     "name": "Windriders of Khand",
+     "role": "cav heavy",
+     "dac_slot": "khand"
+    },
+    {
+     "dac_type": "Steppe Tribesmen",
+     "dac_name": "Steppe Tribesmen",
+     "name": "Steppe Tribesmen",
+     "role": "melee",
+     "dac_slot": "khand"
+    },
+    {
+     "dac_type": "Steppe Archers",
+     "dac_name": "Steppe Archers",
+     "name": "Steppe Archers",
+     "role": "bow",
+     "dac_slot": "khand"
+    },
+    {
+     "dac_type": "Nomad Warriors",
+     "dac_name": "Nomad Warriors",
+     "name": "Nomad Warriors",
+     "role": "melee",
+     "dac_slot": "khand"
+    },
+    {
+     "dac_type": "Nomad Axemen",
+     "dac_name": "Nomad Axemen",
+     "name": "Nomad Axemen",
+     "role": "melee",
+     "dac_slot": "khand"
+    },
+    {
+     "dac_type": "Khandish Hunters",
+     "dac_name": "Baruun Hunters",
+     "name": "Baruun Hunters",
+     "role": "bow",
+     "dac_slot": "khand"
+    },
+    {
+     "dac_type": "Marauders",
+     "dac_name": "Marauders",
+     "name": "Marauders",
+     "role": "cav light",
+     "dac_slot": "khand"
+    },
+    {
+     "dac_type": "Khandish Raiders",
+     "dac_name": "Baruun Raiders",
+     "name": "Baruun Raiders",
+     "role": "cav missile",
+     "dac_slot": "khand"
+    },
+    {
+     "dac_type": "Nomad Horsemen",
+     "dac_name": "Nomad Horsemen",
+     "name": "Nomad Horsemen",
+     "role": "cav light",
+     "dac_slot": "khand"
+    },
+    {
+     "dac_type": "Variag Swordsmen",
+     "dac_name": "Variag Swordsmen",
+     "name": "Variag Swordsmen",
+     "role": "melee",
+     "dac_slot": "khand"
+    },
+    {
+     "dac_type": "Variag Bowmen",
+     "dac_name": "Variag Bowmen",
+     "name": "Variag Bowmen",
+     "role": "bow",
+     "dac_slot": "khand"
+    },
+    {
+     "dac_type": "Variag Horse Archers",
+     "dac_name": "Variag Horse Archers",
+     "name": "Variag Horse Archers",
+     "role": "cav missile",
+     "dac_slot": "khand"
+    },
+    {
+     "dac_type": "Khand Elite Axemen",
+     "dac_name": "Khand Elite Axemen",
+     "name": "Khand Elite Axemen",
+     "role": "melee",
+     "dac_slot": "khand"
+    },
+    {
+     "dac_type": "Khand Elite Swordsmen",
+     "dac_name": "Khand Elite Swordsmen",
+     "name": "Khand Elite Swordsmen",
+     "role": "melee",
+     "dac_slot": "khand"
+    },
+    {
+     "dac_type": "Khand Elite Spearmen",
+     "dac_name": "Khand Elite Spearmen",
+     "name": "Khand Elite Spearmen",
+     "role": "spear",
+     "dac_slot": "khand"
+    },
+    {
+     "dac_type": "Orocarni Warriors",
+     "dac_name": "Orocarni Warriors",
+     "name": "Orocarni Warriors",
+     "role": "spear",
+     "dac_slot": "khand"
+    },
+    {
+     "dac_type": "Khand Elite Lancers",
+     "dac_name": "Khand Elite Lancers",
+     "name": "Khand Elite Lancers",
+     "role": "cav heavy",
+     "dac_slot": "khand"
+    },
+    {
+     "dac_type": "Khand Elite Horse Archers",
+     "dac_name": "Khand Elite Horse Archers",
+     "name": "Khand Elite Horse Archers",
+     "role": "cav missile",
+     "dac_slot": "khand"
+    },
+    {
+     "dac_type": "Khand Elite Assassins",
+     "dac_name": "Khand Elite Assassins",
+     "name": "Khand Elite Assassins",
+     "role": "melee",
+     "dac_slot": "khand"
+    },
+    {
+     "dac_type": "Warlords Kataphracts",
+     "dac_name": "Warlord's Kataphracts",
+     "name": "Warlord's Kataphracts",
+     "role": "cav heavy",
+     "dac_slot": "khand"
+    },
+    {
+     "dac_type": "Warlords Kataphract Archers",
+     "dac_name": "Warlord's Kataphract Archers",
+     "name": "Warlord's Kataphract Archers",
+     "role": "cav missile",
+     "dac_slot": "khand"
+    },
+    {
+     "dac_type": "Khand Heavy Crossbow Chariots",
+     "dac_name": "Khand Heavy Crossbow Chariots",
+     "name": "Khand Heavy Crossbow Chariots",
+     "role": "cav special",
+     "dac_slot": "khand"
+    }
+   ]
+  },
+  "anduin": {
+   "replace": [],
+   "clone_ss": [],
+   "top_upgrade": [],
+   "rename": [],
+   "lose": [],
+   "new": [
+    {
+     "dac_type": "Beorning Axemen",
+     "dac_name": "Beorning Woodcutters",
+     "name": "Beorning Woodcutters",
+     "role": "melee",
+     "dac_slot": "timurids"
+    },
+    {
+     "dac_type": "Vale Archers",
+     "dac_name": "Vale Archers",
+     "name": "Vale Archers",
+     "role": "bow",
+     "dac_slot": "timurids"
+    },
+    {
+     "dac_type": "Beekeepers",
+     "dac_name": "Beorning Beekeepers",
+     "name": "Beorning Beekeepers",
+     "role": "bow",
+     "dac_slot": "timurids"
+    },
+    {
+     "dac_type": "Woodman Warriors",
+     "dac_name": "Woodman Warriors",
+     "name": "Woodman Warriors",
+     "role": "melee",
+     "dac_slot": "timurids"
+    },
+    {
+     "dac_type": "Woodman Defenders",
+     "dac_name": "Woodman Defenders",
+     "name": "Woodman Defenders",
+     "role": "melee",
+     "dac_slot": "timurids"
+    },
+    {
+     "dac_type": "Woodman Hunters",
+     "dac_name": "Woodman Hunters",
+     "name": "Woodman Hunters",
+     "role": "bow",
+     "dac_slot": "timurids"
+    },
+    {
+     "dac_type": "Beorning Defenders",
+     "dac_name": "Beorning Defenders",
+     "name": "Beorning Defenders",
+     "role": "melee",
+     "dac_slot": "timurids"
+    },
+    {
+     "dac_type": "Beorning Spearmen",
+     "dac_name": "Beorning Shieldbearers",
+     "name": "Beorning Shieldbearers",
+     "role": "spear",
+     "dac_slot": "timurids"
+    },
+    {
+     "dac_type": "Woodman Wardens",
+     "dac_name": "Woodman Wardens",
+     "name": "Woodman Wardens",
+     "role": "skirmisher",
+     "dac_slot": "timurids"
+    },
+    {
+     "dac_type": "Woodman Trackers",
+     "dac_name": "Woodman Trackers",
+     "name": "Woodman Trackers",
+     "role": "bow",
+     "dac_slot": "timurids"
+    },
+    {
+     "dac_type": "Eotheod Cavalry",
+     "dac_name": "Éothéod Cavalry",
+     "name": "Éothéod Cavalry",
+     "role": "cav heavy",
+     "dac_slot": "timurids"
+    },
+    {
+     "dac_type": "Eotheod Horsemen",
+     "dac_name": "Éothéod Horsemen",
+     "name": "Éothéod Horsemen",
+     "role": "cav missile",
+     "dac_slot": "timurids"
+    },
+    {
+     "dac_type": "Eotheod Archers",
+     "dac_name": "Éothéod Archers",
+     "name": "Éothéod Archers",
+     "role": "cav missile",
+     "dac_slot": "timurids"
+    },
+    {
+     "dac_type": "Framsguard Dismounted Axemen",
+     "dac_name": "Framsguard Axemen",
+     "name": "Framsguard Axemen",
+     "role": "melee",
+     "dac_slot": "timurids"
+    },
+    {
+     "dac_type": "Framsguard Dismounted Spearmen",
+     "dac_name": "Framsguard Spearmen",
+     "name": "Framsguard Spearmen",
+     "role": "spear",
+     "dac_slot": "timurids"
+    },
+    {
+     "dac_type": "Greenwood Watchers",
+     "dac_name": "Greenwood Watchers",
+     "name": "Greenwood Watchers",
+     "role": "melee",
+     "dac_slot": "timurids"
+    },
+    {
+     "dac_type": "Woodland Realm Axemen",
+     "dac_name": "Woodland Realm Axemen",
+     "name": "Woodland Realm Axemen",
+     "role": "melee",
+     "dac_slot": "timurids"
+    },
+    {
+     "dac_type": "Greenwood Foresters",
+     "dac_name": "Greenwood Foresters",
+     "name": "Greenwood Foresters",
+     "role": "bow",
+     "dac_slot": "timurids"
+    },
+    {
+     "dac_type": "Silvan Marchwardens",
+     "dac_name": "Silvan Marchwardens",
+     "name": "Silvan Marchwardens",
+     "role": "bow",
+     "dac_slot": "timurids"
+    },
+    {
+     "dac_type": "Framsguard",
+     "dac_name": "Framsguard",
+     "name": "Framsguard",
+     "role": "cav heavy",
+     "dac_slot": "timurids"
+    }
+   ]
+  }
+ },
+ "delete_types": [
+  "Axemen of Rhudaur",
+  "Beorning Riders",
+  "Beorning Warriors",
+  "Rhudaur Archers",
+  "Rhudaur Nobles",
+  "Rhudaur Pikemen",
+  "Rhudaur Swords",
+  "Woodland Sentinels"
+ ],
+ "drop_everywhere": [
+  "Hillmen",
+  "Rhudaur Scouts"
+ ],
+ "full_replace": [
+  "ondonti"
+ ],
+ "new_factions": [
+  "lindon",
+  "noldor",
+  "scros",
+  "duergar",
+  "dunland",
+  "variags",
+  "anduin",
+  "rhudaur"
+ ],
+ "keep_everywhere": [
+  "Alcarondas",
+  "Númerrámar",
+  "Palarran"
+ ]
+}

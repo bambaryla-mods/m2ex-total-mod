@@ -1,0 +1,67 @@
+{
+ "_doc": "Faction reshuffle data for reassign.py (2026-11-13). owners: settlement -> new owner. relocate: where a faction's named characters go when they stand in land it no longer owns (first entry gets the leader). Other factions' named characters go to their nearest remaining settlement; rebel armies and unnamed garrisons inside land that changes hands are removed.",
+ "owners": {
+  "Urgench": "rhun", "Aral": "rhun", "Sygnak": "rhun", "Khiva": "rhun", "Dehistan": "rhun", "Konjikala": "rhun",
+  "Otrar": "rhun", "Taraz": "rhun", "Yangikent": "rhun", "Tashkent": "rhun", "Akhsikath": "rhun", "Khujand": "rhun", "Osh": "rhun",
+  "Samarkand": "rhun", "Bukhara": "rhun", "Nasaf": "rhun", "Balkh": "rhun", "Balasagun": "rhun", "Almaliq": "rhun", "Kayalyk": "rhun", "Cuivienen": "rhun",
+  "Baku": "slave", "Tabriz": "slave", "Kermanshah": "slave", "Bitlis": "slave", "Ardabil": "slave",
+  "Dublin": "slave", "Galway": "slave", "Sofia": "slave", "Targoviste": "slave", "Brasov": "slave",
+  "Ray": "harad", "Isfahan": "harad", "Damghan": "harad", "Alamut": "harad",
+  "Chernigov": "rohan", "Kursk": "rohan", "Oleshe": "rohan", "Bratslav": "rohan", "Akkerman": "rohan", "Poltava": "rohan", "Izium": "rohan",
+  "Mansura": "goblins", "Debal": "goblins", "Bhuj": "goblins", "Lahore": "goblins", "Multan": "goblins", "Peshawar": "goblins", "Uch": "goblins",
+  "Delhi": "goblins", "Kannauj": "goblins", "Thanesar": "goblins", "Gwalior": "goblins",
+  "Kurgan": "ondonti", "Isker": "ondonti", "Tyumen": "ondonti", "Palisor": "ondonti", "Ulytau": "ondonti", "Turgay": "ondonti", "Akmola": "ondonti",
+  "Karkaraly": "ondonti", "Kimak": "ondonti", "Semey": "ondonti", "Orocarni": "ondonti", "Tara": "ondonti", "Ishim": "ondonti", "Hildorien": "ondonti",
+  "Novgorod": "dale", "Pskov": "dale", "Reval": "dale", "Turku": "dale",
+  "Khlynov": "thorns", "Kazan": "thorns", "Yelabuga": "thorns", "Bulgar": "thorns"
+ },
+ "relocate": {
+  "rhun": ["Samarkand", "Urgench", "Bukhara", "Khiva", "Tashkent"],
+  "undead": ["Yelets", "Maghas"],
+  "dale": ["Novgorod", "Pskov", "Reval"],
+  "thorns": ["Kazan", "Khlynov", "Bulgar", "Yelabuga"]
+ },
+ "headers": {
+  "goblins": {"drop": ["dead_until_resurrected"], "set": {"ai_label": "default", "denari": "15000", "denari_kings_purse": "3000"}},
+  "ondonti": {"drop": ["dead_until_resurrected"], "set": {"ai_label": "default", "denari": "12000", "denari_kings_purse": "3000"}},
+  "rhun": {"set": {"denari": "25000", "denari_kings_purse": "4000"}}
+ },
+ "upgrade": {
+  "Samarkand": {"level": "city", "pop": 12000, "buildings": ["core_building stone_wall", "barracks town_guard", "market corn_exchange", "hinterland_roads roads", "city_hall town_hall", "hinterland_farms farms"]},
+  "Bukhara": {"level": "city", "pop": 11000, "buildings": ["core_building stone_wall", "barracks town_guard", "market corn_exchange", "hinterland_roads roads", "city_hall town_hall", "hinterland_farms farms"]},
+  "Urgench": {"level": "large_town", "pop": 6000, "buildings": ["core_building wooden_wall", "barracks town_watch", "market corn_exchange", "hinterland_roads roads", "city_hall town_hall"]},
+  "Khiva": {"level": "large_town", "pop": 5000, "buildings": ["core_building wooden_wall", "barracks town_watch", "market corn_exchange", "hinterland_roads roads"]}
+ },
+ "add_units": {
+  "rhun:Altan": ["Variag Lancers", "Variag Lancers", "Mounted Clanguard", "Rhunnic Elite Infantry", "Rhunnic Elite Infantry", "Rhunnic Swordsmen", "Rhunnic Pikemen", "Rhunnic Elite Archers", "Easterling Archers", "Rhun Catapult"],
+  "rhun:Arash": ["Variag Lancers", "Mounted Clanguard", "Rhunnic Swordsmen", "Rhunnic Pikemen", "Easterling Archers", "Easterling Archers"]
+ },
+ "spawn": [
+  {"faction": "rhun", "line": "Borlach, named character, male, age 45", "at": "Bukhara", "traits": "GoodCommander 2 , Energetic 1",
+   "units": ["Kataphracts Bodyguard", "Kataphracts", "Variag Lancers", "Variag Lancers", "Mounted Clanguard", "Variag Raiders", "Rhunnic Elite Infantry", "Rhunnic Swordsmen", "Rhunnic Swordsmen", "Rhunnic Pikemen", "Rhunnic Pikemen", "Halberdiers", "Rhunnic Elite Archers", "Easterling Archers", "Easterling Archers", "Rhun Ballista"]},
+  {"faction": "rhun", "line": "Kutula, named character, male, age 38", "at": "Tashkent", "traits": "GoodCommander 1",
+   "units": ["Kataphracts Bodyguard", "Variag Lancers", "Variag Raiders", "Variag Raiders", "Easterling Clansmen", "Easterling Clansmen", "Rhunnic Swordsmen", "Rhunnic Pikemen", "Halberdiers", "Easterling Archers", "Rhunnic Crossbowmen", "Rhunnic Crossbowmen", "Balchoth Horde", "Balchoth Horde"]},
+  {"faction": "rhun", "line": "Brodda, named character, male, age 33", "at": "Otrar", "traits": "GoodCommander 1",
+   "units": ["Kataphracts Bodyguard", "Variag Raiders", "Variag Raiders", "Mounted Clanguard", "Easterling Clansmen", "Easterling Clansmen", "Balchoth Horde", "Rhunnic Pikemen", "Easterling Archers", "Easterling Archers", "Rhunnic Crossbowmen", "Dismounted Variags"]},
+  {"faction": "goblins", "line": "Golfimbul, named character, male, leader, age 52", "at": "Delhi", "traits": "Factionleader 1 , GoodCommander 2 , NaturalMilitarySkill 2 , ReligionStarter 1",
+   "units": ["Moria Bodyguards", "Goblin Orcs", "Goblin Orcs", "Goblin Orcs", "Moria Halberd", "Moria Halberd", "Snaga Skirmishers", "Snaga Skirmishers", "Hillmen", "Hillmen", "Cave Trolls", "Goblin Archers", "Goblin Archers", "Moria Archers", "Snaga Archers", "Goblin Wargs", "Goblin Wargs", "Mercenary Wardogs", "Rhudaur Scouts", "Balrog"]},
+  {"faction": "goblins", "line": "Bolg, named character, male, heir, age 30", "at": "Lahore", "traits": "Factionheir 1 , GoodCommander 1 , ReligionStarter 1",
+   "units": ["Moria Bodyguards", "Goblin Orcs", "Goblin Orcs", "Moria Halberd", "Snaga Skirmishers", "Snaga Skirmishers", "Hillmen", "Cave Trolls", "Goblin Archers", "Snaga Archers", "Snaga Archers", "Goblin Wargs", "Goblin Wargs", "Mercenary Wardogs", "Rhudaur Scouts", "Rhudaur Scouts"]},
+  {"faction": "goblins", "line": "Gorbag, named character, male, age 40", "at": "Multan", "traits": "GoodCommander 1",
+   "units": ["Moria Bodyguards", "Goblin Orcs", "Goblin Orcs", "Moria Halberd", "Snaga Skirmishers", "Hillmen", "Goblin Archers", "Goblin Archers", "Snaga Archers", "Goblin Wargs", "Mercenary Wardogs", "Rhudaur Scouts"]},
+  {"faction": "goblins", "line": "Gazmog, named character, male, age 35", "at": "Mansura", "traits": "GoodCommander 1",
+   "units": ["Moria Bodyguards", "Goblin Orcs", "Goblin Orcs", "Snaga Skirmishers", "Hillmen", "Goblin Archers", "Snaga Archers", "Goblin Wargs", "Mercenary Wardogs", "Rhudaur Scouts"]},
+  {"faction": "ondonti", "line": "Azog, named character, male, leader, age 48", "at": "Kurgan", "traits": "Factionleader 1 , GoodCommander 2 , NaturalMilitarySkill 2 , ReligionStarter 1",
+   "units": ["Angmar Bodyguards", "Angmar Sword Host", "Angmar Sword Host", "Heavy Orcs", "Heavy Orcs", "Orc Halberd", "Orc Halberd", "Goblin Spears", "Goblin Spears", "Orc Fellers", "Snaga Band", "Hillmen", "Snow Trolls", "Angmar Warlords", "Angmar Bow Host", "Angmar Bow Host", "Goblin Trackers", "Goblin Trackers", "Rhudaur Scouts", "Rhudaur Scouts"]},
+  {"faction": "ondonti", "line": "Burz, named character, male, heir, age 26", "at": "Ulytau", "traits": "Factionheir 1 , GoodCommander 1 , ReligionStarter 1",
+   "units": ["Angmar Bodyguards", "Angmar Sword Host", "Heavy Orcs", "Orc Halberd", "Goblin Spears", "Goblin Spears", "Orc Fellers", "Snaga Band", "Snaga Band", "Hillmen", "Angmar Bow Host", "Goblin Trackers", "Goblin Trackers", "Rhudaur Scouts", "Rhudaur Scouts", "Snow Trolls"]},
+  {"faction": "ondonti", "line": "Gorthak, named character, male, age 38", "at": "Akmola", "traits": "GoodCommander 1",
+   "units": ["Angmar Bodyguards", "Heavy Orcs", "Orc Halberd", "Goblin Spears", "Goblin Spears", "Snaga Band", "Hillmen", "Angmar Bow Host", "Goblin Trackers", "Goblin Trackers", "Rhudaur Scouts", "Orc Fellers"]},
+  {"faction": "ondonti", "line": "Ghash, named character, male, age 33", "at": "Kimak", "traits": "GoodCommander 1",
+   "units": ["Angmar Bodyguards", "Goblin Spears", "Goblin Spears", "Snaga Band", "Snaga Band", "Hillmen", "Goblin Trackers", "Goblin Trackers", "Rhudaur Scouts", "Orc Fellers"]}
+ ],
+ "family": {
+  "goblins": {"record": "Urd, \tfemale, age 47, alive, never_a_leader", "relative": "Golfimbul,\tUrd,\tBolg,\tend"},
+  "ondonti": {"record": "Urd, \tfemale, age 44, alive, never_a_leader", "relative": "Azog,\tUrd,\tBurz,\tend"}
+ }
+}
