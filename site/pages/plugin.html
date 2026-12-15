@@ -36,6 +36,10 @@ name relative to <code>script/</code>: <code>require("ss63.util")</code> loads <
 <div class="note"><p>The plugin <code>name</code> keys the data the plugin keeps in save games. If you rename it, existing
 saves lose that data.</p></div>
 
+<p>The base game's script also loads every folder in <code>script/modules/</code> that holds a <code>main.nut</code>, on
+the first campaign map or battle. A self-contained feature can ship that way without touching <code>main.nut</code>:
+<a href="army-sort.html">Army sort</a> is an example.</p>
+
 <h2 id="layout">One module per feature</h2>
 <p>Each feature is its own file under <code>script/ss63/</code>, and <code>main.nut</code> requires each one inside
 its own <code>try</code>. A module that fails to compile or throws is logged and skipped, and the rest keep working.

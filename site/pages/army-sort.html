@@ -1,0 +1,118 @@
+<!-- title: Army sort for any mod -->
+<!-- nav: tools -->
+<h1>Army sort for any mod</h1>
+<p class="lead">Select one of your armies or settlements on the campaign map and its units line up in a fixed order:
+by role, then by name. The <a href="https://github.com/bambaryla-mods/m2ex-total-mod/tree/main/army_sort"><code>army_sort/</code></a>
+folder is a standalone version that works in any mod running on M2EX. One command reads your mod's units and installs it.</p>
+
+<ul class="toc">
+<li><a href="#need">What you need</a></li>
+<li><a href="#install">Install it</a></li>
+<li><a href="#does">What it does in game</a></li>
+<li><a href="#order">The order, and how units are classified</a></li>
+<li><a href="#overrides">Change the order or correct a unit</a></li>
+<li><a href="#ship">Ship it with your mod</a></li>
+<li><a href="#fails">When it fails</a></li>
+</ul>
+
+<h2 id="need">What you need</h2>
+<ul>
+<li>A mod that runs on <a href="setup.html">M2EX</a>. It was tested on the build of 11 December 2026. It does not work
+  on the original game engine or on EOP without M2EX.</li>
+<li>Python 3.8 or newer, with no extra libraries. Only the person who installs it into the mod needs Python; players do not.</li>
+<li>The <code>army_sort/</code> folder from this repository. It can sit anywhere on your disk.</li>
+<li>Your mod's <code>data/export_descr_unit.txt</code> and <code>data/unit_models/battle_models.modeldb</code> as loose
+  files. If your mod keeps them in a <code>.pack</code>, see <a href="#packed">packed files</a>.</li>
+</ul>
+
+<h2 id="install">Install it</h2>
+<ol class="steps">
+<li><strong>Look first.</strong> Open a command prompt in the <code>army_sort</code> folder and give the tool your mod's
+  folder. This writes nothing.
+<pre><code>python make_army_sort.py "C:\Games\Medieval II Total War\mods\My_Mod" --list</code></pre>
+  It prints the twelve categories with every unit in them. Read through the infantry categories, where a custom model
+  can land in the wrong one. You can <a href="#overrides">correct a unit</a> after installing.</li>
+<li><strong>Install.</strong>
+<pre><code>python make_army_sort.py "C:\Games\Medieval II Total War\mods\My_Mod" --apply</code></pre>
+  This creates two files and changes nothing else in your mod:
+<pre><code>My_Mod/script/modules/army_sort/main.nut     the script
+My_Mod/script/modules/army_sort/data.nut     your units, generated</code></pre>
+  M2EX loads every folder in <code>script/modules</code> that has a <code>main.nut</code>, so there is nothing to
+  register. It runs beside a plugin of your own.</li>
+<li><strong>Restart the game</strong>, load a campaign and click an army with mixed units. A campaign already in
+  progress works, because nothing is stored in the save.</li>
+</ol>
+<div class="note"><p><strong>Run step 2 again whenever your units change</strong>, for example after you add, rename or
+retype one. A unit the table does not know is placed after the two-handed infantry.</p></div>
+
+<h3 id="packed">Packed files</h3>
+<p>Extract the archive that holds the two files into an empty folder with M2EX's own tool (if they are in two
+archives, extract both into the same folder), then name the extracted
+<code>data</code> folder with <code>--data</code>. The first path is still where the script gets installed.</p>
+<pre><code>tools\pack.exe x "mods\My_Mod\packs\my_data.pack" "C:\temp\my_mod"
+python make_army_sort.py "mods\My_Mod" --data "C:\temp\my_mod\data" --apply</code></pre>
+
+<h2 id="does">What it does in game</h2>
+<ul>
+<li>Selecting an army or a settlement of <strong>your own</strong> faction sorts that stack. AI armies and fleets are
+  left alone.</li>
+<li>The cards move one at a time, one per campaign tick, so a badly mixed stack takes a moment to settle.</li>
+<li>A named general stays in his slot; the engine does not let him move.</li>
+<li>It sorts on every selection, so an order you drag by hand is undone the next time you select that army.</li>
+<li>It waits while a battle is pending or being resolved, and does nothing on the battlefield.</li>
+</ul>
+
+<h2 id="order">The order, and how units are classified</h2>
+<p>The tool decides this once, outside the game, because scripts cannot read a model's skeleton. Inside a category,
+units go by their displayed name.</p>
+<table>
+<thead><tr><th>#</th><th>Category</th><th>Which units</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><code>heavy_cav</code></td><td>Cavalry with <code>class heavy</code></td></tr>
+<tr><td>2</td><td><code>light_cav</code></td><td>All other melee cavalry</td></tr>
+<tr><td>3</td><td><code>missile_cav</code></td><td>Cavalry whose primary weapon shoots or is thrown</td></tr>
+<tr><td>4</td><td><code>spear</code></td><td>The model uses a spear skeleton</td></tr>
+<tr><td>5</td><td><code>spearwall</code></td><td><code>long_pike</code> in <code>stat_pri_attr</code>, whatever the model holds, or a pike skeleton</td></tr>
+<tr><td>6</td><td><code>halberd</code></td><td>A halberd or poleaxe skeleton without <code>long_pike</code></td></tr>
+<tr><td>7</td><td><code>sword1h</code></td><td>A sword, axe, mace, hammer, club or knife skeleton. Javelin infantry goes by the weapon it draws afterwards</td></tr>
+<tr><td>8</td><td><code>twohand</code></td><td>A skeleton with <code>2H</code> in its name</td></tr>
+<tr><td>9</td><td><code>archer</code></td><td>Infantry with a missile weapon that is neither of the next two</td></tr>
+<tr><td>10</td><td><code>crossbow</code></td><td>The projectile's name contains <code>bolt</code></td></tr>
+<tr><td>11</td><td><code>gun</code></td><td>The weapon is <code>missile_gunpowder</code>, or the projectile's name contains <code>bullet</code></td></tr>
+<tr><td>12</td><td><code>artillery</code></td><td><code>category siege</code> or <code>handler</code></td></tr>
+</tbody>
+</table>
+<p>The skeleton is the primary one of the model on the unit's <code>soldier</code> line. A melee unit whose skeleton name
+gives no hint goes to <code>spear</code> if its weapon sound or attributes say spear, else to <code>sword1h</code>.</p>
+
+<h2 id="overrides">Change the order or correct a unit</h2>
+<p>Create <code>overrides.txt</code> next to the installed files, in
+<code>My_Mod/script/modules/army_sort/</code>, then run the tool with <code>--apply</code> again. The tool never
+overwrites this file.</p>
+<pre><code>; infantry first. All twelve categories have to be listed.
+order: spear, spearwall, halberd, sword1h, twohand, archer, crossbow, gun, heavy_cav, light_cav, missile_cav, artillery
+
+; unit = category. Use the name on the unit's `type` line, not the one shown in game.
+Highland Nobles = sword1h
+Elephants = heavy_cav</code></pre>
+<p>Both parts are optional. Do not edit <code>data.nut</code>: the next run replaces it.</p>
+
+<h2 id="ship">Ship it with your mod</h2>
+<p>Include <code>script/modules/army_sort/</code> in your release. Players need neither Python nor this repository. The
+code is under the <a href="https://github.com/bambaryla-mods/m2ex-total-mod/blob/main/LICENSE">MIT license</a>, so keep
+its notice with your credits. To remove the feature, delete the folder; saves are not affected.</p>
+
+<h2 id="fails">When it fails</h2>
+<p>Script errors are in <code>system.log.txt</code> in the game's root folder. Lines from this script start with
+<code>army_sort:</code>.</p>
+<table>
+<thead><tr><th>Message or symptom</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>The tool says <code>not found: ... export_descr_unit.txt</code></td><td>Give it the mod folder, not the <code>data</code> folder. If the file is packed, see <a href="#packed">packed files</a>.</td></tr>
+<tr><td><code>cannot read the model after 'x'</code></td><td>The modeldb entry that follows <code>x</code> is malformed, usually a string whose length number is wrong. Fix it, then run the tool again.</td></tr>
+<tr><td>Nothing is sorted and the log has no <code>army_sort:</code> line</td><td>Set <code>level=* trace</code> under <code>[log]</code> in your mod's cfg, load a campaign and look for <code>mod loaded [modules.army_sort.main]</code> or <code>MOD FAILED</code>. If neither is there, your M2EX is too old to load <code>script/modules</code>: update it, or add <code>require("modules.army_sort.main")</code> to your own plugin's <code>main.nut</code>.</td></tr>
+<tr><td>One unit stands in the wrong place</td><td>Add it to <a href="#overrides"><code>overrides.txt</code></a> and run the tool with <code>--apply</code>.</td></tr>
+<tr><td>New units all stand behind the two-handed infantry</td><td>The table is out of date: run the tool with <code>--apply</code>.</td></tr>
+<tr><td>The cards keep moving back and forth</td><td>Two sorting scripts with different orders are running. SS6.3's own plugin already has this feature as <code>ss63/army_sort.nut</code>; do not install both.</td></tr>
+</tbody>
+</table>

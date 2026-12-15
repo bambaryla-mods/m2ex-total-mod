@@ -50,6 +50,9 @@
 /_session_tools/**/*.img
 /_session_tools/**/*.svg
 
+# --- Army sort: standalone script and installer for any M2EX mod ---
+!/army_sort/
+
 # --- Docs (text only; generated M2EX API docs are left out, regenerate them) ---
 !/docs/
 /docs/m2ex_api_*/

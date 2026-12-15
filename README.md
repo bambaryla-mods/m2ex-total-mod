@@ -9,6 +9,7 @@ The scripts, tools and launch setup behind SS6.3, a *Medieval II: Total War* tot
 | `script/` | The M2EX Quirrel plugin: `manifest.nut`, `main.nut`, feature modules in `ss63/`, test hooks in `dev/` |
 | `youneuoy_data/plugins/lua/` | The Lua plugin (EOP-compatible loader) and a front-end ImGui panel |
 | `_session_tools/` | Python tools: EDU / modeldb / .mesh / .texture / animation DB readers and writers, map editing, the generators that write the plugin's data modules, the stat generator, tests |
+| `army_sort/` | A standalone script for any M2EX mod: sorts an army's units by role when you select it. Installed by one command ([guide](https://bambaryla-mods.github.io/m2ex-total-mod/army-sort.html)) |
 | `unit_viewer/` | The unit viewer: browse every unit of your mod and the base game in 3D, compare armour levels, play animations, tag units for the stat generator. Copy it to `mods/Medieval2-GUI-Toolkit/` (GPLv3, see below) |
 | `.claude/skills/` | Step-by-step guides with format references: editing the campaign map, editing unit models |
 | `docs/` | Design notes and catalogues |
