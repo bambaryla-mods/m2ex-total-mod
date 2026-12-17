@@ -123,3 +123,6 @@ _backup*/
 
 # Screenshots for the guides (after the image patterns above, so they win)
 !/site/shots/*.png
+
+# copies of other mods' settlement files and the record of what is installed
+/_session_tools/settlement_stretch/originals*/
