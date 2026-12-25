@@ -97,6 +97,16 @@ FEATURES = [
                "the easiest piece to reuse on its own.",
          shots=[("army-window", "Click [Army] in the map panel's button stack", "The Army window: honours and volunteer terms"),
                 ("army-strip", "Right-click the card of a unit with an honour", "The honours strip on the unit info card")]),
+    dict(id="train-armies", title="Training whole armies", modules=["training_window", "training"],
+         what="Order whole armies at once, one in each mustering ground, out of the recruitment pools of all your cities. "
+              "Every ground keeps its own plan of up to 20 units, the plans share the same pools, and one button pays for "
+              "them all; if the money or the units run short, nothing is ordered. The armies stand in their grounds five "
+              "turns later, with the experience and upgrades their cities give.",
+         where="The Army window's Train an army button.",
+         adapt="training.nut asks outposts.nut for the mustering grounds, schools.nut for the school of a province and "
+               "recruit_groups.nut for the units of a school: replace grounds(), schoolOf() and stock() to train from "
+               "your own places and rosters. order() takes all plans together, { ground name -> { unit type -> number } }.",
+         shots=[("train-armies", "Army window > Train an army, with two or more mustering grounds", "Three armies planned in three mustering grounds")]),
     dict(id="bodyguards", title="Bodyguard choice", modules=["bodyguards", "unsworn_window", "allegiance"],
          what="A window for choosing a general's bodyguard unit from a grid of lines and tiers, and a popup for "
               "generals who have not sworn to a line yet.",
