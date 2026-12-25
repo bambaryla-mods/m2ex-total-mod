@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Regenerates script/ss63/cw_name_pools.nut (UTF-8, no BOM) from data/descr_names.txt (Latin-1)."""
-import os, re
+import os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "_session_tools"))
 SRC = os.path.join(ROOT, "data", "descr_names.txt")
 OUT = os.path.join(ROOT, "script", "ss63", "cw_name_pools.nut")
 
@@ -96,6 +97,12 @@ s += "// Name pools for Commonwealth generals (see cw_generals.nut). English, La
 s += "return {\n"
 for k, (f, l) in pools.items():
     s += f"    {k} = {{\n        first = [\n{arr(f)}\n        ]\n        last = [\n{arr(l)}\n        ]\n    }}\n"
+# the names whose display form is not simply the key with spaces for "_" (diacritics, PL_ and BG_ keys); "shown" is no pool
+from add_burgher_names import names
+_listed = {l.strip() for l in lines}   # a key that is not in descr_names.txt shows as the raw key in the game
+_disp, _key = {k: v for k, v in names().items() if k in _listed}, lambda n: n.replace(" ", "_")
+_odd = {n: _disp[_key(n)] for f, l in pools.values() for n in f + l if _key(n) in _disp and _disp[_key(n)] != n.replace("_", " ")}
+s += "    shown = {\n" + "".join(f"        [{q(k)}] = {q(v)},\n" for k, v in sorted(_odd.items())) + "    }\n"
 s += "}\n"
 with open(OUT, "w", encoding="utf-8", newline="\n") as fh:
     fh.write(s)

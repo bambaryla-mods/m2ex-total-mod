@@ -134,7 +134,7 @@ function applyChoice(ch, lineKey, typeName) {
         return err
     local swearErr = null
     if (m.sworn == null) {
-        swearErr = A.swear(rec, lineKey)
+        swearErr = require("ss63.cw_generals").swornHere(rec, @() A.swear(rec, lineKey))
         if (swearErr != null)
             say($"{m.label}: swear after the swap refused: {swearErr}")
     }
@@ -146,7 +146,7 @@ function applyChoice(ch, lineKey, typeName) {
 }
 
 function swearOnly(ch, lineKey) {
-    return A.swear(ch.record, lineKey)
+    return require("ss63.cw_generals").swornHere(ch.record, @() A.swear(ch.record, lineKey))
 }
 
 // --- state ----------------------------------------------------------------------------------------------------------

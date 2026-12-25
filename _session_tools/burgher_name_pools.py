@@ -1,4 +1,5 @@
-"""Regional name pools for Burgensis (burgher) Commonwealth generals, display form with diacritics.
+"""Regional name pools for Commonwealth generals sworn in a people's land and for the realm candidates of the Election Sejm,
+display form with diacritics.
 pool -> (first names, surnames). A '_' inside a name is a space in the display form ("de_Vries" -> "de Vries").
 Used by add_burgher_names.py (names.txt keys) and gen_cw_name_pools.py."""
 
@@ -78,23 +79,49 @@ POOLS = {
  Mansur Nader Omid Parviz Rostam Shapur Siavash Tahmasp Yazdan Babak Jamshid Kamran Soheil""",
                  """Tehrani Isfahani Shirazi Tabrizi Mashhadi Yazdi Kermani Hamadani Rezai Hosseini Ahmadi Mohammadi Karimi Rahimi
  Mousavi Farsi Qajar Safavi Zand Bakhtiari Kashani Rashti Gorgani Khorasani Nouri Pahlavi Sassani Daryai Esfandiari"""),
+    # the peoples of the realm candidates and of the generals sworn in their lands (2026-12-25, script/ss63/peoples.nut)
+    "czech": P("""Petr Jan Jiří Václav Karel Tomáš Jaroslav Zdeněk Vladislav Oldřich Přemysl Bořivoj Vratislav Soběslav Boleslav Břetislav
+ Jindřich Ondřej Matěj Vojtěch Prokop Vilém Matyáš Jakub Pavel Lukáš František Josef Antonín Bohuslav Zbyněk Ctibor Hynek
+ Bedřich Kryštof Radim Miloš Štěpán Vok Závis""",
+               """Pavel Novák Svoboda Novotný Dvořák Černý Procházka Kučera Veselý Horák Němec Pokorný Marek Pospíšil Hájek Jelínek Král
+ Růžička Beneš Fiala Sedláček Doležal Zeman Kolář Navrátil Čermák Urban Vaněk Blažek Kříž Kovář Štěpánek Kopecký Konečný Malý
+ Holub Trocnovský Lobkovic Šternberk Kolovrat"""),
+    "lithuanian": P("""Vytautas Mindaugas Gediminas Algirdas Kęstutis Jogaila Švitrigaila Žygimantas Skirgaila Traidenis Vaišvilkas
+ Daumantas Tautvilas Vykintas Erdvilas Liubartas Karijotas Jaunutis Narimantas Vytenis Butigeidis Margiris Aleksandras Jonas Jurgis
+ Kazimieras Petras Povilas Simonas Mykolas Tomas Andrius Antanas Darius Rimantas Saulius Arvydas Vaidotas Ramūnas Giedrius""",
+                    """Kazlauskas Petrauskas Jankauskas Stankevičius Vasiliauskas Žukauskas Butkus Paulauskas Urbonas Kavaliauskas Navickas
+ Radvila Goštautas Astikas Kęsgaila Sapiega Pacas Tiškevičius Oginskis Giedraitis Alšėniškis Chodkevičius Balčiūnas Rimkus Šimkus
+ Norkus Mažeika Vaitkus Adomaitis Baranauskas Žemaitis Daukantas Basanavičius Jonaitis Lukošius Mockus Grigas Gudaitis Bagdonas
+ Sabonis"""),
+    "georgian": P("""Giorgi Davit Bagrat Levan Vakhtang Teimuraz Irakli Luarsab Aleksandre Konstantine Tamaz Zurab Shota Vazha Zaza Lasha
+ Avtandil Tariel Merab Otar Rostom Kaikhosro Mamuka Kakhaber Sargis Beka Ivane Zakaria Demetre Archil Mirian Vamek Papuna Revaz
+ Nodar Ramaz Gocha Badri Tengiz Guram""",
+                  """Bagrationi Orbeliani Dadiani Gurieli Jaqeli Machabeli Amilakhvari Eristavi Tsereteli Abashidze Chavchavadze Andronikashvili
+ Mkhargrdzeli Saakadze Cholokashvili Beridze Kapanadze Gelashvili Maisuradze Giorgadze Lomidze Tsiklauri Kiknadze Mchedlishvili
+ Rustaveli Javakhishvili Shervashidze Kipiani Baratashvili Makashvili Lortkipanidze Tarkhan Nozadze Gogoladze Kobalia Japaridze
+ Gelovani Dadeshkeliani Abuladze Sumbatashvili"""),
+    "armenian": P("""Hayk Tigran Ashot Smbat Gagik Vardan Levon Hetoum Ruben Toros Mleh Oshin Artavazd Trdat Aram Grigor Hovhannes Vahan
+ Mushegh Vasak Sahak Mesrop Narek Karen Armen Arshak Khachatur Stepanos Avetis Sargis Hrant Davit Zakare Ivane Vahram Kostandin
+ Konstandin Bedros Garegin Movses""",
+                  """Mamikonian Bagratuni Artsruni Siuni Pahlavuni Zakarian Orbelian Proshian Khachaturian Sargsyan Harutyunyan Hovhannisyan
+ Petrosyan Grigoryan Vardanyan Karapetyan Hakobyan Avetisyan Manukyan Gevorgyan Simonian Davtian Kamsarakan Gnuni Rshtuni Khorkhoruni
+ Hetoumian Rubenian Vachutian Dopian Beglarian Shahnazarian Abrahamian Melikian Sahakian Terzian Boyajian Nazarian Galstian
+ Margarian"""),
+    "finnish": P("""Matti Juhani Heikki Antti Pekka Lauri Eerik Olavi Tapani Mikko Jaakko Paavo Kaarle Niilo Tuomas Yrjö Klaus Henrikki
+ Simo Kustaa Arvi Kalevi Väinö Ilmari Toivo Urho Kullervo Tapio Ahti Aarne Eino Jussi Risto Martti Pentti Eero Sakari Perttu Olli
+ Kauko""",
+                 """Korhonen Virtanen Mäkinen Nieminen Mäkelä Hämäläinen Laine Heikkinen Koskinen Järvinen Lehtonen Lehtinen Saarinen Salminen
+ Heinonen Niemi Heikkilä Salonen Kinnunen Turunen Salo Laitinen Tuominen Rantanen Karjalainen Jokinen Mattila Savolainen Lahtinen
+ Ahonen Ojala Leppänen Väisänen Hiltunen Kallio Miettinen Ilkka Kurki Särkilahti Tavast"""),
+    "albanian": P("""Gjergj Gjon Lekë Pal Skënder Karl Andrea Progon Dhimitër Tanush Muzakë Teodor Pjetër Mark Nikollë Ndue Kolë Zef Llesh Prenk
+ Dedë Frano Bardhyl Agron Ilir Arbër Besnik Burim Dritan Gent Luan Petrit Shpend Vaso Stefan Vrana Hamza Marin Mihal Tahir""",
+                  """Kastrioti Arianiti Dukagjini Topia Muzaka Balsha Shpata Zenebishi Gropa Spani Zaharia Jonima Dushmani Skura Matranga
+ Buzuku Bogdani Budi Barleti Bardhi Hoxha Shehu Prifti Gjoka Marku Leka Lleshi Gjeloshi Berisha Krasniqi Gashi Kelmendi Shala Hoti
+ Kola Dema Frashëri Vlora Toptani Bushati"""),
+    "turkic": P("""Bayezid Orhan Osman Ertugrul Timur Tokhtamysh Edigu Koblandy Alpamysh Aybek Kutuz Bilge Tonyukuk Kultegin Bumin
+ Istemi Togrul Arslan Alp Balaban Kubrat Asparuh Konchak Otrok Sharukan Tugay Kasym Janibek Abulkhair Haydar Devlet Mengli Girey
+ Ablai Yermak Batyr Temir Ulugbek Yunus Esen""",
+                """Arslanov Batyrov Temirov Aydarov Karimov Yusupov Urusov Kuchukov Tarkhanov Nogayev Akhmatov Kipchakov Shirin Barin Argyn
+ Mansurov Dughlat Barlas Jalair Kerey Naiman Konyrat Kangly Bayandur Salur Kayi Afshar Bayat Yazir Kunduz Karachay Balkar Toksoba
+ Olberli Burchoglu Tatarkhan Beklemish Ishbulat Sabanci Demir"""),
 }
-
-# legion -> pool; unlisted legions fall back to "german"
-LEGION_POOL = {}
-for _pool, _legs in {
-    "german": "Germania Noricum Bohemia Helvetia Livonia",
-    "dutch": "Belgica",
-    "italian": "Cisalpina Etruria Latium Campania Sicilia Sardinia",
-    "english": "Britannia", "scottish": "Caledonia", "irish": "Hibernia",
-    "french": "Gallia Aquitania Armorica Narbonensis",
-    "spanish": "Hispania Baetica Tarraconensis", "portuguese": "Lusitania",
-    "polish": "Polonia Lituania", "ruthenian": "Ruthenia", "russian": "Moscovia Sarmatia",
-    "scandinavian": "Scandinavia Fennia", "hungarian": "Pannonia", "romanian": "Dacia",
-    "greek": "Graecia Thracia Anatolia Cyprus Cilicia Pontus Cappadocia",
-    "southslav": "Moesia Dalmatia",
-    "arabic": "Aegyptus Africa Arabia Mesopotamia Syria Palaestina Cyrenaica Mauretania",
-    "persian": "Persia Transoxiana Caucasia Armenia",
-}.items():
-    for _l in _legs.split():
-        LEGION_POOL[_l] = _pool

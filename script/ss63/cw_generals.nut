@@ -8,11 +8,14 @@
 //
 // State (saved): ::persistent.cwGenerals = { seen = {label -> true}, startersDone, bgDone = {label -> true},
 //   retry = {label -> turn first looked at} = the unschooled waiting list,
-//   due = {label -> {id, turn}} = the school of the province he appeared in, taught at that turn }
+//   due = {label -> {id, turn}} = the school of the province he appeared in, taught at that turn,
+//   sworn = {label -> people} = in whose land the player is swearing him in, only while he does (2026-12-25) }
 // Keys are character label strings, never game references.
 //
-// School -> name pool: Polonus polish, Britonus english, Romanus latin, Burgensis by the regional pool of the province
-// he stands in (see burgherPool), Renaissance french. Native school -> the engine's name stays.
+// A man the player swears in a people's land takes a name of that people, whatever his school (user 2026-12-25: "Tribune
+// Petr Pavel"; peoples.nut). In the Polish regions, in lands with no people and for men who arrive sworn it is the school's
+// pool: Polonus polish, Britonus english, Romanus latin, Burgensis the people of the province he stands in, else german.
+// Native school -> the engine's name stays.
 //
 // The name is set as the record's real name (shortName / lastName = data/text/names.txt keys; the Phase 0 probe showed
 // shortName takes any names.txt key, and every pool name is in names.txt), so the engine adds the titles and saves it.
@@ -30,6 +33,8 @@ function P() {
     let st = U.saved("cwGenerals", { seen = {}, startersDone = false, bgDone = {}, retry = {}, due = {} })
     if (!("due" in st))
         st.due <- {}
+    if (!("sworn" in st))
+        st.sworn <- {}
     return st
 }
 
@@ -88,74 +93,30 @@ function regionOf(ch) {
 
 // --- names ----------------------------------------------------------------------------------------------------
 
-// legion (from realm_data) -> burgher name pool; generated from _session_tools/burgher_name_pools.py, default german
-let BURGHER_POOLS = {
-    Aegyptus = "arabic"
-    Africa = "arabic"
-    Anatolia = "greek"
-    Aquitania = "french"
-    Arabia = "arabic"
-    Armenia = "persian"
-    Armorica = "french"
-    Baetica = "spanish"
-    Belgica = "dutch"
-    Bohemia = "german"
-    Britannia = "english"
-    Caledonia = "scottish"
-    Campania = "italian"
-    Cappadocia = "greek"
-    Caucasia = "persian"
-    Cilicia = "greek"
-    Cisalpina = "italian"
-    Cyprus = "greek"
-    Cyrenaica = "arabic"
-    Dacia = "romanian"
-    Dalmatia = "southslav"
-    Etruria = "italian"
-    Fennia = "scandinavian"
-    Gallia = "french"
-    Germania = "german"
-    Graecia = "greek"
-    Helvetia = "german"
-    Hibernia = "irish"
-    Hispania = "spanish"
-    Latium = "italian"
-    Lituania = "polish"
-    Livonia = "german"
-    Lusitania = "portuguese"
-    Mauretania = "arabic"
-    Mesopotamia = "arabic"
-    Moesia = "southslav"
-    Moscovia = "russian"
-    Narbonensis = "french"
-    Noricum = "german"
-    Palaestina = "arabic"
-    Pannonia = "hungarian"
-    Persia = "persian"
-    Polonia = "polish"
-    Pontus = "greek"
-    Ruthenia = "ruthenian"
-    Sardinia = "italian"
-    Sarmatia = "russian"
-    Scandinavia = "scandinavian"
-    Sicilia = "italian"
-    Syria = "arabic"
-    Tarraconensis = "spanish"
-    Thracia = "greek"
-    Transoxiana = "persian"
+// the people whose land he stands in (peoples.nut), or null
+function peopleAt(ch) {
+    let p = regionOf(ch)?.name
+    return p != null ? require("ss63.peoples").ofProvince(p) : null
 }
 
-function burgherPool(ch) {
-    let rname = regionOf(ch)?.name
-    if (rname != null) {
-        let legion = require("ss63.realm_data")?.provinces?[rname]?.legion
-        if (legion != null && legion in BURGHER_POOLS)
-            return BURGHER_POOLS[legion]
-    }
-    return "german"
+// the player swears him in where he stands (bodyguards.nut): the land counts, whatever his school (user 2026-12-25).
+// swear() = the swearing itself, which names him at once; it returns an error text or null
+function swornHere(rec, swear) {
+    let label = rec != null ? labelOf(rec) : ""
+    let ch = rec?.character
+    let people = ch != null ? peopleAt(ch) : null
+    let named = label == "" || (label in P().seen)
+    if (people != null && !named)
+        P().sworn[label] <- people
+    let err = swear()
+    if (label in P().sworn)      // refused, or used up
+        P().sworn.$rawdelete(label)
+    return err
 }
 
-function poolFor(school, ch) {
+function poolFor(school, ch, sworn = null) {
+    if (sworn != null)
+        return sworn
     if (school == "Polonus")
         return "polish"
     if (school == "Britonus")
@@ -163,7 +124,7 @@ function poolFor(school, ch) {
     if (school == "Romanus")
         return "latin"
     if (school == "Burgensis" || school == "Apostate" || school == "Hunter")
-        return burgherPool(ch)   // Apostates and Hunters take a local name the Burgher way (user 2026-11-29)
+        return peopleAt(ch) ?? "german"   // Apostates and Hunters take a local name the Burgher way (user 2026-11-29)
     if (school == "Renaissance")
         return "french"
     return null // Nativus: the engine's name stays
@@ -200,7 +161,7 @@ function process(rec, label, firstLook, starters = false) {
         P().due.$rawdelete(label)
     if (school == null)
         return false // unschooled: the caller keeps him on the waiting list
-    let poolName = poolFor(school, ch)
+    let poolName = poolFor(school, ch, P().sworn?[label])
     if (poolName == null)
         return true
     let n = pickName(poolName, label)
@@ -299,4 +260,4 @@ foreach (ev in ["CharacterComesOfAge", "BrotherAdopted", "AgentCreated", "Charac
     }
 })
 
-return { scan = scan, schoolOf = schoolOf }
+return { scan = scan, schoolOf = schoolOf, swornHere = swornHere }

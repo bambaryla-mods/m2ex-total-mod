@@ -347,7 +347,8 @@ function reignsBody() {
         left.append(I(ink, "No king has been elected yet.", FADED))
     foreach (el in v.elections) {
         let lbl = el.school != "" ? require("ss63.schools").SCHOOLS?[el.school]?.label ?? el.school : ""
-        left.append(I(ink, el.by == "vote" ? $"CF {el.year}  {el.name}, {el.pct}% ({lbl})" : $"CF {el.year}  {el.name}, by acclamation", INK))
+        let adj = require("ss63.peoples").adjOf(el?.nation ?? "")
+        left.append(I(ink, el.by == "vote" ? $"CF {el.year}  {el.name}, {el.pct}% ({adj != "" ? $"{adj}, " : ""}{lbl})" : $"CF {el.year}  {el.name}, by acclamation", INK))
     }
     let right = []
     if (reignSel >= 0 && reignSel < v.past.len()) {
@@ -778,7 +779,7 @@ function sejmBody() {
     ]
     foreach (x in v.cands) {
         let c = x.c
-        let school = c.school
+        let seat = x.seat
         let extra = (x.backs > 0 ? $" +{x.backs} backed" : "") + (x.goodwill != 0 ? $" {x.goodwill > 0 ? "+" : ""}{x.goodwill} goodwill" : "")
         rows.append({
             size = [flex(), SIZE_TO_CONTENT]
@@ -796,12 +797,19 @@ function sejmBody() {
                         x.oath != null ? I(inkS, oathRules.terms(x.oath), FADED) : null
                     ]
                 },
-                I(ink, Sc.SCHOOLS[school].label, INK).__update({ size = [px(100), SIZE_TO_CONTENT] }),
+                {
+                    size = [px(130), SIZE_TO_CONTENT]
+                    flow = FLOW_VERTICAL
+                    children = [
+                        I(ink, Sc.SCHOOLS[c.school].label, INK),
+                        c?.nation != null ? I(inkS, require("ss63.peoples").adjOf(c.nation), RUBRIC) : null
+                    ]
+                },
                 { size = [BAR, px(16)], rendObj = ROBJ_SOLID, color = PARCH_DARK, children = { size = [max(px(2), BAR * x.votes / maxV), px(16)], rendObj = ROBJ_SOLID, color = RUBRIC } },
                 I(ink, $"{x.cast}{extra}", INK).__update({ size = [px(200), SIZE_TO_CONTENT] }),
                 I(inkL, $"{x.share}%", INK).__update({ size = [px(70), SIZE_TO_CONTENT] }),
                 btn(v.nextCost > 0 ? $"Back him: {v.nextCost}" : "No more backing", function() {
-                    message = R.back(school) ?? ""
+                    message = R.back(seat) ?? ""
                     bump()
                 }, { enabled = v.nextCost > 0 })
             ]
@@ -845,7 +853,7 @@ function sejmBody() {
         })
         rows.append(I(inkS, "A king brought from abroad is crowned here. A Regent or a standing general chosen by the Sejm is crowned where he stands.", FADED))
     }
-    foreach (l in wrap($"Each year a third of the schooled provinces cast their votes for their school's man. After the last session the Sejm draws its king: each man's chance is his share of the voices. Backing a man adds {(D.BACK_SHARE * 100).tointeger()} parts in a hundred of the votes cast so far, three times at most. The king's school gets the crown boon while he reigns; if it is not the late king's school, the late reign's mood comes to him only by half. The king swears his oath at the crowning: kept, it brings twenty companies of Oathkeepers.", CPL * 2))
+    foreach (l in wrap($"The schools put forward their men, and up to two more, drawn by lot, come from the peoples whose land is free. Each year a third of the schooled provinces vote, and no one can tell for whom: they are not bound to their own school, and some men simply have more friends than others. After the last session the Sejm draws its king: each man's chance is his share of the voices. Backing a man adds {(D.BACK_SHARE * 100).tointeger()} parts in a hundred of the votes cast so far, three times at most. The king's school gets the crown boon while he reigns; if it is not the late king's school, the late reign's mood comes to him only by half. The king swears his oath at the crowning: kept, it brings twenty companies of Oathkeepers.", CPL * 2))
         rows.append(I(ink, l, FADED))
     if (message != "")
         rows.append(I(ink, message, BAD))

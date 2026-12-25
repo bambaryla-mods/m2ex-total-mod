@@ -2,14 +2,15 @@
 // state). No game access: everything here can be tested with made-up worlds (script/dev/kings_oath_test.nut).
 //
 // An oath = { kind, region, name }:  liberate (region = realm region id, name = as shown), peace, yield, dark.
-// A world (ctx) = { regions = [{ id, name }] nearest first, free = { region id -> true }, dark = bool }
+// A world (ctx) = { regions = [{ id, name }] nearest first, far = the ones that lack more than LACKS_MAX, fewest first,
+// free = { region id -> true }, dark = bool }
 
 let U = require("ss63.util")
 let CO = require("ss63.court")
 
 const MIN_TURNS = 10       // "start no war" and "yield no province" need a reign this long
 const DARK_GOAL = 5
-const LACKS_MAX = 4        // a region offered lacks one to this many provinces
+const LACKS_MAX = 4        // a region offered lacks one to this many provinces, unless six men need more oaths
 
 let same = @(a, b) a.kind == b.kind && a.region == b.region
 let plain = @(kind) { kind, region = "", name = "" }
@@ -20,7 +21,8 @@ function valid(o, ctx) {
 }
 
 // { seat -> oath or null }: a seat keeps its old oath while it is valid; the others get one each, every kind once before a
-// second region is offered, and no two seats the same
+// second region is offered, and no two seats the same. The far regions are sworn only when nothing else is left (2026-12-25:
+// six men may stand)
 function deal(ctx, seats, old, seed) {
     let out = {}
     let used = []
@@ -31,14 +33,15 @@ function deal(ctx, seats, old, seed) {
             used.append(o)
         }
     }
-    let lands = ctx.regions.filter(@(r) !(r.id in ctx.free)).map(@(r) { kind = "liberate", region = r.id, name = r.name })
+    let asOaths = @(list) list.filter(@(r) !(r.id in ctx.free)).map(@(r) { kind = "liberate", region = r.id, name = r.name })
+    let lands = asOaths(ctx.regions)
     let kinds = [plain("peace"), plain("yield")]
     if (ctx.dark)
         kinds.append(plain("dark"))
     if (lands.len() > 0)
         kinds.append(lands[0])
     kinds.sort(@(a, b) U.hash($"{seed}:{a.kind}") <=> U.hash($"{seed}:{b.kind}"))
-    let pool = [].extend(kinds).extend(lands)
+    let pool = [].extend(kinds).extend(lands).extend(asOaths(ctx?.far ?? []))
     // a second region only when its kind is already there: kinds first, so a seat renewed later does not double one
     foreach (s in seats) {
         if (s in out)

@@ -9,7 +9,7 @@
 // until 3 wins), bitter (Authority -2, unrest in the 3 most restless towns). Order lines are added live to the core
 // buildings, gated on event counters (the sejm.nut pattern): not saved, re-added on every load; the counters are saved.
 //
-// The King's Oath (2026-12-25, kings_oath.nut): every school seat of the Sejm has an oath (pending.oaths), its man swears it when
+// The King's Oath (2026-12-25, kings_oath.nut): every seat of the Sejm has an oath (pending.oaths), its man swears it when
 // he is crowned; a kept one is worth +15 under Honour, a broken one -15.
 //
 // Election (the local player is the Commonwealth and at least one school is established): the engine crowns its heir at
@@ -17,9 +17,12 @@
 // provinces (the 4 biggest). The Regent stands for his own school and the general with the most Authority for his
 // (user 2026-11-30; the best of another school if he shares the Regent's); every other school's man is generated (name
 // from the school's pool, origin, age 28-55); a standing man who dies mid-Sejm gives way to a generated one, and a
-// chosen Regent is simply crowned where he sits, a chosen general crowned where he stands. Over SESSIONS player turns a
-// third of the schooled provinces vote each turn for their school's man; the player may back one (3 times, 5/10/15
-// thousand gold, each +5% of the votes cast so far); last wishes kept or broken add goodwill. After the last session
+// chosen Regent is simply crowned where he sits, a chosen general crowned where he stands. Beside the schools' men stand
+// REALM_MEN men of random peoples whose land is free (user 2026-12-25; peoples.nut): each belongs to the school most of
+// that land follows, so his reign is like any other. Over SESSIONS player turns a third of the schooled provinces vote
+// each turn, by lot and not for their own school's man (user 2026-12-25): a man's chance of a vote is his following, 1 to 3,
+// rolled at the summons and never shown. The player may back one (3 times, 5/10/15 thousand gold, each +5% of the votes
+// cast so far); last wishes kept or broken add goodwill to their school's own man. After the last session
 // one man is drawn with chance = his share, spawned by the capital with his school's bodyguard, made family and
 // crowned (setLeader; the probe of 2026-11-19: it is refused unless isFamilyMember is set first, and the old leader's
 // leader bit must be cleared by hand). His school gets the crown boon (school_boons). If his school is not the late
@@ -29,7 +32,9 @@
 // State (saved): ::persistent.reigns = { cur = { label, name, school, t0, y0, snap, elected }, past = [...],
 //   pending = { regent, dead = past index, turn0, session, cands = [...], votes, backs, voted, used, tries,
 //               crownAt = settlement name where a king from abroad is spawned (added on pick; absent/null = capital),
-//               oaths = { school id -> oath or null } } | null,
+//               oaths = { seat -> oath or null }, follow = { seat -> 1..3 } } | null,
+//     seat = "realm1" / "realm2", or the school id of a school's man (cands have no `seat` then: a Sejm from an old save
+//     goes on); votes and backs are kept per seat too. A realm man also has `nation` = his people (peoples.nut)
 //   mood = { tier, until, auth, authLabel, wins0, half }, king = { label, school }, outbox = [...], elections = [...],
 //   menBetween = the men lost while a Sejm sat, in nobody's reign }
 
@@ -400,7 +405,7 @@ let S_STAND = [
     @(w, l) $"The envoys are back with names, and {w}: {l}."
     @(w, l) $"The lists are drawn up and {w}: {l}."
     @(w, l) $"The magnates have done their counting, and {w}: {l}."
-    @(w, l) $"The schools have put forward their men, and {w}: {l}."
+    @(w, l) $"Every name is in, and {w}: {l}."
 ]
 let S_VOTE = [
     @(y) $"The provinces vote over the next {y} years."
@@ -446,10 +451,10 @@ let C_CHOSE = [
     @(n, o, p) $"The free electors have spoken for {n}, {o}, with {p} parts in a hundred of the voices."
 ]
 let C_CARRIED = [
-    @(s) $"The {s} provinces carried him."
-    @(s) $"It was the {s} provinces that carried him."
+    @(s) $"He is of the {s} school, which will have the king's ear while he reigns."
+    @(s) $"The votes came from every corner of the realm. The crown goes to the {s} school with him."
     @(s) $"The {s} deputies carried him in on their shoulders, very nearly literally."
-    @(s) $"The {s} provinces carried him, and will expect to be remembered for it."
+    @(s) $"The {s} school has its man on the throne, and will expect to be remembered."
 ]
 let C_LAID = [
     @(r) $"{r} laid down the regency and returned to his own name."
@@ -608,7 +613,18 @@ function honour(turns) {
 }
 
 // --- the election -------------------------------------------------------------------------------------------------
+let PE = require("ss63.peoples")
+const REALM_MEN = 2        // men of freed peoples beside the schools' own
+const FOLLOW = 3           // a man's following is 1 .. this
+
+// what votes, backings and oaths are kept under
+let seatId = @(c) c?.seat ?? c.school
+let realmMan = @(c) c?.nation != null
+
 function displayKey(k) {
+    let shown = require("ss63.cw_name_pools").shown?[k]
+    if (shown != null)
+        return shown
     local s = k
     if (s.len() > 3 && s.slice(0, 3) == "PL_")
         s = s.slice(3)
@@ -642,22 +658,58 @@ function schoolIdOf(rec) {
     return null
 }
 
-// a generated man of school `id` (slot i); `used` = last names already standing; null if the school has no name pool
-function freshCand(id, i, used) {
+// a generated man of school `id` (slot i); `used` = last names already standing; null if the school has no name pool.
+// realm = { nation, land, seat }: he comes from a freed people's land and carries its names
+function freshCand(id, i, used, realm = null) {
     let people = require("ss63.schools").SCHOOLS[id].trait
-    let pool = require("ss63.cw_name_pools")?[D.POOL?[people] ?? "polish"]
+    let pool = require("ss63.cw_name_pools")?[realm?.nation ?? D.POOL?[people] ?? "polish"]
     if (pool == null)
         return null
     let now = turnNow()
-    let h = U.hash($"{now}:{id}")
+    let h = U.hash($"{now}:{realm?.nation ?? id}")
     local first = pool.first[h % pool.first.len()]
     local last = pool.last[(h / 7) % pool.last.len()]
     for (local tries = 1; (last in used) && tries < 10; ++tries)
         last = pool.last[(h / 7 + tries) % pool.last.len()]
     used[last] <- true
     let origins = D.ORIGIN?[people] ?? ["a lord of the realm"]
-    return { school = id, people, first, last, name = $"{displayKey(first)} {displayKey(last)}", origin = origins[(h / 13) % origins.len()],
+    let c = { school = id, people, first, last, name = $"{displayKey(first)} {displayKey(last)}", origin = origins[(h / 13) % origins.len()],
         age = 28 + (h / 17) % 28, label = $"ss63_king_{now}_{i}" }
+    return realm == null ? c : c.__update({ nation = realm.nation, seat = realm.seat, origin = PE.origin(realm.nation, realm.land, h / 13) })
+}
+
+// the school most provinces of these realm regions follow, else the first that stands
+function schoolOfLand(regions, ids) {
+    let Sc = require("ss63.schools")
+    let n = {}
+    local best = ids[0]
+    foreach (r in regions)
+        foreach (p in U.realms().byId[r].provinces) {
+            let s = Sc.schoolOf(p)
+            if (s == null)
+                continue
+            n[s] <- (n?[s] ?? 0) + 1
+            if (n[s] > (n?[best] ?? 0))
+                best = s
+        }
+    return best
+}
+
+// REALM_MEN men of different peoples with a free region, by lot; ids = the standing schools, slots go on after theirs
+function realmCands(ids, used) {
+    let out = []
+    if (ids.len() == 0)
+        return out
+    let FW = require("ss63.free_world")
+    let held = FW.holdings()
+    let able = PE.able(@(r) FW.isFree(U.realms().byId[r], held))
+    foreach (k, p in PE.pick(able, REALM_MEN, @(n) rand() % n)) {
+        let land = U.realms().byId[p.regions[rand() % p.regions.len()]]
+        let c = freshCand(schoolOfLand(p.regions, ids), ids.len() + k, used, { nation = p.id, land = FW.shown(land), seat = $"realm{k + 1}" })
+        if (c != null)
+            out.append(c)
+    }
+    return out
 }
 
 // a living man of the realm standing for his school (user 2026-11-30); role = "regent" or "general"
@@ -721,11 +773,13 @@ function makeCandidates(regentRec = null) {
         if (c != null)
             out.append(c)
     }
+    try { out.extend(realmCands(ids, used)) } catch (e) { say($"no realm men: {e}") }
     return out
 }
 
 // mid-Sejm: a standing man who died (or left) gives way to a generated one of his school; a new Regent takes his
-// school's slot from a generated man or from the Regent before him. Votes are counted per school, so none are lost.
+// school's slot from a generated man or from the Regent before him. Votes are counted per seat, so none are lost. The
+// realm men keep their seats throughout.
 function refreshCands() {
     let p = S().pending
     if (p == null || p?.drawn != null)
@@ -746,7 +800,7 @@ function refreshCands() {
     let regent = C().findCharacterByLabel(p.regent)
     let rid = usable(regent) ? schoolIdOf(regent) : null
     foreach (i, c in p.cands) {
-        if (c.school != rid || c.label == p.regent || (c?.man && c?.role != "regent"))
+        if (realmMan(c) || c.school != rid || c.label == p.regent || (c?.man && c?.role != "regent"))
             continue
         say($"the Regent {personal(regent)} stands for {rid}")
         p.cands[i] = manCand(regent, rid, "regent")
@@ -756,12 +810,13 @@ function refreshCands() {
         return
     let taken = {}
     foreach (c in p.cands)
-        taken[c.school] <- c?.man ? c : null
+        if (!realmMan(c))
+            taken[c.school] <- c?.man ? c : null
     let top = topGeneral(taken, p.regent)
     if (top == null)
         return
     foreach (i, c in p.cands)
-        if (c.school == top[1]) {
+        if (!realmMan(c) && c.school == top[1]) {
             p.cands[i] = manCand(top[0], top[1], "general")
             say($"{personal(top[0])} stands for {top[1]} as the realm's most respected general")
         }
@@ -777,13 +832,16 @@ function goodwillOf(school) {
     return ::persistent?.wishes?.goodwill?[school] ?? 0
 }
 
+// a kept or broken last wish counts for its school's own man
+let goodwillFor = @(c) realmMan(c) ? 0 : goodwillOf(c.school) * D.GOODWILL
+
 // votes per candidate index (cast + backing + goodwill, never below 0) and the total
 function tally() {
     let p = S().pending
     let out = []
     local total = 0
     foreach (c in p?.cands ?? []) {
-        let v = max(0, (p.votes?[c.school] ?? 0) + (p.backs?[c.school] ?? 0) + goodwillOf(c.school) * D.GOODWILL)
+        let v = max(0, (p.votes?[seatId(c)] ?? 0) + (p.backs?[seatId(c)] ?? 0) + goodwillFor(c))
         out.append(v)
         total += v
     }
@@ -820,22 +878,27 @@ function dealOaths() {
     let p = S().pending
     if (p == null)
         return
-    try { p.oaths <- require("ss63.kings_oath").deal(p.cands.map(@(c) c.school), p?.oaths, $"{p.turn0}") } catch (e) { say($"oaths failed: {e}") }
+    try { p.oaths <- require("ss63.kings_oath").deal(p.cands.map(seatId), p?.oaths, $"{p.turn0}") } catch (e) { say($"oaths failed: {e}") }
 }
 
-function crownOath(school) {
-    let line = require("ss63.kings_oath_rules").crownLine(S().pending?.oaths?[school])
+function crownOath(seat) {
+    let line = require("ss63.kings_oath_rules").crownLine(S().pending?.oaths?[seat])
     return line == "" ? "" : $" {line}"
 }
+
+// "Czech, " before the school of a realm man
+let peopleOf = @(c) realmMan(c) ? $"{PE.adjOf(c.nation)}, " : ""
 
 function beginElection(regentRec, deadIndex) {
     let st = S()
     makeRegent(regentRec)
     let cands = makeCandidates(regentRec)
-    st.pending = { regent = label(regentRec), dead = deadIndex, turn0 = turnNow(), session = 0, cands, votes = {}, backs = {}, voted = {}, used = 0, tries = 0, oaths = {} }
+    st.pending = { regent = label(regentRec), dead = deadIndex, turn0 = turnNow(), session = 0, cands, votes = {}, backs = {}, voted = {}, used = 0, tries = 0, oaths = {}, follow = {} }
+    foreach (c in cands)
+        st.pending.follow[seatId(c)] <- 1 + rand() % FOLLOW
     dealOaths()
     let who = @(c) c?.role == "regent" ? $"the Regent {c.name}" : c?.role == "general" ? $"General {c.name}" : c.name
-    let names = cands.map(@(c) $"{who(c)} ({require("ss63.schools").SCHOOLS[c.school].label})")
+    let names = cands.map(@(c) $"{who(c)} ({peopleOf(c)}{require("ss63.schools").SCHOOLS[c.school].label})")
     let n = cands.len()
     let key = $"summons:{turnNow()}"
     let txt = summonsText(personal(regentRec), names, D.SESSIONS, CO.seedOf(key, turnNow()))
@@ -855,27 +918,27 @@ function session() {
     let f = cw()
     local n = 0
     let last = p.session >= D.SESSIONS
+    let seats = p.cands.map(seatId)
     let nn = ::stratMap.regionCount()
     for (local i = 0; i < nn; ++i) {
         let reg = ::stratMap.region(i)
         if (reg == null || reg.isSea || reg.faction?.name != CW || (reg.name in p.voted))
             continue
-        let school = Sc.schoolOf(reg.name)
-        if (school == null)
+        if (Sc.schoolOf(reg.name) == null)
             continue
         if (!last && U.hash(reg.name) % D.SESSIONS != p.session - 1)
             continue
         p.voted[reg.name] <- true
-        let has = p.cands.filter(@(c) c.school == school).len() > 0
-        if (!has)
-            continue   // a school too small to stand a man: its provinces abstain
-        p.votes[school] <- (p.votes?[school] ?? 0) + 1
+        let seat = PE.voter(seats, p?.follow, @(k) rand() % k)
+        if (seat == null)
+            continue
+        p.votes[seat] <- (p.votes?[seat] ?? 0) + 1
         n++
     }
     say($"session {p.session}: {n} provinces voted")
 }
 
-function back(school) {
+function back(seat) {
     let st = S()
     let p = st.pending
     if (p == null)
@@ -884,7 +947,7 @@ function back(school) {
         return "the Sejm has already chosen"
     if (p.used >= D.BACK_COST.len())
         return "you have backed a candidate three times already"
-    if (p.cands.filter(@(c) c.school == school).len() == 0)
+    if (p.cands.findindex(@(c) seatId(c) == seat) == null)
         return "no such candidate"
     let cost = D.BACK_COST[p.used]
     let f = cw()
@@ -892,9 +955,9 @@ function back(school) {
         return $"the treasury cannot spare {cost}"
     f.money = f.money - cost
     let add = max(1, (cast() * D.BACK_SHARE + 0.5).tointeger())
-    p.backs[school] <- (p.backs?[school] ?? 0) + add
+    p.backs[seat] <- (p.backs?[seat] ?? 0) + add
     p.used++
-    say($"backed {school} for {cost}: +{add} votes")
+    say($"backed {seat} for {cost}: +{add} votes")
     return null
 }
 
@@ -917,8 +980,9 @@ function endElection(rec, how, c) {
     let p = st.pending
     let dead = p.dead >= 0 && p.dead < st.past.len() ? st.past[p.dead] : null
     // an acclaimed Regent keeps the oath of his own seat, if he stood
-    let school = c?.school ?? p.cands.findvalue(@(x) x.label == (rec.label ?? ""))?.school
-    let oath = school != null ? p?.oaths?[school] : null
+    let own = c ?? p.cands.findvalue(@(x) x.label == (rec.label ?? ""))
+    let school = own?.school
+    let oath = own != null ? p?.oaths?[seatId(own)] : null
     st.pending = null
     startReign(rec, how)
     try { require("ss63.kings_oath").swear(st.cur.label, st.cur.name, school, oath) } catch (e) { say($"oath failed: {e}") }
@@ -943,8 +1007,8 @@ function acclaim(regentRec, why) {
     let st = S()
     let key = $"acclaim:{turnNow()}"
     let txt = acclaimText(personal(regentRec), why, CO.seedOf(key, turnNow()))
-    let seat = st.pending?.cands.findvalue(@(x) x.label == (regentRec.label ?? ""))?.school
-    let body = txt.body + (seat != null ? crownOath(seat) : "")
+    let own = st.pending?.cands.findvalue(@(x) x.label == (regentRec.label ?? ""))
+    let body = txt.body + (own != null ? crownOath(seatId(own)) : "")
     letter(key, "hungarian_king_coronation", txt.title, body)
     row("reign", $"{personal(regentRec)} Acclaimed King", body)
     st.elections.append({ year = yearNow(), name = personal(regentRec), school = "", pct = 100, by = "acclamation" })
@@ -972,7 +1036,7 @@ function crownRegent(regent, c, pct) {
     let Sc = require("ss63.schools")
     let key = $"chosen:{turnNow()}"
     let txt = chosenText(shown, c.origin, pct, Sc.SCHOOLS[c.school].label, D.VOICE?[c.people]?.crown ?? "", "", CO.seedOf(key, turnNow()))
-    let body = txt.body + crownOath(c.school)
+    let body = txt.body + crownOath(seatId(c))
     letter(key, "hungarian_king_coronation", txt.title, body)
     row("reign", $"{shown} Elected King", body, regent.character?.tileX ?? -1, regent.character?.tileY ?? -1)
     st.elections.append({ year = yearNow(), name = shown, school = c.school, pct, by = "vote" })
@@ -1131,10 +1195,10 @@ function crown(c0) {
     let key = $"chosen:{turnNow()}"
     let txt = chosenText(shown, c.origin, pct, Sc.SCHOOLS[c.school].label, D.VOICE?[c.people]?.crown ?? "",
         regent != null ? personal(regent) : "", CO.seedOf(key, turnNow()))
-    let body = txt.body + crownOath(c.school)
+    let body = txt.body + crownOath(seatId(c))
     letter(key, "hungarian_king_coronation", txt.title, body)
     row("reign", $"{shown} Elected King", body, at[0], at[1])
-    st.elections.append({ year = yearNow(), name = shown, school = c.school, pct, by = "vote" })
+    st.elections.append({ year = yearNow(), name = shown, school = c.school, nation = c?.nation ?? "", pct, by = "vote" })
     endElection(rec, "elected", c)
     S().cur.elected <- { pct, school = c.school }
     say($"{shown} crowned ({pct}%)")
@@ -1366,8 +1430,8 @@ function view() {
         foreach (i, c0 in st.pending.cands) {
             let live = c0?.man ? C().findCharacterByLabel(c0.label) : null
             let c = live != null && live.isAlive ? c0.__merge({ age = live.age ?? c0.age }) : c0
-            cands.append({ c, votes = t.votes[i], share = shareOf(i), cast = st.pending.votes?[c.school] ?? 0, backs = st.pending.backs?[c.school] ?? 0,
-                goodwill = goodwillOf(c.school) * D.GOODWILL, oath = st.pending?.oaths?[c.school] })
+            cands.append({ c, votes = t.votes[i], share = shareOf(i), cast = st.pending.votes?[seatId(c)] ?? 0, backs = st.pending.backs?[seatId(c)] ?? 0,
+                goodwill = goodwillFor(c), oath = st.pending?.oaths?[seatId(c)], seat = seatId(c) })
         }
     }
     return { cur = st.cur, past = st.past, pending = st.pending, cands, mood = st.mood, elections = st.elections, turn = turnNow(),
@@ -1397,7 +1461,7 @@ function letterSamples() {
         }
     let fields = [
         ["Krzysztof Opaliński", ["Jan Zamoyski (Polonus)"]],
-        ["Jerzy Lubomirski", ["Jan Zamoyski (Polonus)", "Marcus Valerius Corvus (Romanus)", "Edward Fairfax (Britonus)", "Hans von Danzig (Burgher)"]],
+        ["Jerzy Lubomirski", ["Jan Zamoyski (Polonus)", "Marcus Valerius Corvus (Romanus)", "Edward Fairfax (Britonus)", "Hans von Danzig (Burgher)", "Petr Pavel (Czech, Romanus)", "Béla Kovács (Hungarian, Polonus)"]],
         ["Adam Kazanowski", ["Marcus Valerius Corvus (Romanus)", "Bogdan Ostrogski (Native)"]]
     ]
     foreach (i, f in fields)
@@ -1413,7 +1477,8 @@ function letterSamples() {
     let kings = [
         ["Jan Zamoyski", "a magnate of the Vistula marches", 61, "Polonus", "Polonus", "Krzysztof Opaliński"],
         ["Marcus Valerius Corvus", "a senator of the old consular families", 38, "Romanus", "Romanus", "Jerzy Lubomirski"],
-        ["Hans von Danzig", "the guild-master of a free city", 100, "Burgher", "Burgensis", ""]
+        ["Hans von Danzig", "the guild-master of a free city", 100, "Burgher", "Burgensis", ""],
+        ["Petr Pavel", "a Czech judge from Bohemia", 24, "Romanus", "Romanus", "Jerzy Lubomirski"]
     ]
     foreach (i, k in kings)
         foreach (turn in [57, 85, 337]) {

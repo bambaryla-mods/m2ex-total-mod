@@ -223,7 +223,7 @@ let KEPT_CLOSE = [
     "His school remembers it, and will remember it at the next Sejm."
     "His comrades say so in every tavern, and they will say it again in the Sejm."
     "The chancery has written it down twice, once for the Chronicle and once for his school."
-    "The deputies of his school will vote the warmer for it."
+    "It will count for his school's own man when the Sejm next chooses a king."
     "A promise to a dead man is the hardest kind to keep, and we kept it."
 ]
 let BROKEN_TITLES = [

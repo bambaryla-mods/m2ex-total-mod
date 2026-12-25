@@ -1,5 +1,5 @@
 // The King's Oath (CORE module, 2026-12-25; docs/superpowers/specs/2026-12-25-kings-oath-free-world-design.md).
-// Every candidate of the Election Sejm brings an oath (reigns.nut keeps them per school seat, this module deals them); the
+// Every candidate of the Election Sejm brings an oath (reigns.nut keeps them per seat, this module deals them); the
 // elected king swears his. A kept oath brings 20 Oathkeeper units with a general of their own and +15 on his verdict,
 // a broken one costs 15. An heir crowned without a Sejm swears nothing. Choices and words: kings_oath_rules.nut.
 //
@@ -77,12 +77,13 @@ function world() {
     }
     let cap = cw()?.capital
     let regions = []
+    let far = []
     let free = {}
     foreach (r in require("ss63.realm_data").regions) {
         let lacks = r.provinces.len() - (held?[r.id] ?? 0)
         if (lacks == 0)
             free[r.id] <- true
-        if (lacks == 0 || lacks > L.LACKS_MAX || (!(r.id in held) && r.provinces.findindex(@(p) p in next) == null))
+        if (lacks == 0 || (!(r.id in held) && r.provinces.findindex(@(p) p in next) == null))
             continue
         local d = 99999
         foreach (p in r.provinces) {
@@ -90,15 +91,16 @@ function world() {
             if (s != null && cap != null)
                 d = min(d, max(abs(s.tileX - cap.tileX), abs(s.tileY - cap.tileY)))
         }
-        regions.append({ id = r.id, name = FW.shown(r), d })
+        (lacks > L.LACKS_MAX ? far : regions).append({ id = r.id, name = FW.shown(r), d, lacks })
     }
     regions.sort(@(a, b) (a.d <=> b.d) || (a.id <=> b.id))
-    return { regions, free, dark }
+    far.sort(@(a, b) (a.lacks <=> b.lacks) || (a.d <=> b.d) || (a.id <=> b.id))
+    return { regions, far, free, dark }
 }
 
-// reigns.nut: the oaths of the standing schools; a seat keeps the one it has while it can still be sworn
-function deal(schools, old, seed) {
-    return L.deal(world(), schools, old ?? {}, seed)
+// reigns.nut: the oaths of the men who stand; a seat keeps the one it has while it can still be sworn
+function deal(seats, old, seed) {
+    return L.deal(world(), seats, old ?? {}, seed)
 }
 
 // sleeping and dead factions too: some are at war with us before they arrive (the Tanarukk), and waking is no new war
