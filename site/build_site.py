@@ -153,6 +153,17 @@ FEATURES = [
                "unit classes from the outposts package (python -m outposts --apply, run last after any tool that rewrites the building file).",
          shots=[("castle-build", "Select a Commonwealth army in the field and press Build here...", "The Build menu: seven kinds of settlement and a name"),
                ("castle-map", "Campaign map, next to a town with a raised castle", "A raised castle beside its town on the campaign map")]),
+    dict(id="towns", title="Towns window", modules=["settlements_window"],
+         what="Everything you hold in two tabs. By region counts your towns and each kind of outpost region by region; hover a "
+              "number for the names, click it for the list. List shows every place with its people, order, income, garrison and "
+              "what it is building. The column headers sort both tabs.",
+         where="The Towns button in the strategy map panel's button stack. In the list, a click on a name opens the game's own "
+               "settlement scroll, and Show finds the place on the map.",
+         adapt="The regions come from this mod's realm data and the kinds from outpost_rules.nut; without outposts keep only the "
+               "Towns column. scroll_links.nut, which turns names into links to the game's own scrolls, works by itself and needs "
+               "M2EX 24/12 or newer.",
+         shots=[("towns-regions", "Click [Towns] in the map panel's button stack", "By region: towns and outposts, region by region"),
+                ("towns-list", "Towns window, the List tab", "List: every town and outpost, with links to the game's own scrolls")]),
     dict(id="dark-attrition", title="Attrition in the dark lands", modules=["dark_attrition_ui", "dark_attrition"],
          what="Armies of the living that end their turn on land held by the dark factions lose men; a plaque "
               "warns while such an army is selected.",
