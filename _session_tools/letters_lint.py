@@ -6,7 +6,7 @@ import os, re, sys
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'script', 'ss63')
 OWNED = ['court', 'court_pools', 'court_voice_near', 'court_voice_far', 'court_voice_dark',
          'letters_world', 'letters_voice', 'letters_data', 'revival',
-         'volunteers', 'honours', 'last_wishes', 'reigns', 'sejm', 'sejm_data', 'research', 'missions',
+         'volunteers', 'honours', 'last_wishes', 'reigns', 'free_world', 'kings_oath', 'kings_oath_rules', 'sejm', 'sejm_data', 'research', 'missions',
          'taint', 'taint_data', 'lairs', 'hunters', 'evil_marches', 'arrivals', 'dark_attrition', 'scars', 'scars_data']
 STR = re.compile(r'"(?:[^"\\]|\\.)*"')
 DASHES = {'—': 'em dash', '–': 'en dash'}

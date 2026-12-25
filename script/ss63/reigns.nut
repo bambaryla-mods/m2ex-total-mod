@@ -9,6 +9,9 @@
 // until 3 wins), bitter (Authority -2, unrest in the 3 most restless towns). Order lines are added live to the core
 // buildings, gated on event counters (the sejm.nut pattern): not saved, re-added on every load; the counters are saved.
 //
+// The King's Oath (2026-12-25, kings_oath.nut): every school seat of the Sejm has an oath (pending.oaths), its man swears it when
+// he is crowned; a kept one is worth +15 under Honour, a broken one -15.
+//
 // Election (the local player is the Commonwealth and at least one school is established): the engine crowns its heir at
 // once; he is shown as "Regent" (realm_titles) while the Sejm sits. One candidate per school with established
 // provinces (the 4 biggest). The Regent stands for his own school and the general with the most Authority for his
@@ -25,8 +28,10 @@
 //
 // State (saved): ::persistent.reigns = { cur = { label, name, school, t0, y0, snap, elected }, past = [...],
 //   pending = { regent, dead = past index, turn0, session, cands = [...], votes, backs, voted, used, tries,
-//               crownAt = settlement name where a king from abroad is spawned (added on pick; absent/null = capital) } | null,
-//   mood = { tier, until, auth, authLabel, wins0, half }, king = { label, school }, outbox = [...], elections = [...] }
+//               crownAt = settlement name where a king from abroad is spawned (added on pick; absent/null = capital),
+//               oaths = { school id -> oath or null } } | null,
+//   mood = { tier, until, auth, authLabel, wins0, half }, king = { label, school }, outbox = [...], elections = [...],
+//   menBetween = the men lost while a Sejm sat, in nobody's reign }
 
 let U = require("ss63.util")
 let D = require("ss63.chronicle_data")
@@ -48,7 +53,7 @@ function say(msg) {
 
 function S() {
     return U.saved("reigns", { cur = null, past = [], pending = null, mood = { tier = "", until = -1, auth = 0, authLabel = "", wins0 = 0, half = false },
-        king = { label = "", school = "" }, outbox = [], elections = [], honourUntil = -1 })
+        king = { label = "", school = "" }, outbox = [], elections = [], honourUntil = -1, menBetween = 0 })
 }
 
 local applying = false   // our own setLeader is running: its BecomesFactionLeader is not a succession
@@ -174,24 +179,8 @@ function setCounter(name, v) {
 }
 
 // --- reigns -------------------------------------------------------------------------------------------------------
-function startReign(rec, how) {
-    let f = cw()
-    let st = S()
-    let lb = label(rec)
-    let name = personal(rec)
-    local school = ""
-    try { school = require("ss63.cw_generals").schoolOf(rec) ?? "" } catch (_e) {}
-    st.cur = { label = lb, name, school, t0 = turnNow(), y0 = yearNow(), snap = snapshot(f), how }
-    if (how == "init")
-        row("reign", $"The Reign of {name}", $"When the Chronicle began, {name} ruled {realmName()}.")
-    else if (how == "heir")
-        row("reign", $"{name} Crowned", $"{name} was crowned at the head of {realmName()}.")
-    say($"reign of {name} ({lb}) begins ({how})")
-    try { require("ss63.legions").onCrowned(rec, how) } catch (e) { say($"legion failed: {e}") }   // the King's Legion (2026-12-03)
-}
-
 function kingRows(snapSeq) {
-    let out = { won = 0, lostB = 0, crushW = 0, crushL = 0, men = 0, gained = 0, lostP = 0, capLost = 0, realmLost = 0, kept = 0, broken = 0 }
+    let out = { won = 0, lostB = 0, crushW = 0, crushL = 0, men = 0, gained = 0, lostP = 0, capLost = 0, realmLost = 0, kept = 0, broken = 0, oath = 0 }
     foreach (r in A().since(snapSeq)) {
         let d = r?.d
         if (r.kind == "battle" && d != null) {
@@ -222,8 +211,34 @@ function kingRows(snapSeq) {
             else if ((d?.k ?? 0) < 0)
                 out.broken++
         }
+        else if (r.kind == "oath")
+            out.oath += d?.k ?? 0
     }
     return out
+}
+
+// the men lost since the last king was judged: the Sejm's own years
+function menSinceVerdict() {
+    let past = S().past
+    let seq = past.len() > 0 ? past.top()?.seq1 : null
+    return seq != null ? kingRows(seq).men : 0
+}
+
+function startReign(rec, how) {
+    let f = cw()
+    let st = S()
+    let lb = label(rec)
+    let name = personal(rec)
+    local school = ""
+    try { school = require("ss63.cw_generals").schoolOf(rec) ?? "" } catch (_e) {}
+    st.menBetween += menSinceVerdict()
+    st.cur = { label = lb, name, school, t0 = turnNow(), y0 = yearNow(), snap = snapshot(f), how }
+    if (how == "init")
+        row("reign", $"The Reign of {name}", $"When the Chronicle began, {name} ruled {realmName()}.")
+    else if (how == "heir")
+        row("reign", $"{name} Crowned", $"{name} was crowned at the head of {realmName()}.")
+    say($"reign of {name} ({lb}) begins ({how})")
+    try { require("ss63.legions").onCrowned(rec, how) } catch (e) { say($"legion failed: {e}") }   // the King's Legion (2026-12-03)
 }
 
 function tierOf(score) {
@@ -238,6 +253,8 @@ function judge(how) {
     let st = S()
     let r = st.cur
     let f = cw()
+    local oath = null
+    try { oath = require("ss63.kings_oath").close() } catch (e) { say($"oath failed: {e}") }   // its row counts below
     let now = snapshot(f)
     let k = kingRows(r.snap.seq)
     let years = max(1, turnNow() - r.t0)
@@ -251,7 +268,7 @@ function judge(how) {
         blood = -min(20, (k.men / years) / 100)
         realm = clamp(pct / 2, -20, 20)
         disgrace = -25 * k.capLost - 8 * k.realmLost
-        honour = 4 * k.kept - 4 * k.broken
+        honour = 4 * k.kept - 4 * k.broken + D.OATH_SCORE * k.oath
     }
     local score = 0
     foreach (_p, v in parts)
@@ -273,7 +290,7 @@ function judge(how) {
     let ep = D.EPITHETS[tier[1]]?[key] ?? D.EPITHETS[tier[1]].other
     let entry = { label = r.label, name = r.name, school = r.school, t0 = r.t0, t1 = turnNow(), y0 = r.y0, y1 = yearNow(), score, tier = tier[1],
         tierName = tier[2], epithet = ep, parts, stats = k, prov0 = r.snap.prov, prov1 = now.prov, realm0 = r.snap.realm, realm1 = now.realm,
-        pct, how, elected = r?.elected }
+        pct, how, elected = r?.elected, oath, seq1 = now.seq }
     st.past.append(entry)
     return entry
 }
@@ -798,11 +815,25 @@ function endRegency(rec, keepYears) {
     try { require("ss63.service").refresh() } catch (_e) {}
 }
 
+// every seat of the sitting Sejm has an oath its man can still swear
+function dealOaths() {
+    let p = S().pending
+    if (p == null)
+        return
+    try { p.oaths <- require("ss63.kings_oath").deal(p.cands.map(@(c) c.school), p?.oaths, $"{p.turn0}") } catch (e) { say($"oaths failed: {e}") }
+}
+
+function crownOath(school) {
+    let line = require("ss63.kings_oath_rules").crownLine(S().pending?.oaths?[school])
+    return line == "" ? "" : $" {line}"
+}
+
 function beginElection(regentRec, deadIndex) {
     let st = S()
     makeRegent(regentRec)
     let cands = makeCandidates(regentRec)
-    st.pending = { regent = label(regentRec), dead = deadIndex, turn0 = turnNow(), session = 0, cands, votes = {}, backs = {}, voted = {}, used = 0, tries = 0 }
+    st.pending = { regent = label(regentRec), dead = deadIndex, turn0 = turnNow(), session = 0, cands, votes = {}, backs = {}, voted = {}, used = 0, tries = 0, oaths = {} }
+    dealOaths()
     let who = @(c) c?.role == "regent" ? $"the Regent {c.name}" : c?.role == "general" ? $"General {c.name}" : c.name
     let names = cands.map(@(c) $"{who(c)} ({require("ss63.schools").SCHOOLS[c.school].label})")
     let n = cands.len()
@@ -885,8 +916,12 @@ function endElection(rec, how, c) {
     let st = S()
     let p = st.pending
     let dead = p.dead >= 0 && p.dead < st.past.len() ? st.past[p.dead] : null
+    // an acclaimed Regent keeps the oath of his own seat, if he stood
+    let school = c?.school ?? p.cands.findvalue(@(x) x.label == (rec.label ?? ""))?.school
+    let oath = school != null ? p?.oaths?[school] : null
     st.pending = null
     startReign(rec, how)
+    try { require("ss63.kings_oath").swear(st.cur.label, st.cur.name, school, oath) } catch (e) { say($"oath failed: {e}") }
     st.king = c != null ? { label = st.cur.label, school = c.school } : { label = "", school = "" }
     try { U.saved("wishes", { goodwill = {} }).goodwill = {} } catch (_e) {}   // the wishes' goodwill is spent at this Sejm
     let half = dead != null && c != null && dead.school != "" && c.people != dead.school
@@ -908,7 +943,8 @@ function acclaim(regentRec, why) {
     let st = S()
     let key = $"acclaim:{turnNow()}"
     let txt = acclaimText(personal(regentRec), why, CO.seedOf(key, turnNow()))
-    let body = txt.body
+    let seat = st.pending?.cands.findvalue(@(x) x.label == (regentRec.label ?? ""))?.school
+    let body = txt.body + (seat != null ? crownOath(seat) : "")
     letter(key, "hungarian_king_coronation", txt.title, body)
     row("reign", $"{personal(regentRec)} Acclaimed King", body)
     st.elections.append({ year = yearNow(), name = personal(regentRec), school = "", pct = 100, by = "acclamation" })
@@ -936,8 +972,9 @@ function crownRegent(regent, c, pct) {
     let Sc = require("ss63.schools")
     let key = $"chosen:{turnNow()}"
     let txt = chosenText(shown, c.origin, pct, Sc.SCHOOLS[c.school].label, D.VOICE?[c.people]?.crown ?? "", "", CO.seedOf(key, turnNow()))
-    letter(key, "hungarian_king_coronation", txt.title, txt.body)
-    row("reign", $"{shown} Elected King", txt.body, regent.character?.tileX ?? -1, regent.character?.tileY ?? -1)
+    let body = txt.body + crownOath(c.school)
+    letter(key, "hungarian_king_coronation", txt.title, body)
+    row("reign", $"{shown} Elected King", body, regent.character?.tileX ?? -1, regent.character?.tileY ?? -1)
     st.elections.append({ year = yearNow(), name = shown, school = c.school, pct, by = "vote" })
     endRegency(regent, false)   // he is King now: the leader counts 20 years anyway
     endElection(regent, "elected", c)
@@ -1094,7 +1131,7 @@ function crown(c0) {
     let key = $"chosen:{turnNow()}"
     let txt = chosenText(shown, c.origin, pct, Sc.SCHOOLS[c.school].label, D.VOICE?[c.people]?.crown ?? "",
         regent != null ? personal(regent) : "", CO.seedOf(key, turnNow()))
-    let body = txt.body
+    let body = txt.body + crownOath(c.school)
     letter(key, "hungarian_king_coronation", txt.title, body)
     row("reign", $"{shown} Elected King", body, at[0], at[1])
     st.elections.append({ year = yearNow(), name = shown, school = c.school, pct, by = "vote" })
@@ -1111,6 +1148,7 @@ function electionTick() {
         return
     let due = p.turn0 + p.session + 1
     try { refreshCands() } catch (e) { say($"candidates refresh failed: {e}") }
+    dealOaths()
     if (p.session < D.SESSIONS && turnNow() >= due)
         session()
     if (p.session >= D.SESSIONS) {
@@ -1284,6 +1322,8 @@ U.onMapReady("reigns", function() {
             return false
         startReign(f.leader, "init")
     }
+    if (st.pending != null && !("oaths" in st.pending))
+        dealOaths()         // a Sejm that sat before the oaths existed (2026-12-25)
 })
 
 // --- API ----------------------------------------------------------------------------------------------------------
@@ -1301,6 +1341,23 @@ function kingSchool() {
     return st.king.school
 }
 
+// who rules now, for the Chronicle's lines (free_world.nut)
+function reigning() {
+    let st = S()
+    if (st.pending == null)
+        return { name = st.cur?.name ?? "the Crown", label = st.cur?.label ?? "" }
+    return { name = $"the Regent {personal(C().findCharacterByLabel(st.pending.regent) ?? cw()?.leader)}", label = $"regent:{st.pending.regent}" }
+}
+
+// the soldiers who did not come home in every reign so far
+function menLost() {
+    let st = S()
+    local n = st.menBetween
+    foreach (e in st.past)
+        n += e?.stats.men ?? 0
+    return n + (st.pending != null ? menSinceVerdict() : st.cur != null ? kingRows(st.cur.snap.seq).men : 0)
+}
+
 function view() {
     let st = S()
     local cands = []
@@ -1310,7 +1367,7 @@ function view() {
             let live = c0?.man ? C().findCharacterByLabel(c0.label) : null
             let c = live != null && live.isAlive ? c0.__merge({ age = live.age ?? c0.age }) : c0
             cands.append({ c, votes = t.votes[i], share = shareOf(i), cast = st.pending.votes?[c.school] ?? 0, backs = st.pending.backs?[c.school] ?? 0,
-                goodwill = goodwillOf(c.school) * D.GOODWILL })
+                goodwill = goodwillOf(c.school) * D.GOODWILL, oath = st.pending?.oaths?[c.school] })
         }
     }
     return { cur = st.cur, past = st.past, pending = st.pending, cands, mood = st.mood, elections = st.elections, turn = turnNow(),
@@ -1321,7 +1378,7 @@ function view() {
 // --- letter samples for the dev harness (script/dev/letter_matrix.nut); no save needed ----------------------------------
 function letterSamples() {
     let out = []
-    let zero = { won = 0, lostB = 0, crushW = 0, crushL = 0, men = 0, gained = 0, lostP = 0, capLost = 0, realmLost = 0, kept = 0, broken = 0 }
+    let zero = { won = 0, lostB = 0, crushW = 0, crushL = 0, men = 0, gained = 0, lostP = 0, capLost = 0, realmLost = 0, kept = 0, broken = 0, oath = 0 }
     let reigns = [
         [{ label = "k1", name = "Zygmunt Jagiellończyk", y0 = 2140, y1 = 2171, tier = "glorious", epithet = "the Conqueror", realm0 = "the Duchy of Prussia",
             realm1 = "the Kingdom of Poland", stats = zero.__merge({ won = 23, lostB = 4, gained = 11, lostP = 2, men = 18400 }) }, true, ""],
@@ -1367,4 +1424,4 @@ function letterSamples() {
 }
 
 return { isKing, kingSchool, view, back, honour, usable, BODYGUARD, pendingRegent = @() S().pending?.regent ?? "", judge, succession, electionTick, all = @() S(),
-    unseat, LEADER_TRAITS, verdictLetter, summonsText, acclaimText, chosenText, letterSamples, snapshot, crownSeats, crownAt, setCrownAt }
+    unseat, LEADER_TRAITS, verdictLetter, summonsText, acclaimText, chosenText, letterSamples, snapshot, letter, reigning, menLost, dealOaths, crownSeats, crownAt, setCrownAt }

@@ -219,6 +219,7 @@ function fullRegions(f) {
 function lock(f, cw) {
     let c = ::game.campaign()
     let atWar = @() c.checkStance(::Enum.DiplomaticRelation.war, f, cw)
+    try { require("ss63.kings_oath").notOurs(f.name) } catch (_e) {}     // no war of the king's (2026-12-25)
     try {
         if (!atWar() && !c.setStance(::Enum.DiplomaticRelation.war, f, cw))   // the invader declares
             say($"war {f.name} on {CW} refused by the engine")

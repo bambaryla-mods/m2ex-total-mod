@@ -12,6 +12,7 @@ return {
         death = { grp = "deaths", imp = 3 }, world = { grp = "world", imp = 1 }, fall = { grp = "world", imp = 3 },
         rank = { grp = "crown", imp = 3 }, title = { grp = "crown", imp = 2 }, school = { grp = "crown", imp = 2 },
         reign = { grp = "crown", imp = 3 }, wish = { grp = "deaths", imp = 3 },
+        oath = { grp = "crown", imp = 3 }, free = { grp = "land", imp = 3 },
         portrait = { grp = "world", imp = 1 }, dark = { grp = "war", imp = 2 },
         legion = { grp = "crown", imp = 3 }, invasion = { grp = "war", imp = 3 },
         realm = { grp = "land", imp = 2 }   // castles, last bastions, the start (was unlisted: All tab only)
@@ -151,6 +152,7 @@ return {
     WISH_TURNS = { avenge = 20, take = 15, hold = 10, son = 20, company = 20 }
     WISH_GOLD = 1500                // x his career level, at least 3000
     WISH_GOLD_MIN = 3000
+    OATH_SCORE = 15                 // the King's Oath kept (broken): points on his verdict
     HONOUR_TURNS = 10               // a kept wish: +1 order in every town for this long
     // TESTWUP phase 3 (2026-11-27, user): a kept wish also brings 1 Oathkeeper company (wishes get a redesign later)
     WISH_UNITS = ["ord_oathkeepers_spear", "ord_oathkeepers_bow", "ord_oathkeepers_lcav", "ord_oathkeepers_gun", "ord_oathkeepers_knights", "ord_oathkeepers_dism", "ord_oathkeepers_xbow", "ord_oathkeepers_twoh", "ord_oathkeepers_halb"]

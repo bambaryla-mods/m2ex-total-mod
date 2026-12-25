@@ -5,7 +5,7 @@
 
 const STRICT_POOLS = true // Task 8 turns this on: a voice slot with fewer than 3 entries is a FAIL, not a WARN
 
-let MODULES = ["letters_voice", "letters_world", "revival", "volunteers", "honours", "last_wishes", "reigns", "sejm", "research",
+let MODULES = ["letters_voice", "letters_world", "revival", "volunteers", "honours", "last_wishes", "reigns", "free_world", "kings_oath_rules", "sejm", "research",
     "missions", "taint", "lairs", "hunters", "evil_marches", "arrivals", "dark_attrition", "scars", "invasions"]
 let SLOTS_FN = ["take", "lose", "last", "rise"]
 let SLOTS_STR = ["war", "warOn", "ally", "up", "down", "slay", "fall", "end", "restored", "atWar", "allied"]

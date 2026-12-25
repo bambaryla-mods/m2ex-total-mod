@@ -276,6 +276,7 @@ function placeName(s) {
 
 function declareWars(f, d) {
     let c = ::game.campaign()
+    require("ss63.kings_oath").notOurs(f.name)     // no war of the king's, an old one that wakes with them included (2026-12-25)
     let targets = {}
     if (d.warAll) {
         for (local i = 0; i < c.factionCount; ++i) {
@@ -447,7 +448,7 @@ function landings(f, d) {
             ours = ours ?? s
         if (o != null && !taken) {
             if (o.name != "slave")
-                try { c.setStance(::Enum.DiplomaticRelation.war, f, o) } catch (e) { say($"{f.name}: war on {o.name} failed: {e}") }
+                try { c.setStance(::Enum.DiplomaticRelation.war, f, o); require("ss63.kings_oath").notOurs(f.name) } catch (e) { say($"{f.name}: war on {o.name} failed: {e}") }
             if (o.id != ::game.localFactionId() && (o.name == "slave" || o.settlementCount > 1)) {
                 try { taken = s.changeOwner(f, false) } catch (e) { say($"{f.name}: changeOwner {name} failed: {e}") }
                 if (taken)

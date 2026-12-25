@@ -4,7 +4,8 @@
 //   Reigns  the kings with their epithets and verdicts (reigns.nut), the current reign and its mood, the elections
 //   World   the world portraits (world_portrait.nut), redrawn with map_overlays' Diplomatic tint, and the live map
 //   Wars    the wars being fought now and the dead of each side (war_ledger.nut)
-//   Oaths   last wishes open, kept and broken (last_wishes.nut)
+//   Free World  the regions that are wholly ours, on the map (free_world.nut, 2026-12-25)
+//   Oaths   the king's oath and those before it (kings_oath.nut), last wishes open, kept and broken (last_wishes.nut)
 //   Sejm    while the Election Sejm sits: the candidates, their votes and chances, and backing one
 // Underlined names (living generals, towns we know) open the game's own scroll; the book closes for it and comes back after.
 // The book opens by itself on the Sejm page once per voting session. Text is word-wrapped here (ROBJ_TEXT does not wrap).
@@ -270,6 +271,13 @@ function annalsFoot() {
     ]
 }
 
+// --- the King's Oath (2026-12-25) ---------------------------------------------------------------------------------------
+let oathRules = require("ss63.kings_oath_rules")
+let RESULT = { kept = ["KEPT", "He kept it.", GOOD], broken = ["BROKEN", "He broke it.", BAD], ["void"] = ["-", "He did not live to prove it.", FADED] }
+function oathState(o) {
+    return o.result == "" ? require("ss63.kings_oath").progress(o) : o.result
+}
+
 // --- reigns ----------------------------------------------------------------------------------------------------
 let STARS = { glorious = "*****", good = "****", middling = "***", troubled = "**", disastrous = "*" }
 
@@ -283,7 +291,7 @@ function partLines(e) {
         blood = $"{A.thousands(s.men)} men lost"
         realm = $"people {e.pct >= 0 ? "+" : ""}{e.pct}%"
         disgrace = s.capLost + s.realmLost > 0 ? $"{s.capLost} first city lost, {s.realmLost} realm regions lost" : "none"
-        honour = $"{s.kept} wishes kept, {s.broken} broken"
+        honour = $"{s.kept} wishes kept, {s.broken} broken" + (e?.oath == null ? "" : $"; his oath {e.oath.result == "void" ? "untested" : e.oath.result}")
     }
     let rows = []
     foreach (p in D.PARTS) {
@@ -347,6 +355,8 @@ function reignsBody() {
         right.append(I(inkL, D.VERDICT_T.toupper(), RUBRIC))
         right.append(I(ink, $"{e.name}, called {e.epithet}", INK))
         right.append(I(ink, $"CF {e.y0} to {e.y1} ({max(1, e.y1 - e.y0)} years){e?.elected != null ? $", elected with {e.elected.pct}%" : ""}", FADED))
+        if (e?.oath != null)
+            right.append(I(ink, $"He swore {oathRules.clause(e.oath)}. {RESULT[e.oath.result][1]}", RESULT[e.oath.result][2]))
         right.append({ size = [0, px(8)] })
         right.extend(partLines(e))
         right.append({ size = [0, px(8)] })
@@ -365,6 +375,9 @@ function reignsBody() {
         right.append({ flow = FLOW_HORIZONTAL, children = [man(ink, v.cur.name, v.cur.label), I(ink, $", since CF {v.cur.y0}", INK)] })
         if (v.pending != null)
             right.append(I(ink, "The throne is empty: the Sejm is choosing a king.", BAD))
+        let o = require("ss63.kings_oath").view().cur
+        if (o != null)
+            right.append(I(ink, $"He swore {oathRules.clause(o)}: {oathState(o)}.", o.result == "" ? INK : RESULT[o.result][2]))
         let m = v.mood
         if (m.tier != "") {
             let left_ = max(0, m.until - v.turn)
@@ -380,7 +393,7 @@ function reignsBody() {
                 right.append(I(ink, l, FADED))
         }
         right.append({ size = [0, px(8)] })
-        foreach (l in wrap("When this king dies, the Chronicle will judge his reign: the land won and lost, the realm's rank, the battles, the men lost, the people, and the last wishes kept. The verdict sets his successor's mood for 10 years.", CPL))
+        foreach (l in wrap("When this king dies, the Chronicle will judge his reign: the land won and lost, the realm's rank, the battles, the men lost, the people, and the oath and last wishes kept. The verdict sets his successor's mood for 10 years.", CPL))
             right.append(I(ink, l, FADED))
     }
     return {
@@ -528,6 +541,64 @@ function worldBody() {
     }
 }
 
+// --- the free world (2026-12-25) ---------------------------------------------------------------------------------------
+function freeBody() {
+    let mo = require("ss63.map_overlays")
+    let F = require("ss63.free_world")
+    let v = F.view()
+    local mine = 0
+    foreach (_id, n in v.held)
+        mine += n
+    let key = $"free:{::game.campaign()?.turnNumber}:{mine}:{v.free}"
+    if (tintCache.key != key)
+        tintCache = { key, tint = mo.tintOf(F.colours(v.held)) }
+    let SIDE = px(330)
+    let full = mapSize()
+    let w = min(full[0], MAP_W - SIDE - PAD)
+    let swatch = @(colour, str) { flow = FLOW_HORIZONTAL, gap = px(4), valign = ALIGN_CENTER,
+        children = [{ size = [px(14), px(14)], rendObj = ROBJ_BOX, fillColor = colour, borderColor = INK, borderWidth = px(1) }, I(inkS, str, INK)] }
+    let side = [I(inkL, "PARTS OF THE WORLD", RUBRIC)]
+    foreach (p in v.parts)
+        side.append({ size = [SIDE, SIZE_TO_CONTENT], flow = FLOW_HORIZONTAL,
+            children = [I(ink, p.name, INK), { size = [flex(), 0] }, I(ink, $"{p.free} of {p.total}", p.free == p.total ? GOOD : FADED)] })
+    side.append({ size = [0, px(12)] })
+    side.append(I(inkL, "NEAREST TO FREEDOM", RUBRIC))
+    if (v.near.len() == 0)
+        side.append(I(ink, "We hold no part of an unfree region.", FADED))
+    foreach (e in v.near) {
+        side.append(I(ink, e.name, INK))
+        let kids = [I(inkS, "still lacks", FADED)]
+        foreach (t in e.towns.slice(0, min(2, e.towns.len())))
+            kids.append(town(inkS, t.shown, t.name, FADED))
+        if (e.towns.len() > 2)
+            kids.append(I(inkS, $"and {e.towns.len() - 2} more", FADED))
+        side.append({ size = [SIDE, SIZE_TO_CONTENT], flow = FLOW_HORIZONTAL, gap = px(6), clipChildren = true, children = kids })
+    }
+    return {
+        size = flex()
+        flow = FLOW_VERTICAL
+        gap = px(8)
+        children = [
+            {
+                size = [flex(), SIZE_TO_CONTENT]
+                flow = FLOW_HORIZONTAL
+                gap = px(16)
+                valign = ALIGN_CENTER
+                children = [
+                    I(inkL, v.done >= 0 ? "THE WORLD WAS SET FREE" : "THE FREE WORLD", RUBRIC),
+                    I(ink, $"{v.free} of {v.total} regions are free", INK),
+                    { size = [flex(), 0] },
+                    swatch(F.FREE, "free: every province ours"), swatch(F.PART, "partly ours"), swatch(F.DARK, "not free")
+                ]
+            },
+            { size = flex(), flow = FLOW_HORIZONTAL, gap = PAD, children = [
+                zoomOf(mo).element([w, w * full[1] / full[0]], tintCache.tint),
+                { size = [SIDE, flex()], flow = FLOW_VERTICAL, gap = px(4), clipChildren = true, children = side }
+            ] }
+        ]
+    }
+}
+
 // --- wars -------------------------------------------------------------------------------------------------------
 // the left page our own wars, the right page everybody else's; both turn together
 let WARS_A_PAGE = max(5, (PAGE_H - px(110)) / px(24))
@@ -606,7 +677,42 @@ function wishTown(w) {
 function oathsBody() {
     let W = require("ss63.last_wishes")
     let v = W.view()
-    let rows = [I(inkL, "OATHS AND LAST WISHES", RUBRIC)]
+    let KO = require("ss63.kings_oath").view()
+    let rows = [I(inkL, "THE KING'S OATH", RUBRIC)]
+    let line = @(mark, colour, who, what, end) {
+        size = [flex(), SIZE_TO_CONTENT]
+        flow = FLOW_HORIZONTAL
+        gap = px(10)
+        children = [
+            I(ink, mark, colour).__update({ size = [px(70), SIZE_TO_CONTENT] }),
+            { size = [px(420), SIZE_TO_CONTENT], children = who },
+            I(ink, what, INK),
+            { size = [flex(), 0] },
+            I(ink, end, FADED)
+        ]
+    }
+    if (KO.cur != null) {
+        let o = KO.cur
+        rows.append(line(o.result == "" ? "SWORN" : RESULT[o.result][0], o.result == "" ? RUBRIC : RESULT[o.result][2],
+            man(ink, $"{o.kingName} (CF {o.year})", o.king), oathRules.clause(o), oathState(o)))
+        if (o.result == "")
+            rows.append(I(inkS, $"{oathRules.terms(o)}", FADED))
+    }
+    else
+        rows.append(I(ink, sejm.get() ? "The Sejm is choosing a king: every man who stands has said what he will swear."
+            : "This king has sworn nothing. A king the Sejm elects swears an oath at his crowning.", FADED))
+    if (KO.owed > 0)
+        rows.append(I(ink, "The Oathkeepers are on the road and will gather at the first of our towns with room for them.", FADED))
+    for (local i = KO.past.len() - 1; i >= max(0, KO.past.len() - 6); --i) {
+        let o = KO.past[i]
+        rows.append(line(RESULT[o.result][0], RESULT[o.result][2], I(ink, $"{o.kingName} (CF {o.year}-{o.ended})", INK), oathRules.clause(o), ""))
+    }
+    foreach (l in wrap($"A kept oath brings twenty companies of Oathkeepers and {D.OATH_SCORE} points on the king's verdict; a broken one takes {D.OATH_SCORE} away.", CPL * 2))
+        rows.append(I(ink, l, FADED))
+    rows.append({ size = [0, px(10)] })
+    if (::game.localFaction()?.name != CW)
+        rows.clear()            // only the Commonwealth's kings are elected
+    rows.append(I(inkL, "LAST WISHES", RUBRIC))
     if (v.open.len() == 0 && v.done.len() == 0)
         rows.append(I(ink, "No great general has left a last wish yet.", FADED))
     foreach (w in v.open) {
@@ -685,7 +791,9 @@ function sejmBody() {
                     flow = FLOW_VERTICAL
                     children = [
                         man(ink, $"{c.name}, {c.age}", c.label),
-                        I(inkS, c.origin, FADED)
+                        I(inkS, c.origin, FADED),
+                        I(ink, $"Swears {oathRules.clause(x.oath)}", RUBRIC),
+                        x.oath != null ? I(inkS, oathRules.terms(x.oath), FADED) : null
                     ]
                 },
                 I(ink, Sc.SCHOOLS[school].label, INK).__update({ size = [px(100), SIZE_TO_CONTENT] }),
@@ -737,7 +845,7 @@ function sejmBody() {
         })
         rows.append(I(inkS, "A king brought from abroad is crowned here. A Regent or a standing general chosen by the Sejm is crowned where he stands.", FADED))
     }
-    foreach (l in wrap($"Each year a third of the schooled provinces cast their votes for their school's man. After the last session the Sejm draws its king: each man's chance is his share of the voices. Backing a man adds {(D.BACK_SHARE * 100).tointeger()} parts in a hundred of the votes cast so far, three times at most. The king's school gets the crown boon while he reigns; if it is not the late king's school, the late reign's mood comes to him only by half.", CPL * 2))
+    foreach (l in wrap($"Each year a third of the schooled provinces cast their votes for their school's man. After the last session the Sejm draws its king: each man's chance is his share of the voices. Backing a man adds {(D.BACK_SHARE * 100).tointeger()} parts in a hundred of the votes cast so far, three times at most. The king's school gets the crown boon while he reigns; if it is not the late king's school, the late reign's mood comes to him only by half. The king swears his oath at the crowning: kept, it brings twenty companies of Oathkeepers.", CPL * 2))
         rows.append(I(ink, l, FADED))
     if (message != "")
         rows.append(I(ink, message, BAD))
@@ -769,6 +877,8 @@ function bookBody() {
             body = reignsBody()
         else if (tab == "world")
             body = worldBody()
+        else if (tab == "free")
+            body = freeBody()
         else if (tab == "wars") {
             body = warsBody()
             foot = warsFoot()
@@ -783,6 +893,8 @@ function bookBody() {
         body = I(ink, $"Error: {e}", BAD)
     }
     let tabs = [tabBtn("annals", "Annals"), tabBtn("reigns", "Reigns"), tabBtn("world", "World"), tabBtn("wars", "Wars"), tabBtn("oaths", "Oaths")]
+    if (::game.localFaction()?.name == CW)
+        tabs.insert(3, tabBtn("free", "Free World"))
     if (sejm.get())
         tabs.append(tabBtn("sejm", "Election Sejm"))
     return {
@@ -871,7 +983,7 @@ function sync() {
             shownSession = p.session
             openBook("sejm")
         }
-        if (bookOn.get() && frame % 90 == 0 && tab != "annals" && tab != "world")
+        if (bookOn.get() && frame % 90 == 0 && tab != "annals" && tab != "world" && tab != "free")
             bump()
     }
     catch (e) {
@@ -904,7 +1016,7 @@ function launcher() {
             else
                 openBook(sejm.get() ? "sejm" : "annals")
         }
-        onHover = @(on) ui.hud.tooltip(on ? "The Chronicle: the annals of the campaign, the kings and their verdicts, the world as it stood, the wars and their dead, last wishes" : "")
+        onHover = @(on) ui.hud.tooltip(on ? "The Chronicle: the annals of the campaign, the kings and their verdicts, the world as it stood, the regions set free, the wars and their dead, oaths and last wishes" : "")
         rendObj = ROBJ_BOX
         fillColor = bookOn.get() ? 0xE0503C1C : (state.get() & S_HOVER) ? 0xE02C2014 : 0xC01C140E
         borderColor = sejm.get() ? 0xFFE8C66A : bookOn.get() ? 0xFFE8C66A : GOLD

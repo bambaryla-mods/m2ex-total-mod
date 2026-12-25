@@ -376,6 +376,7 @@ function rise(f, job, turn) {
         return
     }
     let names = st.names?[name] ?? [""]
+    require("ss63.kings_oath").notOurs(f.name)     // no war of the king's, an old one that wakes with them included (2026-12-25)
     f.status = 0
     f.isHorde = true // a faction with no settlement dies at once unless it is a horde
     local made = 0
