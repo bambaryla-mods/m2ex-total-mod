@@ -103,13 +103,14 @@ function catalogueFace(v) {
         kids.append(txt(v.canRaise, { color = WARN }))
     foreach (b in require("ss63.sejm_data").boons) {
         let id = b.id
+        let no = S.refusal(id)
         kids.append({
             flow = FLOW_HORIZONTAL
             gap = px(12)
             valign = ALIGN_CENTER
             children = [
-                btn(b.title, @() act(@() S.raise(id)), { enabled = v.canRaise == null, size = [px(200), SIZE_TO_CONTENT] })
-                small(b.line, { color = DIM })
+                btn(b.title, @() act(@() S.raise(id)), { enabled = v.canRaise == null && no == null, size = [px(200), SIZE_TO_CONTENT] })
+                small(no ?? b.line, { color = no == null ? DIM : WARN })
             ]
         })
     }
@@ -185,7 +186,7 @@ function footer(v) {
         parts.append($"peace in the towns {v.timed.order - v.now} more year(s)")
     if (v.history.len() > 0) {
         let h = v.history[v.history.len() - 1]
-        parts.append($"last motion: {h.boon}, {h.result}")
+        parts.append($"last motion: {require("ss63.sejm").boonOf(h.boon)?.title ?? h.boon}, {h.result}")
     }
     return parts.len() > 0 ? "   |   ".join(parts) : "No pledges or prices outstanding."
 }

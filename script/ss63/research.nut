@@ -12,9 +12,11 @@
 //                          restored to base on unloadCampaign. Bases are read once per process, before any write.
 // Capability lines are not saved and cost ~9 ms each, so they are added lazily (only those this save needs), once
 // per process; their counters keep a different save in the same process unaffected.
+// A Foreign Legion Agreement (2026-12-14, legion_agreements.nut) may stand next to the schools' cards: school = null, a
+// flat 5 turns, no cost; on completion the player picks the nation and its headquarters region.
 // Costs are charged through ss63/prices.nut (owner "research", 2026-11-22): E -> income, O -> order, A -> pools.
 //
-// State (saved): ::persistent.research = { steps = {id -> n}, offer = {turn, cards = [{school, id}]} | null,
+// State (saved): ::persistent.research = { steps = {id -> n}, offer = {turn, cards = [{school | null, id}]} | null,
 //   active = {id, school, cost, startTurn, endTurn} | null, ledger = [{id, step, school, turn}] }
 
 let U = require("ss63.util")
@@ -52,6 +54,20 @@ function cw() {
 let byId = {}
 foreach (p in D.proposals)
     byId[p.id] <- p
+let AGREEMENT = D.agreement    // kept out of byId: steps, pools and prices all assume a school
+
+function agreements() {
+    return require("ss63.legion_agreements")
+}
+
+function nameOf(id) {
+    return id == AGREEMENT.id ? AGREEMENT.name : byId?[id]?.name ?? id
+}
+
+function canAgree() {
+    try { return agreements().canOffer() } catch (e) { say($"agreement check failed: {e}") }
+    return false
+}
 
 // --- the letters' words (court voice, 2026-11-25): our own schools, proud and a little wry -----------------------------
 let OFFER_T = [
@@ -370,6 +386,8 @@ function offerNow() {
             continue
         cards.append({ school = s, id = pool[U.hash($"{now}:{s}") % pool.len()].id })
     }
+    if (canAgree())
+        cards.append({ school = null, id = AGREEMENT.id })
     if (cards.len() == 0) {
         P().offer = null
         return false
@@ -387,11 +405,25 @@ function decline() {
     return true
 }
 
+// the ledger row of a finished work (step 0 = an agreement)
+function book(id, step, school) {
+    let l = P().ledger
+    l.append({ id, step, school, turn = turnNow() })
+    while (l.len() > LEDGER_KEEP)
+        l.remove(0)
+}
+
 function complete() {
     let st = P()
     let a = st.active
     if (a == null)
         return false
+    if (a.id == AGREEMENT.id) {
+        st.active = null
+        agreements().grant()
+        book(a.id, 0, null)
+        return true     // the Research window opens by itself for the choice
+    }
     let p = byId?[a.id]
     st.active = null
     require("ss63.prices").lift("research", a.school, COST_KIND[a.cost])
@@ -403,9 +435,7 @@ function complete() {
         ensureStepLine(p, n)
         setCounter(stepCounter(p.id, n), 1)
     }
-    st.ledger.append({ id = a.id, step = n, school = a.school, turn = turnNow() })
-    while (st.ledger.len() > LEDGER_KEEP)
-        st.ledger.remove(0)
+    book(a.id, n, a.school)
     applyUnits()
     if (p?.tower != null)
         try { require("ss63.watchtower_range").apply() } catch (e) { say($"watchtower range failed: {e}") }
@@ -424,10 +454,18 @@ function accept(id) {
     foreach (c in st.offer.cards)
         if (c.id == id)
             card = c
+    let now = turnNow()
+    if (card != null && id == AGREEMENT.id) {
+        if (!canAgree())    // the free region is gone since the offer was made
+            return false
+        st.offer = null
+        st.active = { id, school = null, cost = null, startTurn = now, endTurn = now + AGREEMENT.years }
+        say($"accepted {id}, {AGREEMENT.years} years")
+        return true
+    }
     let p = byId?[id]
     if (card == null || p == null)
         return false
-    let now = turnNow()
     let years = yearsFor(card.school)
     st.offer = null
     st.active = { id, school = card.school, cost = p.cost, startTurn = now, endTurn = now + years }
@@ -477,14 +515,19 @@ U.onMapOpen("research", function() {
     }
 })
 
+const NO_COST = "no school pays for it"
+
 // --- for the UI ------------------------------------------------------------------------------------------------------
 function cardOf(c) {
+    if (c.id == AGREEMENT.id)
+        return { agreement = true, school = null, schoolName = "", id = c.id, name = AGREEMENT.name, flavour = AGREEMENT.flavour,
+            effect = AGREEMENT.effect, years = AGREEMENT.years, costText = NO_COST }
     let p = byId[c.id]
     let step = (P().steps?[c.id] ?? 0) + 1
     let years = yearsFor(c.school)
     let school = D.schoolNames[c.school]
     let touches = p?.unit != null ? $"{(G?[p.unit.group] ?? []).len()} unit types" : p?.tower != null ? "every watchtower in the world" : "every province"
-    return { school = c.school, schoolName = school, id = p.id, name = p.name, flavour = p.flavour, effect = p.effect,
+    return { agreement = false, school = c.school, schoolName = school, id = p.id, name = p.name, flavour = p.flavour, effect = p.effect,
         step, cap = p.cap, cost = p.cost, costText = years <= 0 ? "no cost: the school is large enough to finish at once" : D.costText[p.cost](school, years),
         years, touches }
 }
@@ -499,16 +542,18 @@ function view() {
     let a = st.active
     return { now = turnNow(), nextOffer = nextOffer(), steps = st.steps, ledger = st.ledger,
         offer = st.offer == null ? null : { turn = st.offer.turn, cards = st.offer.cards.map(cardOf) },
-        active = a == null ? null : a.__merge({ name = byId?[a.id]?.name ?? a.id, schoolName = D.schoolNames?[a.school] ?? a.school,
+        active = a == null ? null : a.id == AGREEMENT.id
+            ? a.__merge({ agreement = true, name = AGREEMENT.name, schoolName = "", effect = AGREEMENT.effect, costText = NO_COST })
+            : a.__merge({ agreement = false, name = byId?[a.id]?.name ?? a.id, schoolName = D.schoolNames?[a.school] ?? a.school,
             effect = byId?[a.id]?.effect ?? "", costText = D.costText[a.cost](D.schoolNames?[a.school] ?? a.school, a.endTurn - turnNow()) }),
-        proposals = byId }
+        proposals = byId, agreement = AGREEMENT }
 }
 
 function upcoming() {
     let st = P()
     let out = []
     if (st.active != null)
-        out.append({ turn = st.active.endTurn, turnMax = st.active.endTurn, kind = "council", title = $"{byId?[st.active.id]?.name ?? st.active.id} completes" })
+        out.append({ turn = st.active.endTurn, turnMax = st.active.endTurn, kind = "council", title = $"{nameOf(st.active.id)} completes" })
     let n = nextOffer()
     out.append({ turn = n, turnMax = n, kind = "council", title = "The schools will propose research" })
     return out

@@ -42,6 +42,42 @@ function playerName() {
     return ::game.localFaction()?.name ?? ""
 }
 
+// Most letter bodies are composed as one run of sentences, which reads as a grey block on the scroll (user 2026-12-18:
+// "often unreadable due to formatting"). Three sentences or more become paragraphs of two, an odd one standing alone at
+// the top. A body that already has line breaks is left as written. Quoted speech is never broken up.
+function paragraphs(body) {
+    if (body.indexof("\n") != null)
+        return body
+    let cuts = []        // index of the space after each sentence
+    local quoted = false
+    let len = body.len()
+    for (local i = 0; i < len - 2; ++i) {
+        let ch = body[i]
+        if (ch == '"')
+            quoted = !quoted
+        if (quoted || body[i + 1] != ' ')
+            continue
+        let stop = ch == '"' && i > 0 ? body[i - 1] : ch
+        if (stop != '.' && stop != '!' && stop != '?')
+            continue
+        if (body[i + 2] >= 'a' && body[i + 2] <= 'z')
+            continue
+        if (stop == '.' && (i < 3 || body[i - 2] == ' ' || body[i - 3] == ' '))
+            continue     // an initial or a short form: "J. Nowak", "St. Louis"
+        cuts.append(i + 1)
+    }
+    let n = cuts.len() + 1
+    if (n < 3)
+        return body
+    local out = ""
+    local from = 0
+    for (local k = (n % 2 == 1 ? 1 : 2); k < n; k += 2) {
+        out += body.slice(from, cuts[k - 1]) + "\n\n"
+        from = cuts[k - 1] + 1
+    }
+    return out + body.slice(from)
+}
+
 // key       identity for cooldown / once, e.g. "capital:rohan"
 // picture   an eventpics name (ui/<culture>/eventpics/<picture>.tga)
 // opts      { cooldown = turns before the same key may fire again, once = true, x, y = map tile for the button,
@@ -56,7 +92,7 @@ function send(key, picture, title, body, opts = null) {
     if (typeof title == "string" && title.len() > 0)
         title = title.slice(0, 1).toupper() + title.slice(1)
     if (typeof body == "string" && body.len() > 0)
-        body = body.slice(0, 1).toupper() + body.slice(1)
+        body = paragraphs(body.slice(0, 1).toupper() + body.slice(1))
     let c = ::game.campaign()
     if (c == null || !c.isOpen)
         return false
@@ -127,4 +163,4 @@ function forget(key) {
         st.done.$rawdelete(key)
 }
 
-return { send, fired, forget, playerId, playerName, turnNow }
+return { send, paragraphs, fired, forget, playerId, playerName, turnNow }

@@ -13,6 +13,7 @@
 
 let U = require("ss63.util")
 let C = require("ss63.court")
+let K = require("ss63.evil_kin")
 
 const CW = "commonwealth"
 const FLOOR = 0.25
@@ -20,8 +21,9 @@ const GENERAL_FLOOR = 0.5
 const AI_ATTRITION = false     // player only (user, 2026-11-19); true = AI factions bleed too
 const DRY = false               // true: log only
 let RATE = { undead = 0.05, hell = 0.08, forest = 0.02 }
-let EXEMPT = { slave = true, forest = true, undead = true, hell = true }
-let LAND = { undead = "the dead lands", hell = "the burning land", forest = "the forest hordes' land" }
+let EXEMPT = K.darkSet()   // every herd, dead domain and Hell (horde split 2026-12-11), and the rebels
+EXEMPT.slave <- true
+let LAND = { undead = "the dead lands", hell = "the burning land", forest = "the beast lands" }
 
 function say(msg) {
     error($"ss63.dark_attrition: {msg}\n")
@@ -54,7 +56,7 @@ let TOLL_LEAD = [
 let TOLL_LAND = {
     undead = ["the dead lands", "the lands of the dead", "the country of the dead", "the grave lands"]
     hell = ["the burning land", "the scorched country of the Hell Host", "the ash lands", "the Hell Host's burning ground"]
-    forest = ["the forest hordes' land", "the beastfolk's woods", "the herd country", "the forests of the beasts"]
+    forest = ["the beast lands", "the lands of the beasts", "the herd country", "the beasts' country"]
 }
 let TOLL_LINE = [
     @(who, n, land) $"{who} lost {n} men in {land}"
@@ -98,10 +100,10 @@ let PRIMER_LEAD = [
 ]
 // f, u, h = the yearly toll in percent in forest, undead and hell land
 let PRIMER_RATES = [
-    @(f, u, h) $"Every year spent camped in the open there costs men: {f}% in the forest hordes' land, {u}% in the dead lands, {h}% in the burning land."
-    @(f, u, h) $"Each year in the open there costs every unit a share of its men: {f}% where the forest hordes hold the land, {u}% where the dead do, {h}% where the Hell Host does."
+    @(f, u, h) $"Every year spent camped in the open there costs men: {f}% in the beast lands, {u}% in the dead lands, {h}% in the burning land."
+    @(f, u, h) $"Each year in the open there costs every unit a share of its men: {f}% where the beasts hold the land, {u}% where the dead do, {h}% where the Hell Host does."
     @(f, u, h) $"The ground bleeds an army camped in the open: {f}% of its men a year in the beasts' woods, {u}% in the dead lands, {h}% in the burning land."
-    @(f, u, h) $"An army that ends its year in the open there loses men, {f}% in the forest hordes' land, {u}% in the dead lands and {h}% in the burning land."
+    @(f, u, h) $"An army that ends its year in the open there loses men, {f}% in the beast lands, {u}% in the dead lands and {h}% in the burning land."
 ]
 let PRIMER_SHELTER = [
     "A settlement or a fort shelters them."
@@ -128,7 +130,10 @@ function darkAt(x, y) {
     if (t == null || !t.isLand)
         return null
     let h = ::stratMap.region(t.regionId)?.faction?.name
-    return h != null && h in RATE ? h : null
+    if (h == null || !K.isDark(h))
+        return null
+    let k = K.template(h)   // a herd's land bleeds like the forest's, a dead domain's like the undead's
+    return k in RATE ? k : null
 }
 
 function busy(a) {

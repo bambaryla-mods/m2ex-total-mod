@@ -1,7 +1,7 @@
 // Expansion aid (user, 2026-11-16): AI factions get money every turn from the campaign start so they can expand
 // instead of dying early. CORE module.
 //
-//   aid per turn = 100 000 - 20 000 x settlements gained since the start (the count when the faction was first seen)
+//   aid per turn = 100 000 - 20 000 x main towns (no castles or outposts) gained since the start (the count when the faction was first seen)
 //   reaching 0 ends it for that faction for good: it never gets the cash again.
 // "Gained" is the highest count above the start the faction has ever reached, so losing a town does not raise the aid.
 // Not for the player's faction, the rebels (slave) or the hordes (undead, forest, hell): see EXCLUDED.
@@ -20,7 +20,8 @@ const BAILOUT_BELOW = -500000
 const BAILOUT_AMOUNT = 2000000
 const BAILOUT_MAX = 3
 // never aided: rebels and the horde factions (user, 2026-11-16: undead, forest beastmen, hell)
-let EXCLUDED = { slave = true, undead = true, forest = true, hell = true }
+let EXCLUDED = require("ss63.evil_kin").darkSet()   // horde split 2026-12-11: all twelve and Hell, and the rebels
+EXCLUDED.slave <- true
 
 function say(msg) {
     error($"ss63.expansion_aid: {msg}\n") // error level: the mod's cfg hides println
@@ -43,7 +44,7 @@ function aid(f) {
     let st = P()
     if (name in st.done)
         return
-    let n = f.settlementCount ?? 0
+    let n = U.towns(f)
     if (!(name in st.start))
         st.start[name] <- n
     local gained = n - st.start[name]

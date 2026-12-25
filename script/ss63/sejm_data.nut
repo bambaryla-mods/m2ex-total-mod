@@ -231,8 +231,8 @@ function pledgeLetter(region, school, left, seed) {
 return {
     // the catalogue, in window order. size = 1..3 (the deciding school's terms)
     boons = [
-        { id = "levy", title = "Levy", line = "stacks of the Sejm Levy, mustered at the town of the school that carries the vote; they serve 12 turns",
-          sizeText = @(n) n == 1 ? "1 stack of levy" : $"{n} stacks of levy" }
+        { id = "levy", title = "Sejm Muster", line = "a legion of the ruler's school, with its own generals: you pick the companies, and they serve 20 years",
+          sizeText = @(n) n == 1 ? "1 stack of up to 19 companies" : $"{n} stacks of up to 19 companies each" }
         { id = "pools", title = "Full ranks", line = "every town's recruitment queue trained at once, once per size",
           sizeText = @(n) n == 1 ? "every town's recruitment queue trained at once" : $"every town's recruitment queue trained at once, now and for the next {n - 1} year(s)" }
         { id = "build", title = "Builders' grant", line = "the first buildings in every town's queue are finished at once",
@@ -241,7 +241,7 @@ return {
           sizeText = @(n) $"+10% public order for {n * 5} years" }
         { id = "veterans", title = "Veterans' muster", line = "+3 chevrons in the largest field armies",
           sizeText = @(n) n == 1 ? "+3 chevrons in the largest field army" : $"+3 chevrons in the {n} largest field armies" }
-        { id = "generals", title = "Officers' Commissions", line = "named generals from the schools, no armies",
+        { id = "generals", title = "Officers' Commissions", line = "named generals from the schools, no armies; you pick the manor each reports to",
           sizeText = @(n) $"{n * 2} officers" }
     ]
 
@@ -264,13 +264,6 @@ return {
         { id = "masons", kind = "masons", title = "Idle masons", years = @(n) n }
         { id = "trade", kind = "trade", title = "Closed markets", years = @(n) 2 * n }
     ]
-
-    // a levy stack: captain (his bodyguard) + units. Missing unit types are skipped at runtime.
-    // TESTWUP phase 3 (2026-11-27, user: "Sejm levy now uses levy units exclusively"): one set for every school; each
-    // company (not the captain's bodyguard) is a volunteer that asks to go home after `term` turns.
-    levy = { captain = "tw_sejm_levy_patrolmen", term = 12,
-             units = ["tw_sejm_levy_infantry", "tw_sejm_levy_infantry", "tw_sejm_levy_infantry", "tw_sejm_levy_archers",
-                      "tw_sejm_levy_archers", "tw_sejm_levy_veterans", "tw_sejm_levy_veterans", "tw_sejm_levy_patrolmen"] }
 
     schoolNames = { polonus = "Polonus", britonus = "Britonus", romanus = "Romanus", burgher = "Burgher", native = "Native", crown = "the Crown" }
 

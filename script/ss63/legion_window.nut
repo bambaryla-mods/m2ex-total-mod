@@ -2,6 +2,7 @@
 // docs/superpowers/plans/2026-12-03-kings-legion.md). Data and every rule: ss63/legions.nut (CORE).
 //   Muster  one tab per stack (the king's first, then each Legatus); a grid of the 9 roles by the tiers the rank unlocks,
 //           each cell the unit card, the count and - / +; what is left per tier; the stack's room; Muster (final).
+//           The Sejm's Legion (2026-12-18) uses the same window; every one of its tabs is a Legatus's.
 //   Settle  the men going home shared between the school's cities, 10% steps; Settle.
 // Opens by itself when legions.seq() moves and a new muster / settling is waiting (the unsworn_window pattern), and from
 // the Army window's "Muster the Legion" / "Settle the Legion" buttons. Close only hides it.
@@ -23,6 +24,7 @@ const WARN = 0xFFE8A060
 const GOLD = 0xFFE8C66A
 
 let open = Watched(false)
+let covered = Watched(false)   // a letter is open: the window waits behind it (it opens by itself on the crowning turn)
 let mode = Watched("muster")
 let tab = Watched(0)
 let rev = Watched(0)
@@ -67,12 +69,13 @@ function settlingNow() {
 }
 
 function sync() {
+    try { covered.set(::ui.events.anyOpen() == true) } catch (_e) {}
     try {
         let s = LG().seq()
         if (s != lastSeq) {
             lastSeq = s
             let p = LG().pending()
-            let mk = p == null ? "" : $"{p.king}:{p.turn}"
+            let mk = p == null ? "" : $"{p?.sejm ? "sejm" : p.king}:{p.turn}"
             let st = settlingNow()
             let sk = st == null ? "" : $"{st.king}:{st.turn}"
             if (p != null && mk != lastMuster) {
@@ -147,7 +150,7 @@ function musterBody() {
         valign = ALIGN_CENTER
         gap = px(12)
         children = [
-            big($"The Legion of {p.kingName}", { color = 0xFFFFF4D0 })
+            big(RL.title(p), { color = 0xFFFFF4D0 })
             txt($"{p.line}, rank {p.rank}: {p.tpl.units} maniples in {p.tpl.stacks} {p.tpl.stacks == 1 ? "stack" : "stacks"}", { color = DIM })
             { size = [flex(), 0] }
             btn("Close", @() open.set(false))
@@ -156,7 +159,7 @@ function musterBody() {
     let tabs = []
     foreach (i, _s in p.stacks) {
         let idx = i
-        let name = i == 0 ? "The King" : $"Legatus {RL.roman(i)}"
+        let name = p?.sejm ? $"Legatus {RL.roman(i + 1)}" : i == 0 ? "The King" : $"Legatus {RL.roman(i)}"
         tabs.append(btn(i == si ? $"[ {name} ]" : name, function() {
             tab.set(idx)
             message.set("")
@@ -181,6 +184,20 @@ function musterBody() {
         lefts.append(txt($"{tier}: {l}", { size = [px(CELL_W), SIZE_TO_CONTENT], color = l > 0 ? WARN : INK }))
     }
     kids.append({ flow = FLOW_HORIZONTAL, children = lefts })
+    if (p?.sejm) {
+        let at = LG().groundOf(p)
+        let row = [txt("Gather at:", { size = [px(ROLE_W), SIZE_TO_CONTENT], color = DIM })]
+        foreach (g in LG().grounds()) {
+            let name = g.name
+            row.append(btn(g.name == at?.name ? $"[ {g.displayName} ]" : g.displayName, function() {
+                message.set(LG().setGround(name) ?? "")
+                refresh()
+            }))
+        }
+        if (row.len() == 1)
+            row.append(txt("no mustering grounds", { color = WARN }))
+        kids.append({ flow = FLOW_HORIZONTAL, valign = ALIGN_CENTER, gap = px(8), children = row })
+    }
     let why = LG().canMuster()
     kids.append({
         flow = FLOW_HORIZONTAL
@@ -194,7 +211,7 @@ function musterBody() {
                     open.set(false)
                 refresh()
             }, { enabled = why == null })
-            txt(why ?? "Muster is final: maniples left unplaced are lost. Without a muster this year, the king gets no legion.",
+            txt(why ?? ("Muster is final: maniples left unplaced are lost. Without a muster this year, " + (p?.sejm ? "the Sejm's men go home." : "the king gets no legion.")),
                 { color = why == null ? DIM : WARN })
             message.get() != "" ? txt(message.get(), { color = WARN }) : null
         ]
@@ -214,7 +231,7 @@ function settleBody() {
         valign = ALIGN_CENTER
         gap = px(12)
         children = [
-            big($"The Legion of {s.kingName} Goes Home", { color = 0xFFFFF4D0 })
+            big($"{RL.title(s)} Goes Home", { color = 0xFFFFF4D0 })
             txt($"{s.men} men to settle in the cities of their school", { color = DIM })
             { size = [flex(), 0] }
             btn("Close", @() open.set(false))
@@ -281,11 +298,11 @@ let frame = @() {
 }
 
 let root = @() {
-    watch = open
+    watch = [open, covered]
     size = [sw(100), sh(100)]
     children = [
         { behavior = Behaviors.RtPropUpdate, update = sync }
-        open.get() ? frame : null
+        open.get() && !covered.get() ? frame : null
     ]
 }
 

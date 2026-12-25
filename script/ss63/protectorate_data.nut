@@ -32,13 +32,8 @@ return {
     venice = { label = "Venetian", title = "Venetian Protectorate", res = "prot_venice", regions = ["Venice"] }
     vladimir_suzdal = { label = "Vladimir", title = "Vladimir Protectorate", res = "prot_vladimir_suzdal", regions = ["Moscow"] }
     volga_bulgharia = { label = "Volga Bulgar", title = "Volga Bulgar Protectorate", res = "prot_volga_bulgharia", regions = ["Kazan"] }
-    gondor = { label = "Gondorian", title = "Gondorian Protectorate", res = "prot_gondor", regions = ["Anorien", "South_Ithilien"] }
-    lebennin = { label = "Lebennin", title = "Lebennin Protectorate", res = "prot_lebennin", regions = ["Lossarnach"] }
-    lamedon = { label = "Lamedon", title = "Lamedon Protectorate", res = "prot_lamedon", regions = ["Anfalas"] }
-    amroth = { label = "Amrothian", title = "Amrothian Protectorate", res = "prot_amroth", regions = ["Belfalas"] }
+    eneidain = { label = "Eneidain", title = "Eneidain Protectorate", res = "prot_eneidain", regions = ["Anorien", "South_Ithilien", "Lossarnach", "Anfalas", "Belfalas", "Bree", "Tharbad"] }
     rohan = { label = "Rohirric", title = "Rohirric Protectorate", res = "prot_rohan", regions = ["Kings_Land", "Fortriu"] }
-    arthedain = { label = "Arthedain", title = "Arthedain Protectorate", res = "prot_arthedain", regions = ["Bree"] }
-    cardolan = { label = "Cardolan", title = "Cardolan Protectorate", res = "prot_cardolan", regions = ["Tharbad"] }
     eriador = { label = "Eriadorian", title = "Eriadorian Protectorate", res = "prot_eriador", regions = ["Emyn_Beraid"] }
     dale = { label = "Dalish", title = "Dalish Protectorate", res = "prot_dale", regions = ["Dale"] }
     erebor = { label = "Iron Hills", title = "Iron Hills Protectorate", res = "prot_erebor", regions = ["Iron_Hills"] }
@@ -49,10 +44,10 @@ return {
     lorien = { label = "Galadhrim", title = "Galadhrim Protectorate", res = "prot_lorien", regions = ["Celebrant"] }
     woodland = { label = "Woodland", title = "Woodland Protectorate", res = "prot_woodland", regions = ["Elven_Mirkwood"] }
     anduin = { label = "Anduin Vale", title = "Anduin Vale Protectorate", res = "prot_anduin", regions = ["Lower_Anduin_Vale"] }
-    cascadia = { label = "Cascadian", title = "Cascadian Regiments", res = "prot_cascadia", regions = ["Sitka", "Vancouver", "Celilo"] }
-    republic = { label = "Republican", title = "Republican Regiments", res = "prot_republic", regions = ["Louisville", "Detroit", "Chicago", "New_Orleans"] }
-    yrchstomp = { label = "Yrch Stomper", title = "Yrch Stomper Regiments", res = "prot_yrchstomp", regions = ["Pueblo_Bonito", "Wanuskewin", "Omaha"] }
-    ondonti_rem = { label = "Ondonti", title = "Ondonti Regiments", res = "prot_ondonti_rem", regions = ["Kurgan", "Ulytau", "Kimak", "Hildorien"] }
+    lindon = { label = "Lindon", title = "Lindon Protectorate", res = "prot_lindon", regions = [] }
+    alpenluin = { label = "Altishar-Luin", title = "Altishar-Luin Protectorate", res = "prot_alpenluin", regions = [] }
+    numeriil = { label = "Numeriilic", title = "Numeriilic Protectorate", res = "prot_numeriil", regions = [] }
+    sudmerigo = { label = "Sudmerigan", title = "Sudmerigan Protectorate", res = "prot_sudmerigo", regions = [] }
     bohemia = { label = "Bohemian", title = "Bohemian Protectorate", res = "prot_bohemia", regions = ["Prague"] }
     austria = { label = "Austrian", title = "Austrian Protectorate", res = "prot_austria", regions = ["Vienna"] }
     bavaria = { label = "Bavarian", title = "Bavarian Protectorate", res = "prot_bavaria", regions = ["Munich"] }
@@ -104,15 +99,15 @@ return {
     ["Venice"] = "venice",
     ["Moscow"] = "vladimir_suzdal",
     ["Kazan"] = "volga_bulgharia",
-    ["Anorien"] = "gondor",
-    ["South_Ithilien"] = "gondor",
-    ["Lossarnach"] = "lebennin",
-    ["Anfalas"] = "lamedon",
-    ["Belfalas"] = "amroth",
+    ["Anorien"] = "eneidain",
+    ["South_Ithilien"] = "eneidain",
+    ["Lossarnach"] = "eneidain",
+    ["Anfalas"] = "eneidain",
+    ["Belfalas"] = "eneidain",
+    ["Bree"] = "eneidain",
+    ["Tharbad"] = "eneidain",
     ["Kings_Land"] = "rohan",
     ["Fortriu"] = "rohan",
-    ["Bree"] = "arthedain",
-    ["Tharbad"] = "cardolan",
     ["Emyn_Beraid"] = "eriador",
     ["Dale"] = "dale",
     ["Iron_Hills"] = "erebor",
@@ -123,20 +118,6 @@ return {
     ["Celebrant"] = "lorien",
     ["Elven_Mirkwood"] = "woodland",
     ["Lower_Anduin_Vale"] = "anduin",
-    ["Sitka"] = "cascadia",
-    ["Vancouver"] = "cascadia",
-    ["Celilo"] = "cascadia",
-    ["Louisville"] = "republic",
-    ["Detroit"] = "republic",
-    ["Chicago"] = "republic",
-    ["New_Orleans"] = "republic",
-    ["Pueblo_Bonito"] = "yrchstomp",
-    ["Wanuskewin"] = "yrchstomp",
-    ["Omaha"] = "yrchstomp",
-    ["Kurgan"] = "ondonti_rem",
-    ["Ulytau"] = "ondonti_rem",
-    ["Kimak"] = "ondonti_rem",
-    ["Hildorien"] = "ondonti_rem",
     ["Prague"] = "bohemia",
     ["Vienna"] = "austria",
     ["Munich"] = "bavaria",

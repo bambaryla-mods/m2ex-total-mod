@@ -10,6 +10,7 @@
 //   - the deaths of great generals (career level GREAT_LEVEL+, a region title, the heir, or GREAT_WINS book wins);
 //     kings are written by reigns.nut. A death hands its record to last_wishes.onGreatDeath.
 // Rows carry a small `d` table of numbers the verdict (reigns.nut) counts: battle { w, c, l, f }, loss { cap }.
+// d.g (battle, capture; since 2026-12-25) is the label of our general there, for the book's link to him.
 // The digest of each of the player's battles is also kept in memory (not saved) for last wishes (who killed him).
 //
 // State (saved): ::persistent.annals = { seq, read, init, rows = [{ n, turn, year, kind, x, y, title, body, d }],
@@ -63,7 +64,7 @@ function add(kind, title, body, x = -1, y = -1, d = null) {
         return -1
     let st = S()
     st.seq++
-    let row = { n = st.seq, turn = c.turnNumber, year = yearNow(), kind, x = x ?? -1, y = y ?? -1, title = title ?? "", body = body ?? "" }
+    let row = { n = st.seq, turn = c.turnNumber, year = yearNow(), kind, x = x ?? -1, y = y ?? -1, title = title ?? "", body = require("ss63.letters").paragraphs(body ?? "") }
     if (d != null)
         row.d <- d
     st.rows.append(row)
@@ -134,14 +135,20 @@ function diffOwners() {
         let from = was?[p] ?? ""
         let city = cityName(s)
         local taker = ""
-        try { taker = s.character(0)?.record?.displayName ?? "" } catch (_e) {}
+        local g = ""   // his label: the book makes a link of him while he lives
+        try {
+            let rec = s.character(0)?.record
+            taker = rec?.displayName ?? ""
+            if (rec != null && taker != "")
+                g = require("ss63.labels").ensureLabel(rec)
+        } catch (_e) {}
         let who = taker != "" ? taker : $"the army of {VO.people(pl.name)}"
         let k = [city, from, "take"]
         let open = from == "" || from == pl.name ? $"{city} opened its gates to {who}."
             : VO.pick([$"{city} opened its gates to {who}.", $"{who} took {city} from {VO.people(from)}.", $"{T.cap(VO.people(from))} lost {city} to {who}."], k)
         let title = VO.pick([$"{city} Taken", $"The Taking of {city}", $"{city} Under Our Banners"], k)
         let isCap = from != "" && caps?[from] == p
-        add("capture", title, VO.sentences([T.cap(open), VO.voice(pl.name, $"{turnNow()}|{city}").take(city), isCap ? $"It was the old capital of {VO.people(from)}." : ""]), s.tileX, s.tileY, isCap ? { cap = 1, f = from } : { f = from })
+        add("capture", title, VO.sentences([T.cap(open), VO.voice(pl.name, $"{turnNow()}|{city}").take(city), isCap ? $"It was the old capital of {VO.people(from)}." : ""]), s.tileX, s.tileY, isCap ? { cap = 1, f = from, g } : { f = from, g })
         if (isCap)
             try { require("ss63.world_portrait").request("capital") } catch (_e) {}
     }
@@ -311,7 +318,7 @@ function battleRow(d) {
         extra = D.VOICE?[sch]?.field ?? ""
     }
     let title = VO.pick(d.siege ? D.SIEGE_T : D.BATTLE_T, k)(place)
-    add("battle", title, VO.sentences([open, tally, extra]), d.x, d.y, { w = won ? 1 : draw ? 0 : -1, c = crushing ? 1 : 0, l = lost, f = enemy })
+    add("battle", title, VO.sentences([open, tally, extra]), d.x, d.y, { w = won ? 1 : draw ? 0 : -1, c = crushing ? 1 : 0, l = lost, f = enemy, g = my.gens.len() > 0 ? my.gens[0][0] : "" })
 }
 
 U.onBattleEnd("annals", function(b) {

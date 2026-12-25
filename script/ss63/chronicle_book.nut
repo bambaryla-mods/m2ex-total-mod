@@ -3,8 +3,10 @@
 //   Annals  the campaign year by year (annals.nut), filters, paged two pages to a spread, [map] on placed entries
 //   Reigns  the kings with their epithets and verdicts (reigns.nut), the current reign and its mood, the elections
 //   World   the world portraits (world_portrait.nut), redrawn with map_overlays' Diplomatic tint, and the live map
+//   Wars    the wars being fought now and the dead of each side (war_ledger.nut)
 //   Oaths   last wishes open, kept and broken (last_wishes.nut)
 //   Sejm    while the Election Sejm sits: the candidates, their votes and chances, and backing one
+// Underlined names (living generals, towns we know) open the game's own scroll; the book closes for it and comes back after.
 // The book opens by itself on the Sejm page once per voting session. Text is word-wrapped here (ROBJ_TEXT does not wrap).
 
 let { sw, sh, flex } = require("daRg")
@@ -13,6 +15,7 @@ let Behaviors = require("daRg.behaviors")
 let { Watched } = require("frp")
 let ui = require("game.ui")
 let { px, makeTxt, makeBtn } = require("ss63.ui_kit")
+let K = require("ss63.scroll_links")
 let D = require("ss63.chronicle_data")
 
 const CW = "commonwealth"
@@ -47,12 +50,13 @@ local spread = 0
 local pages = []
 local reignSel = -1
 local worldSel = -1
+local warPage = 0
 local message = ""
 local frame = 0
 local seenVersion = -1
 local shownSession = -1
 let wrapCache = {}
-local tintCache = { key = null, cmds = [] }
+local tintCache = { key = null, tint = null }
 
 function bump() {
     rev.set(rev.get() + 1)
@@ -70,6 +74,33 @@ let btnTxt = makeTxt(13)
 let btn = makeBtn(btnTxt)
 function I(fn, str, color = null) {
     return fn(str, { color = color ?? INK, fontFxColor = 0x00000000 })
+}
+
+let aside = K.stepAside(function() {
+    bookOn.set(true)
+    bump()
+})
+let linkOf = { [ink] = K.makeLink(ink), [inkS] = K.makeLink(inkS), [inkL] = K.makeLink(inkL) }
+
+function toScroll(fn, id) {
+    let err = fn(id)
+    if (err != null) {
+        say(err)
+        return
+    }
+    bookOn.set(false)
+    aside.start()
+}
+
+// the same text, as a link when the general lives / the town is known
+function linked(fn, str, open, id, color = null) {
+    return linkOf[fn](str, @() toScroll(open, id), { color = color ?? INK, hover = RUBRIC, fx = false })
+}
+function man(fn, str, label, color = null) {
+    return K.general(label) != null ? linked(fn, str, K.openGeneral, label, color) : I(fn, str, color)
+}
+function town(fn, str, name, color = null) {
+    return K.townNamed(name) != null ? linked(fn, str, K.openTown, name, color) : I(fn, str, color)
 }
 
 // --- wrapping -------------------------------------------------------------------------------------------------
@@ -97,9 +128,26 @@ function wrap(text, cpl) {
     return lines
 }
 
+// a letter's paragraphs: a blank line between two of them
+function wrapBody(body) {
+    let out = []
+    local rest = body
+    while (true) {
+        let at = rest.indexof("\n")
+        let part = at == null ? rest : rest.slice(0, at)
+        if (part == "")
+            out.append(" ")
+        else
+            out.extend(wrap(part, CPL))
+        if (at == null)
+            return out
+        rest = rest.slice(at + 1)
+    }
+}
+
 function bodyLines(row) {
     if (!(row.n in wrapCache))
-        wrapCache[row.n] <- wrap(row.body, CPL)
+        wrapCache[row.n] <- wrapBody(row.body)
     return wrapCache[row.n]
 }
 
@@ -140,15 +188,19 @@ function jump(x, y) {
 }
 
 function entryView(row) {
+    let g = K.general(row?.d?.g)
+    let s = K.townAt(row.x, row.y)
     let kids = [{
         size = [flex(), SIZE_TO_CONTENT]
         flow = FLOW_HORIZONTAL
         gap = px(8)
         valign = ALIGN_CENTER
         children = [
-            I(inkS, $"{row.year} PDI", RUBRIC),
+            I(inkS, $"CF {row.year}", RUBRIC),
             I(ink, row.title.toupper(), INK),
             { size = [flex(), 0] },
+            g != null ? man(inkS, g.record.displayName ?? "our general", row.d.g, FADED) : null,
+            s != null ? town(inkS, require("ss63.annals").cityName(s), s.name, FADED) : null,
             row.x >= 0 ? btn("map", @() jump(row.x, row.y)) : null
         ]
     }]
@@ -214,7 +266,7 @@ function annalsFoot() {
         btn("Next >", function() { spread = min(lastSpread(), spread + 1); bump() }, { enabled = spread < lastSpread() }),
         btn("Last >>", function() { spread = lastSpread(); bump() }, { enabled = spread < lastSpread() }),
         { size = [flex(), 0] },
-        reign != null ? I(inkS, $"Reign of {reign.name} ({reign.y0}-)", FADED) : null
+        reign != null ? I(inkS, $"Reign of {reign.name} (CF {reign.y0}-)", FADED) : null
     ]
 }
 
@@ -275,10 +327,10 @@ function reignsBody() {
     let left = [I(inkL, "THE KINGS OF THE COMMONWEALTH", RUBRIC)]
     foreach (i, e in v.past) {
         let idx = i
-        left.append(btn($"{e.name} {e.epithet}   {e.y0}-{e.y1}   {STARS?[e.tier] ?? ""}", function() { reignSel = idx; bump() }))
+        left.append(btn($"{e.name} {e.epithet}   CF {e.y0}-{e.y1}   {STARS?[e.tier] ?? ""}", function() { reignSel = idx; bump() }))
     }
     if (v.cur != null)
-        left.append(btn($"> {v.cur.name} (reigning)   {v.cur.y0}-", function() { reignSel = -1; bump() }))
+        left.append(btn($"> {v.cur.name} (reigning)   CF {v.cur.y0}-", function() { reignSel = -1; bump() }))
     if (v.pending != null)
         left.append(btn("The Sejm is sitting: open the Election", function() { tab = "sejm"; bump() }))
     left.append({ size = [0, px(10)] })
@@ -287,14 +339,14 @@ function reignsBody() {
         left.append(I(ink, "No king has been elected yet.", FADED))
     foreach (el in v.elections) {
         let lbl = el.school != "" ? require("ss63.schools").SCHOOLS?[el.school]?.label ?? el.school : ""
-        left.append(I(ink, el.by == "vote" ? $"{el.year}  {el.name}, {el.pct}% ({lbl})" : $"{el.year}  {el.name}, by acclamation", INK))
+        left.append(I(ink, el.by == "vote" ? $"CF {el.year}  {el.name}, {el.pct}% ({lbl})" : $"CF {el.year}  {el.name}, by acclamation", INK))
     }
     let right = []
     if (reignSel >= 0 && reignSel < v.past.len()) {
         let e = v.past[reignSel]
         right.append(I(inkL, D.VERDICT_T.toupper(), RUBRIC))
         right.append(I(ink, $"{e.name}, called {e.epithet}", INK))
-        right.append(I(ink, $"{e.y0} to {e.y1} PDI ({max(1, e.y1 - e.y0)} years){e?.elected != null ? $", elected with {e.elected.pct}%" : ""}", FADED))
+        right.append(I(ink, $"CF {e.y0} to {e.y1} ({max(1, e.y1 - e.y0)} years){e?.elected != null ? $", elected with {e.elected.pct}%" : ""}", FADED))
         right.append({ size = [0, px(8)] })
         right.extend(partLines(e))
         right.append({ size = [0, px(8)] })
@@ -310,7 +362,7 @@ function reignsBody() {
     }
     else if (v.cur != null) {
         right.append(I(inkL, "THE REIGN NOW", RUBRIC))
-        right.append(I(ink, $"{v.cur.name}, since {v.cur.y0} PDI", INK))
+        right.append({ flow = FLOW_HORIZONTAL, children = [man(ink, v.cur.name, v.cur.label), I(ink, $", since CF {v.cur.y0}", INK)] })
         if (v.pending != null)
             right.append(I(ink, "The throne is empty: the Sejm is choosing a king.", BAD))
         let m = v.mood
@@ -352,27 +404,11 @@ function mapSize() {
     return [w, w * mo.MAP_TILES_H / mo.MAP_TILES_W]
 }
 
-function canvases(cmds, size) {
-    let out = []
-    local cur = []
-    local col = null
-    local fill = null
-    foreach (c in cmds) {
-        if (cur.len() >= 100000) {
-            out.append({ rendObj = ROBJ_VECTOR_CANVAS, size, lineWidth = 0, commands = cur })
-            cur = [[VECTOR_WIDTH, 0]]
-            if (col != null)
-                cur.extend([col, fill])
-        }
-        if (c[0] == VECTOR_COLOR)
-            col = c
-        else if (c[0] == VECTOR_FILL_COLOR)
-            fill = c
-        cur.append(c)
-    }
-    if (cur.len() > 0)
-        out.append({ rendObj = ROBJ_VECTOR_CANVAS, size, lineWidth = 0, commands = cur })
-    return out
+local worldZoom = null       // the page's own zoom (map_zoom.nut), made with the first World page
+function zoomOf(mo) {
+    if (worldZoom == null)
+        worldZoom = require("ss63.map_zoom").make({ tilesW = mo.MAP_TILES_W, tilesH = mo.MAP_TILES_H, sea = mo.SEA_FILL, bg = mo.mapBg, lines = mo.mapLines })
+    return worldZoom
 }
 
 function worldBody() {
@@ -401,7 +437,7 @@ function worldBody() {
                 return pp.col[pp.owner[i] - 33]
             }
         }
-        tintCache = { key, cmds = mo.tintWith(fn) }
+        tintCache = { key, tint = mo.tintOf(fn) }
     }
     // legend and summary
     let counts = {}
@@ -456,13 +492,13 @@ function worldBody() {
         })
     }
     let mine = counts?[me] ?? 0
-    local summary = $"{year} PDI. {VO.short(me)} holds {mine} provinces"
+    local summary = $"CF {year}. {VO.short(me)} holds {mine} provinces"
     if (war.len() > 0)
         summary += "; at war with " + ", ".join(war)
     if (ally.len() > 0)
         summary += "; allied with " + ", ".join(ally)
     summary += "."
-    let label = live ? "The world now" : $"The world in {p.year} ({p.why == "decade" ? "every ten years" : p.why == "crown" ? "a coronation" : p.why == "capital" ? "an old capital taken" : "the Chronicle begins"})"
+    let label = live ? "The world now" : $"The world in CF {p.year} ({p.why == "decade" ? "every ten years" : p.why == "crown" ? "a coronation" : p.why == "capital" ? "an old capital taken" : "the Chronicle begins"})"
     let changed = !live && p.n != WP.provinces().len()
     return {
         size = flex()
@@ -483,19 +519,90 @@ function worldBody() {
                     btn("Now", function() { worldSel = -1; bump() }, { enabled = worldSel >= 0 })
                 ]
             },
-            changed ? I(ink, "The map has changed since this portrait was drawn.", BAD) : {
-                size
-                rendObj = ROBJ_SOLID
-                color = mo.SEA_FILL
-                children = [{ rendObj = ROBJ_IMAGE, image = mo.mapBg, size }].extend(canvases(tintCache.cmds, size)).append({ rendObj = ROBJ_IMAGE, image = mo.mapLines, size })
-            },
+            changed ? I(ink, "The map has changed since this portrait was drawn.", BAD) : zoomOf(mo).element(size, tintCache.tint),
             I(ink, summary, INK),
-            { size = [flex(), SIZE_TO_CONTENT], flow = FLOW_HORIZONTAL, gap = px(12), children = keys }
+            // two rows: twelve names in one ran over the edge of the book
+            { size = [flex(), SIZE_TO_CONTENT], flow = FLOW_HORIZONTAL, gap = px(12), halign = ALIGN_CENTER, children = keys.slice(0, min(6, keys.len())) },
+            { size = [flex(), SIZE_TO_CONTENT], flow = FLOW_HORIZONTAL, gap = px(12), halign = ALIGN_CENTER, children = keys.slice(min(6, keys.len())) }
         ]
     }
 }
 
+// --- wars -------------------------------------------------------------------------------------------------------
+// the left page our own wars, the right page everybody else's; both turn together
+let WARS_A_PAGE = max(5, (PAGE_H - px(110)) / px(24))
+local warPages = 1
+function warRow(r) {
+    let VO = require("ss63.letters_voice")
+    let A = require("ss63.annals")
+    let wide = PAGE_W - PAD      // the two pages and the line between them take a little more than the book has
+    let half = (wide - px(200)) / 2
+    let name = @(n) n == CW ? "The Commonwealth" : VO.short(n)
+    return {
+        size = [wide, px(20)]
+        flow = FLOW_HORIZONTAL
+        children = [
+            { size = [half, SIZE_TO_CONTENT], clipChildren = true, children = I(ink, name(r.a), INK) },
+            I(ink, A.thousands(r.da), RUBRIC).__update({ size = [px(90), SIZE_TO_CONTENT], halign = ALIGN_RIGHT }),
+            I(ink, "-", FADED).__update({ size = [px(20), SIZE_TO_CONTENT], halign = ALIGN_CENTER }),
+            I(ink, A.thousands(r.db), RUBRIC).__update({ size = [px(90), SIZE_TO_CONTENT] }),
+            { size = [half, SIZE_TO_CONTENT], clipChildren = true, halign = ALIGN_RIGHT, children = I(ink, name(r.b), INK) }
+        ]
+    }
+}
+
+function warList(title, rows, empty) {
+    let kids = [I(inkL, title, RUBRIC)]
+    if (rows.len() == 0)
+        kids.append(I(ink, empty, FADED))
+    let at = warPage * WARS_A_PAGE
+    if (at < rows.len())
+        foreach (r in rows.slice(at, min(rows.len(), at + WARS_A_PAGE)))
+            kids.append(warRow(r))
+    return { size = [PAGE_W, flex()], flow = FLOW_VERTICAL, gap = px(4), clipChildren = true, children = kids }
+}
+
+function warsBody() {
+    let v = require("ss63.war_ledger").view()
+    warPages = max(1, (max(v.ours.len(), v.others.len()) + WARS_A_PAGE - 1) / WARS_A_PAGE)
+    warPage = min(warPage, warPages - 1)
+    return {
+        size = flex()
+        flow = FLOW_VERTICAL
+        gap = px(8)
+        children = [
+            {
+                size = flex()
+                flow = FLOW_HORIZONTAL
+                gap = PAD
+                children = [
+                    warList("OUR WARS", v.ours, "We are at peace with the whole world."),
+                    { size = [px(1), flex()], rendObj = ROBJ_SOLID, color = GOLD },
+                    warList("THE WARS OF THE WORLD", v.others, "No blood has been counted in other wars yet.")
+                ]
+            },
+            I(inkS, $"The dead of every battle since CF {v.since}, each side's beside its name. A war that ends leaves the ledger.", FADED)
+        ]
+    }
+}
+
+function warsFoot() {
+    if (warPages < 2)
+        return []
+    return [
+        btn("< Prev", function() { warPage = max(0, warPage - 1); bump() }, { enabled = warPage > 0 }),
+        I(inkS, $"page {warPage + 1} of {warPages}", FADED),
+        btn("Next >", function() { warPage = min(warPages - 1, warPage + 1); bump() }, { enabled = warPage + 1 < warPages })
+    ]
+}
+
 // --- oaths ------------------------------------------------------------------------------------------------------
+// the town of a wish that names one (take: that town; hold: the first town of the region)
+function wishTown(w) {
+    let s = w.kind == "take" ? K.townNamed(w.target) : w.kind == "hold" ? K.townAt(w.x, w.y) : null
+    return s == null ? null : town(ink, require("ss63.annals").cityName(s), s.name, FADED)
+}
+
 function oathsBody() {
     let W = require("ss63.last_wishes")
     let v = W.view()
@@ -511,10 +618,11 @@ function oathsBody() {
             valign = ALIGN_CENTER
             children = [
                 I(ink, "OPEN", RUBRIC).__update({ size = [px(70), SIZE_TO_CONTENT] }),
-                I(ink, $"{w.name} ({w.year})", INK).__update({ size = [px(420), SIZE_TO_CONTENT] }),
+                I(ink, $"{w.name} (CF {w.year})", INK).__update({ size = [px(420), SIZE_TO_CONTENT] }),
                 I(ink, "\"" + W.clauseOf(w) + "\"", INK),
                 { size = [flex(), 0] },
                 I(ink, $"{max(0, w.due - v.turn)} years left", FADED),
+                wishTown(ww),
                 ww.x >= 0 ? btn("map", @() jump(ww.x, ww.y)) : null
             ]
         })
@@ -527,7 +635,7 @@ function oathsBody() {
             gap = px(10)
             children = [
                 I(ink, w.result == "kept" ? "KEPT" : "BROKEN", w.result == "kept" ? GOOD : BAD).__update({ size = [px(70), SIZE_TO_CONTENT] }),
-                I(ink, $"{w.name} ({w.year})", INK).__update({ size = [px(420), SIZE_TO_CONTENT] }),
+                I(ink, $"{w.name} (CF {w.year})", INK).__update({ size = [px(420), SIZE_TO_CONTENT] }),
                 I(ink, "\"" + W.clauseOf(w) + "\"", FADED)
             ]
         })
@@ -552,8 +660,14 @@ function sejmBody() {
         maxV = max(maxV, c.votes)
     let BAR = px(300)
     let rows = [
-        I(inkXL, $"THE ELECTION SEJM OF {(::game.campaign()?.year ?? 0).tointeger()} PDI", RUBRIC),
-        I(ink, $"Session {min(p.session, D.SESSIONS)} of {D.SESSIONS}. Regent: {regent == null ? "?" : $"{regent.displayFirstName ?? ""} {regent.displayLastName ?? ""}"}. {v.voted} provinces have voted.", INK),
+        I(inkXL, $"THE ELECTION SEJM OF CF {(::game.campaign()?.year ?? 0).tointeger()}", RUBRIC),
+        {
+            flow = FLOW_HORIZONTAL
+            children = [
+                I(ink, $"Session {min(p.session, D.SESSIONS)} of {D.SESSIONS}. {v.voted} provinces have voted. Regent: ", INK),
+                man(ink, regent == null ? "?" : $"{regent.displayFirstName ?? ""} {regent.displayLastName ?? ""}", p.regent)
+            ]
+        },
         { size = [0, px(8)] }
     ]
     foreach (x in v.cands) {
@@ -570,7 +684,7 @@ function sejmBody() {
                     size = [px(520), SIZE_TO_CONTENT]
                     flow = FLOW_VERTICAL
                     children = [
-                        I(ink, $"{c.name}, {c.age}", INK),
+                        man(ink, $"{c.name}, {c.age}", c.label),
                         I(inkS, c.origin, FADED)
                     ]
                 },
@@ -606,7 +720,7 @@ function sejmBody() {
             children = [
                 I(ink, "Crowning in:", INK),
                 btn("<", @() pick(seats[(i + seats.len() - 1) % seats.len()].name), { enabled = seats.len() > 1 }),
-                I(inkL, at.shown + (at.capital ? " (capital)" : ""), RUBRIC).__update({ size = [px(320), SIZE_TO_CONTENT], halign = ALIGN_CENTER }),
+                { size = [px(320), SIZE_TO_CONTENT], halign = ALIGN_CENTER, children = town(inkL, at.shown + (at.capital ? " (capital)" : ""), at.name, RUBRIC) },
                 btn(">", @() pick(seats[(i + 1) % seats.len()].name), { enabled = seats.len() > 1 }),
                 btn("Selected town", function() {
                     local s = null
@@ -655,6 +769,10 @@ function bookBody() {
             body = reignsBody()
         else if (tab == "world")
             body = worldBody()
+        else if (tab == "wars") {
+            body = warsBody()
+            foot = warsFoot()
+        }
         else if (tab == "oaths")
             body = oathsBody()
         else
@@ -664,7 +782,7 @@ function bookBody() {
         say($"draw failed: {e}")
         body = I(ink, $"Error: {e}", BAD)
     }
-    let tabs = [tabBtn("annals", "Annals"), tabBtn("reigns", "Reigns"), tabBtn("world", "World"), tabBtn("oaths", "Oaths")]
+    let tabs = [tabBtn("annals", "Annals"), tabBtn("reigns", "Reigns"), tabBtn("world", "World"), tabBtn("wars", "Wars"), tabBtn("oaths", "Oaths")]
     if (sejm.get())
         tabs.append(tabBtn("sejm", "Election Sejm"))
     return {
@@ -706,11 +824,14 @@ let bookFrame = @() {
 }
 
 function openBook(which = "annals") {
+    aside.stop()
     tab = which
     message = ""
     pages = paginate()
     spread = lastSpread()
     worldSel = -1
+    warPage = 0
+    worldZoom?.reset()
     reignSel = -1
     try { require("ss63.map_overlays").mapOn.set(false) } catch (_e) {}
     bookOn.set(true)
@@ -726,6 +847,7 @@ function sync() {
         if (!show)
             bookOn.set(false)
     }
+    aside.tick(show && !bookOn.get())
     if (!show || ++frame % 30 != 0)
         return {}
     try {
@@ -760,7 +882,8 @@ function sync() {
 
 ::events.on("unloadCampaign", function(...) {
     wrapCache.clear()
-    tintCache = { key = null, cmds = [] }
+    tintCache = { key = null, tint = null }
+    aside.stop()
     bookOn.set(false)
     shownSession = -1
     seenVersion = -1
@@ -781,7 +904,7 @@ function launcher() {
             else
                 openBook(sejm.get() ? "sejm" : "annals")
         }
-        onHover = @(on) ui.hud.tooltip(on ? "The Chronicle: the annals of the campaign, the kings and their verdicts, the world as it stood, last wishes" : "")
+        onHover = @(on) ui.hud.tooltip(on ? "The Chronicle: the annals of the campaign, the kings and their verdicts, the world as it stood, the wars and their dead, last wishes" : "")
         rendObj = ROBJ_BOX
         fillColor = bookOn.get() ? 0xE0503C1C : (state.get() & S_HOVER) ? 0xE02C2014 : 0xC01C140E
         borderColor = sejm.get() ? 0xFFE8C66A : bookOn.get() ? 0xFFE8C66A : GOLD

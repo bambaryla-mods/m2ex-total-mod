@@ -23,8 +23,8 @@
 // The engine's own worldToScreen is not used per vertex: it answers null for anything off screen, and a polygon
 // needs its off-screen corners too.
 //
-// Layer: the base HD UI's `underlay` slot (script/ui/lib.nut), UNDER the HUD and the native scrolls. Without that
-// slot it falls back to this module's overlay layer, which draws over the HUD.
+// Layer: M2EX's ::uiTools "under" layer (script/ui/tools.nut, via map_tint_under.nut), UNDER the HUD and the native
+// scrolls. Without it (an older M2EX build) it falls back to this module's overlay layer, which draws over the HUD.
 //
 // What is shown and whether: map_overlays.nut's tintOn / tintMode (the "On map" button and the mode buttons).
 //   stats()   numbers of the last frame, for dev probes
@@ -828,15 +828,24 @@ let layer = {
     children = [canvas, labelLayer, hoverStrip]
 }
 
-// the base HD UI's under-the-HUD slot, when the installed script/ui has it
-local underlay = null
+// M2EX's under-the-HUD layer for script tools (script/ui/tools.nut, `layer = "under"`, since the 2026-12-11 build):
+// ui/tools.nut draws ss63.map_tint_under, which shows whatever underSlot holds. main.nut keeps tools.overlay in its
+// overlay root, so the registration is noticed.
+let underSlot = Watched(null)
+local underReady = false
 try {
-    underlay = require("ui.lib")?.underlay
+    if (require("ui.tools")?.under != null) {
+        if (::getroottable()?.uiTools == null)
+            ::uiTools <- {}
+        ::uiTools.ss63_map_tint <- { module = "ss63.map_tint_under", ctl = underSlot, layer = "under" }
+        underReady = true
+    }
 }
-catch (_e) {
+catch (e) {
+    error($"ss63.map_tint: no under layer, drawing over the HUD: {e}\n")
 }
 
-let fallbackOn = Watched(false)   // no underlay slot: the layer goes into this module's own (over-the-HUD) root
+let fallbackOn = Watched(false)   // no under layer: the layer goes into this module's own (over-the-HUD) root
 
 function setActive(v) {
     if (v == active)
@@ -856,8 +865,8 @@ function setActive(v) {
         }
     }
     active = v
-    if (underlay != null)
-        underlay.set(v ? layer : null)
+    if (underReady)
+        underSlot.set(v ? layer : null)
     else
         fallbackOn.set(v)
 }

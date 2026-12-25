@@ -40,7 +40,7 @@ return {
     SPIKE_BIG = 0.08
 
     // --- ruins --------------------------------------------------------------------------------------------------
-    RAZERS = { undead = true, forest = true, hell = true }
+    RAZERS = require("ss63.evil_kin").darkSet()   // horde split 2026-12-11: all twelve and Hell
     RAZE_FLEE = 0.7                        // share of the people above the floor who flee a razing (the rest die)
     KEEP_CHAINS = { hinterland_roads = true, hinterland_castle_roads = true, port = true, castle_port = true }
     PREFIX = "Ruins of "

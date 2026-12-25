@@ -16,13 +16,13 @@ let Spawn = require("ss63.spawn")
 let Court = require("ss63.court")   // not C: C() is the campaign here
 let { abs, max, min } = require("math")
 
-const BEASTS = "forest"
+let K = require("ss63.evil_kin")
 const REBELS = "slave"
 const INCURSION_EVERY = 50
 const INC_MIN = 10
 const INC_MAX = 15
-// path mouths (game tiles, y from the south) of the 4 corridors through the northern forest belt (map 1674x887)
-const PATHS = [[924, 897], [1079, 907], [1201, 902], [1348, 909]]
+// path mouths (game tiles, y from the south) of the 4 corridors through the northern forest belt (map 2355x1610)
+const PATHS = [[1611, 1591], [1711, 1564], [1921, 1554], [2086, 1602]]
 const INC_GENERAL = "Chieftain Bodyguard"
 const INC_POOL = [["Gor Herd", 4], ["Gor Shieldbearers", 4], ["Minotaurs", 3]]
 
@@ -90,18 +90,22 @@ function placeAmbushes() {
     // FACTION::army_swap_faction, 2026-11-25); handing over the army alone left an undead/beastmen general leading a
     // rebel army, and his ambush asserted 'attacking character faction differs from attacking army faction'. The two
     // factions are at war with everyone (forest_war), and pinAmbushes holds the stacks at their own turn start.
-    let spawners = { beastmen = C().factionByName(BEASTS), undead = C().factionByName("undead") }
+    // horde split 2026-12-11: the land decides - the stack belongs to the living faction of its kind nearest to it
     let idx = rnd(SETS.len())
     st.set = idx
     local placed = 0
     foreach (i, a in SETS[idx]) {
-        let f = spawners?[a.kind]
+        let f = K.holderAt(a.x, a.y, a.kind == "undead" ? "dead" : "beast")
         if (f == null) {
             say($"ambush {i}: no {a.kind} faction in this campaign")
             continue
         }
         let label = $"ss63_ambush_{idx}_{i}"
-        let army = spawnStack(f, a.x, a.y, a.units, label, a.kind == "undead" ? "Wight" : "Wargor", 1)
+        // on the steppe Pit Lords stand in for the Minotaurs (2026-12-13); the Bestigors stay, they lead the stack
+        let prov = ::stratMap.region(::stratMap.tile(a.x, a.y)?.regionId ?? -1)?.name
+        let BT = require("ss63.beast_terrain")
+        let units = a.units.map(@(u) u == "Minotaurs" ? BT.remap(u, prov) : u)
+        let army = spawnStack(f, a.x, a.y, K.translate(f.name, units), label, K.leaderName(f.name, false), 1)
         if (army == null) {
             say($"ambush {i} ({a.kind}) found no tile near {a.x},{a.y}")
             continue
@@ -192,18 +196,20 @@ function incursion(force = false) {
     let every = incursionEvery()
     if (!force && (turn < every || turn - st.lastIncursion < every))
         return
-    let f = C().factionByName(BEASTS)
-    if (f == null)
+    if (K.alive("beast").len() == 0)
         return
     st.lastIncursion = turn
     local hosts = 0
     foreach (i, p in PATHS) {
+        let f = K.holderAt(p[0], p[1], "beast")   // horde split: the herd nearest to this path mouth
+        if (f == null)
+            continue
         let n = INC_MIN + rnd(INC_MAX - INC_MIN + 1)
         let units = [INC_GENERAL]
         for (local k = 1; k < n; ++k)
             units.append(weighted(INC_POOL))
         let label = $"ss63_incursion_{turn}_{i}"
-        let army = spawnStack(f, p[0], p[1], units, label, "Doombull", 2)
+        let army = spawnStack(f, p[0], p[1], K.translate(f.name, units), label, K.leaderName(f.name, true), 2)
         if (army != null) {
             st.hunters.append({ label, mode = "city" })
             hosts++
@@ -226,7 +232,9 @@ function atWar(a, b) {
 }
 
 // factions whose hosts are never given orders: the AI leads them (undead turtle, user 2026-12-06)
-let UNSCRIPTED = { undead = true }
+let UNSCRIPTED = {}   // + every dead faction (horde split 2026-12-11), filled below
+foreach (d in K.members("dead"))
+    UNSCRIPTED[d] <- true
 
 // mode "city": the nearest enemy city; "any": the nearest enemy city or field army; "player" (border invasions,
 // invasions.nut 2026-12-06): the nearest city or field army of the local player only.
@@ -253,8 +261,11 @@ function targetsOf(own, mode, cache) {
             let f = C().factionByOrder(fi)
             if (f == null || f.name == own.name || !atWar(own, f)) continue
             if (only != null && f.name != only) continue
-            for (local ai = 0; ai < f.armyCount; ++ai)
-                armies.append([f.army(ai), f.name])
+            for (local ai = 0; ai < f.armyCount; ++ai) {
+                let a = f.army(ai)
+                if (a != null && !a.isNavy && a.transportingNavy == null)   // nobody marches at a ship
+                    armies.append([a, f.name])
+            }
         }
     }
     let out = { cities, armies }
@@ -285,6 +296,65 @@ function nearestTarget(own, army, mode, cache = null) {
     return best
 }
 
+// Send an army at a nearestTarget() result. Two engine traps, both seen 2026-12-25 (assert "fought over a distance of
+// more than one tile"): an army that cannot get all the way opens its battle from where it stands, tiles apart. So
+//   - attack and siege orders only when it gets there this turn, else it just walks. A tenth of its points is kept in
+//     hand: the promised cost is a little low (132 and 134 of 140 ended one tile short);
+//   - one battle at a time, assaults included. The first battle's scroll stops the others before they set off, so they
+//     wait in `queue` and are ordered when that battle is over, if it is still their turn. again() then finds the
+//     target anew: the old one may be dead or gone.
+local attacking = false
+let queue = []   // [{ faction, ch, army, again }]
+
+function orderTo(ch, army, t, again) {
+    let goal = t.kind == "army" ? t.army : t.settlement
+    let d = ch.movementDigest(::Enum.PathSearchType.avoidZoc, 1)
+    let way = t.kind == "army" ? d?.armies.findvalue(@(r) r.army?.index == goal.index)
+        : d?.settlements.findvalue(@(r) r.settlement?.index == goal.index)
+    if (way == null || way.moveCost > d.movePoints * 0.9) {
+        ch.moveTo(goal.tileX, goal.tileY)
+        return
+    }
+    local battle = t.kind == "army"
+    if (!battle)
+        try { battle = army.canAssault(t.settlement) } catch (e) {}
+    if (battle && attacking) {
+        queue.append({ faction = army.faction.name, ch, army, again })
+        return
+    }
+    if (t.kind == "army" ? army.attackArmy(t.army) == 0 : !army.besiegeSettlement(t.settlement, battle))
+        ch.moveTo(goal.tileX, goal.tileY)
+    else if (battle)
+        attacking = true
+}
+
+// false = the last battle is still being resolved, ask again next tick (util.whenSafe)
+function nextAttack() {
+    attacking = false
+    while (queue.len() > 0 && !attacking) {
+        let q = queue[0]
+        let ours = q.army.valid && q.ch.valid && C().currentFaction?.name == q.faction
+        let t = ours ? q.again() : null
+        if (t != null && (U.battlePending(q.army) || (t.kind == "army" && U.battlePending(t.army))))
+            return false
+        queue.remove(0)
+        if (t != null)
+            orderTo(q.ch, q.army, t, q.again)
+    }
+    return true
+}
+U.onBattleEnd("marches", @(_b) U.whenSafe("marches", nextAttack))
+::events.on("PreBattleWithdrawal", @(...) U.whenSafe("marches", nextAttack))
+::events.on("unloadCampaign", function(...) {
+    attacking = false
+    queue.clear()
+})
+
+// a registered hunter or a pinned ambush: other modules leave it alone
+function isScripted(label) {
+    return (label ?? "") != "" && (S().ambush.indexof(label) != null || S().hunters.findvalue(@(h) h.label == label) != null)
+}
+
 function hunt(factionName) {
     let st = S()
     let own = C().factionByName(factionName)
@@ -303,23 +373,23 @@ function hunt(factionName) {
         let army = ch.army ?? ch.bodyguard?.army
         if (army == null || !army.valid)
             continue
+        // a hunter that took a town (or sits in a fort) is its garrison: the AI leads it until it is back in the field.
+        // (2026-12-16; not what froze the Gnawing Swarm's turn that day, see garrison_guard.nut)
+        let home = army.inSettlement() ?? army.inFort()
+        if (home != null) {
+            error($"ss63 marches: {factionName} {h.label} left alone, garrison at {army.tileX},{army.tileY}\n")
+            continue
+        }
         let t = nearestTarget(own, army, h.mode, cache)
         if (t == null)
             continue
         try {
-            if (t.kind == "army") {
-                if (army.attackArmy(t.army) == 0)
-                    ch.moveTo(t.army.tileX, t.army.tileY)
-                orders++
-            }
-            else {
-                let s = t.settlement
-                local assault = false
-                try { assault = army.canAssault(s) } catch (e) {}
-                if (!army.besiegeSettlement(s, assault))
-                    ch.moveTo(s.tileX, s.tileY)
-                orders++
-            }
+            // logged before the order goes out, so a turn that sticks shows the last one given
+            let goal = t.kind == "army" ? t.army : t.settlement
+            error($"ss63 marches: {factionName} {h.label} at {army.tileX},{army.tileY} -> {t.kind} {goal.tileX},{goal.tileY}\n")
+            let mode = h.mode
+            orderTo(ch, army, t, @() nearestTarget(own, army, mode))
+            orders++
         } catch (e) {
             error($"ss63 marches: order failed for {h.label}: {e}\n")
         }
@@ -372,19 +442,22 @@ U.onMapReady("marches", function() {
     let n = e?.faction?.name
     if (n == REBELS)
         safe("pinAmbushes", pinAmbushes)
-    else if (n == BEASTS) {
+    else if (K.isBeast(n)) {
         safe("pinAmbushes", pinAmbushes)   // a stack the hand-over missed still stays put
-        safe("incursion", incursion)
-        safe("hunt", @() hunt(BEASTS))
+        if (n == K.firstAlive("beast"))   // once a round: on the turn of the first living herd
+            safe("incursion", incursion)
+        safe("hunt", @() hunt(n))
     }
-    else if (n == "undead") {
+    else if (K.isDead(n)) {
         safe("pinAmbushes", pinAmbushes)
-        safe("hunt", @() hunt("undead"))
+        safe("hunt", @() hunt(n))
     }
     else if (n == "hell")
         safe("hunt", @() hunt("hell"))   // the bands out of Hell Portals (lairs.nut)
 })
 ::events.on("PreFactionTurnStart", function(e) {
+    attacking = false
+    queue.clear()
     if (e?.faction?.name == REBELS)
         safe("pinAmbushes", pinAmbushes)
 })
@@ -397,4 +470,4 @@ function letterSamples() {
     return out
 }
 
-return { addHunter, hunterLabels, addAmbush, release, incursion, incursionEvery, placeAmbushes, hunt, nearestTarget, incursionLetter, letterSamples }
+return { addHunter, hunterLabels, addAmbush, release, incursion, incursionEvery, placeAmbushes, hunt, nearestTarget, orderTo, isScripted, incursionLetter, letterSamples }

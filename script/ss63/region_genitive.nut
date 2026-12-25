@@ -49,6 +49,89 @@ return {
     "Malwa" : "Malwy"
     "Irtysh" : "Irtyszu"
     "Baraba" : "Baraby"
+    "Halogaland" : "Halogalandu"  // towns-2026-12-18
+    "Norrland" : "Norrlandu"  // towns-2026-12-18
+    "Lapland" : "Laponii"  // towns-2026-12-18
+    "Bjarmia" : "Biarmii"  // towns-2026-12-18
+    "Komi" : "Komi"  // towns-2026-12-18
+    "Yugra" : "Jugry"  // towns-2026-12-18
+    "Yamal" : "Jamału"  // towns-2026-12-18
+    "Hy-Brasil" : "Hy-Brasilu"  // towns-2026-12-18
+    "Najd" : "Nadżdu"  // split-3-2026-12-24
+    "Belomorie" : "Białomorza"  // split-3-2026-12-24
+    "Inupiat Land" : "Ziemi Inupiatów"  // split-na-2026-12-24
+    "Yupik Land" : "Ziemi Jupików"  // split-na-2026-12-24
+    "Tanana" : "Tanany"  // split-na-2026-12-24
+    "Klondike" : "Klondike"  // split-na-2026-12-24
+    "Mackenzie" : "Mackenzie"  // split-na-2026-12-24
+    "Kitikmeot" : "Kitikmeotu"  // split-na-2026-12-24
+    "Netsilik" : "Netsiliku"  // split-na-2026-12-24
+    "Keewatin" : "Keewatinu"  // split-na-2026-12-24
+    "Missinipi" : "Missinipi"  // split-na-2026-12-24
+    "Nunavik" : "Nunaviku"  // split-na-2026-12-24
+    "Nenets Land" : "Ziemi Nieńców"  // split-2026-12-24
+    "Yugorsky" : "Półwyspu Jugorskiego"  // split-2026-12-24
+    "Taz" : "Tazu"  // split-2026-12-24
+    "Pur" : "Puru"  // split-2026-12-24
+    "Taymyr" : "Tajmyru"  // split-2026-12-24
+    "Putorana" : "Putorany"  // split-2026-12-24
+    "Iset" : "Isetu"  // split-2026-12-24
+    "Torgai" : "Torgaju"  // split-2026-12-24
+    "Sary-Arka" : "Sary-Arki"  // split-2026-12-24
+    "Betpak-Dala" : "Betpak-Dali"  // split-2026-12-24
+    "Kulunda" : "Kulundy"  // split-2026-12-24
+    "Ustyurt" : "Ustiurtu"  // split-2026-12-24
+    "Kyzylkum" : "Kyzył-Kumu"  // split-2026-12-24
+    "Tafilalt" : "Tafilaltu"  // split-2026-12-24
+    "Mzab" : "Mzabu"  // split-2026-12-24
+    "Djerid" : "Dżeridu"  // split-2026-12-24
+    "Fezzan" : "Fezzanu"  // split-2026-12-24
+    "Libyan Desert" : "Pustyni Libijskiej"  // split-2026-12-24
+    "Thebaid" : "Tebaidy"  // split-2026-12-24
+    "Nubia" : "Nubii"  // split-2026-12-24
+    "Jalisco" : "Jalisco"  // world-2026-12-17
+    "Nuevo Leon" : "Nowego Leonu"  // world-2026-12-17
+    "Yucatan" : "Jukatanu"  // world-2026-12-17
+    "Peten" : "Petenu"  // world-2026-12-17
+    "Honduras" : "Hondurasu"  // world-2026-12-17
+    "Nicaragua" : "Nikaragui"  // world-2026-12-17
+    "Darien" : "Darienu"  // world-2026-12-17
+    "Tairona" : "Tairony"  // world-2026-12-17
+    "Coquivacoa" : "Coquivacoi"  // world-2026-12-17
+    "Paria" : "Parii"  // world-2026-12-17
+    "Quitu" : "Quitu"  // world-2026-12-17
+    "Orinoco" : "Orinoka"  // world-2026-12-17
+    "Rio Negro" : "Rio Negro"  // world-2026-12-17
+    "Caqueta" : "Caquety"  // world-2026-12-17
+    "Maynas" : "Maynasu"  // world-2026-12-17
+    "Solimoes" : "Solimoes"  // world-2026-12-17
+    "Tapajos" : "Tapajosu"  // world-2026-12-17
+    "Xingu" : "Xingu"  // world-2026-12-17
+    "Grao-Para" : "Grao-Para"  // world-2026-12-17
+    "Mato Grosso" : "Mato Grosso"  // world-2026-12-17
+    "Moxos" : "Moxos"  // world-2026-12-17
+    "Chinchaysuyu" : "Chinchaysuyu"  // world-2026-12-17
+    "Cuzco" : "Cuzco"  // world-2026-12-17
+    "Collasuyu" : "Collasuyu"  // world-2026-12-17
+    "Chiquitania" : "Chiquitanii"  // world-2026-12-17
+    "Atacama" : "Atakamy"  // world-2026-12-17
+    "Tucuman" : "Tucumanu"  // world-2026-12-17
+    "Bahia" : "Bahii"  // world-2026-12-17
+    "Minas" : "Minas"  // world-2026-12-17
+    "Guanabara" : "Guanabary"  // world-2026-12-17
+    "Goias" : "Goiasu"  // world-2026-12-17
+    "Guayra" : "Guayry"  // world-2026-12-17
+    "Rio Grande" : "Rio Grande"  // world-2026-12-17
+    "Paraguay" : "Paragwaju"  // world-2026-12-17
+    "Gran Chaco" : "Gran Chaco"  // world-2026-12-17
+    "Rio de la Plata" : "La Platy"  // world-2026-12-17
+    "Banda Oriental" : "Banda Oriental"  // world-2026-12-17
+    "Cuyo" : "Cuyo"  // world-2026-12-17
+    "Chile" : "Chile"  // world-2026-12-17
+    "Araucania" : "Araukanii"  // world-2026-12-17
+    "Pampas" : "Pampy"  // world-2026-12-17
+    "Patagonia" : "Patagonii"  // world-2026-12-17
+    "Tierra del Fuego" : "Ziemi Ognistej"  // world-2026-12-17
     "Mangazeya" : "Mangazei"  // sib-2026-12-04
     "Narym" : "Narymu"  // sib-2026-12-04
     "Yenisei" : "Jeniseju"  // sib-2026-12-04

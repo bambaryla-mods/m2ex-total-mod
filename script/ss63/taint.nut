@@ -18,10 +18,11 @@ let M = require("ss63.missions")
 let D = require("ss63.taint_data")
 let Spawn = require("ss63.spawn")
 let C = require("ss63.court")
+let K = require("ss63.evil_kin")
 let { max, min } = require("math")
 
 const CW = "commonwealth"
-let DARK = { undead = true, hell = true, forest = true }
+let DARK = K.darkSet()   // every herd and dead domain (horde split 2026-12-11) and Hell
 
 function say(msg) {
     error($"ss63.taint: {msg}\n")
@@ -340,9 +341,12 @@ function nearestHeld(x, y, names) {
 
 // which faction sends a host to this town, by its dark faith
 function senderFor(s, d) {
-    if (d.kind == "wild")
-        return aliveFaction("forest") ?? nearestHeld(s.tileX, s.tileY, ["undead", "hell"])?.f
-    return nearestHeld(s.tileX, s.tileY, ["undead", "hell"])?.f ?? aliveFaction("forest")
+    // horde split 2026-12-11: the land decides - the herd / dead domain nearest to the town sends it
+    let near = nearestHeld(s.tileX, s.tileY, K.members("dead").extend(["hell"]))?.f
+    // Hell when it is the nearest; else the dead whose land this is (holderAt: in Europe not the nearest, 2026-12-14)
+    let dark = K.isDead(near) ? K.holderAt(s.tileX, s.tileY, "dead") : near
+    let beast = K.holderAt(s.tileX, s.tileY, "beast")
+    return d.kind == "wild" ? (beast ?? dark) : (dark ?? beast)
 }
 
 // a tile `range` out from the town towards (tx, ty); woodland preferred for the herds
@@ -370,19 +374,20 @@ function spawnHost(f, x, y, n, pool, leader, label, extra = null) {
     let o = { label, exp = 1, radius = 4 }
     foreach (k, v in (extra ?? {}))
         o[k] <- v
-    let army = Spawn.spawnNear(f, x, y, leader, o)
+    // pools name the old forest / undead units: re-cast into the sender's own roster (horde split; Hell is unchanged)
+    let army = Spawn.spawnNear(f, x, y, K.translate(f.name, [leader])[0], o)
     if (army == null)
         return null
     let units = []
     for (local i = 1; i < n; ++i)
         units.append(weighted(pool))
-    Spawn.fill(army, units, 1)
+    Spawn.fill(army, K.translate(f.name, units), 1)
     return army
 }
 
 function raiseHost(s, d, f) {
-    let k = f.name
-    let target = nearestHeld(s.tileX, s.tileY, [k])?.s
+    let k = K.template(f.name)   // the host tables are kept per kind: forest / undead / hell
+    let target = nearestHeld(s.tileX, s.tileY, [f.name])?.s
     let spot = hostSpot(s, target?.tileX ?? s.tileX, target?.tileY ?? (s.tileY + 6), D.HOST_RANGE[k], k == "forest")
     let size = D.HOST_SIZE[k]
     let n = size[0] + rnd(size[1] - size[0] + 1)
@@ -404,13 +409,13 @@ function raiseHost(s, d, f) {
     S().lastHost[s.name] <- turn
     S().hosts++
     let m = M.start("host", { key = s.name, span = D.HOST_DUE[k], target = { settlement = s.name, label, x = army.tileX, y = army.tileY },
-        data = { faction = k, faith = d.kind, units = army.unitCount } })
+        data = { faction = k, sender = f.name, faith = d.kind, units = army.unitCount } })
     let t = M.textOf(m)
     try {
         let lt = hostLetter(k, shown(s), army.unitCount, m.span, t?.penalty, C.seedOf($"host:{label}", turn, army.tileX, army.tileY))
         require("ss63.letters").send($"host:{label}", "horde_nearby", lt.title, lt.body, { urgent = true, x = army.tileX, y = army.tileY, annal = "dark" })
     } catch (_e) {}
-    say($"HOST {label}: {k}, {army.unitCount} units at {army.tileX},{army.tileY} for {s.name} ({(d.share * 100).tointeger()}% dark)")
+    say($"HOST {label}: {f.name}, {army.unitCount} units at {army.tileX},{army.tileY} for {s.name} ({(d.share * 100).tointeger()}% dark)")
     try { require("ss63.hunters").introduce() } catch (_e) {}
     return m
 }
@@ -426,7 +431,7 @@ function hostRoll(force = null) {
     let pool = []
     for (local i = 0; i < cw.settlementCount; ++i) {
         let s = cw.settlement(i)
-        if (s == null)
+        if (s == null || require("ss63.outposts").isOpen(s))
             continue
         let d = darkOf(s)
         let w = D.HOST_WEIGHT[tierOf(d.share)]
@@ -453,6 +458,8 @@ function omen() {
     let pool = []
     for (local i = 0; i < cw.settlementCount; ++i) {
         let s = cw.settlement(i)
+        if (require("ss63.outposts").isOpen(s))
+            continue
         let d = darkOf(s)
         if (tierOf(d.share) > 0)
             pool.append([[s, d], tierOf(d.share)])
@@ -570,8 +577,11 @@ function summary() {
     let cw = U.factionNamed(CW)
     let tiers = [0, 0, 0, 0]
     if (cw != null)
-        for (local i = 0; i < cw.settlementCount; ++i)
-            tiers[tierOf(darkOf(cw.settlement(i)).share)]++
+        for (local i = 0; i < cw.settlementCount; ++i) {
+            let s = cw.settlement(i)
+            if (!require("ss63.outposts").isOpen(s))
+                tiers[tierOf(darkOf(s).share)]++
+        }
     local hosts = 0
     foreach (x in M.view().open)
         if (x.m.kind == "host")

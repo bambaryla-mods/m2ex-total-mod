@@ -26,14 +26,14 @@ function T(name, fn) {
 }
 
 function run() {
-    T("king_keeps_named_model", @() GM.modelFor(true, false, "Polonus") == "")
+    T("king_keeps_named_model", @() GM.modelFor(true, false, "Polonus") == GM.DEFAULT_MODEL)
     T("heir_is_kanclerz", @() GM.modelFor(false, true, "Romanus") == "d3_venger_captain")
     T("polonus", @() GM.modelFor(false, false, "Polonus") == "d3_rotmistr")
     T("burgensis", @() GM.modelFor(false, false, "Burgensis") == "d3_king_euro")
     T("romanus", @() GM.modelFor(false, false, "Romanus") == "d3_roman_captain")
     T("britonus", @() GM.modelFor(false, false, "Britonus") == "d3_adv_dismounted_feudal_knights")
-    T("unsworn_default", @() GM.modelFor(false, false, null) == "")
-    T("native_default", @() GM.modelFor(false, false, "Nativus") == "")
+    T("unsworn_default", @() GM.modelFor(false, false, null) == GM.DEFAULT_MODEL)
+    T("native_default", @() GM.modelFor(false, false, "Nativus") == GM.DEFAULT_MODEL)
     T("hospitaller_line", @() GM.modelFor(false, false, "Britonus", "hospitaller") == "gen_hospitaller")
     T("teutonic_line", @() GM.modelFor(false, false, "Burgensis", "teutonic") == "gen_teutonic")
     T("other_line_school", @() GM.modelFor(false, false, "Britonus", "montesa") == "d3_adv_dismounted_feudal_knights")
@@ -53,7 +53,7 @@ function run() {
         let has = rec.battleModel ?? ""
         if (has != want)
             bad.append($"{rec.fullName}: {has} != {want}")
-        else if (want != "")
+        else
             error($"GENMOD   {rec.fullName} ({schoolOf(rec)}, leader {rec.isLeader()}, heir {rec.isHeir()}) -> {want}\n")
     }
     T("live_models_applied", @() bad.len() == 0 ? true : ", ".join(bad))

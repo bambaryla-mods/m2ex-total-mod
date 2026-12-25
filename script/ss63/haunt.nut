@@ -8,16 +8,22 @@
 // The Hunters' Order offers "Lay the dead to rest" for a haunted Commonwealth province: hold it with a general's army
 // for 3/4/5 turns and beat the rising that accepting provokes. Then h = 0 and the evil faith there drops to a quarter.
 //
-// State (saved): ::persistent.haunt = { prov -> { h, x, y, t, lastRise } }
+// State (saved): ::persistent.haunt = { prov -> { h, x, y, t, lastRise, orcs, elves } }
+//   orcs / elves = true once they lost a battle to the dead there: their fallen rise with the rest (2026-12-13; optional)
 
 let U = require("ss63.util")
 let M = require("ss63.missions")
 let D = require("ss63.taint_data")
 let T = require("ss63.taint")
+let K = require("ss63.evil_kin")
+let R = require("ss63.risen_kin")
+let Spawn = require("ss63.spawn")
 let { max, min } = require("math")
 
 const CW = "commonwealth"
-let SAFE = { undead = true, hell = true }   // holders the haunting does not trouble
+let SAFE = { hell = true }   // holders the haunting does not trouble: Hell and every dead domain (horde split 2026-12-11)
+foreach (n in K.members("dead"))
+    SAFE[n] <- true
 
 function say(msg) {
     error($"ss63.haunt: {msg}\n")
@@ -47,15 +53,15 @@ function haunt(prov, steps, x, y) {
 }
 
 U.onBattleEnd("haunt", function(b) {
-    let und = U.factionNamed("undead")
-    if (und == null)
+    let doms = K.alive("dead")
+    if (doms.len() == 0)
         return
     local won = false
     local dead = 0
     for (local s = 0; s < b.sideCount; ++s) {
         let side = b.side(s)
         let ss = ::battle.sideStrength(s)
-        if (side?.result == 2 && side.hasFaction(und.id))
+        if (side?.result == 2 && doms.filter(@(f) side.hasFaction(f.id)).len() > 0)
             won = true
         else if (side?.result != 2)
             dead += max(0, (ss?.deployed ?? 0) - (ss?.remaining ?? 0))
@@ -66,7 +72,10 @@ U.onBattleEnd("haunt", function(b) {
     let reg = t == null ? null : ::stratMap.region(t.regionId)
     if (reg == null || reg.isSea || reg.settlement == null)
         return
-    haunt(reg.name, dead >= D.HAUNT_BIG ? 2 : 1, b.strategyX, b.strategyY)
+    let e = haunt(reg.name, dead >= D.HAUNT_BIG ? 2 : 1, b.strategyX, b.strategyY)
+    foreach (kin, n in R.sidesOf(b))
+        if (n > 0)
+            e[kin] <- true
 })
 
 // faith pressure for taint.prePass
@@ -86,12 +95,15 @@ function sources() {
 // a band of the dead at the site; returns the army or null
 function rise(prov, units, label) {
     let e = S()?[prov]
-    let und = T.aliveFaction("undead")
+    let und = e == null ? null : K.holderAt(e.x, e.y, "dead")   // the land decides: the nearest dead domain
     if (e == null || und == null)
         return null
-    let army = T.spawnHost(und, e.x, e.y, units, D.HOST_POOL.undead, "Undead Skeleton Warriors", label)
+    let kin = R.unitsFor(units, e)
+    let army = T.spawnHost(und, e.x, e.y, units - kin.len(), D.HOST_POOL.undead, "Undead Skeleton Warriors", label)
     if (army == null)
         say($"no room for a rising in {prov}")
+    else
+        Spawn.fill(army, kin, 1)
     return army
 }
 
@@ -159,8 +171,11 @@ M.kind("lay_rest", {
     }
     reward = function(m) {
         let e = S()?[m.target.prov]
-        if (e != null)
+        if (e != null) {
             e.h = 0
+            foreach (kin, _k in R.KIN)
+                e[kin] <- false
+        }
         let reg = ::stratMap.findRegion(m.target.prov)
         if (reg?.settlement?.owner?.name == CW)
             T.cleanse(reg.settlement, "dead", D.LAY_KEEP)

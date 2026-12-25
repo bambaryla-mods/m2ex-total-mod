@@ -3,6 +3,8 @@
 // legions.nut (the game side) and legion_window.nut (the windows) build on it.
 //
 //   template(rank)            { units, stacks, Militia, Professional, Elite } for a realm rank 0-37
+//   sejmTemplate(rank, size)  the Sejm's Legion: size full stacks, the tiers in the same shares as template(rank)
+//   title(x) / whose(x)       "The Sejm's Legion" | "The Legion of <King>", and the same inside a sentence (x = pending, legion or settling)
 //   unitType(line, tier, role) the EDU type name "<Line> <Tier> Legion <Role>" (line = the school trait, e.g. "Polonus")
 //   isLegionType(name)        true for the 108 legion types only
 //   roman(n), maniple(king, legatus, n)   "Legio <King> Maniple IV" / "Legio <King> Maniple <Legatus> II"
@@ -48,6 +50,24 @@ function template(rank) {
         elite = units - militia
     let stacks = (units + STACK - 1) / STACK
     return { units, stacks, Militia = militia, Professional = units - militia - elite, Elite = elite }
+}
+
+// the Sejm Muster (user 2026-12-18): size 1-3 stacks of 19, the tiers in the King's Legion shares of the rank
+function sejmTemplate(rank, size) {
+    let k = template(rank)
+    let stacks = size < 1 ? 1 : (size > 3 ? 3 : size)
+    let units = STACK * stacks
+    let elite = roundPos(units * k.Elite / k.units.tofloat())
+    let militia = roundPos(units * k.Militia / k.units.tofloat())
+    return { units, stacks, Militia = militia, Professional = units - militia - elite, Elite = elite }
+}
+
+function whose(x) {
+    return x?.sejm ? "the Sejm's legion" : $"the legion of {x.kingName}"
+}
+
+function title(x) {
+    return x?.sejm ? "The Sejm's Legion" : $"The Legion of {x.kingName}"
 }
 
 function unitType(line, tier, role) {
@@ -150,5 +170,5 @@ function pendingExpired(ownTurn, starts) {
     return ownTurn ? starts >= 1 : starts >= 2
 }
 
-return { LINES, TIERS, ROLES, LOOKS, STACK, template, unitType, isLegionType, roman, maniple, lookOf, battle, shares, verdict, pendingExpired,
+return { LINES, TIERS, ROLES, LOOKS, STACK, template, sejmTemplate, title, whose, unitType, isLegionType, roman, maniple, lookOf, battle, shares, verdict, pendingExpired,
     pickSurname }

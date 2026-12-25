@@ -230,9 +230,7 @@ return {
     "Foggia_Province" : { settlement = "Foggia", legion = "Campania", hidden = "gondor" }
     "Kholmogory_Province" : { settlement = "Kholmogory", legion = "Moscovia", hidden = "thorns" }
     "Korela_Province" : { settlement = "Korela", legion = "Fennia", hidden = "thorns" }
-    "Linz_Province" : { settlement = "Linz", legion = "Noricum", hidden = "goblins" }
     "Lodz_Province" : { settlement = "Lodz", legion = "Polonia", hidden = "commonwealth" }
-    "Mainz_Province" : { settlement = "Mainz", legion = "Germania", hidden = "goblins" }
     "Malatya_Province" : { settlement = "Malatya", legion = "Cappadocia", hidden = "eriador" }
     "Mayo_Province" : { settlement = "Mayo", legion = "Hibernia" }
     "Messina_Province" : { settlement = "Messina", legion = "Sicilia", hidden = "gondor" }
@@ -394,7 +392,6 @@ return {
     "Yukon_Province" : { settlement = "Yukon", legion = "Sarmatia", hidden = "undead" }
     "Unalakleet_Province" : { settlement = "Unalakleet", legion = "Sarmatia", hidden = "undead" }
     "Kodiak_Province" : { settlement = "Kodiak", legion = "Sarmatia", hidden = "undead" }
-    "Cubanacan_Province" : { settlement = "Cubanacan", legion = "Persia", hidden = "tanarukk" }
     "Somnath_Province" : { settlement = "Somnath", legion = "Persia", hidden = "tanarukk" }
     "Surat_Province" : { settlement = "Surat", legion = "Persia", hidden = "tanarukk" }
     "Sopara_Province" : { settlement = "Sopara", legion = "Persia", hidden = "tanarukk" }
@@ -496,11 +493,6 @@ return {
     "Attawapiskat_Province" : { settlement = "Attawapiskat", legion = "Sarmatia", hidden = "undead" }
     "Pickle_Lake_Province" : { settlement = "Pickle_Lake", legion = "Sarmatia", hidden = "undead" }
     "Radisson_Province" : { settlement = "Radisson", legion = "Sarmatia", hidden = "undead" }
-    "Havana_Province" : { settlement = "Havana", legion = "Persia", hidden = "tanarukk" }
-    "Santiago_de_Cuba_Province" : { settlement = "Santiago_de_Cuba", legion = "Persia", hidden = "tanarukk" }
-    "San_Juan_Province" : { settlement = "San_Juan", legion = "Persia", hidden = "tanarukk" }
-    "Camaguey_Province" : { settlement = "Camaguey", legion = "Persia", hidden = "tanarukk" }
-    "Nassau_Province" : { settlement = "Nassau", legion = "Persia", hidden = "tanarukk" }
     "Adorn_Province" : { settlement = "Adorn", legion = "Persia", hidden = "tanarukk" }
     "Amon_Eithel_Province" : { settlement = "Amon_Eithel", legion = "Persia", hidden = "tanarukk" }
     "Amrun_Province" : { settlement = "Amrun", legion = "Persia", hidden = "tanarukk" }
@@ -782,39 +774,342 @@ return {
     "Karashahr_Province" : { settlement = "Karashahr", legion = "Transoxiana", hidden = "tanarukk" }
     "Cherchen_Province" : { settlement = "Cherchen", legion = "Transoxiana", hidden = "tanarukk" }
     "Ondontian_Folly_Province" : { settlement = "Ondontian_Folly", legion = "Transoxiana", hidden = "tanarukk" }
+    "Tenochtitlan_Province" : { settlement = "Tenochtitlan", legion = "Transoxiana", hidden = "tanarukk" }
+    "Tzintzuntzan_Province" : { settlement = "Tzintzuntzan", legion = "Transoxiana", hidden = "tanarukk" }
+    "Zaachila_Province" : { settlement = "Zaachila", legion = "Transoxiana", hidden = "tanarukk" }
+    "Tonallan_Province" : { settlement = "Tonallan", legion = "Transoxiana", hidden = "tanarukk" }
+    "Chicomoztoc_Province" : { settlement = "Chicomoztoc", legion = "Transoxiana", hidden = "tanarukk" }
+    "Guadiana_Province" : { settlement = "Guadiana", legion = "Transoxiana", hidden = "tanarukk" }
+    "Monterrey_Province" : { settlement = "Monterrey", legion = "Transoxiana", hidden = "tanarukk" }
+    "Coahuila_Province" : { settlement = "Coahuila", legion = "Transoxiana", hidden = "tanarukk" }
+    "Tamuin_Province" : { settlement = "Tamuin", legion = "Transoxiana", hidden = "tanarukk" }
+    "Tho_Province" : { settlement = "Tho", legion = "Transoxiana", hidden = "tanarukk" }
+    "Chetumal_Province" : { settlement = "Chetumal", legion = "Transoxiana", hidden = "tanarukk" }
+    "Champoton_Province" : { settlement = "Champoton", legion = "Transoxiana", hidden = "tanarukk" }
+    "Tikal_Province" : { settlement = "Tikal", legion = "Transoxiana", hidden = "tanarukk" }
+    "Iximche_Province" : { settlement = "Iximche", legion = "Transoxiana", hidden = "tanarukk" }
+    "Chiapan_Province" : { settlement = "Chiapan", legion = "Transoxiana", hidden = "tanarukk" }
+    "Copan_Province" : { settlement = "Copan", legion = "Transoxiana", hidden = "tanarukk" }
+    "Comayagua_Province" : { settlement = "Comayagua", legion = "Transoxiana", hidden = "tanarukk" }
+    "Mosquitia_Province" : { settlement = "Mosquitia", legion = "Transoxiana", hidden = "tanarukk" }
+    "Nagarando_Province" : { settlement = "Nagarando", legion = "Transoxiana", hidden = "tanarukk" }
+    "Guarco_Province" : { settlement = "Guarco", legion = "Transoxiana", hidden = "tanarukk" }
+    "Veragua_Province" : { settlement = "Veragua", legion = "Transoxiana", hidden = "tanarukk" }
+    "Panama_Province" : { settlement = "Panama", legion = "Transoxiana", hidden = "tanarukk" }
+    "Tairona_Province" : { settlement = "Tairona", legion = "Transoxiana", hidden = "tanarukk" }
+    "Zenu_Province" : { settlement = "Zenu", legion = "Transoxiana", hidden = "tanarukk" }
+    "Antioquia_Province" : { settlement = "Antioquia", legion = "Transoxiana", hidden = "tanarukk" }
+    "Bacata_Province" : { settlement = "Bacata", legion = "Transoxiana", hidden = "tanarukk" }
+    "Hunza_Province" : { settlement = "Hunza", legion = "Transoxiana", hidden = "tanarukk" }
+    "Popayan_Province" : { settlement = "Popayan", legion = "Transoxiana", hidden = "tanarukk" }
+    "Maracaibo_Province" : { settlement = "Maracaibo", legion = "Transoxiana", hidden = "tanarukk" }
+    "Coro_Province" : { settlement = "Coro", legion = "Transoxiana", hidden = "tanarukk" }
+    "Timotes_Province" : { settlement = "Timotes", legion = "Transoxiana", hidden = "tanarukk" }
+    "Caracas_Province" : { settlement = "Caracas", legion = "Transoxiana", hidden = "tanarukk" }
+    "Cumana_Province" : { settlement = "Cumana", legion = "Transoxiana", hidden = "tanarukk" }
+    "Apure_Province" : { settlement = "Apure", legion = "Transoxiana", hidden = "tanarukk" }
+    "Quito_Province" : { settlement = "Quito", legion = "Transoxiana", hidden = "tanarukk" }
+    "Tomebamba_Province" : { settlement = "Tomebamba", legion = "Transoxiana", hidden = "tanarukk" }
+    "Tumbes_Province" : { settlement = "Tumbes", legion = "Transoxiana", hidden = "tanarukk" }
+    "Angostura_Province" : { settlement = "Angostura", legion = "Sarmatia", hidden = "undead" }
+    "Atures_Province" : { settlement = "Atures", legion = "Sarmatia", hidden = "undead" }
+    "Guaviare_Province" : { settlement = "Guaviare", legion = "Sarmatia", hidden = "undead" }
+    "Essequibo_Province" : { settlement = "Essequibo", legion = "Sarmatia", hidden = "undead" }
+    "Surinen_Province" : { settlement = "Surinen", legion = "Sarmatia", hidden = "undead" }
+    "Cayenne_Province" : { settlement = "Cayenne", legion = "Sarmatia", hidden = "undead" }
+    "Pacaraima_Province" : { settlement = "Pacaraima", legion = "Sarmatia", hidden = "undead" }
+    "Manaos_Province" : { settlement = "Manaos", legion = "Sarmatia", hidden = "undead" }
+    "Mariua_Province" : { settlement = "Mariua", legion = "Sarmatia", hidden = "undead" }
+    "Rio_Branco_Province" : { settlement = "Rio_Branco", legion = "Sarmatia", hidden = "undead" }
+    "Marabitanas_Province" : { settlement = "Marabitanas", legion = "Sarmatia", hidden = "undead" }
+    "Florencia_Province" : { settlement = "Florencia", legion = "Sarmatia", hidden = "undead" }
+    "Vaupes_Province" : { settlement = "Vaupes", legion = "Sarmatia", hidden = "undead" }
+    "Putumayo_Province" : { settlement = "Putumayo", legion = "Sarmatia", hidden = "undead" }
+    "Maynas_Province" : { settlement = "Maynas", legion = "Sarmatia", hidden = "undead" }
+    "Canelos_Province" : { settlement = "Canelos", legion = "Sarmatia", hidden = "undead" }
+    "Moyobamba_Province" : { settlement = "Moyobamba", legion = "Sarmatia", hidden = "undead" }
+    "Ucayali_Province" : { settlement = "Ucayali", legion = "Sarmatia", hidden = "undead" }
+    "Jurua_Province" : { settlement = "Jurua", legion = "Sarmatia", hidden = "undead" }
+    "Manu_Province" : { settlement = "Manu", legion = "Sarmatia", hidden = "undead" }
+    "Tefe_Province" : { settlement = "Tefe", legion = "Sarmatia", hidden = "undead" }
+    "Yurimaguas_Province" : { settlement = "Yurimaguas", legion = "Sarmatia", hidden = "undead" }
+    "Tapaua_Province" : { settlement = "Tapaua", legion = "Sarmatia", hidden = "undead" }
+    "Aripuana_Province" : { settlement = "Aripuana", legion = "Sarmatia", hidden = "undead" }
+    "Jamari_Province" : { settlement = "Jamari", legion = "Sarmatia", hidden = "undead" }
+    "Aquiri_Province" : { settlement = "Aquiri", legion = "Sarmatia", hidden = "undead" }
+    "Tapajos_Province" : { settlement = "Tapajos", legion = "Sarmatia", hidden = "undead" }
+    "Munduruku_Province" : { settlement = "Munduruku", legion = "Sarmatia", hidden = "undead" }
+    "Trombetas_Province" : { settlement = "Trombetas", legion = "Sarmatia", hidden = "undead" }
+    "Altamira_Province" : { settlement = "Altamira", legion = "Sarmatia", hidden = "undead" }
+    "Kayapo_Province" : { settlement = "Kayapo", legion = "Sarmatia", hidden = "undead" }
+    "Cachimbo_Province" : { settlement = "Cachimbo", legion = "Sarmatia", hidden = "undead" }
+    "Mairi_Province" : { settlement = "Mairi", legion = "Sarmatia", hidden = "undead" }
+    "Macapa_Province" : { settlement = "Macapa", legion = "Sarmatia", hidden = "undead" }
+    "Maraba_Province" : { settlement = "Maraba", legion = "Sarmatia", hidden = "undead" }
+    "Upaon_Province" : { settlement = "Upaon", legion = "Sarmatia", hidden = "undead" }
+    "Pastos_Bons_Province" : { settlement = "Pastos_Bons", legion = "Sarmatia", hidden = "undead" }
+    "Piaui_Province" : { settlement = "Piaui", legion = "Sarmatia", hidden = "undead" }
+    "Cuiaba_Province" : { settlement = "Cuiaba", legion = "Sarmatia", hidden = "undead" }
+    "Kuhikugu_Province" : { settlement = "Kuhikugu", legion = "Sarmatia", hidden = "undead" }
+    "Juruena_Province" : { settlement = "Juruena", legion = "Sarmatia", hidden = "undead" }
+    "Pareci_Province" : { settlement = "Pareci", legion = "Sarmatia", hidden = "undead" }
+    "Moxos_Province" : { settlement = "Moxos", legion = "Sarmatia", hidden = "undead" }
+    "Mamore_Province" : { settlement = "Mamore", legion = "Sarmatia", hidden = "undead" }
+    "Chan_Chan_Province" : { settlement = "Chan_Chan", legion = "Transoxiana", hidden = "tanarukk" }
+    "Cajamarca_Province" : { settlement = "Cajamarca", legion = "Transoxiana", hidden = "tanarukk" }
+    "Huanuco_Province" : { settlement = "Huanuco", legion = "Transoxiana", hidden = "tanarukk" }
+    "Pachacamac_Province" : { settlement = "Pachacamac", legion = "Transoxiana", hidden = "tanarukk" }
+    "Huamanga_Province" : { settlement = "Huamanga", legion = "Transoxiana", hidden = "tanarukk" }
+    "Nazca_Province" : { settlement = "Nazca", legion = "Transoxiana", hidden = "tanarukk" }
+    "Cuzco_Province" : { settlement = "Cuzco", legion = "Transoxiana", hidden = "tanarukk" }
+    "Arequipa_Province" : { settlement = "Arequipa", legion = "Transoxiana", hidden = "tanarukk" }
+    "Tiwanaku_Province" : { settlement = "Tiwanaku", legion = "Transoxiana", hidden = "tanarukk" }
+    "Oruro_Province" : { settlement = "Oruro", legion = "Transoxiana", hidden = "tanarukk" }
+    "Chuquisaca_Province" : { settlement = "Chuquisaca", legion = "Transoxiana", hidden = "tanarukk" }
+    "Potosi_Province" : { settlement = "Potosi", legion = "Transoxiana", hidden = "tanarukk" }
+    "Samaipata_Province" : { settlement = "Samaipata", legion = "Sarmatia", hidden = "undead" }
+    "Chiquitos_Province" : { settlement = "Chiquitos", legion = "Sarmatia", hidden = "undead" }
+    "Xarayes_Province" : { settlement = "Xarayes", legion = "Sarmatia", hidden = "undead" }
+    "Arica_Province" : { settlement = "Arica", legion = "Transoxiana", hidden = "tanarukk" }
+    "Atacama_Province" : { settlement = "Atacama", legion = "Transoxiana", hidden = "tanarukk" }
+    "Copiapo_Province" : { settlement = "Copiapo", legion = "Transoxiana", hidden = "tanarukk" }
+    "Tucuman_Province" : { settlement = "Tucuman", legion = "Transoxiana", hidden = "tanarukk" }
+    "Salta_Province" : { settlement = "Salta", legion = "Transoxiana", hidden = "tanarukk" }
+    "Famatina_Province" : { settlement = "Famatina", legion = "Transoxiana", hidden = "tanarukk" }
+    "Kirimure_Province" : { settlement = "Kirimure", legion = "Sarmatia", hidden = "undead" }
+    "Ilheus_Province" : { settlement = "Ilheus", legion = "Sarmatia", hidden = "undead" }
+    "Pindorama_Province" : { settlement = "Pindorama", legion = "Sarmatia", hidden = "undead" }
+    "Vila_Rica_Province" : { settlement = "Vila_Rica", legion = "Sarmatia", hidden = "undead" }
+    "Tejuco_Province" : { settlement = "Tejuco", legion = "Sarmatia", hidden = "undead" }
+    "Goitaca_Province" : { settlement = "Goitaca", legion = "Sarmatia", hidden = "undead" }
+    "Guanabara_Province" : { settlement = "Guanabara", legion = "Sarmatia", hidden = "undead" }
+    "Piratininga_Province" : { settlement = "Piratininga", legion = "Sarmatia", hidden = "undead" }
+    "Olinda_Province" : { settlement = "Olinda", legion = "Sarmatia", hidden = "undead" }
+    "Potengi_Province" : { settlement = "Potengi", legion = "Sarmatia", hidden = "undead" }
+    "Mucuripe_Province" : { settlement = "Mucuripe", legion = "Sarmatia", hidden = "undead" }
+    "Opara_Province" : { settlement = "Opara", legion = "Sarmatia", hidden = "undead" }
+    "Goias_Province" : { settlement = "Goias", legion = "Sarmatia", hidden = "undead" }
+    "Natividade_Province" : { settlement = "Natividade", legion = "Sarmatia", hidden = "undead" }
+    "Araguaia_Province" : { settlement = "Araguaia", legion = "Sarmatia", hidden = "undead" }
+    "Paracatu_Province" : { settlement = "Paracatu", legion = "Sarmatia", hidden = "undead" }
+    "Guayra_Province" : { settlement = "Guayra", legion = "Sarmatia", hidden = "undead" }
+    "Tiete_Province" : { settlement = "Tiete", legion = "Sarmatia", hidden = "undead" }
+    "Curitiba_Province" : { settlement = "Curitiba", legion = "Sarmatia", hidden = "undead" }
+    "Desterro_Province" : { settlement = "Desterro", legion = "Sarmatia", hidden = "undead" }
+    "Viamao_Province" : { settlement = "Viamao", legion = "Sarmatia", hidden = "undead" }
+    "Tape_Province" : { settlement = "Tape", legion = "Sarmatia", hidden = "undead" }
+    "Asuncion_Province" : { settlement = "Asuncion", legion = "Sarmatia", hidden = "undead" }
+    "Itatin_Province" : { settlement = "Itatin", legion = "Sarmatia", hidden = "undead" }
+    "Itapua_Province" : { settlement = "Itapua", legion = "Sarmatia", hidden = "undead" }
+    "Pilcomayo_Province" : { settlement = "Pilcomayo", legion = "Sarmatia", hidden = "undead" }
+    "Toba_Province" : { settlement = "Toba", legion = "Sarmatia", hidden = "undead" }
+    "Abipon_Province" : { settlement = "Abipon", legion = "Sarmatia", hidden = "undead" }
+    "Querandi_Province" : { settlement = "Querandi", legion = "Sarmatia", hidden = "undead" }
+    "Santa_Fe_Province" : { settlement = "Santa_Fe", legion = "Sarmatia", hidden = "undead" }
+    "Comechingon_Province" : { settlement = "Comechingon", legion = "Sarmatia", hidden = "undead" }
+    "Charrua_Province" : { settlement = "Charrua", legion = "Sarmatia", hidden = "undead" }
+    "Yapeyu_Province" : { settlement = "Yapeyu", legion = "Sarmatia", hidden = "undead" }
+    "Huentota_Province" : { settlement = "Huentota", legion = "Sarmatia", hidden = "undead" }
+    "Payun_Province" : { settlement = "Payun", legion = "Sarmatia", hidden = "undead" }
+    "Rankul_Province" : { settlement = "Rankul", legion = "Sarmatia", hidden = "undead" }
+    "Mapocho_Province" : { settlement = "Mapocho", legion = "Sarmatia", hidden = "undead" }
+    "Coquimbo_Province" : { settlement = "Coquimbo", legion = "Sarmatia", hidden = "undead" }
+    "Penco_Province" : { settlement = "Penco", legion = "Sarmatia", hidden = "undead" }
+    "Ainil_Province" : { settlement = "Ainil", legion = "Sarmatia", hidden = "undead" }
+    "Melipulli_Province" : { settlement = "Melipulli", legion = "Sarmatia", hidden = "undead" }
+    "Huecufu_Province" : { settlement = "Huecufu", legion = "Sarmatia", hidden = "undead" }
+    "Tandil_Province" : { settlement = "Tandil", legion = "Sarmatia", hidden = "undead" }
+    "Neuquen_Province" : { settlement = "Neuquen", legion = "Sarmatia", hidden = "undead" }
+    "Aonikenk_Province" : { settlement = "Aonikenk", legion = "Sarmatia", hidden = "undead" }
+    "Chonk_Province" : { settlement = "Chonk", legion = "Sarmatia", hidden = "undead" }
+    "Chubut_Province" : { settlement = "Chubut", legion = "Sarmatia", hidden = "undead" }
+    "Aysen_Province" : { settlement = "Aysen", legion = "Sarmatia", hidden = "undead" }
+    "Kaweskar_Province" : { settlement = "Kaweskar", legion = "Sarmatia", hidden = "undead" }
+    "Selknam_Province" : { settlement = "Selknam", legion = "Sarmatia", hidden = "undead" }
+    "Nidaros_Province" : { settlement = "Nidaros", legion = "Scandinavia", hidden = "laconum" }
+    "Tromso_Province" : { settlement = "Tromso", legion = "Scandinavia", hidden = "laconum" }
+    "Umea_Province" : { settlement = "Umea", legion = "Fennia", hidden = "thorns" }
+    "Froson_Province" : { settlement = "Froson", legion = "Fennia", hidden = "thorns" }
+    "Tornea_Province" : { settlement = "Tornea", legion = "Fennia", hidden = "thorns" }
+    "Kola_Province" : { settlement = "Kola", legion = "Fennia", hidden = "thorns" }
+    "Kem_Province" : { settlement = "Kem", legion = "Fennia", hidden = "thorns" }
+    "Pustozersk_Province" : { settlement = "Pustozersk", legion = "Moscovia", hidden = "thorns" }
+    "Mezen_Province" : { settlement = "Mezen", legion = "Moscovia", hidden = "thorns" }
+    "Ust_Tsilma_Province" : { settlement = "Ust_Tsilma", legion = "Moscovia", hidden = "thorns" }
+    "Cherdyn_Province" : { settlement = "Cherdyn", legion = "Moscovia", hidden = "thorns" }
+    "Ust_Sysolsk_Province" : { settlement = "Ust_Sysolsk", legion = "Moscovia", hidden = "thorns" }
+    "Berezov_Province" : { settlement = "Berezov", legion = "Transoxiana", hidden = "tanarukk" }
+    "Pelym_Province" : { settlement = "Pelym", legion = "Transoxiana", hidden = "tanarukk" }
+    "Obdorsk_Province" : { settlement = "Obdorsk", legion = "Transoxiana", hidden = "tanarukk" }
+    "Nadym_Province" : { settlement = "Nadym", legion = "Transoxiana", hidden = "tanarukk" }
+    "Surgut_Province" : { settlement = "Surgut", legion = "Transoxiana", hidden = "tanarukk" }
+    "Hy_Brasil_Province" : { settlement = "Hy_Brasil", legion = "Hibernia" }
+    "Saint_Brendan_Province" : { settlement = "Saint_Brendan", legion = "Hibernia" }
+    "Antillia_Province" : { settlement = "Antillia", legion = "Sarmatia", hidden = "undead" }
+    "Saint_Johns_Province" : { settlement = "Saint_Johns", legion = "Sarmatia", hidden = "undead" }
+    "Uleaborg_Province" : { settlement = "Uleaborg", legion = "Fennia", hidden = "thorns" }
+    "Viborg_Province" : { settlement = "Viborg", legion = "Fennia", hidden = "thorns" }
+    "Leszno_Province" : { settlement = "Leszno", legion = "Polonia", hidden = "commonwealth" }
+    "Calais_Province" : { settlement = "Calais", legion = "Belgica", hidden = "yrch" }
+    "Yar_Sale_Province" : { settlement = "Yar_Sale", legion = "Transoxiana", hidden = "tanarukk" }
+    "Seyakha_Province" : { settlement = "Seyakha", legion = "Transoxiana", hidden = "tanarukk" }
+    "Kara_Province" : { settlement = "Kara", legion = "Transoxiana", hidden = "tanarukk" }
+    "Khabarovo_Province" : { settlement = "Khabarovo", legion = "Transoxiana", hidden = "tanarukk" }
+    "Khalmer_Sede_Province" : { settlement = "Khalmer_Sede", legion = "Transoxiana", hidden = "tanarukk" }
+    "Sidorovsk_Province" : { settlement = "Sidorovsk", legion = "Transoxiana", hidden = "tanarukk" }
+    "Tolka_Province" : { settlement = "Tolka", legion = "Transoxiana", hidden = "tanarukk" }
+    "Gyda_Province" : { settlement = "Gyda", legion = "Transoxiana", hidden = "tanarukk" }
+    "Nyda_Province" : { settlement = "Nyda", legion = "Transoxiana", hidden = "tanarukk" }
+    "Tarko_Sale_Province" : { settlement = "Tarko_Sale", legion = "Transoxiana", hidden = "tanarukk" }
+    "Dudinka_Province" : { settlement = "Dudinka", legion = "Transoxiana", hidden = "tanarukk" }
+    "Karaul_Province" : { settlement = "Karaul", legion = "Transoxiana", hidden = "tanarukk" }
+    "Khantayka_Province" : { settlement = "Khantayka", legion = "Transoxiana", hidden = "tanarukk" }
+    "Igarka_Province" : { settlement = "Igarka", legion = "Transoxiana", hidden = "tanarukk" }
+    "Kureyka_Province" : { settlement = "Kureyka", legion = "Transoxiana", hidden = "tanarukk" }
+    "Tembenchi_Province" : { settlement = "Tembenchi", legion = "Transoxiana", hidden = "tanarukk" }
+    "Chelyaba_Province" : { settlement = "Chelyaba", legion = "Sarmatia", hidden = "undead" }
+    "Troitsk_Province" : { settlement = "Troitsk", legion = "Sarmatia", hidden = "undead" }
+    "Irbit_Province" : { settlement = "Irbit", legion = "Sarmatia", hidden = "undead" }
+    "Kostanay_Province" : { settlement = "Kostanay", legion = "Transoxiana", hidden = "tanarukk" }
+    "Atbasar_Province" : { settlement = "Atbasar", legion = "Transoxiana", hidden = "tanarukk" }
+    "Kokshetau_Province" : { settlement = "Kokshetau", legion = "Transoxiana", hidden = "tanarukk" }
+    "Ereymentau_Province" : { settlement = "Ereymentau", legion = "Transoxiana", hidden = "tanarukk" }
+    "Petropavl_Province" : { settlement = "Petropavl", legion = "Transoxiana", hidden = "tanarukk" }
+    "Dzhezkazgan_Province" : { settlement = "Dzhezkazgan", legion = "Transoxiana", hidden = "tanarukk" }
+    "Omsk_Province" : { settlement = "Omsk", legion = "Transoxiana", hidden = "tanarukk" }
+    "Karasuk_Province" : { settlement = "Karasuk", legion = "Transoxiana", hidden = "tanarukk" }
+    "Mangyshlak_Province" : { settlement = "Mangyshlak", legion = "Transoxiana", hidden = "tanarukk" }
+    "Beyneu_Province" : { settlement = "Beyneu", legion = "Transoxiana", hidden = "tanarukk" }
+    "Barsuki_Province" : { settlement = "Barsuki", legion = "Transoxiana", hidden = "tanarukk" }
+    "Karabau_Province" : { settlement = "Karabau", legion = "Sarmatia", hidden = "undead" }
+    "Tamdy_Province" : { settlement = "Tamdy", legion = "Transoxiana", hidden = "tanarukk" }
+    "Jend_Province" : { settlement = "Jend", legion = "Transoxiana", hidden = "tanarukk" }
+    "Sijilmasa_Province" : { settlement = "Sijilmasa", legion = "Mauretania", hidden = "norgebor" }
+    "Figuig_Province" : { settlement = "Figuig", legion = "Mauretania", hidden = "norgebor" }
+    "Timimoun_Province" : { settlement = "Timimoun", legion = "Africa", hidden = "norgebor" }
+    "Laghouat_Province" : { settlement = "Laghouat", legion = "Africa", hidden = "norgebor" }
+    "El_Golea_Province" : { settlement = "El_Golea", legion = "Africa", hidden = "norgebor" }
+    "Ouargla_Province" : { settlement = "Ouargla", legion = "Africa", hidden = "norgebor" }
+    "In_Salah_Province" : { settlement = "In_Salah", legion = "Africa", hidden = "norgebor" }
+    "Tozeur_Province" : { settlement = "Tozeur", legion = "Africa", hidden = "norgebor" }
+    "Ghadames_Province" : { settlement = "Ghadames", legion = "Africa", hidden = "norgebor" }
+    "Sabha_Province" : { settlement = "Sabha", legion = "Cyrenaica", hidden = "norgebor" }
+    "Waddan_Province" : { settlement = "Waddan", legion = "Cyrenaica", hidden = "norgebor" }
+    "Zawila_Province" : { settlement = "Zawila", legion = "Cyrenaica", hidden = "norgebor" }
+    "Zella_Province" : { settlement = "Zella", legion = "Cyrenaica", hidden = "norgebor" }
+    "Awjila_Province" : { settlement = "Awjila", legion = "Cyrenaica", hidden = "eldar" }
+    "Kufra_Province" : { settlement = "Kufra", legion = "Cyrenaica", hidden = "eldar" }
+    "Siwa_Province" : { settlement = "Siwa", legion = "Aegyptus", hidden = "eldar" }
+    "Asyut_Province" : { settlement = "Asyut", legion = "Aegyptus", hidden = "eldar" }
+    "Bahariya_Province" : { settlement = "Bahariya", legion = "Aegyptus", hidden = "eldar" }
+    "Dakhla_Province" : { settlement = "Dakhla", legion = "Aegyptus", hidden = "eldar" }
+    "Kharga_Province" : { settlement = "Kharga", legion = "Aegyptus", hidden = "eldar" }
+    "Faras_Province" : { settlement = "Faras", legion = "Aegyptus", hidden = "eldar" }
+    "Selima_Province" : { settlement = "Selima", legion = "Aegyptus", hidden = "eldar" }
+    "Saranpaul_Province" : { settlement = "Saranpaul", legion = "Transoxiana", hidden = "tanarukk" }
+    "Karsakpay_Province" : { settlement = "Karsakpay", legion = "Transoxiana", hidden = "tanarukk" }
+    "Koryakov_Province" : { settlement = "Koryakov", legion = "Transoxiana", hidden = "tanarukk" }
+    "Vazir_Province" : { settlement = "Vazir", legion = "Transoxiana", hidden = "tanarukk" }
+    "Kungrad_Province" : { settlement = "Kungrad", legion = "Transoxiana", hidden = "tanarukk" }
+    "Uzen_Province" : { settlement = "Uzen", legion = "Sarmatia", hidden = "undead" }
+    "Utqiagvik_Province" : { settlement = "Utqiagvik", legion = "Sarmatia", hidden = "undead" }
+    "Kotzebue_Province" : { settlement = "Kotzebue", legion = "Sarmatia", hidden = "undead" }
+    "Umiat_Province" : { settlement = "Umiat", legion = "Sarmatia", hidden = "undead" }
+    "Nome_Province" : { settlement = "Nome", legion = "Sarmatia", hidden = "undead" }
+    "Bethel_Province" : { settlement = "Bethel", legion = "Sarmatia", hidden = "undead" }
+    "Dillingham_Province" : { settlement = "Dillingham", legion = "Sarmatia", hidden = "undead" }
+    "McGrath_Province" : { settlement = "McGrath", legion = "Sarmatia", hidden = "undead" }
+    "Nuklukayet_Province" : { settlement = "Nuklukayet", legion = "Sarmatia", hidden = "undead" }
+    "Chena_Province" : { settlement = "Chena", legion = "Sarmatia", hidden = "undead" }
+    "Bettles_Province" : { settlement = "Bettles", legion = "Sarmatia", hidden = "undead" }
+    "Arctic_Village_Province" : { settlement = "Arctic_Village", legion = "Sarmatia", hidden = "undead" }
+    "Dawson_Province" : { settlement = "Dawson", legion = "Sarmatia", hidden = "undead" }
+    "Old_Crow_Province" : { settlement = "Old_Crow", legion = "Sarmatia", hidden = "undead" }
+    "Good_Hope_Province" : { settlement = "Good_Hope", legion = "Sarmatia", hidden = "undead" }
+    "Aklavik_Province" : { settlement = "Aklavik", legion = "Sarmatia", hidden = "undead" }
+    "Paulatuk_Province" : { settlement = "Paulatuk", legion = "Sarmatia", hidden = "undead" }
+    "Tulita_Province" : { settlement = "Tulita", legion = "Sarmatia", hidden = "undead" }
+    "Kugluktuk_Province" : { settlement = "Kugluktuk", legion = "Sarmatia", hidden = "undead" }
+    "Bathurst_Inlet_Province" : { settlement = "Bathurst_Inlet", legion = "Sarmatia", hidden = "undead" }
+    "Contwoyto_Province" : { settlement = "Contwoyto", legion = "Sarmatia", hidden = "undead" }
+    "Perry_River_Province" : { settlement = "Perry_River", legion = "Sarmatia", hidden = "undead" }
+    "Naujaat_Province" : { settlement = "Naujaat", legion = "Sarmatia", hidden = "undead" }
+    "Back_River_Province" : { settlement = "Back_River", legion = "Transoxiana", hidden = "tanarukk" }
+    "Taloyoak_Province" : { settlement = "Taloyoak", legion = "Transoxiana", hidden = "tanarukk" }
+    "Iglulik_Province" : { settlement = "Iglulik", legion = "Sarmatia", hidden = "undead" }
+    "Baker_Lake_Province" : { settlement = "Baker_Lake", legion = "Sarmatia", hidden = "undead" }
+    "Arviat_Province" : { settlement = "Arviat", legion = "Sarmatia", hidden = "undead" }
+    "Rankin_Inlet_Province" : { settlement = "Rankin_Inlet", legion = "Sarmatia", hidden = "undead" }
+    "Dubawnt_Province" : { settlement = "Dubawnt", legion = "Transoxiana", hidden = "tanarukk" }
+    "Brochet_Province" : { settlement = "Brochet", legion = "Sarmatia", hidden = "undead" }
+    "Nueltin_Province" : { settlement = "Nueltin", legion = "Sarmatia", hidden = "undead" }
+    "La_Ronge_Province" : { settlement = "La_Ronge", legion = "Transoxiana", hidden = "tanarukk" }
+    "Kuujjuaq_Province" : { settlement = "Kuujjuaq", legion = "Sarmatia", hidden = "undead" }
+    "Salluit_Province" : { settlement = "Salluit", legion = "Sarmatia", hidden = "undead" }
+    "Inukjuak_Province" : { settlement = "Inukjuak", legion = "Sarmatia", hidden = "undead" }
+    "Kangirsuk_Province" : { settlement = "Kangirsuk", legion = "Sarmatia", hidden = "undead" }
+    "Ross_River_Province" : { settlement = "Ross_River", legion = "Sarmatia", hidden = "undead" }
+    "Fort_Simpson_Province" : { settlement = "Fort_Simpson", legion = "Sarmatia", hidden = "undead" }
+    "Hay_River_Province" : { settlement = "Hay_River", legion = "Sarmatia", hidden = "undead" }
+    "Lutselke_Province" : { settlement = "Lutselke", legion = "Sarmatia", hidden = "undead" }
+    "Fond_du_Lac_Province" : { settlement = "Fond_du_Lac", legion = "Transoxiana", hidden = "tanarukk" }
+    "York_Factory_Province" : { settlement = "York_Factory", legion = "Sarmatia", hidden = "undead" }
+    "Severn_Province" : { settlement = "Severn", legion = "Sarmatia", hidden = "undead" }
+    "Whapmagoostui_Province" : { settlement = "Whapmagoostui", legion = "Sarmatia", hidden = "undead" }
+    "Caniapiscau_Province" : { settlement = "Caniapiscau", legion = "Sarmatia", hidden = "undead" }
+    "Michikamau_Province" : { settlement = "Michikamau", legion = "Sarmatia", hidden = "undead" }
+    "Nichicun_Province" : { settlement = "Nichicun", legion = "Sarmatia", hidden = "undead" }
+    "Hail_Province" : { settlement = "Hail", legion = "Mesopotamia", hidden = "eriador" }
+    "Dumat_al-Jandal_Province" : { settlement = "Dumat_al-Jandal", legion = "Mesopotamia", hidden = "eriador" }
+    "Hajr_Province" : { settlement = "Hajr", legion = "Aegyptus", hidden = "eldar" }
+    "Dariya_Province" : { settlement = "Dariya", legion = "Arabia", hidden = "eldar" }
+    "Kandalaksha_Province" : { settlement = "Kandalaksha", legion = "Fennia", hidden = "thorns" }
+    "Povenets_Province" : { settlement = "Povenets", legion = "Fennia", hidden = "thorns" }
+    "Kufa_Province" : { settlement = "Kufa", legion = "Mesopotamia", hidden = "eriador" }
+    "Rutba_Province" : { settlement = "Rutba", legion = "Mesopotamia", hidden = "eriador" }
+    "Yabrin_Province" : { settlement = "Yabrin", legion = "Aegyptus", hidden = "eldar" }
+    "Bisha_Province" : { settlement = "Bisha", legion = "Arabia", hidden = "eldar" }
+    "Karasjok_Province" : { settlement = "Karasjok", legion = "Fennia", hidden = "thorns" }
+    "Rovaniemi_Province" : { settlement = "Rovaniemi", legion = "Fennia", hidden = "thorns" }
+    "Ponoy_Province" : { settlement = "Ponoy", legion = "Fennia", hidden = "thorns" }
+    "Izhma_Province" : { settlement = "Izhma", legion = "Moscovia", hidden = "thorns" }
+    "Choele_Choel_Province" : { settlement = "Choele_Choel", legion = "Sarmatia", hidden = "undead" }
   }
   cores = {
-    gondor = ["Milan_Province", "Venice_Province", "Bologna_Province", "Genoa_Province", "Aquileia_Province", "Rimini_Province", "Pisa_Province", "Rome_Province", "Ancona_Province", "Naples_Province", "Bari_Province", "Foggia_Province"]
-    arnor = ["Leon_Province", "Toledo_Province", "Salamanca_Province", "Burgos_Province", "Madrid_Province", "Cordoba_Province", "Granada_Province", "Murcia_Province", "Seville_Province", "Lisbon_Province", "Oporto_Province", "Silves_Province"]
-    amroth = ["Trebizond_Province", "Constantinople_Province", "Nicaea_Province", "Iconium_Province", "Smyrna_Province", "Nicosia_Province", "Sinop_Province", "Canakkale_Province", "Ankara_Province", "Adrianople_Province", "Isparta_Province", "Rodosto_Province"]
-    rohan = ["Oleshe_Province", "Halych_Province", "Kiev_Province", "Zhytomyr_Province", "Pereyaslav_Province", "Chernigov_Province"]
-    dale = ["Novgorod_Province", "Pskov_Province", "Reval_Province", "Turku_Province", "Polotsk_Province", "Smolensk_Province", "Korela_Province", "Aland_Province", "Riga_Province", "Curland_Province", "Yaroslavl_Province", "Kholmogory_Province"]
-    eriador = ["Tbilisi_Province", "Yerevan_Province", "Baku_Province", "Kutaisi_Province", "Bitlis_Province", "Derbent_Province"]
-    thorns = ["Khlynov_Province", "Kazan_Province", "Yelabuga_Province", "Bulgar_Province", "Murom_Province", "Ustyug_Province", "Perm_Province", "Ufa_Province", "Jaiksk_Province", "Saraychik_Province", "Embi_Province"]
-    rhun = ["Samarkand_Province", "Bukhara_Province", "Urgench_Province", "Khiva_Province", "Tashkent_Province", "Akhsikath_Province", "Otrar_Province", "Taraz_Province", "Nasaf_Province", "Khujand_Province", "Balasagun_Province", "Sygnak_Province"]
+    gondor = ["Constantinople_Province", "Rodosto_Province", "Adrianople_Province", "Smyrna_Province", "Canakkale_Province", "Rhodes_Province", "Thessalonica_Province", "Athens_Province", "Vidin_Province", "Sofia_Province"]
+    arnor = ["Miami_Province", "Ocale_Province", "Mound_Key_Province", "Charleston_Province", "Raleigh_Province", "Werowocomoco_Province", "Charlotte_Province", "Macon_Province", "Pittsburgh_Province", "Moundville_Province", "Nashville_Province", "Mobile_Province"]
+    amroth = ["Guanabara_Province", "Piratininga_Province", "Vila_Rica_Province", "Tejuco_Province", "Goitaca_Province", "Guayra_Province", "Tiete_Province", "Curitiba_Province", "Goias_Province", "Natividade_Province", "Araguaia_Province", "Paracatu_Province"]
+    rohan = ["Cordoba_Province", "Murcia_Province", "Granada_Province", "Seville_Province", "Cadiz_Province", "Lisbon_Province", "Silves_Province", "Braga_Province", "Oporto_Province", "Valencia_Province", "Palma_Province"]
+    dale = ["Yerevan_Province", "Bitlis_Province", "Kutaisi_Province", "Derbent_Province", "Tbilisi_Province", "Baku_Province", "Edessa_Province", "Qarisiya_Province", "Diyarbakir_Province", "Kermanshah_Province", "Tabriz_Province", "Ardabil_Province"]
+    eriador = ["Caracas_Province", "Cumana_Province", "Apure_Province", "Angostura_Province", "Atures_Province", "Guaviare_Province", "Maracaibo_Province", "Coro_Province", "Timotes_Province", "Bacata_Province", "Hunza_Province", "Popayan_Province"]
+    thorns = ["Perm_Province", "Ufa_Province", "Jaiksk_Province", "Saraychik_Province", "Embi_Province", "Cherdyn_Province", "Ust_Sysolsk_Province", "Khlynov_Province", "Murom_Province", "Ustyug_Province", "Dzhezkazgan_Province", "Sygnak_Province"]
+    rhun = ["Shiraz_Province", "Kerman_Province", "Ahvaz_Province", "Hormuz_Province", "Ray_Province", "Isfahan_Province", "Damghan_Province", "Alamut_Province", "Kermanshah_Province", "Tabriz_Province", "Ardabil_Province"]
     goblins = ["Hampi_Province", "Mangalore_Province", "Thanjavur_Province", "Kanchipuram_Province", "Madurai_Province", "Anuradhapura_Province"]
     harad = ["Sanaa_Province", "Zabid_Province", "Aden_Province", "Shibam_Province", "Shihr_Province", "Qishn_Province", "Zafar_Province", "Sur_Province"]
-    svart = ["Paquime_Province", "Culiacan_Province", "Ures_Province", "Loreto_Province", "Wind_River_Province", "Yuta_Province", "Lovelock_Province", "Celilo_Province", "Ozette_Province"]
-    uruks = ["Onondaga_Province", "Ossossane_Province", "Hochelaga_Province", "Stadacona_Province", "Patuxet_Province", "Kjipuktuk_Province", "Werowocomoco_Province", "Manahatta_Province"]
-    yrch = ["Cahokia_Province", "Spiro_Province", "Moundville_Province", "Emerald_Mound_Province"]
-    dominion = ["Athabasca_Province", "Tinde_Province", "Moose_Factory_Province", "Kitchi_Province"]
-    adunaim = ["Belfalas_Province", "Methrast_Province", "Tarnost_Province", "Anfalas_Province", "Ethring_Province", "Lamedon_Province", "Pinnath_Gelin_Province"]
-    ondonti = ["Kurgan_Province", "Isker_Province", "Tyumen_Province", "Palisor_Province", "Ulytau_Province", "Turgay_Province", "Akmola_Province", "Karkaraly_Province", "Kimak_Province", "Semey_Province", "Tara_Province", "Ishim_Province"]
-    eldar = ["Caen_Province", "Rheims_Province", "Rennes_Province", "Paris_Province", "Angers_Province", "Dijon_Province", "Bordeaux_Province", "Toulouse_Province", "Marseille_Province", "Lyon_Province", "Clermont_Province", "Orleans_Province"]
-    silvan = ["Inverness_Province", "Edinburgh_Province", "York_Province", "Caernarvon_Province", "Nottingham_Province", "London_Province", "Exeter_Province", "Winchester_Province", "Aberdeen_Province", "Argyll_Province", "Carlisle_Province", "Chester_Province"]
-    galadhrim = ["Leon_Province", "Toledo_Province", "Salamanca_Province", "Burgos_Province", "Madrid_Province", "Cordoba_Province", "Granada_Province", "Murcia_Province", "Seville_Province", "Lisbon_Province", "Oporto_Province", "Silves_Province"]
+    svart = ["Calgary_Province", "Napi_Province", "Edmonton_Province", "Vancouver_Province", "Medford_Province", "Wind_River_Province", "Yuta_Province", "Lovelock_Province", "Celilo_Province", "Ozette_Province"]
+    uruks = ["Querandi_Province", "Santa_Fe_Province", "Comechingon_Province", "Charrua_Province", "Yapeyu_Province", "Huecufu_Province", "Tandil_Province", "Neuquen_Province", "Choele_Choel_Province", "Huentota_Province", "Payun_Province", "Rankul_Province"]
+    yrch = ["Lovelock_Province", "Syuxtun_Province", "Ohlone_Province", "Las_Vegas_Province", "Wind_River_Province", "Salt_Lake_City_Province", "Celilo_Province", "Boise_Province", "Medford_Province", "San_Diego_Province", "Loreto_Province", "Snaketown_Province"]
+    dominion = ["Mapocho_Province", "Coquimbo_Province", "Huentota_Province", "Payun_Province", "Rankul_Province", "Penco_Province", "Ainil_Province", "Melipulli_Province", "Tucuman_Province", "Salta_Province", "Famatina_Province"]
+    adunaim = ["Anfalas_Province", "Ethring_Province", "Lamedon_Province", "Pinnath_Gelin_Province", "Belfalas_Province", "Methrast_Province", "Tarnost_Province", "Andrast_Province", "Andrast_Cape_Province", "Minhiriath_Province", "Pukel_Gap_Province", "Pukel_Province"]
+    ondonti = ["Kurgan_Province", "Isker_Province", "Tyumen_Province", "Palisor_Province", "Chelyaba_Province", "Troitsk_Province", "Irbit_Province", "Kostanay_Province", "Atbasar_Province", "Hildorien_Province", "Tara_Province", "Ishim_Province"]
+    eldar = ["Tenochtitlan_Province", "Zaachila_Province", "Tzintzuntzan_Province", "Veracruz_Province", "Tonallan_Province", "Chicomoztoc_Province", "Guadiana_Province", "Monterrey_Province", "Tamuin_Province", "Coahuila_Province"]
+    silvan = ["Rheims_Province", "Paris_Province", "Orleans_Province", "Metz_Province", "Dijon_Province", "Clermont_Province", "Lyon_Province", "Troyes_Province", "Frankfurt_Province", "Nuremburg_Province", "Konstanz_Province"]
+    galadhrim = ["Jerusalem_Province", "Acre_Province", "Gaza_Province", "Al_Aqaba_Province", "Kerak_Province", "Cairo_Province", "Alexandria_Province", "Damietta_Province", "Antioch_Province", "Damascus_Province", "Tortosa_Province", "Aleppo_Province"]
     norgebor = ["Oslo_Province", "Nykoeping_Province", "Arhus_Province", "Skara_Province", "Bergen_Province", "Uppsala_Province", "Eikundarsund_Province", "Visby_Province", "Roskilde_Province", "Lund_Province", "Kalmar_Province"]
     alpenluin = ["Kashgar_Province", "Khotan_Province", "Yarkand_Province", "Aksu_Province", "Tumshuq_Province", "Srinagar_Province", "Gilgit_Province"]
     laconum = ["Thessalonica_Province", "Arta_Province", "Corinth_Province", "Iraklion_Province", "Athens_Province", "Rhodes_Province"]
     commonwealth = ["Gniezno_Province", "Krakow_Province", "Plock_Province", "Lodz_Province", "Thorn_Province", "Lviv_Province"]
     europa = ["Hannover_Province", "Groningen_Province", "Paris_Province", "Vienna_Province", "Rome_Province"]
     lindon = ["East_Gorgoroth_Province", "Gorgoroth_Province", "Gorgoroth_South_Province", "Morgai_Province", "Morgul_Vale_Province", "Udun_Province"]
-    noldor = ["Bree_Province", "Arthedain_Province", "Arthedain_Rammas_Province", "Evendim_Province", "Far_Arthedain_Province", "Lake_Evendim_Province"]
+    noldor = ["Ettenmoors_Province", "Eregion_Province", "Hollin_Province", "Tharbad_Province", "Girithlin_Province", "Cardolan_Province", "Central_Minhiriath_Province", "East_Cardolan_Province", "Metraith_Province", "Wilishar_Province", "East_Moria_Province", "West_Moria_Province"]
     duergar = ["Iron_Hills_Province", "Celduin_Far_Province", "Logathavuld_Province", "Celduin_Far_East_Province", "South_Logathavuld_Province", "Near_Rhun_Province", "North_Rhun_Province", "Forochel_Province", "Kelepar_Province"]
     dunland = ["Dunland_Hills_Province", "Duneard_Province", "Dunland_Province"]
     anduin = ["Lower_Anduin_Vale_Province", "Lowest_Anduin_Vale_Province", "Pezarsan_Province", "West_Anduin_Province", "West_Mirkwood_Province", "Anduin_Vale_Province", "Central_Vale_Province", "Far_Low_Anduin_Province", "Gladden_Fields_Province", "Wrakyaburg_Province"]
-    variags = ["Codo_Province", "Caxias_Province", "Oeiras_Province", "Floriano_Province", "Remanso_Province", "Irece_Province", "Barra_Province", "Bom_Jesus_da_Lapa_Province", "Brumado_Province", "Januaria_Province", "Aracuai_Province", "Montes_Claros_Province"]
-    rhudaur = ["Hamar_Province", "Elverum_Province"]
+    variags = ["Mistrand_Province", "Rhun_Province", "Eastrhun_Province", "Morad_Province", "Southern_Rhun_Province", "Dorwinion_Province", "Scatha_Province", "South_Dorwinion_Province", "Uldonavan_Province", "Wintirion_Province"]
+    rhudaur = ["Kitchi_Province", "Kenora_Province", "Pickle_Lake_Province", "York_Factory_Province", "Severn_Province", "Brochet_Province", "Nueltin_Province", "La_Ronge_Province", "Baker_Lake_Province", "Arviat_Province", "Rankin_Inlet_Province", "Dubawnt_Province"]
+    scros = ["Mt_Gundabad_Province", "Lune_Province", "Mt_Gram_Province", "Borderlands_Province", "Dordholl_Province", "Oiolad_Province", "Angsul_Province", "Athilin_Province", "Carn_Dum_Province", "Litash_Province", "Lone_lands_Province"]
+    numeriil = ["Louisville_Province", "Indianapolis_Province", "SunWatch_Province", "Columbus_Province", "Etowah_Province", "Montgomery_Province", "Chicago_Province", "Cahokia_Province", "Aztalan_Province", "Detroit_Province", "Lansing_Province"]
+    sudmerigo = ["Olinda_Province", "Potengi_Province", "Mucuripe_Province", "Opara_Province", "Kirimure_Province", "Ilheus_Province", "Pindorama_Province", "Anfalas_Province", "Ethring_Province", "Lamedon_Province", "Pinnath_Gelin_Province"]
   }
   coreSets = {
     commonwealth = {
@@ -849,43 +1144,47 @@ return {
     indie = { name = "Indie", gen = "Indii", continent = "wschod", kind = "purge", people = "Goblinów", provinces = ["Hampi_Province", "Mangalore_Province", "Thanjavur_Province", "Kanchipuram_Province", "Madurai_Province", "Anuradhapura_Province"] }
     arabia = { name = "Arabia", gen = "Arabii", continent = "wschod", kind = "rule", people = "", provinces = ["Sanaa_Province", "Zabid_Province", "Aden_Province", "Shibam_Province", "Shihr_Province", "Qishn_Province", "Zafar_Province", "Sur_Province"] }
     lindon = { name = "Lindon", gen = "Lindonu", continent = "srodziemie", kind = "rule", people = "", provinces = ["East_Gorgoroth_Province", "Gorgoroth_Province", "Gorgoroth_South_Province", "Morgai_Province", "Morgul_Vale_Province", "Udun_Province"] }
-    noldor = { name = "Noldor", gen = "Noldoru", continent = "srodziemie", kind = "purge", people = "Noldorów", provinces = ["Bree_Province", "Arthedain_Province", "Arthedain_Rammas_Province", "Evendim_Province", "Far_Arthedain_Province", "Lake_Evendim_Province"] }
+    noldor = { name = "Noldor", gen = "Noldoru", continent = "srodziemie", kind = "purge", people = "Noldorów", provinces = ["Ettenmoors_Province", "Eregion_Province", "Hollin_Province", "Tharbad_Province", "Girithlin_Province", "Cardolan_Province", "Central_Minhiriath_Province", "East_Cardolan_Province", "Metraith_Province", "Wilishar_Province", "East_Moria_Province", "West_Moria_Province"] }
     duergar = { name = "Duergar", gen = "Duergaru", continent = "srodziemie", kind = "purge", people = "Duergarów", provinces = ["Iron_Hills_Province", "Celduin_Far_Province", "Logathavuld_Province", "Celduin_Far_East_Province", "South_Logathavuld_Province", "Near_Rhun_Province", "North_Rhun_Province", "Forochel_Province", "Kelepar_Province"] }
     dunland = { name = "Dunland", gen = "Dunlandu", continent = "srodziemie", kind = "rule", people = "", provinces = ["Dunland_Hills_Province", "Duneard_Province", "Dunland_Province"] }
     anduin = { name = "Anduin", gen = "Anduinu", continent = "srodziemie", kind = "rule", people = "", provinces = ["Lower_Anduin_Vale_Province", "Lowest_Anduin_Vale_Province", "Pezarsan_Province", "West_Anduin_Province", "West_Mirkwood_Province", "Anduin_Vale_Province", "Central_Vale_Province", "Far_Low_Anduin_Province", "Gladden_Fields_Province", "Wrakyaburg_Province"] }
-    adunaim = { name = "Adunaim", gen = "Adunaimu", continent = "srodziemie", kind = "rule", people = "", provinces = ["Belfalas_Province", "Methrast_Province", "Tarnost_Province", "Anfalas_Province", "Ethring_Province", "Lamedon_Province", "Pinnath_Gelin_Province"] }
-    rhudaur = { name = "Rhudaur", gen = "Rhudauru", continent = "srodziemie", kind = "purge", people = "Rhudaurczyków", provinces = ["Hamar_Province", "Elverum_Province"] }
-    svart = { name = "Svart", gen = "Svartu", continent = "nowy_swiat", kind = "purge", people = "Svartalfów", provinces = ["Paquime_Province", "Culiacan_Province", "Ures_Province", "Loreto_Province", "Wind_River_Province", "Yuta_Province", "Lovelock_Province", "Celilo_Province", "Ozette_Province"] }
-    uruks = { name = "Uruks", gen = "Uruków", continent = "nowy_swiat", kind = "purge", people = "Uruków", provinces = ["Onondaga_Province", "Ossossane_Province", "Hochelaga_Province", "Stadacona_Province", "Patuxet_Province", "Kjipuktuk_Province", "Werowocomoco_Province", "Manahatta_Province"] }
-    yrch = { name = "Yrch", gen = "Yrchów", continent = "nowy_swiat", kind = "purge", people = "Yrchów", provinces = ["Cahokia_Province", "Spiro_Province", "Moundville_Province", "Emerald_Mound_Province"] }
-    dominion = { name = "Dominion", gen = "Dominium", continent = "nowy_swiat", kind = "purge", people = "Angmarczyków", provinces = ["Athabasca_Province", "Tinde_Province", "Moose_Factory_Province", "Kitchi_Province"] }
-    variags = { name = "Variags", gen = "Wariagów", continent = "nowy_swiat", kind = "rule", people = "", provinces = ["Codo_Province", "Caxias_Province", "Oeiras_Province", "Floriano_Province", "Remanso_Province", "Irece_Province", "Barra_Province", "Bom_Jesus_da_Lapa_Province", "Brumado_Province", "Januaria_Province", "Aracuai_Province", "Montes_Claros_Province"] }
+    adunaim = { name = "Adunaim", gen = "Adunaimu", continent = "srodziemie", kind = "rule", people = "", provinces = ["Anfalas_Province", "Ethring_Province", "Lamedon_Province", "Pinnath_Gelin_Province", "Belfalas_Province", "Methrast_Province", "Tarnost_Province", "Andrast_Province", "Andrast_Cape_Province", "Minhiriath_Province", "Pukel_Gap_Province", "Pukel_Province"] }
+    rhudaur = { name = "Rhudaur", gen = "Rhudauru", continent = "nowy_swiat", kind = "purge", people = "Rhudaurczyków", provinces = ["Kitchi_Province", "Kenora_Province", "Pickle_Lake_Province", "York_Factory_Province", "Severn_Province", "Brochet_Province", "Nueltin_Province", "La_Ronge_Province", "Baker_Lake_Province", "Arviat_Province", "Rankin_Inlet_Province", "Dubawnt_Province"] }
+    svart = { name = "Svart", gen = "Svartu", continent = "nowy_swiat", kind = "purge", people = "Svartalfów", provinces = ["Calgary_Province", "Napi_Province", "Edmonton_Province", "Vancouver_Province", "Medford_Province", "Wind_River_Province", "Yuta_Province", "Lovelock_Province", "Celilo_Province", "Ozette_Province"] }
+    uruks = { name = "Uruks", gen = "Uruków", continent = "nowy_swiat", kind = "purge", people = "Uruków", provinces = ["Querandi_Province", "Santa_Fe_Province", "Comechingon_Province", "Charrua_Province", "Yapeyu_Province", "Huecufu_Province", "Tandil_Province", "Neuquen_Province", "Choele_Choel_Province", "Huentota_Province", "Payun_Province", "Rankul_Province"] }
+    yrch = { name = "Yrch", gen = "Yrchów", continent = "nowy_swiat", kind = "purge", people = "Yrchów", provinces = ["Lovelock_Province", "Syuxtun_Province", "Ohlone_Province", "Las_Vegas_Province", "Wind_River_Province", "Salt_Lake_City_Province", "Celilo_Province", "Boise_Province", "Medford_Province", "San_Diego_Province", "Loreto_Province", "Snaketown_Province"] }
+    dominion = { name = "Dominion", gen = "Dominium", continent = "nowy_swiat", kind = "purge", people = "Angmarczyków", provinces = ["Mapocho_Province", "Coquimbo_Province", "Huentota_Province", "Payun_Province", "Rankul_Province", "Penco_Province", "Ainil_Province", "Melipulli_Province", "Tucuman_Province", "Salta_Province", "Famatina_Province"] }
+    variags = { name = "Variags", gen = "Wariagów", continent = "srodziemie", kind = "rule", people = "", provinces = ["Mistrand_Province", "Rhun_Province", "Eastrhun_Province", "Morad_Province", "Southern_Rhun_Province", "Dorwinion_Province", "Scatha_Province", "South_Dorwinion_Province", "Uldonavan_Province", "Wintirion_Province"] }
   }
   continents = [
     { id = "slowianszczyzna", name = "Słowiańszczyzna", gen = "Słowiańszczyzny", culm = "Cesarz Słowiańszczyzny", ids = ["rus", "nowogrod", "wolga", "balkany", "czechy"] }
     { id = "europa", name = "Europa", gen = "Europy", culm = "Augustus Europy", ids = ["francja", "brytania", "hiszpania", "italia", "germania", "skandynawia", "hellada", "bizancjum"] }
     { id = "wschod", name = "Wschód", gen = "Wschodu", culm = "Imperator Wschodu", ids = ["kaukaz", "turan", "tarym", "syberia", "indie", "arabia"] }
-    { id = "srodziemie", name = "Śródziemie", gen = "Śródziemia", culm = "Pan Śródziemia", ids = ["lindon", "noldor", "duergar", "dunland", "anduin", "adunaim", "rhudaur"] }
-    { id = "nowy_swiat", name = "Nowy Świat", gen = "Nowego Świata", culm = "Poskromiciel Nowego Świata", ids = ["svart", "uruks", "yrch", "dominion", "variags"] }
+    { id = "srodziemie", name = "Śródziemie", gen = "Śródziemia", culm = "Pan Śródziemia", ids = ["lindon", "noldor", "duergar", "dunland", "anduin", "adunaim", "variags"] }
+    { id = "nowy_swiat", name = "Nowy Świat", gen = "Nowego Świata", culm = "Poskromiciel Nowego Świata", ids = ["rhudaur", "svart", "uruks", "yrch", "dominion"] }
   ]
   regions = [
-    { id = "Al-Mu'miniya", name = "Al-Hasa", capital = "Al-Mu'miniya_Province", provinces = ["Al-Mu'miniya_Province", "Sharjah_Province"] }
-    { id = "Cairo", name = "Egypt", capital = "Cairo_Province", provinces = ["Cairo_Province", "Alexandria_Province", "Damietta_Province", "Luxor_Province"] }
+    { id = "Al-Mu'miniya", name = "Al-Hasa", capital = "Al-Mu'miniya_Province", provinces = ["Al-Mu'miniya_Province", "Sharjah_Province", "Yabrin_Province"] }
+    { id = "Cairo", name = "Egypt", capital = "Cairo_Province", provinces = ["Cairo_Province", "Alexandria_Province", "Damietta_Province"] }
+    { id = "Faras", name = "Nubia", capital = "Faras_Province", provinces = ["Faras_Province", "Selima_Province"] }
+    { id = "Luxor", name = "Thebaid", capital = "Luxor_Province", provinces = ["Luxor_Province", "Asyut_Province", "Bahariya_Province", "Dakhla_Province", "Kharga_Province"] }
+    { id = "Tozeur", name = "Djerid", capital = "Tozeur_Province", provinces = ["Tozeur_Province", "Ghadames_Province"] }
     { id = "Oran", name = "Maghreb", capital = "Oran_Province", provinces = ["Oran_Province", "Algiers_Province", "Beleb_el_Anab_Province"] }
+    { id = "Laghouat", name = "Mzab", capital = "Laghouat_Province", provinces = ["Laghouat_Province", "El_Golea_Province", "Ouargla_Province", "In_Salah_Province"] }
     { id = "Nicaea", name = "Bithynia", capital = "Nicaea_Province", provinces = ["Nicaea_Province", "Ankara_Province", "Heraclea_Province"] }
     { id = "Smyrna", name = "Ionia", capital = "Smyrna_Province", provinces = ["Smyrna_Province", "Canakkale_Province", "Rhodes_Province"] }
     { id = "Iconium", name = "Lycaonia", capital = "Iconium_Province", provinces = ["Iconium_Province", "Isparta_Province"] }
     { id = "Zafar", name = "Dhofar", capital = "Zafar_Province", provinces = ["Zafar_Province", "Sur_Province"] }
     { id = "Shibam", name = "Hadramaut", capital = "Shibam_Province", provinces = ["Shibam_Province", "Shihr_Province", "Qishn_Province"] }
-    { id = "Mecca", name = "Hejaz", capital = "Mecca_Province", provinces = ["Mecca_Province", "Tayma_Province", "Medina_Province"] }
+    { id = "Mecca", name = "Hejaz", capital = "Mecca_Province", provinces = ["Mecca_Province", "Tayma_Province", "Medina_Province", "Bisha_Province"] }
     { id = "Sanaa", name = "Yemen", capital = "Sanaa_Province", provinces = ["Sanaa_Province", "Aden_Province", "Zabid_Province"] }
     { id = "Yerevan", name = "Armenia", capital = "Yerevan_Province", provinces = ["Yerevan_Province", "Bitlis_Province"] }
     { id = "Rennes", name = "Brittany", capital = "Rennes_Province", provinces = ["Rennes_Province", "Caen_Province", "Angers_Province", "Poitiers_Province"] }
     { id = "Cordoba", name = "Andalusia", capital = "Cordoba_Province", provinces = ["Cordoba_Province", "Murcia_Province", "Granada_Province", "Seville_Province", "Cadiz_Province"] }
-    { id = "Groningen", name = "Low Countries", capital = "Groningen_Province", provinces = ["Groningen_Province", "Bruges_Province", "Antwerp_Province"] }
+    { id = "Groningen", name = "Low Countries", capital = "Groningen_Province", provinces = ["Groningen_Province", "Bruges_Province", "Calais_Province", "Antwerp_Province"] }
     { id = "Prague", name = "Bohemia", capital = "Prague_Province", provinces = ["Prague_Province", "Bratislava_Province"] }
-    { id = "Exeter", name = "Dumnonia", capital = "Exeter_Province", provinces = ["Exeter_Province", "Chester_Province"] }
-    { id = "York", name = "Northumbria", capital = "York_Province", provinces = ["York_Province", "Carlisle_Province", "Caernarvon_Province"] }
+    { id = "Exeter", name = "Dumnonia", capital = "Exeter_Province", provinces = ["Exeter_Province", "Caernarvon_Province"] }
+    { id = "York", name = "Northumbria", capital = "York_Province", provinces = ["York_Province", "Carlisle_Province", "Chester_Province"] }
     { id = "London", name = "Wessex", capital = "London_Province", provinces = ["London_Province", "Nottingham_Province", "Winchester_Province", "Norwich_Province"] }
     { id = "Argyll", name = "Argyll", capital = "Argyll_Province", provinces = ["Argyll_Province", "Skye_Province"] }
     { id = "Edinburgh", name = "Scotland", capital = "Edinburgh_Province", provinces = ["Edinburgh_Province", "Aberdeen_Province", "Inverness_Province"] }
@@ -895,23 +1194,29 @@ return {
     { id = "Venice", name = "Emilia-Romagna", capital = "Venice_Province", provinces = ["Venice_Province", "Aquileia_Province"] }
     { id = "Genoa", name = "Liguria", capital = "Genoa_Province", provinces = ["Genoa_Province", "Pisa_Province", "Bastia_Province"] }
     { id = "Milan", name = "Milano", capital = "Milan_Province", provinces = ["Milan_Province", "Ajaccio_Province"] }
+    { id = "Sabha", name = "Fezzan", capital = "Sabha_Province", provinces = ["Sabha_Province", "Waddan_Province", "Zawila_Province", "Zella_Province"] }
     { id = "Tripoli", name = "Ifriqiya", capital = "Tripoli_Province", provinces = ["Tripoli_Province", "Al-Mahdiya_Province", "Tunis_Province"] }
+    { id = "Awjila", name = "Libyan Desert", capital = "Awjila_Province", provinces = ["Awjila_Province", "Kufra_Province", "Siwa_Province"] }
     { id = "Benghazi", name = "Tripolitania", capital = "Benghazi_Province", provinces = ["Benghazi_Province", "Sirte_Province", "Tobruk_Province"] }
     { id = "Baia", name = "Moldova", capital = "Baia_Province", provinces = ["Baia_Province", "Targoviste_Province", "Iasi_Province"] }
     { id = "Brasov", name = "Transylvania", capital = "Brasov_Province", provinces = ["Brasov_Province", "Szeged_Province", "Varad_Province"] }
     { id = "Durazzo", name = "Albania", capital = "Durazzo_Province", provinces = ["Durazzo_Province"] }
     { id = "Florence", name = "Tuscany", capital = "Florence_Province", provinces = ["Florence_Province", "Bologna_Province"] }
-    { id = "Turku", name = "Finland", capital = "Turku_Province", provinces = ["Turku_Province", "Aland_Province"] }
+    { id = "Kem", name = "Belomorie", capital = "Kem_Province", provinces = ["Kem_Province", "Kandalaksha_Province", "Povenets_Province"] }
+    { id = "Turku", name = "Finland", capital = "Turku_Province", provinces = ["Turku_Province", "Aland_Province", "Uleaborg_Province", "Viborg_Province"] }
+    { id = "Tornea", name = "Lapland", capital = "Tornea_Province", provinces = ["Tornea_Province", "Kola_Province", "Karasjok_Province", "Rovaniemi_Province", "Ponoy_Province"] }
+    { id = "Umea", name = "Norrland", capital = "Umea_Province", provinces = ["Umea_Province", "Froson_Province"] }
     { id = "Dijon", name = "Burgundy", capital = "Dijon_Province", provinces = ["Dijon_Province", "Clermont_Province", "Lyon_Province", "Troyes_Province"] }
     { id = "Rheims", name = "Champagne", capital = "Rheims_Province", provinces = ["Rheims_Province", "Paris_Province", "Orleans_Province", "Metz_Province"] }
     { id = "Munich", name = "Bavaria", capital = "Munich_Province", provinces = ["Munich_Province", "Augsburg_Province", "Staufen_Province", "Regensburg_Province"] }
-    { id = "Frankfurt", name = "Franconia", capital = "Frankfurt_Province", provinces = ["Frankfurt_Province", "Nuremburg_Province", "Mainz_Province", "Konstanz_Province"] }
+    { id = "Frankfurt", name = "Franconia", capital = "Frankfurt_Province", provinces = ["Frankfurt_Province", "Nuremburg_Province", "Konstanz_Province"] }
     { id = "Hannover", name = "Lower Saxony", capital = "Hannover_Province", provinces = ["Hannover_Province", "Hamburg_Province", "Magdeburg_Province"] }
     { id = "Stettin", name = "Pomerania", capital = "Stettin_Province", provinces = ["Stettin_Province", "Lubeck_Province", "Rostock_Province"] }
     { id = "Munster", name = "Westphalia", capital = "Munster_Province", provinces = ["Munster_Province", "Cologne_Province"] }
     { id = "Thessalonica", name = "Macedonia", capital = "Thessalonica_Province", provinces = ["Thessalonica_Province", "Athens_Province"] }
     { id = "Corinth", name = "Peloponnese", capital = "Corinth_Province", provinces = ["Corinth_Province", "Iraklion_Province", "Arta_Province"] }
     { id = "Bern", name = "Switzerland", capital = "Bern_Province", provinces = ["Bern_Province"] }
+    { id = "Hy_Brasil", name = "Hy-Brasil", capital = "Hy_Brasil_Province", provinces = ["Hy_Brasil_Province", "Saint_Brendan_Province", "Antillia_Province", "Saint_Johns_Province"] }
     { id = "Dublin", name = "Ireland", capital = "Dublin_Province", provinces = ["Dublin_Province", "Sligo_Province", "Carrickfergus_Province"] }
     { id = "Mayo", name = "Munster", capital = "Mayo_Province", provinces = ["Mayo_Province", "Wicklow_Province", "Galway_Province"] }
     { id = "Leon", name = "Leon", capital = "Leon_Province", provinces = ["Leon_Province", "Salamanca_Province", "Toledo_Province", "Badajoz_Province"] }
@@ -922,17 +1227,21 @@ return {
     { id = "Riga", name = "Livonia", capital = "Riga_Province", provinces = ["Riga_Province", "Reval_Province", "Curland_Province"] }
     { id = "Lisbon", name = "Portugal", capital = "Lisbon_Province", provinces = ["Lisbon_Province", "Silves_Province", "Braga_Province", "Oporto_Province"] }
     { id = "Marrakesh", name = "Morocco", capital = "Marrakesh_Province", provinces = ["Marrakesh_Province", "Fes_Province", "Melilla_Province"] }
+    { id = "Sijilmasa", name = "Tafilalt", capital = "Sijilmasa_Province", provinces = ["Sijilmasa_Province", "Figuig_Province", "Timimoun_Province"] }
     { id = "Edessa", name = "Jazira", capital = "Edessa_Province", provinces = ["Edessa_Province", "Qarisiya_Province", "Diyarbakir_Province"] }
-    { id = "Baghdad", name = "Mesopotamia", capital = "Baghdad_Province", provinces = ["Baghdad_Province", "Basra_Province", "Mosul_Province"] }
+    { id = "Baghdad", name = "Mesopotamia", capital = "Baghdad_Province", provinces = ["Baghdad_Province", "Basra_Province", "Mosul_Province", "Kufa_Province", "Rutba_Province"] }
+    { id = "Hail", name = "Najd", capital = "Hail_Province", provinces = ["Hail_Province", "Dumat_al-Jandal_Province", "Hajr_Province", "Dariya_Province"] }
     { id = "Bobovac", name = "Bosnia", capital = "Bobovac_Province", provinces = ["Bobovac_Province", "Ragusa_Province"] }
     { id = "Vidin", name = "Bulgaria", capital = "Vidin_Province", provinces = ["Vidin_Province", "Sofia_Province"] }
     { id = "Belgrade", name = "Serbia", capital = "Belgrade_Province", provinces = ["Belgrade_Province", "Nis_Province", "Scopia_Province"] }
+    { id = "Pustozersk", name = "Bjarmia", capital = "Pustozersk_Province", provinces = ["Pustozersk_Province", "Mezen_Province", "Ust_Tsilma_Province", "Izhma_Province"] }
+    { id = "Cherdyn", name = "Komi", capital = "Cherdyn_Province", provinces = ["Cherdyn_Province", "Ust_Sysolsk_Province"] }
     { id = "Moscow", name = "Muscovy", capital = "Moscow_Province", provinces = ["Moscow_Province", "Ryazan_Province", "Bryansk_Province", "Yelets_Province"] }
     { id = "Novgorod", name = "Novgorod", capital = "Novgorod_Province", provinces = ["Novgorod_Province", "Polotsk_Province", "Smolensk_Province", "Pskov_Province"] }
     { id = "Yaroslavl", name = "Pomorie", capital = "Yaroslavl_Province", provinces = ["Yaroslavl_Province", "Kholmogory_Province", "Korela_Province"] }
     { id = "Khlynov", name = "Vyatka", capital = "Khlynov_Province", provinces = ["Khlynov_Province", "Murom_Province", "Ustyug_Province"] }
     { id = "Marseille", name = "Occitania", capital = "Marseille_Province", provinces = ["Marseille_Province", "Bordeaux_Province", "Toulouse_Province"] }
-    { id = "Vienna", name = "Austria", capital = "Vienna_Province", provinces = ["Vienna_Province", "Linz_Province", "Innsbruck_Province", "Salzburg_Province"] }
+    { id = "Vienna", name = "Austria", capital = "Vienna_Province", provinces = ["Vienna_Province", "Innsbruck_Province", "Salzburg_Province"] }
     { id = "Jerusalem", name = "Judea", capital = "Jerusalem_Province", provinces = ["Jerusalem_Province", "Acre_Province", "Gaza_Province"] }
     { id = "Al_Aqaba", name = "Nabataea", capital = "Al_Aqaba_Province", provinces = ["Al_Aqaba_Province", "Kerak_Province"] }
     { id = "Zagreb", name = "Dalmatia", capital = "Zagreb_Province", provinces = ["Zagreb_Province", "Zara_Province"] }
@@ -943,16 +1252,13 @@ return {
     { id = "Anorien", name = "Anorien", capital = "Anorien_Province", provinces = ["Anorien_Province", "East_Osgiliath_Province", "Anorien_Fields_Province", "Cair_Andros_Province", "West_Osgiliath_Province"] }
     { id = "Bree", name = "Arthedain", capital = "Bree_Province", provinces = ["Bree_Province", "Arthedain_Province", "Arthedain_Rammas_Province", "Evendim_Province", "Far_Arthedain_Province", "Lake_Evendim_Province"] }
     { id = "Kermanshah", name = "Azarbaijan", capital = "Kermanshah_Province", provinces = ["Kermanshah_Province", "Tabriz_Province", "Ardabil_Province"] }
-    { id = "Havana", name = "Bahamas", capital = "Havana_Province", provinces = ["Havana_Province", "Camaguey_Province", "Nassau_Province"] }
     { id = "Garanhuns", name = "Bahia Sertao", capital = "Garanhuns_Province", provinces = ["Garanhuns_Province", "Senhor_do_Bonfim_Province", "Feira_de_Santana_Province"] }
     { id = "Khulna", name = "Bengal", capital = "Khulna_Province", provinces = ["Khulna_Province", "Mymensingh_Province", "Rajshahi_Province"] }
-    { id = "San_Juan", name = "Borinquen", capital = "San_Juan_Province", provinces = ["San_Juan_Province"] }
     { id = "Tirith_Thoron", name = "Brown Lands", capital = "Tirith_Thoron_Province", provinces = ["Tirith_Thoron_Province", "Dagorlad_Province", "Farest_Rhun_Province", "Isenmouthe_Province", "Scorched_Province", "Staddle_Province", "Wilderland_Province"] }
     { id = "Tharbad", name = "Cardolan", capital = "Tharbad_Province", provinces = ["Tharbad_Province", "Girithlin_Province", "Cardolan_Province", "Central_Minhiriath_Province", "East_Cardolan_Province", "Metraith_Province", "Wilishar_Province"] }
     { id = "Juazeiro", name = "Cariri", capital = "Juazeiro_Province", provinces = ["Juazeiro_Province", "Crato_Province", "Irece_Province"] }
     { id = "Crateus", name = "Ceara", capital = "Crateus_Province", provinces = ["Crateus_Province", "Codo_Province", "Quixada_Province"] }
     { id = "Jequie", name = "Chapada", capital = "Jequie_Province", provinces = ["Jequie_Province", "Lencois_Province", "Jacobina_Province"] }
-    { id = "Cubanacan", name = "Cuba", capital = "Cubanacan_Province", provinces = ["Cubanacan_Province", "Santiago_de_Cuba_Province"] }
     { id = "Dale", name = "Dale & Erebor", capital = "Dale_Province", provinces = ["Dale_Province", "Erebor_Province", "Esgaroth_Province", "Celduin_East_Province", "Celduin_North_Province", "Celduin_Province", "Withered_Province"] }
     { id = "Kalyani", name = "Deccan", capital = "Kalyani_Province", provinces = ["Kalyani_Province", "Devagiri_Province", "Chanda_Province"] }
     { id = "Belfalas", name = "Dol Amroth", capital = "Belfalas_Province", provinces = ["Belfalas_Province", "Methrast_Province", "Tarnost_Province"] }
@@ -1016,7 +1322,7 @@ return {
     { id = "Rajgir", name = "Videha", capital = "Rajgir_Province", provinces = ["Rajgir_Province", "Vaishali_Province", "Kathmandu_Province"] }
     { id = "Fortriu", name = "Westfold", capital = "Fortriu_Province", provinces = ["Fortriu_Province", "Gap_of_Rohan_Province", "Adorn_Province", "Helms_Deep_Province", "Westfold_Province"] }
     { id = "Kabul", name = "Zabulistan", capital = "Kabul_Province", provinces = ["Kabul_Province", "Kandahar_Province", "Ghazni_Province", "Bamyan_Province", "Firozkoh_Province"] }
-    { id = "Gniezno", name = "Greater Poland", capital = "Gniezno_Province", provinces = ["Gniezno_Province", "Wroclaw_Province"] }
+    { id = "Gniezno", name = "Greater Poland", capital = "Gniezno_Province", provinces = ["Gniezno_Province", "Wroclaw_Province", "Leszno_Province"] }
     { id = "Krakow", name = "Lesser Poland", capital = "Krakow_Province", provinces = ["Krakow_Province", "Plock_Province", "Lviv_Province", "Lodz_Province"] }
     { id = "Gdansk", name = "Prussia", capital = "Gdansk_Province", provinces = ["Gdansk_Province", "Thorn_Province", "Palanga_Province"] }
     { id = "Sinop", name = "Paphlagonia", capital = "Sinop_Province", provinces = ["Sinop_Province", "Trebizond_Province", "Amasya_Province", "Samsun_Province"] }
@@ -1025,39 +1331,83 @@ return {
     { id = "Oleshe", name = "Wild Fields", capital = "Oleshe_Province", provinces = ["Oleshe_Province", "Bratslav_Province", "Akkerman_Province"] }
     { id = "Sassari", name = "Sardinia", capital = "Sassari_Province", provinces = ["Sassari_Province", "Cagliari_Province"] }
     { id = "Bangor", name = "Acadia", capital = "Bangor_Province", provinces = ["Bangor_Province", "Kjipuktuk_Province", "Sept_Iles_Province"] }
-    { id = "Anchorage", name = "Alaska", capital = "Anchorage_Province", provinces = ["Anchorage_Province", "Unalakleet_Province", "Kodiak_Province"] }
+    { id = "Anchorage", name = "Alaska", capital = "Anchorage_Province", provinces = ["Anchorage_Province", "Kodiak_Province"] }
     { id = "Charlotte", name = "Appalachia", capital = "Charlotte_Province", provinces = ["Charlotte_Province", "Macon_Province", "Pittsburgh_Province"] }
+    { id = "Penco", name = "Araucania", capital = "Penco_Province", provinces = ["Penco_Province", "Ainil_Province", "Melipulli_Province"] }
     { id = "Astrakhan", name = "Astrakhan", capital = "Astrakhan_Province", provinces = ["Astrakhan_Province", "Sarkel_Province", "Serdobinskaya_Province"] }
-    { id = "Athabasca", name = "Athabasca", capital = "Athabasca_Province", provinces = ["Athabasca_Province", "Tinde_Province", "Edmonton_Province"] }
+    { id = "Athabasca", name = "Athabasca", capital = "Athabasca_Province", provinces = ["Athabasca_Province", "Edmonton_Province", "Fond_du_Lac_Province"] }
+    { id = "Kirimure", name = "Bahia", capital = "Kirimure_Province", provinces = ["Kirimure_Province", "Ilheus_Province", "Pindorama_Province"] }
+    { id = "Charrua", name = "Banda Oriental", capital = "Charrua_Province", provinces = ["Charrua_Province", "Yapeyu_Province"] }
+    { id = "Florencia", name = "Caqueta", capital = "Florencia_Province", provinces = ["Florencia_Province", "Vaupes_Province", "Putumayo_Province"] }
     { id = "Charleston", name = "Carolinas", capital = "Charleston_Province", provinces = ["Charleston_Province", "Raleigh_Province", "Werowocomoco_Province"] }
     { id = "Vancouver", name = "Cascadia", capital = "Vancouver_Province", provinces = ["Vancouver_Province", "Spokane_Province", "Ozette_Province"] }
+    { id = "Mapocho", name = "Chile", capital = "Mapocho_Province", provinces = ["Mapocho_Province", "Coquimbo_Province"] }
+    { id = "Samaipata", name = "Chiquitania", capital = "Samaipata_Province", provinces = ["Samaipata_Province", "Chiquitos_Province", "Xarayes_Province"] }
     { id = "Izium", name = "Ciscaucasia", capital = "Izium_Province", provinces = ["Izium_Province", "Maghas_Province"] }
     { id = "Columbus", name = "Coosa", capital = "Columbus_Province", provinces = ["Columbus_Province", "Etowah_Province", "Montgomery_Province"] }
     { id = "Caffa", name = "Crimea", capital = "Caffa_Province", provinces = ["Caffa_Province", "Azaq_Province", "Tmutarakan_Province", "Poltava_Province"] }
+    { id = "Huentota", name = "Cuyo", capital = "Huentota_Province", provinces = ["Huentota_Province", "Payun_Province", "Rankul_Province"] }
     { id = "Moundville", name = "Deep South", capital = "Moundville_Province", provinces = ["Moundville_Province", "Nashville_Province", "Mobile_Province"] }
     { id = "Miami", name = "Florida", capital = "Miami_Province", provinces = ["Miami_Province", "Ocale_Province", "Mound_Key_Province"] }
+    { id = "Goias", name = "Goias", capital = "Goias_Province", provinces = ["Goias_Province", "Natividade_Province", "Araguaia_Province", "Paracatu_Province"] }
+    { id = "Pilcomayo", name = "Gran Chaco", capital = "Pilcomayo_Province", provinces = ["Pilcomayo_Province", "Toba_Province", "Abipon_Province"] }
+    { id = "Mairi", name = "Grao-Para", capital = "Mairi_Province", provinces = ["Mairi_Province", "Macapa_Province", "Maraba_Province"] }
     { id = "Milwaukee", name = "Great Lakes", capital = "Milwaukee_Province", provinces = ["Milwaukee_Province", "Thunder_Bay_Province", "Attawapiskat_Province"] }
-    { id = "Yukon", name = "Great Slave", capital = "Yukon_Province", provinces = ["Yukon_Province", "Grande_Prairie_Province", "Fort_Nelson_Province"] }
-    { id = "Kitchi", name = "Hudson Bay", capital = "Kitchi_Province", provinces = ["Kitchi_Province", "Kenora_Province", "Pickle_Lake_Province"] }
+    { id = "Tinde", name = "Great Slave", capital = "Tinde_Province", provinces = ["Tinde_Province", "Grande_Prairie_Province", "Fort_Nelson_Province", "Fort_Simpson_Province", "Hay_River_Province", "Lutselke_Province"] }
+    { id = "Guanabara", name = "Guanabara", capital = "Guanabara_Province", provinces = ["Guanabara_Province", "Piratininga_Province"] }
+    { id = "Guayra", name = "Guayra", capital = "Guayra_Province", provinces = ["Guayra_Province", "Tiete_Province", "Curitiba_Province"] }
+    { id = "Essequibo", name = "Guiana", capital = "Essequibo_Province", provinces = ["Essequibo_Province", "Surinen_Province", "Cayenne_Province", "Pacaraima_Province"] }
+    { id = "Kitchi", name = "Hudson Bay", capital = "Kitchi_Province", provinces = ["Kitchi_Province", "Kenora_Province", "Pickle_Lake_Province", "York_Factory_Province", "Severn_Province"] }
     { id = "Chicago", name = "Illinois Country", capital = "Chicago_Province", provinces = ["Chicago_Province", "Cahokia_Province", "Aztalan_Province"] }
+    { id = "Utqiagvik", name = "Inupiat Land", capital = "Utqiagvik_Province", provinces = ["Utqiagvik_Province", "Kotzebue_Province", "Umiat_Province", "Nome_Province"] }
     { id = "Philadelphia", name = "Iroquoia", capital = "Philadelphia_Province", provinces = ["Philadelphia_Province", "Washington_Province", "Onondaga_Province"] }
-    { id = "Sudbury", name = "James Bay", capital = "Sudbury_Province", provinces = ["Sudbury_Province", "Michilimackinac_Province", "Moose_Factory_Province", "Radisson_Province"] }
+    { id = "Chelyaba", name = "Iset", capital = "Chelyaba_Province", provinces = ["Chelyaba_Province", "Troitsk_Province", "Irbit_Province"] }
+    { id = "Sudbury", name = "James Bay", capital = "Sudbury_Province", provinces = ["Sudbury_Province", "Michilimackinac_Province", "Moose_Factory_Province", "Radisson_Province", "Whapmagoostui_Province"] }
     { id = "Jaiksk", name = "Kazakh Steppe", capital = "Jaiksk_Province", provinces = ["Jaiksk_Province", "Saraychik_Province", "Embi_Province"] }
+    { id = "Baker_Lake", name = "Keewatin", capital = "Baker_Lake_Province", provinces = ["Baker_Lake_Province", "Arviat_Province", "Rankin_Inlet_Province", "Dubawnt_Province"] }
     { id = "Louisville", name = "Kentucky", capital = "Louisville_Province", provinces = ["Louisville_Province", "Indianapolis_Province", "SunWatch_Province"] }
-    { id = "Leifsbudir", name = "Labrador", capital = "Leifsbudir_Province", provinces = ["Leifsbudir_Province", "Nain_Province", "Schefferville_Province"] }
-    { id = "Stadacona", name = "Laurentia", capital = "Stadacona_Province", provinces = ["Stadacona_Province", "Ottawa_Province", "Chibougamau_Province"] }
+    { id = "Kugluktuk", name = "Kitikmeot", capital = "Kugluktuk_Province", provinces = ["Kugluktuk_Province", "Bathurst_Inlet_Province", "Contwoyto_Province", "Perry_River_Province"] }
+    { id = "Dawson", name = "Klondike", capital = "Dawson_Province", provinces = ["Dawson_Province", "Old_Crow_Province"] }
+    { id = "Leifsbudir", name = "Labrador", capital = "Leifsbudir_Province", provinces = ["Leifsbudir_Province", "Nain_Province", "Schefferville_Province", "Caniapiscau_Province", "Michikamau_Province"] }
+    { id = "Stadacona", name = "Laurentia", capital = "Stadacona_Province", provinces = ["Stadacona_Province", "Ottawa_Province", "Chibougamau_Province", "Nichicun_Province"] }
+    { id = "Good_Hope", name = "Mackenzie", capital = "Good_Hope_Province", provinces = ["Good_Hope_Province", "Aklavik_Province", "Paulatuk_Province", "Tulita_Province"] }
+    { id = "Aripuana", name = "Madeira", capital = "Aripuana_Province", provinces = ["Aripuana_Province", "Jamari_Province", "Aquiri_Province"] }
+    { id = "Upaon", name = "Maranhao", capital = "Upaon_Province", provinces = ["Upaon_Province", "Pastos_Bons_Province", "Piaui_Province"] }
+    { id = "Cuiaba", name = "Mato Grosso", capital = "Cuiaba_Province", provinces = ["Cuiaba_Province", "Kuhikugu_Province", "Juruena_Province", "Pareci_Province"] }
+    { id = "Maynas", name = "Maynas", capital = "Maynas_Province", provinces = ["Maynas_Province", "Canelos_Province", "Moyobamba_Province"] }
+    { id = "Vila_Rica", name = "Minas", capital = "Vila_Rica_Province", provinces = ["Vila_Rica_Province", "Tejuco_Province", "Goitaca_Province"] }
+    { id = "Brochet", name = "Missinipi", capital = "Brochet_Province", provinces = ["Brochet_Province", "Nueltin_Province", "La_Ronge_Province"] }
     { id = "New_Orleans", name = "Mississippi", capital = "New_Orleans_Province", provinces = ["New_Orleans_Province", "Memphis_Province", "Jackson_Province"] }
     { id = "Kansas_City", name = "Missouri", capital = "Kansas_City_Province", provinces = ["Kansas_City_Province", "Des_Moines_Province", "Springfield_MO_Province"] }
+    { id = "Moxos", name = "Moxos", capital = "Moxos_Province", provinces = ["Moxos_Province", "Mamore_Province"] }
+    { id = "Naujaat", name = "Netsilik", capital = "Naujaat_Province", provinces = ["Naujaat_Province", "Back_River_Province", "Taloyoak_Province", "Iglulik_Province"] }
     { id = "Manahatta", name = "New England", capital = "Manahatta_Province", provinces = ["Manahatta_Province", "Hochelaga_Province", "Patuxet_Province"] }
+    { id = "Kuujjuaq", name = "Nunavik", capital = "Kuujjuaq_Province", provinces = ["Kuujjuaq_Province", "Salluit_Province", "Inukjuak_Province", "Kangirsuk_Province"] }
     { id = "Detroit", name = "Ohio Country", capital = "Detroit_Province", provinces = ["Detroit_Province", "Lansing_Province"] }
     { id = "Celilo", name = "Oregon", capital = "Celilo_Province", provinces = ["Celilo_Province", "Boise_Province", "Medford_Province"] }
+    { id = "Angostura", name = "Orinoco", capital = "Angostura_Province", provinces = ["Angostura_Province", "Atures_Province", "Guaviare_Province"] }
     { id = "Spiro", name = "Ozarks", capital = "Spiro_Province", provinces = ["Spiro_Province", "Emerald_Mound_Province", "Little_Rock_Province"] }
+    { id = "Huecufu", name = "Pampas", capital = "Huecufu_Province", provinces = ["Huecufu_Province", "Tandil_Province", "Neuquen_Province", "Choele_Choel_Province"] }
+    { id = "Asuncion", name = "Paraguay", capital = "Asuncion_Province", provinces = ["Asuncion_Province", "Itatin_Province", "Itapua_Province"] }
+    { id = "Aonikenk", name = "Patagonia", capital = "Aonikenk_Province", provinces = ["Aonikenk_Province", "Chonk_Province", "Chubut_Province", "Aysen_Province"] }
     { id = "Perm", name = "Perm", capital = "Perm_Province", provinces = ["Perm_Province", "Ufa_Province"] }
+    { id = "Olinda", name = "Pernambuco", capital = "Olinda_Province", provinces = ["Olinda_Province", "Potengi_Province", "Mucuripe_Province", "Opara_Province"] }
+    { id = "Desterro", name = "Rio Grande", capital = "Desterro_Province", provinces = ["Desterro_Province", "Viamao_Province", "Tape_Province"] }
+    { id = "Manaos", name = "Rio Negro", capital = "Manaos_Province", provinces = ["Manaos_Province", "Mariua_Province", "Rio_Branco_Province", "Marabitanas_Province"] }
+    { id = "Querandi", name = "Rio de la Plata", capital = "Querandi_Province", provinces = ["Querandi_Province", "Santa_Fe_Province", "Comechingon_Province"] }
     { id = "Kurgan", name = "Sibir", capital = "Kurgan_Province", provinces = ["Kurgan_Province", "Isker_Province", "Tyumen_Province", "Palisor_Province"] }
-    { id = "Kazan", name = "Tatarstan", capital = "Kazan_Province", provinces = ["Kazan_Province", "Bulgar_Province", "Yelabuga_Province"] }
+    { id = "Tefe", name = "Solimoes", capital = "Tefe_Province", provinces = ["Tefe_Province", "Yurimaguas_Province", "Tapaua_Province"] }
+    { id = "Yukon", name = "Tanana", capital = "Yukon_Province", provinces = ["Yukon_Province", "Nuklukayet_Province", "Chena_Province", "Bettles_Province", "Arctic_Village_Province"] }
+    { id = "Tapajos", name = "Tapajos", capital = "Tapajos_Province", provinces = ["Tapajos_Province", "Munduruku_Province", "Trombetas_Province"] }
+    { id = "Kazan", name = "Tatarstan", capital = "Kazan_Province", provinces = ["Kazan_Province", "Bulgar_Province", "Yelabuga_Province", "Uzen_Province"] }
+    { id = "Kaweskar", name = "Tierra del Fuego", capital = "Kaweskar_Province", provinces = ["Kaweskar_Province", "Selknam_Province"] }
+    { id = "Ucayali", name = "Ucayali", capital = "Ucayali_Province", provinces = ["Ucayali_Province", "Jurua_Province", "Manu_Province"] }
     { id = "Toronto", name = "Upper Canada", capital = "Toronto_Province", provinces = ["Toronto_Province", "Cleveland_Province", "Ossossane_Province"] }
-    { id = "Sitka", name = "Yukon", capital = "Sitka_Province", provinces = ["Sitka_Province", "Whitehorse_Province", "Prince_Rupert_Province"] }
+    { id = "Altamira", name = "Xingu", capital = "Altamira_Province", provinces = ["Altamira_Province", "Kayapo_Province", "Cachimbo_Province"] }
+    { id = "Sitka", name = "Yukon", capital = "Sitka_Province", provinces = ["Sitka_Province", "Whitehorse_Province", "Prince_Rupert_Province", "Ross_River_Province"] }
+    { id = "Bethel", name = "Yupik Land", capital = "Bethel_Province", provinces = ["Bethel_Province", "Unalakleet_Province", "Dillingham_Province", "McGrath_Province"] }
     { id = "Arhus", name = "Denmark", capital = "Arhus_Province", provinces = ["Arhus_Province", "Roskilde_Province"] }
+    { id = "Nidaros", name = "Halogaland", capital = "Nidaros_Province", provinces = ["Nidaros_Province", "Tromso_Province"] }
     { id = "Eikundarsund", name = "Norway", capital = "Eikundarsund_Province", provinces = ["Eikundarsund_Province", "Oslo_Province", "Bergen_Province"] }
     { id = "Lund", name = "Skane", capital = "Lund_Province", provinces = ["Lund_Province", "Kalmar_Province"] }
     { id = "Nykoeping", name = "Sweden", capital = "Nykoeping_Province", provinces = ["Nykoeping_Province", "Visby_Province", "Skara_Province", "Uppsala_Province"] }
@@ -1070,43 +1420,76 @@ return {
     { id = "Wanuskewin", name = "Alberta", capital = "Wanuskewin_Province", provinces = ["Wanuskewin_Province", "Napi_Province", "Calgary_Province"] }
     { id = "Biysk", name = "Altai", capital = "Biysk_Province", provinces = ["Biysk_Province", "Ulala_Province", "Katon_Karagay_Province", "Kosh_Agach_Province"] }
     { id = "Kashgar", name = "Altishahr", capital = "Kashgar_Province", provinces = ["Kashgar_Province", "Khotan_Province", "Yarkand_Province", "Aksu_Province", "Tumshuq_Province"] }
+    { id = "Tenochtitlan", name = "Anahuac", capital = "Tenochtitlan_Province", provinces = ["Tenochtitlan_Province", "Zaachila_Province", "Tzintzuntzan_Province"] }
     { id = "Red_River", name = "Assiniboia", capital = "Red_River_Province", provinces = ["Red_River_Province", "Thompson_Province", "The_Pas_Province"] }
+    { id = "Arica", name = "Atacama", capital = "Arica_Province", provinces = ["Arica_Province", "Atacama_Province", "Copiapo_Province"] }
     { id = "Hildorien", name = "Baraba", capital = "Hildorien_Province", provinces = ["Hildorien_Province", "Tara_Province", "Ishim_Province"] }
+    { id = "Dzhezkazgan", name = "Betpak-Dala", capital = "Dzhezkazgan_Province", provinces = ["Dzhezkazgan_Province", "Sygnak_Province"] }
     { id = "Lovelock", name = "California", capital = "Lovelock_Province", provinces = ["Lovelock_Province", "Syuxtun_Province", "Ohlone_Province"] }
     { id = "Culiacan", name = "Chihuahua", capital = "Culiacan_Province", provinces = ["Culiacan_Province", "Ures_Province", "Chihuahua_Province"] }
+    { id = "Chan_Chan", name = "Chimor", capital = "Chan_Chan_Province", provinces = ["Chan_Chan_Province", "Cajamarca_Province", "Huanuco_Province"] }
+    { id = "Pachacamac", name = "Chinchaysuyu", capital = "Pachacamac_Province", provinces = ["Pachacamac_Province", "Huamanga_Province", "Nazca_Province"] }
     { id = "Tomsk", name = "Chulym", capital = "Tomsk_Province", provinces = ["Tomsk_Province", "Mariinsk_Province", "Achinsk_Province", "Kolyvan_Province"] }
+    { id = "Tiwanaku", name = "Collasuyu", capital = "Tiwanaku_Province", provinces = ["Tiwanaku_Province", "Oruro_Province", "Chuquisaca_Province", "Potosi_Province"] }
     { id = "Pueblo_Bonito", name = "Colorado", capital = "Pueblo_Bonito_Province", provinces = ["Pueblo_Bonito_Province", "Yuta_Province", "North_Platte_Province"] }
+    { id = "Maracaibo", name = "Coquivacoa", capital = "Maracaibo_Province", provinces = ["Maracaibo_Province", "Coro_Province", "Timotes_Province"] }
+    { id = "Cuzco", name = "Cuzco", capital = "Cuzco_Province", provinces = ["Cuzco_Province", "Arequipa_Province"] }
     { id = "Omaha", name = "Dakota", capital = "Omaha_Province", provinces = ["Omaha_Province", "Fargo_Province", "On_a_Slant_Province"] }
+    { id = "Veragua", name = "Darien", capital = "Veragua_Province", provinces = ["Veragua_Province", "Panama_Province"] }
     { id = "Las_Vegas", name = "Deseret", capital = "Las_Vegas_Province", provinces = ["Las_Vegas_Province", "Wind_River_Province", "Salt_Lake_City_Province"] }
     { id = "Chuguchak", name = "Dzungaria", capital = "Chuguchak_Province", provinces = ["Chuguchak_Province", "Karamay_Province", "Manas_Province"] }
     { id = "Nan_i_Naugrim", name = "Ered Luin", capital = "Nan_i_Naugrim_Province", provinces = ["Nan_i_Naugrim_Province", "Lune_North_Province", "Ered_Luin_Province", "Lune_land_Province"] }
     { id = "Tashkent", name = "Ferghana", capital = "Tashkent_Province", provinces = ["Tashkent_Province", "Akhsikath_Province", "Osh_Province", "Khujand_Province"] }
     { id = "Oklahoma_City", name = "Great Plains", capital = "Oklahoma_City_Province", provinces = ["Oklahoma_City_Province", "Etzanoa_Province", "Pawnee_Province"] }
     { id = "Houston", name = "Gulf Coast", capital = "Houston_Province", provinces = ["Houston_Province", "Dallas_Province", "Caddo_Province"] }
+    { id = "Copan", name = "Honduras", capital = "Copan_Province", provinces = ["Copan_Province", "Comayagua_Province", "Mosquitia_Province"] }
     { id = "Veracruz", name = "Huasteca", capital = "Veracruz_Province", provinces = ["Veracruz_Province"] }
-    { id = "Kimak", name = "Irtysh", capital = "Kimak_Province", provinces = ["Kimak_Province", "Orocarni_Province", "Semey_Province"] }
-    { id = "Urgench", name = "Khorezm", capital = "Urgench_Province", provinces = ["Urgench_Province", "Aral_Province", "Sygnak_Province"] }
-    { id = "Ulytau", name = "Kipchak Steppe", capital = "Ulytau_Province", provinces = ["Ulytau_Province", "Akmola_Province", "Turgay_Province", "Karkaraly_Province"] }
+    { id = "Kimak", name = "Irtysh", capital = "Kimak_Province", provinces = ["Kimak_Province", "Semey_Province", "Koryakov_Province"] }
+    { id = "Tonallan", name = "Jalisco", capital = "Tonallan_Province", provinces = ["Tonallan_Province", "Chicomoztoc_Province", "Guadiana_Province"] }
+    { id = "Urgench", name = "Khorezm", capital = "Urgench_Province", provinces = ["Urgench_Province", "Vazir_Province", "Kungrad_Province"] }
+    { id = "Ulytau", name = "Kipchak Steppe", capital = "Ulytau_Province", provinces = ["Ulytau_Province", "Akmola_Province", "Turgay_Province", "Karsakpay_Province"] }
+    { id = "Omsk", name = "Kulunda", capital = "Omsk_Province", provinces = ["Omsk_Province", "Orocarni_Province", "Karasuk_Province"] }
     { id = "Kuznetsk", name = "Kuznetsk", capital = "Kuznetsk_Province", provinces = ["Kuznetsk_Province", "Barnaul_Province"] }
+    { id = "Tamdy", name = "Kyzylkum", capital = "Tamdy_Province", provinces = ["Tamdy_Province", "Aral_Province", "Yangikent_Province", "Jend_Province"] }
     { id = "Paquime", name = "Llano Estacado", capital = "Paquime_Province", provinces = ["Paquime_Province", "Lubbock_Province", "Dodge_City_Province"] }
     { id = "Mangazeya", name = "Mangazeya", capital = "Mangazeya_Province", provinces = ["Mangazeya_Province", "Ondontian_Folly_Province", "Turukhansk_Province", "Verkhneimbatsk_Province"] }
+    { id = "Bacata", name = "Muisca", capital = "Bacata_Province", provinces = ["Bacata_Province", "Hunza_Province", "Popayan_Province"] }
     { id = "Narym", name = "Narym", capital = "Narym_Province", provinces = ["Narym_Province", "Vakh_Province", "Ketsk_Province"] }
+    { id = "Yar_Sale", name = "Nenets Land", capital = "Yar_Sale_Province", provinces = ["Yar_Sale_Province", "Seyakha_Province"] }
+    { id = "Nagarando", name = "Nicaragua", capital = "Nagarando_Province", provinces = ["Nagarando_Province", "Guarco_Province"] }
     { id = "Regina", name = "Northern Plains", capital = "Regina_Province", provinces = ["Regina_Province", "Billings_Province", "Rapid_City_Province"] }
+    { id = "Monterrey", name = "Nuevo Leon", capital = "Monterrey_Province", provinces = ["Monterrey_Province", "Tamuin_Province", "Coahuila_Province"] }
+    { id = "Caracas", name = "Paria", capital = "Caracas_Province", provinces = ["Caracas_Province", "Cumana_Province", "Apure_Province"] }
+    { id = "Tikal", name = "Peten", capital = "Tikal_Province", provinces = ["Tikal_Province", "Iximche_Province", "Chiapan_Province"] }
+    { id = "Nyda", name = "Pur", capital = "Nyda_Province", provinces = ["Nyda_Province", "Tarko_Sale_Province"] }
+    { id = "Igarka", name = "Putorana", capital = "Igarka_Province", provinces = ["Igarka_Province", "Kureyka_Province", "Tembenchi_Province"] }
+    { id = "Quito", name = "Quitu", capital = "Quito_Province", provinces = ["Quito_Province", "Tomebamba_Province", "Tumbes_Province"] }
+    { id = "Kokshetau", name = "Sary-Arka", capital = "Kokshetau_Province", provinces = ["Kokshetau_Province", "Karkaraly_Province", "Ereymentau_Province", "Petropavl_Province"] }
     { id = "Balasagun", name = "Semirechye", capital = "Balasagun_Province", provinces = ["Balasagun_Province", "Cuivienen_Province", "Kayalyk_Province", "Almaliq_Province"] }
     { id = "Samarkand", name = "Sogdiana", capital = "Samarkand_Province", provinces = ["Samarkand_Province", "Bukhara_Province", "Nasaf_Province"] }
     { id = "San_Diego", name = "Sonora", capital = "San_Diego_Province", provinces = ["San_Diego_Province", "Loreto_Province", "Snaketown_Province"] }
+    { id = "Tairona", name = "Tairona", capital = "Tairona_Province", provinces = ["Tairona_Province", "Zenu_Province", "Antioquia_Province"] }
     { id = "Kucha", name = "Tarim Basin", capital = "Kucha_Province", provinces = ["Kucha_Province", "Karashahr_Province", "Cherchen_Province"] }
+    { id = "Dudinka", name = "Taymyr", capital = "Dudinka_Province", provinces = ["Dudinka_Province", "Karaul_Province", "Khantayka_Province"] }
+    { id = "Khalmer_Sede", name = "Taz", capital = "Khalmer_Sede_Province", provinces = ["Khalmer_Sede_Province", "Sidorovsk_Province", "Tolka_Province", "Gyda_Province"] }
     { id = "Karankawa", name = "Tejas", capital = "Karankawa_Province", provinces = ["Karankawa_Province", "San_Antonio_Province"] }
     { id = "Balkh", name = "Tokharistan", capital = "Balkh_Province", provinces = ["Balkh_Province", "Maymana_Province", "Faizabad_Province"] }
+    { id = "Kostanay", name = "Torgai", capital = "Kostanay_Province", provinces = ["Kostanay_Province", "Atbasar_Province"] }
     { id = "Khiva", name = "Transoxiana", capital = "Khiva_Province", provinces = ["Khiva_Province", "Dehistan_Province", "Konjikala_Province"] }
-    { id = "Taraz", name = "Turkestan", capital = "Taraz_Province", provinces = ["Taraz_Province", "Otrar_Province", "Yangikent_Province"] }
+    { id = "Tucuman", name = "Tucuman", capital = "Tucuman_Province", provinces = ["Tucuman_Province", "Salta_Province", "Famatina_Province"] }
+    { id = "Taraz", name = "Turkestan", capital = "Taraz_Province", provinces = ["Taraz_Province", "Otrar_Province"] }
     { id = "Ust_Kamenogorsk", name = "Upper Irtysh", capital = "Ust_Kamenogorsk_Province", provinces = ["Ust_Kamenogorsk_Province", "Zmeinogorsk_Province", "Zaysan_Province", "Altay_Province"] }
     { id = "Minneapolis", name = "Upper Mississippi", capital = "Minneapolis_Province", provinces = ["Minneapolis_Province", "Duluth_Province", "Cedar_Rapids_Province"] }
+    { id = "Mangyshlak", name = "Ustyurt", capital = "Mangyshlak_Province", provinces = ["Mangyshlak_Province", "Beyneu_Province", "Barsuki_Province", "Karabau_Province"] }
     { id = "Beshbalik", name = "Uyghuria", capital = "Beshbalik_Province", provinces = ["Beshbalik_Province", "Turpan_Province"] }
+    { id = "Obdorsk", name = "Yamal", capital = "Obdorsk_Province", provinces = ["Obdorsk_Province", "Nadym_Province"] }
     { id = "Yeniseysk", name = "Yenisei", capital = "Yeniseysk_Province", provinces = ["Yeniseysk_Province", "Yartsevo_Province", "Makovsky_Province"] }
+    { id = "Tho", name = "Yucatan", capital = "Tho_Province", provinces = ["Tho_Province", "Chetumal_Province", "Champoton_Province"] }
+    { id = "Kara", name = "Yugorsky", capital = "Kara_Province", provinces = ["Kara_Province", "Khabarovo_Province"] }
+    { id = "Berezov", name = "Yugra", capital = "Berezov_Province", provinces = ["Berezov_Province", "Pelym_Province", "Surgut_Province", "Saranpaul_Province"] }
   ]
   polishNames = {
-    "Thorn" : "Toruń"
+    "Thorn" : "Olsztyn"
     "Hrodna" : "Grodno"
     "Mensk" : "Brześć"
     "Krakow" : "Kraków"
@@ -1117,7 +1500,7 @@ return {
     "Halych" : "Lwów"
     "Zhytomyr" : "Żytomierz"
     "Kiev" : "Kijów"
-    "Vilnius2" : "Suwałki"
+    "Vilnius2" : "Kowno"
     "Vilnius" : "Wilno"
     "Palanga" : "Królewiec"
     "Polotsk" : "Połock"
@@ -1168,6 +1551,307 @@ return {
     "Karashahr" : "Karaszahr"
     "Cherchen" : "Czerczen"
     "Ondontian_Folly" : "Ondontyjskie Szaleństwo"
+    "Tenochtitlan" : "Tenochtitlan"
+    "Tzintzuntzan" : "Tzintzuntzan"
+    "Zaachila" : "Zaachila"
+    "Tonallan" : "Tonallan"
+    "Chicomoztoc" : "Chicomoztoc"
+    "Guadiana" : "Guadiana"
+    "Monterrey" : "Monterrey"
+    "Coahuila" : "Coahuila"
+    "Tamuin" : "Tamuin"
+    "Tho" : "T'ho"
+    "Chetumal" : "Chetumal"
+    "Champoton" : "Champoton"
+    "Tikal" : "Tikal"
+    "Iximche" : "Iximche"
+    "Chiapan" : "Chiapan"
+    "Copan" : "Copan"
+    "Comayagua" : "Comayagua"
+    "Mosquitia" : "Moskitia"
+    "Nagarando" : "Nagarando"
+    "Guarco" : "Guarco"
+    "Veragua" : "Veragua"
+    "Panama" : "Panama"
+    "Tairona" : "Tairona"
+    "Zenu" : "Zenu"
+    "Antioquia" : "Antioquia"
+    "Bacata" : "Bacata"
+    "Hunza" : "Hunza"
+    "Popayan" : "Popayan"
+    "Maracaibo" : "Maracaibo"
+    "Coro" : "Coro"
+    "Timotes" : "Timotes"
+    "Caracas" : "Caracas"
+    "Cumana" : "Cumana"
+    "Apure" : "Apure"
+    "Quito" : "Quito"
+    "Tomebamba" : "Tomebamba"
+    "Tumbes" : "Tumbes"
+    "Angostura" : "Angostura"
+    "Atures" : "Atures"
+    "Guaviare" : "Guaviare"
+    "Essequibo" : "Essequibo"
+    "Surinen" : "Surinen"
+    "Cayenne" : "Cayenne"
+    "Pacaraima" : "Pacaraima"
+    "Manaos" : "Manaos"
+    "Mariua" : "Mariua"
+    "Rio_Branco" : "Uraricoera"
+    "Marabitanas" : "Marabitanas"
+    "Florencia" : "Andaqui"
+    "Vaupes" : "Vaupes"
+    "Putumayo" : "Putumayo"
+    "Maynas" : "Maynas"
+    "Canelos" : "Canelos"
+    "Moyobamba" : "Moyobamba"
+    "Ucayali" : "Ucayali"
+    "Jurua" : "Jurua"
+    "Manu" : "Manu"
+    "Tefe" : "Tefe"
+    "Yurimaguas" : "Yurimaguas"
+    "Tapaua" : "Tapaua"
+    "Aripuana" : "Aripuana"
+    "Jamari" : "Jamari"
+    "Aquiri" : "Aquiri"
+    "Tapajos" : "Tapajos"
+    "Munduruku" : "Munduruku"
+    "Trombetas" : "Trombetas"
+    "Altamira" : "Altamira"
+    "Kayapo" : "Kayapo"
+    "Cachimbo" : "Cachimbo"
+    "Mairi" : "Mairi"
+    "Macapa" : "Macapa"
+    "Maraba" : "Maraba"
+    "Upaon" : "Upaon"
+    "Pastos_Bons" : "Pastos Bons"
+    "Piaui" : "Piaui"
+    "Cuiaba" : "Cuiaba"
+    "Kuhikugu" : "Kuhikugu"
+    "Juruena" : "Juruena"
+    "Pareci" : "Pareci"
+    "Moxos" : "Moxos"
+    "Mamore" : "Mamore"
+    "Chan_Chan" : "Chan Chan"
+    "Cajamarca" : "Cajamarca"
+    "Huanuco" : "Huanuco"
+    "Pachacamac" : "Pachacamac"
+    "Huamanga" : "Huamanga"
+    "Nazca" : "Nazca"
+    "Cuzco" : "Cuzco"
+    "Arequipa" : "Arequipa"
+    "Tiwanaku" : "Tiwanaku"
+    "Oruro" : "Oruro"
+    "Chuquisaca" : "Chuquisaca"
+    "Potosi" : "Potosi"
+    "Samaipata" : "Samaipata"
+    "Chiquitos" : "Chiquitos"
+    "Xarayes" : "Xarayes"
+    "Arica" : "Arica"
+    "Atacama" : "Atakama"
+    "Copiapo" : "Copiapo"
+    "Tucuman" : "Tucuman"
+    "Salta" : "Salta"
+    "Famatina" : "Famatina"
+    "Kirimure" : "Kirimure"
+    "Ilheus" : "Ilheus"
+    "Pindorama" : "Pindorama"
+    "Vila_Rica" : "Vila Rica"
+    "Tejuco" : "Tejuco"
+    "Goitaca" : "Goitaca"
+    "Guanabara" : "Guanabara"
+    "Piratininga" : "Piratininga"
+    "Olinda" : "Olinda"
+    "Potengi" : "Potengi"
+    "Mucuripe" : "Mucuripe"
+    "Opara" : "Opara"
+    "Goias" : "Goias"
+    "Natividade" : "Natividade"
+    "Araguaia" : "Araguaia"
+    "Paracatu" : "Paracatu"
+    "Guayra" : "Guayra"
+    "Tiete" : "Tiete"
+    "Curitiba" : "Kurytyba"
+    "Desterro" : "Desterro"
+    "Viamao" : "Viamao"
+    "Tape" : "Tape"
+    "Asuncion" : "Asuncion"
+    "Itatin" : "Itatin"
+    "Itapua" : "Itapua"
+    "Pilcomayo" : "Pilcomayo"
+    "Toba" : "Toba"
+    "Abipon" : "Abipon"
+    "Querandi" : "Querandi"
+    "Santa_Fe" : "Santa Fe"
+    "Comechingon" : "Comechingon"
+    "Charrua" : "Charrua"
+    "Yapeyu" : "Yapeyu"
+    "Huentota" : "Huentota"
+    "Payun" : "Payun"
+    "Rankul" : "Rankul"
+    "Mapocho" : "Mapocho"
+    "Coquimbo" : "Coquimbo"
+    "Penco" : "Penco"
+    "Ainil" : "Ainil"
+    "Melipulli" : "Melipulli"
+    "Huecufu" : "Huecufu"
+    "Tandil" : "Tandil"
+    "Neuquen" : "Neuquen"
+    "Aonikenk" : "Aonikenk"
+    "Chonk" : "Chonk"
+    "Chubut" : "Teushen"
+    "Aysen" : "Aysen"
+    "Kaweskar" : "Kaweskar"
+    "Selknam" : "Selk'nam"
+    "Curland" : "Lipawa"
+    "Nidaros" : "Nidaros"
+    "Tromso" : "Tromsø"
+    "Umea" : "Umeå"
+    "Froson" : "Frösön"
+    "Tornea" : "Torneå"
+    "Kola" : "Kola"
+    "Kem" : "Kem"
+    "Pustozersk" : "Pustoziersk"
+    "Mezen" : "Mezeń"
+    "Ust_Tsilma" : "Ust-Cylma"
+    "Cherdyn" : "Czerdyń"
+    "Ust_Sysolsk" : "Ust-Sysolsk"
+    "Berezov" : "Bieriozów"
+    "Pelym" : "Pełym"
+    "Surgut" : "Surgut"
+    "Obdorsk" : "Obdorsk"
+    "Nadym" : "Nadym"
+    "Hy_Brasil" : "Hy-Brasil"
+    "Saint_Brendan" : "Święty Brendan"
+    "Antillia" : "Antyla"
+    "Saint_Johns" : "Święty Jan"
+    "Uleaborg" : "Uleåborg"
+    "Viborg" : "Wyborg"
+    "Leszno" : "Leszno"
+    "Calais" : "Calais"
+    "Yar_Sale" : "Jar-Sale"
+    "Seyakha" : "Sejacha"
+    "Kara" : "Kara"
+    "Khabarovo" : "Chabarowo"
+    "Khalmer_Sede" : "Chalmer-Sede"
+    "Sidorovsk" : "Sidorowsk"
+    "Tolka" : "Tolka"
+    "Gyda" : "Gyda"
+    "Nyda" : "Nyda"
+    "Tarko_Sale" : "Tarko-Sale"
+    "Dudinka" : "Dudinka"
+    "Karaul" : "Karauł"
+    "Khantayka" : "Chantajka"
+    "Igarka" : "Igarka"
+    "Kureyka" : "Kurejka"
+    "Tembenchi" : "Tembenczi"
+    "Chelyaba" : "Czelaba"
+    "Troitsk" : "Troick"
+    "Irbit" : "Irbit"
+    "Kostanay" : "Kustanaj"
+    "Atbasar" : "Atbasar"
+    "Kokshetau" : "Kokczetaw"
+    "Ereymentau" : "Jerejmentau"
+    "Petropavl" : "Kyzyłżar"
+    "Dzhezkazgan" : "Dżezkazgan"
+    "Omsk" : "Omsk"
+    "Karasuk" : "Karasuk"
+    "Mangyshlak" : "Mangyszłak"
+    "Beyneu" : "Bejneu"
+    "Barsuki" : "Barsuki"
+    "Karabau" : "Karabau"
+    "Tamdy" : "Tamdy"
+    "Jend" : "Dżend"
+    "Sijilmasa" : "Sidżilmasa"
+    "Figuig" : "Figig"
+    "Timimoun" : "Timimun"
+    "Laghouat" : "Laghuat"
+    "El_Golea" : "Al-Kulaja"
+    "Ouargla" : "Wargla"
+    "In_Salah" : "In Salah"
+    "Tozeur" : "Tauzar"
+    "Ghadames" : "Ghadamis"
+    "Sabha" : "Sabha"
+    "Waddan" : "Waddan"
+    "Zawila" : "Zawila"
+    "Zella" : "Zella"
+    "Awjila" : "Audżila"
+    "Kufra" : "Kufra"
+    "Siwa" : "Siwa"
+    "Asyut" : "Siut"
+    "Bahariya" : "Baharija"
+    "Dakhla" : "Dachla"
+    "Kharga" : "Charga"
+    "Faras" : "Faras"
+    "Selima" : "Selima"
+    "Saranpaul" : "Saranpaul"
+    "Karsakpay" : "Karsakpaj"
+    "Koryakov" : "Koriakow"
+    "Vazir" : "Wazir"
+    "Kungrad" : "Kungrad"
+    "Uzen" : "Uzeń"
+    "Utqiagvik" : "Utkiagwik"
+    "Kotzebue" : "Kotzebue"
+    "Umiat" : "Umiat"
+    "Nome" : "Nome"
+    "Bethel" : "Bethel"
+    "Dillingham" : "Dillingham"
+    "McGrath" : "McGrath"
+    "Nuklukayet" : "Nuklukajet"
+    "Chena" : "Czena"
+    "Bettles" : "Bettles"
+    "Arctic_Village" : "Wioska Arktyczna"
+    "Dawson" : "Dawson"
+    "Old_Crow" : "Old Crow"
+    "Good_Hope" : "Fort Dobrej Nadziei"
+    "Aklavik" : "Aklawik"
+    "Paulatuk" : "Paulatuk"
+    "Tulita" : "Tulita"
+    "Kugluktuk" : "Kugluktuk"
+    "Bathurst_Inlet" : "Kingaok"
+    "Contwoyto" : "Contwoyto"
+    "Perry_River" : "Perry River"
+    "Naujaat" : "Naujaat"
+    "Back_River" : "Back River"
+    "Taloyoak" : "Talojoak"
+    "Iglulik" : "Iglulik"
+    "Baker_Lake" : "Qamanittuaq"
+    "Arviat" : "Arwiat"
+    "Rankin_Inlet" : "Kangiqliniq"
+    "Dubawnt" : "Dubawnt"
+    "Brochet" : "Brochet"
+    "Nueltin" : "Nueltin"
+    "La_Ronge" : "La Ronge"
+    "Kuujjuaq" : "Kuujjuaq"
+    "Salluit" : "Salluit"
+    "Inukjuak" : "Inukjuak"
+    "Kangirsuk" : "Kangirsuk"
+    "Ross_River" : "Ross River"
+    "Fort_Simpson" : "Fort Simpson"
+    "Hay_River" : "Hay River"
+    "Lutselke" : "Lutselke"
+    "Fond_du_Lac" : "Fond du Lac"
+    "York_Factory" : "York Factory"
+    "Severn" : "Severn"
+    "Whapmagoostui" : "Whapmagoostui"
+    "Caniapiscau" : "Caniapiscau"
+    "Michikamau" : "Michikamau"
+    "Nichicun" : "Nichicun"
+    "Hail" : "Hail"
+    "Dumat_al-Jandal" : "Dumat al-Dżandal"
+    "Hajr" : "Al-Jamama"
+    "Dariya" : "Darija"
+    "Kandalaksha" : "Kandałaksza"
+    "Povenets" : "Powieniec"
+    "Kufa" : "Kufa"
+    "Rutba" : "Rutba"
+    "Yabrin" : "Jabrin"
+    "Bisha" : "Bisza"
+    "Karasjok" : "Karasjok"
+    "Rovaniemi" : "Rovaniemi"
+    "Ponoy" : "Ponoj"
+    "Izhma" : "Iżma"
+    "Choele_Choel" : "Choele Choel"
   }
   polishProvinces = {
     "Gniezno_Province" : "Wielkopolska"
@@ -1176,10 +1860,10 @@ return {
     "Plock_Province" : "Mazowsze"
     "Lodz_Province" : "Ziemia Sieradzka"
     "Gdansk_Province" : "Pomorze Gdanskie"
-    "Thorn_Province" : "Kujawy Pomorskie"
+    "Thorn_Province" : "Warmia"
     "Palanga_Province" : "Prusy"
     "Hrodna_Province" : "Ziemia Grodzienska"
-    "Vilnius2_Province" : "Sudawia"
+    "Vilnius2_Province" : "Zmudz"
     "Vilnius_Province" : "Litwa"
     "Mensk_Province" : "Polesie Brzeskie"
     "Polotsk_Province" : "Polocczyzna"
@@ -1210,6 +1894,7 @@ return {
     "Novgorod_Province" : "Nowogrod"
     "Vitebsk_Province" : "Ziemia Minska"
     "Poltava_Province" : "Slobodzka Ukraina"
+    "Leszno_Province" : "Wschowa"
   }
   polishRegions = {
     "Al-Hasa" : "Al-Hasa"
@@ -1238,6 +1923,12 @@ return {
     "Yemen" : "Jemen"
     "Hadramaut" : "Hadramaut"
     "Dhofar" : "Zufar"
+    "Chimor" : "Chimor"
+    "Ucayali" : "Ucayali"
+    "Madeira" : "Madeira"
+    "Maranhao" : "Maranhao"
+    "Pernambuco" : "Pernambuco"
+    "Anahuac" : "Anahuac"
     "Sonora" : "Sonora"
     "Tejas" : "Tejas"
     "Great Plains" : "Wielkie Równiny"
@@ -1251,6 +1942,8 @@ return {
     "California" : "Kalifornia"
     "Cascadia" : "Kaskadia"
     "Alaska" : "Alaska"
+    "Muisca" : "Muiska"
+    "Guiana" : "Gujana"
     "Saurashtra" : "Saurasztra"
     "Konkan" : "Konkan"
     "Deccan" : "Dekan"
@@ -1351,6 +2044,7 @@ return {
     "Great Slave" : "Wielkie Niewolnicze"
     "Alberta" : "Alberta"
     "Huasteca" : "Huasteka"
+    "Nuevo Leon" : "Nowe Leon"
     "Carolinas" : "Karoliny"
     "Appalachia" : "Appalachy"
     "New England" : "Nowa Anglia"
@@ -1373,10 +2067,10 @@ return {
     "Kentucky" : "Kentucky"
     "Ohio Country" : "Kraj Ohio"
     "Ceara" : "Ceará"
-    "Bahamas" : "Bahamy"
-    "Cuba" : "Kuba"
-    "Borinquen" : "Borinquen"
     "Piaui" : "Piauí"
+    "Tapajos" : "Tapajos"
+    "Rio Negro" : "Rio Negro"
+    "Paria" : "Paria"
     "Milano" : "Mediolan"
     "Emilia-Romagna" : "Emilia-Romania"
     "Tuscany" : "Toskania"
@@ -1391,6 +2085,85 @@ return {
     "Dzungaria" : "Dżungaria"
     "Uyghuria" : "Ujguria"
     "Tarim Basin" : "Kotlina Tarymu"
+    "Jalisco" : "Jalisco"
+    "Yucatan" : "Jukatan"
+    "Peten" : "Peten"
+    "Honduras" : "Honduras"
+    "Nicaragua" : "Nikaragua"
+    "Darien" : "Darien"
+    "Tairona" : "Tairona"
+    "Coquivacoa" : "Coquivacoa"
+    "Quitu" : "Quitu"
+    "Orinoco" : "Orinoko"
+    "Caqueta" : "Caqueta"
+    "Maynas" : "Maynas"
+    "Solimoes" : "Solimoes"
+    "Xingu" : "Xingu"
+    "Grao-Para" : "Grao-Para"
+    "Mato Grosso" : "Mato Grosso"
+    "Moxos" : "Moxos"
+    "Chinchaysuyu" : "Chinchaysuyu"
+    "Cuzco" : "Cuzco"
+    "Collasuyu" : "Collasuyu"
+    "Chiquitania" : "Chiquitania"
+    "Atacama" : "Atakama"
+    "Tucuman" : "Tucuman"
+    "Bahia" : "Bahia"
+    "Minas" : "Minas"
+    "Guanabara" : "Guanabara"
+    "Goias" : "Goias"
+    "Guayra" : "Guayra"
+    "Rio Grande" : "Rio Grande"
+    "Paraguay" : "Paragwaj"
+    "Gran Chaco" : "Gran Chaco"
+    "Rio de la Plata" : "La Plata"
+    "Banda Oriental" : "Banda Oriental"
+    "Cuyo" : "Cuyo"
+    "Chile" : "Chile"
+    "Araucania" : "Araukania"
+    "Pampas" : "Pampa"
+    "Patagonia" : "Patagonia"
+    "Tierra del Fuego" : "Ziemia Ognista"
+    "Halogaland" : "Halogaland"
+    "Norrland" : "Norrland"
+    "Lapland" : "Laponia"
+    "Bjarmia" : "Biarmia"
+    "Komi" : "Komi"
+    "Yugra" : "Jugra"
+    "Yamal" : "Jamał"
+    "Hy-Brasil" : "Hy-Brasil"
+    "Nenets Land" : "Ziemia Nieńców"
+    "Yugorsky" : "Półwysep Jugorski"
+    "Taz" : "Taz"
+    "Pur" : "Pur"
+    "Taymyr" : "Tajmyr"
+    "Putorana" : "Putorana"
+    "Iset" : "Iset"
+    "Torgai" : "Torgaj"
+    "Sary-Arka" : "Sary-Arka"
+    "Betpak-Dala" : "Betpak-Dala"
+    "Kulunda" : "Kulunda"
+    "Ustyurt" : "Ustiurt"
+    "Kyzylkum" : "Kyzył-Kum"
+    "Tafilalt" : "Tafilalt"
+    "Mzab" : "Mzab"
+    "Djerid" : "Dżerid"
+    "Fezzan" : "Fezzan"
+    "Libyan Desert" : "Pustynia Libijska"
+    "Thebaid" : "Tebaida"
+    "Nubia" : "Nubia"
+    "Inupiat Land" : "Ziemia Inupiatów"
+    "Yupik Land" : "Ziemia Jupików"
+    "Tanana" : "Tanana"
+    "Klondike" : "Klondike"
+    "Mackenzie" : "Mackenzie"
+    "Kitikmeot" : "Kitikmeot"
+    "Netsilik" : "Netsilik"
+    "Keewatin" : "Keewatin"
+    "Missinipi" : "Missinipi"
+    "Nunavik" : "Nunavik"
+    "Najd" : "Nadżd"
+    "Belomorie" : "Białomorze"
   }
   rulesets = {
     gondor = { ruleset = "dunedain", stem = "Gondor" }
@@ -1427,6 +2200,8 @@ return {
     variags = { ruleset = "horde", stem = "Khand" }
     anduin = { ruleset = "northmen", stem = "Anduin Vale" }
     rhudaur = { ruleset = "norse", stem = "Rhudaur" }
+    numeriil = { ruleset = "republic", stem = "Numeriil" }
+    sudmerigo = { ruleset = "crown", stem = "Sudmerigo" }
   }
   purseTiers = [0, 10, 25, 50, 75, 100, 125]
 }

@@ -31,7 +31,7 @@ const SHADOW_MIN_POP = 0
 const TOP_SHARE = 50         // E2: percent of schooled provinces
 const SCHOOLS_MIN_TOP = 8    // E2 needs this many schooled provinces
 const MERC_ESC = ["ESC_ANGMAR", "ESC_LEVIES", "ESC_DOMINION"]
-let SHADOW_FACS = { undead = true, hell = true, forest = true }
+let SHADOW_FACS = require("ss63.evil_kin").darkSet()   // horde split 2026-12-11: all twelve and Hell
 
 function say(msg) {
     println($"ss63.letters_world: {msg}")
@@ -593,7 +593,7 @@ function scanCommonwealth(st) {
         let rank = T.CAREER_RANKS[pr.trait][pr.lvl]
         let key = $"career:{pr.label}:{pr.lvl}"
         let m = VO.career(pr.lvl, name, last != "" ? last : name, rank, C.seedOf(key, turnNow(), pr.ch.x, pr.ch.y))
-        L.send(key, "militarypromotion", m.title, m.body, { x = pr.ch.x, y = pr.ch.y, once = true })
+        L.send(key, "militarypromotion", m.title, m.body, { x = pr.ch.x, y = pr.ch.y, once = true, quiet = true })     // no popup (user 2026-12-24)
     }
     // C2 and E2 / E3 need the schools module
     let S = require("ss63.schools")

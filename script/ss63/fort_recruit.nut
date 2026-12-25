@@ -26,8 +26,10 @@ let { px, bandLeft, makeTxt } = require("ss63.ui_kit")
 let Spawn = require("ss63.spawn")
 
 // --- layout: the base HD HUD's campaign right panel and its train disc (script/ui/art.nut) ------------------
-const RIGHT_PANEL_H = 240                       // art.nut campaign.right.h
-let TRAIN_DISC = { x = 28, y = 137, size = 100 } // art.nut campaign.discs "train"
+let { campaign } = require("ui.art")            // the base HUD's own layout: an M2EX update may move the disc
+let RIGHT_PANEL_H = campaign.right.h
+let RIGHT_PANEL_X = 1920 - (campaign.right?.w ?? 320)
+let TRAIN_DISC = campaign.discs.filter(@(d) d.name == "train")[0]
 const RECRUIT_TAB = "settlement_info_recruitment_tab"
 const GRID = "available_training_options"
 const OPEN_WAIT_FRAMES = 120 // how long a fort session waits for the recruitment scroll to open
@@ -53,7 +55,7 @@ function nearestSettlement(x, y) {
     local best = null, bestD = 0
     for (local i = 0; i < (f?.settlementCount ?? 0); ++i) {
         let s = f.settlement(i)
-        if (s == null)
+        if (s == null || require("ss63.outposts").isOpen(s))     // an open outpost raises next to nothing
             continue
         let d = dist2(s.tileX, s.tileY, x, y)
         if (best == null || d < bestD) {
@@ -332,7 +334,7 @@ function trainButton() {
     let state = Watched(0)
     return @() {
         watch = [state, selectedFort]
-        pos = [bandLeft + px(1600 + TRAIN_DISC.x), sh(100) - px(RIGHT_PANEL_H) + px(TRAIN_DISC.y)]
+        pos = [bandLeft + px(RIGHT_PANEL_X + TRAIN_DISC.x), sh(100) - px(RIGHT_PANEL_H) + px(TRAIN_DISC.y)]
         size = [px(TRAIN_DISC.size), px(TRAIN_DISC.size)]
         behavior = Behaviors.Button
         onElemState = @(sf) state.set(sf)
@@ -382,4 +384,4 @@ let root = @() {
     ]
 }
 
-return { root }
+return { root, nearestSettlement }

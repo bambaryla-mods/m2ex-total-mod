@@ -35,6 +35,8 @@ let FAC = {
     dunland     = { grp = "men",      people = "the Dunlendings", short = "Dunland" }
     variags     = { grp = "southmen", people = "the Variags of Khand", short = "Variags" }
     anduin      = { grp = "men",      people = "the Folk of the Anduin Vale", short = "Anduin Vale" }
+    numeriil    = { grp = "men",      people = "the Republic of Numeriil", short = "Numeriil" }
+    sudmerigo   = { grp = "men",      people = "the Crown of Sudmerigo", short = "Sudmerigo" }
     rhudaur     = { grp = "angmar",   people = "the Hillmen of Rhudaur", short = "Rhudaur" }
     eldar       = { grp = "elves",    people = "the Eldar", short = "Eldar" }
     silvan      = { grp = "elves",    people = "the Sindar", short = "Sindar" }
@@ -57,9 +59,19 @@ let FAC = {
     goblins     = { grp = "orcs",     people = "the Goblins", short = "Goblins" }
     ondonti     = { grp = "orcs",     people = "the Federation of Ondonti", short = "Ondonti" }
     tanarukk    = { grp = "orcs",     people = "the Tanarukk Realms", short = "Tanarukk" }
-    undead      = { grp = "undead",   people = "the Undead Scourge", short = "Undead" }
+    undead      = { grp = "undead",   people = "the Dead Kings of the Sands", short = "Dead Kings" }   // horde split 2026-12-11
+    ironbound   = { grp = "undead",   people = "the Armoured Dead", short = "Armoured Dead" }
+    marshknights = { grp = "undead",  people = "the Knights of the Marshes", short = "Marsh Knights" }
+    drowned     = { grp = "undead",   people = "the Drowned Fleet", short = "Drowned Fleet" }
+    cairndead   = { grp = "undead",   people = "the Barrow Dead", short = "Barrow Dead" }
+    deadelves   = { grp = "undead",   people = "the Undead Elves", short = "Undead Elves" }
     hell        = { grp = "hell",     people = "the Hell Host", short = "Hell Host" }
-    forest      = { grp = "beasts",   people = "the Forest Hordes", short = "Forest Hordes" }
+    forest      = { grp = "beasts",   people = "the Forest Herds", short = "Forest Herds" }
+    ratswarm    = { grp = "beasts",   people = "the Gnawing Swarm", short = "Gnawing Swarm" }
+    ratclans    = { grp = "beasts",   people = "the Rat Clans", short = "Rat Clans" }
+    marshkin    = { grp = "beasts",   people = "the Marsh Kin", short = "Marsh Kin" }
+    lizards     = { grp = "beasts",   people = "the Lizard Hordes", short = "Lizard Hordes" }
+    saurians    = { grp = "beasts",   people = "the Scaled Host", short = "Scaled Host" }
 }
 
 let KIN = { dunedain = true, elves = true, dwarves = true, orcs = true, men = true }
@@ -152,9 +164,9 @@ let FIELD_BODY_EVIL = @(winner, loser, place) $"A grand battle was fought near {
 let FAITH = {
     orcish = "the Orcs", elvish = "the Elves", eneidain = "the Eneidain", southron = "the Southmen", heretic = "the rebels",
     dwarves = "the Dwarves", polish = "the Polish", evil = "the Undead", northmen = "the Northmen", rhun = "the Rhun",
-    european = "the Europeans", beastmen = "the Beastmen", imperial = "the Imperials", angmari = "the Angmari"
+    european = "the Europeans", beastmen = "the Beasts", imperial = "the Imperials", angmari = "the Angmari"
 }
-let DARK_HOST = { undead = "the Undead", hell = "the demons of Hell", forest = "the Beastmen" }
+let DARK_HOST = { undead = "the Undead", hell = "the demons of Hell", forest = "the beasts" }
 
 // ---- D3: the Shadow takes a city -------------------------------------------------------------------------------------
 // titles (city, by = short name); openers by group (city, region, old = people phrase of the loser, name = the
@@ -188,10 +200,10 @@ let SHADOW = {
         @(city, region, old, name) $"{cap(city)} in {region} fell to the Hell Host, and the smoke can be seen for miles."
     ]
     beasts = [
-        @(city, region, old, name) $"A warherd of the Forest Hordes under {name} tore through {city} in {region}, and {old} lost it in a night."
-        @(city, region, old, name) $"The Beastmen under {name} overran {city} in {region}, and the survivors say the beasts ate well."
+        @(city, region, old, name) $"A beast warherd under {name} tore through {city} in {region}, and {old} lost it in a night."
+        @(city, region, old, name) $"The beasts under {name} overran {city} in {region}, and the survivors say the beasts ate well."
         @(city, region, old, name) $"{cap(city)} in {region} fell to the herds of {name}, and {old} have lost it to the forest."
-        @(city, region, old, name) $"The drums of the Forest Hordes beat over {city} in {region}: the herds of {name} took it from {old} in a single night."
+        @(city, region, old, name) $"The war drums of the beasts beat over {city} in {region}: the herds of {name} took it from {old} in a single night."
     ]
 }
 

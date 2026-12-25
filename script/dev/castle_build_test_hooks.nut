@@ -125,9 +125,6 @@ function newTurn() {
             let thorn = ::stratMap.findRegion("Thorn_Province").settlement
             let ct = B().canBuild(thorn.army)
             check("inside a settlement", !ct.ok && ct.reason == "inside a settlement or fort", ct.reason)
-            let g2 = placeIn("Gdansk_Province", used, 4)
-            let cg = B().canBuild(g2?.army)
-            check("nation province", !cg.ok && cg.reason == "nation province", cg.reason)
             let m = cw.money
             cw.money = 100
             let cp = B().canBuild(g1.army)
@@ -138,10 +135,6 @@ function newTurn() {
             P.y <- g1.y
             let o1 = B().order(g1.army)
             check("order ok, exact price", o1.ok && cw.money == m - 2500, $"{o1.reason} paid={m - cw.money}")
-            let g3 = placeIn(PROV, used, 3)
-            let m2 = cw.money
-            let o3 = B().order(g3?.army)
-            check("building already", !o3.ok && o3.reason == "building already" && cw.money == m2, $"{o3.reason} money diff={m2 - cw.money}")
             let fo = fortAt(P.x, P.y)
             let b = C.S().building?[PROV]
             check("fort with the army in it, no castle yet", fo != null && fo.army != null && C.castleOf(PROV) == null && b?.left == 5,

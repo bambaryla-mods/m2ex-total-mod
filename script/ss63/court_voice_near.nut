@@ -174,7 +174,7 @@ return {
             "The revolutionary assemblies have done their work. Gondor has a realm again, and its citizens a government to complain about."
             "Gondor is restored. The court is delighted, and has said so in a letter far too long for the chancery's liking."
             "The Republic has won. Gondor stands again, and the Eneidain are already arguing about what to rebuild first."
-            "Gondor has its realm back. Somewhere in Italy a herald is reading the old charters aloud again."
+            "Gondor has its realm back. Somewhere in its old capital a herald is reading the old charters aloud again."
         ]
         atWar = [
             "We are at war with Gondor, and there is not a soul at court who wanted it."
@@ -250,7 +250,7 @@ return {
         ]
         end = [
             "Arnor is gone, and this time not even the rangers are coming back."
-            "Arnor is ended for good. The court has lost cousins, and the hills of Iberia have lost their wardens."
+            "Arnor is ended for good. The court has lost cousins, and its hills have lost their wardens."
             "There will be no more Arnor. The stars of the West have one people fewer to swear by them."
         ]
         rise = [
@@ -459,7 +459,7 @@ return {
         ]
         warOn = [
             "The horns are blowing across Rohan, and the plains are emptying of horses and filling with riders."
-            "Rohan is at war, and every farm in Ruthenia is sending a rider."
+            "Rohan is at war, and every farm on its plains is sending a rider."
             "War has come to Rohan. Its horse-lords seem pleased to have something to do."
         ]
         ally = [
@@ -485,7 +485,7 @@ return {
         fall = [
             "The last riders of Rohan scattered across the plains, and their horses ran wild after them."
             "Rohan has fallen. The court is sorry to lose such riders, and such drinking companions."
-            "The Rohirrim are destroyed as a realm. Their horns have gone quiet over Ruthenia."
+            "The Rohirrim are destroyed as a realm. Their horns have gone quiet over their plains."
         ]
         end = [
             "Rohan is ended. The horns of the horse-lords will not be heard again."
@@ -499,7 +499,7 @@ return {
         ]
         restored = [
             "The Uprising has won its plains back. Rohan is a realm again, and its Marshal has handed the banner to a king."
-            "Rohan is restored. The horns are blowing across Ruthenia, and the court is glad to hear them."
+            "Rohan is restored. The horns are blowing across its plains, and the court is glad to hear them."
             "The Rohirrim have their realm back, won the only way they know: at a gallop."
         ]
         atWar = [
@@ -568,7 +568,7 @@ return {
         ]
         end = [
             "Dale is finished. Its books are closed and there will be no new ones."
-            "Dale is gone for good. The north is colder without it."
+            "Dale is gone for good. The world is colder without it."
             "There will be no more Republic of Dale. The court has lost honest friends and good trading partners."
         ]
         rise = [
@@ -675,7 +675,7 @@ return {
     norgebor = {
         take = [
             @(c) $"Norgebor's axemen took {c} gate by gate, and its masons had re-cut the lintels by spring."
-            @(c) $"The Dwarves of Norgebor have taken {c}. The court expects it to be the best-built place in the north within the year."
+            @(c) $"The Dwarves of Norgebor have taken {c}. The court expects it to be the best-built place for miles around within the year."
             @(c) $"Norgebor took {c} and immediately complained about the quality of its walls."
         ]
         lose = [
@@ -720,12 +720,12 @@ return {
         ]
         fall = [
             "The last dwarves of Norgebor sealed their deepest hold from the inside."
-            "Norgebor has fallen. The court grieves for its gruff old friends of the north."
+            "Norgebor has fallen. The court grieves for its gruff old friends."
             "The Dwarves of Norgebor are destroyed as a realm. Somewhere under the mountains they are still alive, and still angry."
         ]
         end = [
             "Norgebor is no more. Its last grudge will go unsettled."
-            "Norgebor is gone for good. The fjords are quiet, and the court is poorer."
+            "Norgebor is gone for good. Their halls are quiet, and the court is poorer."
             "There will be no more Norgebor. The Book of Grudges has been closed for ever."
         ]
         rise = [
@@ -798,7 +798,7 @@ return {
         ]
         fall = [
             "The last shield-wall of Lacon-Um did not retreat. That is the end of the story."
-            "Lacon-Um has fallen. The court has lowered its flags for the dwarves of the south."
+            "Lacon-Um has fallen. The court has lowered its flags for the dwarves of Lacon-Um."
             "The Dwarves of Lacon-Um are destroyed as a realm. Their last line died where it stood."
         ]
         end = [
@@ -835,12 +835,12 @@ return {
             @(c) $"Altishar-Luin took {c}, and its engineers were measuring the walls before the dust had settled."
         ]
         lose = [
-            @(c) $"The dwarves of Altishar-Luin lost {c} and swore on their basin that they would be back."
+            @(c) $"The dwarves of Altishar-Luin lost {c} and swore on their engines that they would be back."
             @(c) $"Altishar-Luin has given up {c}, but not its engines: they were dragged out before the gates fell."
             @(c) $"Altishar-Luin lost {c}, and Rhun was told before the smoke had cleared."
         ]
         last = [
-            @(c) $"Altishar-Luin holds only {c}, deep in its basin. Its friends in Rhun have been told."
+            @(c) $"Altishar-Luin holds only {c}, behind its last walls. Its friends in Rhun have been told."
             @(c) $"The Dwarves of Altishar-Luin are down to {c}. Every engine they own is on its walls."
             @(c) $"Only {c} is left to Altishar-Luin. The court hopes Rhun is as good a friend as it seems."
         ]
@@ -852,7 +852,7 @@ return {
         warOn = [
             "Altishar-Luin has rolled out its war-machines and sent word to its friends in Rhun."
             "Altishar-Luin is at war. Its engineers are delighted to have targets."
-            "War has come to the Tarim Basin, and Altishar-Luin is ready for it."
+            "War has come to Altishar-Luin, and Altishar-Luin is ready for it."
         ]
         ally = [
             "Altishar-Luin swore with a gift of engines, which its dwarves consider the only gift worth giving."
@@ -875,22 +875,22 @@ return {
             "Altishar-Luin has wiped a realm from the map. The engines were very thorough."
         ]
         fall = [
-            "The last clans of Altishar-Luin fled into the deep basin and closed it behind them."
+            "The last clans of Altishar-Luin fled into their deepest halls and closed them behind."
             "Altishar-Luin has fallen. The court grieves for friends it knew too briefly."
-            "The Dwarves of Altishar-Luin are destroyed as a realm. Their engines lie broken in the basin."
+            "The Dwarves of Altishar-Luin are destroyed as a realm. Their engines lie broken in the dust."
         ]
         end = [
             "Altishar-Luin is gone, and Rhun has lost its oldest friend."
-            "Altishar-Luin is ended for good. The basin is silent, and the court is poorer for it."
+            "Altishar-Luin is ended for good. Its halls are silent, and the court is poorer for it."
             "There will be no more Altishar-Luin. Its engines will rust where they stand."
         ]
         rise = [
-            @(c) $"The clans of Altishar-Luin have come back out of their basin to reclaim {c}, with engines rolling behind them."
+            @(c) $"The clans of Altishar-Luin have come back out of hiding to reclaim {c}, with engines rolling behind them."
             @(c) $"The Dwarves of Altishar-Luin have risen at {c}. Their engines are back, and so is their temper."
             @(c) $"Reclaiming clans of Altishar-Luin have gathered near {c}, with a war-machine for every clan."
         ]
         restored = [
-            "The clans have their basin back. Altishar-Luin is a realm again, and Rhun is relieved."
+            "The clans have their halls back. Altishar-Luin is a realm again, and Rhun is relieved."
             "Altishar-Luin is restored. The court is glad, and Rhun is gladder still."
             "The Dwarves of Altishar-Luin have their realm back, and their engines are already being repaired."
         ]
@@ -984,6 +984,84 @@ return {
             "Our pact with the Anduin Vale is a small, warm thing, and the court treasures it."
         ]
         revolt = ["Free Folk of the Vale", "Headman %S"]
+    }
+    numeriil = {
+        take = [
+            @(c) $"Numeriil took {c}, and the townsfolk were asked to elect a council before the week was out."
+            @(c) $"The Republic of Numeriil has taken {c}. Its Senate voted on it first, which our Sejm finds very proper."
+            @(c) $"{c} now belongs to Numeriil. The Republic sent soldiers first and a clerk with ballot papers second."
+        ]
+        lose = [
+            @(c) $"Numeriil lost {c}, and the Senate is arguing about whose fault it was. The court knows that sound well."
+            @(c) $"The Republic has lost {c}. Its militia held the gate until the last boats were away."
+            @(c) $"{c} is lost to Numeriil. The Consuls have called up another class of the militia."
+        ]
+        last = [
+            @(c) $"The Republic of Numeriil holds only {c}. Every citizen who can lift a spear is on the wall."
+            @(c) $"Only {c} is left to Numeriil. The Senate still meets there every morning."
+            @(c) $"Numeriil is down to {c}, and the court hopes somebody reaches it in time."
+        ]
+        war = [
+            "Numeriil has gone to war. The vote was close, and the losing side marched with the rest."
+            "The Republic of Numeriil has declared war. It took its Senate three days to agree on the wording."
+            "Numeriil is at war. The Republican Guard has marched out, and the shops closed to see it off."
+        ]
+        warOn = [
+            "Numeriil is at war, and the river forts are calling in their militia."
+            "War has come to the Republic of Numeriil. Its people have had plenty of practice."
+            "Numeriil is under attack. The Consuls have asked every town for men, and every town has sent them."
+        ]
+        ally = [
+            "Numeriil has sworn an alliance. The treaty was read aloud in the market before anyone signed it."
+            "The Republic of Numeriil has put its name to an alliance, with both Consuls signing."
+            "Numeriil has found an ally, and the Senate passed the treaty by a wide margin."
+        ]
+        up = [
+            "Numeriil has risen in rank. Its Consuls insist that nothing about them has changed."
+            "The Republic of Numeriil stands higher this year, and has ordered a larger Senate house."
+            "Numeriil has grown in standing. The court sent congratulations to about four hundred senators."
+        ]
+        down = [
+            "Numeriil has lost rank. The Senate has opened an inquiry."
+            "The Republic of Numeriil has come down a step, and the next elections will be lively."
+            "Numeriil has slipped in standing. Its towns are grumbling, and its towns are allowed to."
+        ]
+        slay = [
+            "Numeriil has ended a whole people. The Senate voted that no triumph should be held."
+            "The Republic of Numeriil has destroyed a realm, and its Consuls have asked for quiet about it."
+            "Numeriil has wiped a people from the map. The court had thought of republics as slow to anger."
+        ]
+        fall = [
+            "Numeriil has fallen. The last Senate broke up only when the doors did."
+            "The Republic of Numeriil is gone from its towns. The court has lost people who governed much as we do."
+            "Numeriil has lost its last town. The Guard died on the Senate steps."
+        ]
+        end = [
+            "The Republic of Numeriil is ended. Nobody is left to call a vote."
+            "Numeriil is no more. The Sejm stood in silence for it, which the Sejm seldom manages."
+            "There will be no more Consuls in Numeriil. The court is sorry for it."
+        ]
+        rise = [
+            @(c) $"Citizens of Numeriil have risen at {c} and elected a captain before they had found him a horse."
+            @(c) $"The old militia rolls of Numeriil have been opened again at {c}. The Republic is calling its men."
+            @(c) $"Numeriil is stirring at {c}. Somebody there had kept the Senate's seal."
+        ]
+        restored = [
+            "The Republic of Numeriil is restored, and has already scheduled an election."
+            "Numeriil has its towns back. The Senate sat the same evening."
+            "Numeriil stands again, and the court has sent its ambassador back with a case of mead."
+        ]
+        atWar = [
+            "We are at war with Numeriil, and half the Sejm would rather we were not."
+            "The war with Numeriil sits badly with the court. They are free men, and they fight like it."
+            "We are fighting the Republic of Numeriil. Both sides voted for it, which makes it nobody's fault."
+        ]
+        allied = [
+            "Numeriil is our ally, and its Senate answers letters promptly, for a Senate."
+            "We are sworn to the Republic of Numeriil. The Sejm considers them almost civilised."
+            "Our alliance with Numeriil holds, and the deputies drink to it on both sides of the ocean."
+        ]
+        revolt = ["Free Towns of Numeriil", "Tribune %S"]
     }
     rhun = {
         take = [

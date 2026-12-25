@@ -15,6 +15,7 @@ let U = require("ss63.util")
 let M = require("ss63.missions")
 let D = require("ss63.taint_data")
 let T = require("ss63.taint")
+let K = require("ss63.evil_kin")   // horde split 2026-12-11: herds / dead domains by kind, the land decides
 let C = require("ss63.court")
 let { max, min } = require("math")
 
@@ -230,8 +231,11 @@ function cwTowns() {
     let cw = U.factionNamed(CW)
     let out = []
     if (cw != null)
-        for (local i = 0; i < cw.settlementCount; ++i)
-            out.append(cw.settlement(i))
+        for (local i = 0; i < cw.settlementCount; ++i) {
+            let s = cw.settlement(i)
+            if (!require("ss63.outposts").isOpen(s))      // a village or inn is no town to hunt around
+                out.append(s)
+        }
     return out
 }
 
@@ -264,7 +268,9 @@ function cwNeighbours(provName) {
 
 // the settlement feeding a town's dark faith: dark-held, up to ROOT_DEPTH provinces out, highest share of the faith
 function rootOf(s, kind) {
-    let holders = kind == "wild" ? { forest = true } : { undead = true, hell = true }
+    let holders = {}
+    foreach (n in (kind == "wild" ? K.members("beast") : K.members("dead").extend(["hell"])))
+        holders[n] <- true
     let id = T.faithId(kind)
     let start = ::stratMap.region(s.regionId)
     let seen = { [start.name] = true }
@@ -323,7 +329,7 @@ function stackCheck(m) {
 // The root of a town's dark faith is a dark-held settlement up to ROOT_DEPTH provinces out. Since 2026-11-27
 // (docs/features/2026-11-27-castle-placement-rework-design.md 6.4) an accepted offer raises the root's host, dug in at
 // a camp near it: a fort with NO wall (user 2026-11-27: fort walls don't fit the dark hosts). Beating the host is the
-// mission (stackCheck, like every stack mission). A dark castle rising in a nation province the Commonwealth took still
+// mission (stackCheck, like every stack mission). A foreign legion's castle that rises in dark hands still
 // starts the FORCED castle_root mission at that castle (castles.nut -> startCastleRoot): taking it is the mission.
 let ROOT_BASE = {
     giver = "order", forced = false
@@ -366,8 +372,8 @@ function fortOk(army) {
 
 function rootCamp(fname, x, y, label) {
     let f = T.aliveFaction(fname)
-    let leader = D.HOST_LEADER?[fname]
-    let pool = D.HOST_POOL?[fname]
+    let leader = D.HOST_LEADER?[K.template(fname)]   // the host tables are per kind; spawnHost re-casts the units
+    let pool = D.HOST_POOL?[K.template(fname)]
     if (f == null || leader == null || pool == null) {
         say($"root camp: no host for {fname}")
         return null
@@ -412,7 +418,7 @@ ROOT_DEF.onAccept <- function(m) {
     let root = ::game.campaign().settlementByName(m.target.settlement)
     let fname = root?.owner?.name ?? ""
     let label = $"ss63_root_{M.turn()}_{m.id}"
-    let army = ["forest", "undead", "hell"].indexof(fname) == null ? null : rootCamp(fname, root.tileX, root.tileY, label)
+    let army = !K.isDark(fname) ? null : rootCamp(fname, root.tileX, root.tileY, label)
     if (army == null)
         return
     m.target.label <- label
@@ -440,7 +446,7 @@ function rootOpen(name) {
 function startCastleRoot(castle, prov) {
     let main = ::stratMap.findRegion(prov)?.settlement
     let holder = castle.owner?.name ?? ""
-    let faith = holder == "forest" ? "wild" : "dead"
+    let faith = K.isBeast(holder) ? "wild" : "dead"
     if (main == null || rootOpen(castle.name))
         return null
     let m = M.start("castle_root", { key = castle.name, span = D.ROOT_TURNS, target = { settlement = castle.name, x = castle.tileX, y = castle.tileY },
@@ -477,7 +483,7 @@ M.kind("barrow", {
     onAccept = function(m) {
         if (m.target?.label != null && m.target.label != "")
             return
-        let und = T.aliveFaction("undead")
+        let und = K.holderAt(m.target.x, m.target.y, "dead")   // the nearest dead domain raises the barrow
         if (und == null)
             return
         let label = $"ss63_barrow_{M.turn()}_{m.id}"
@@ -527,12 +533,7 @@ function undeadStackNear() {
         let a = ch?.army
         if (a == null || !a.valid || a.tileX == null)
             continue
-        local dead = false
-        for (local i = 0; i < a.unitCount; ++i) {
-            let n = a.unit(i)?.type?.name ?? ""
-            if (n.indexof("Undead") != null || n.indexof("Tomb") != null || n.indexof("Skeleton") != null)
-                dead = true
-        }
+        let dead = K.isDead(a.faction)   // any dead domain's stack (horde split 2026-12-11)
         if (dead && nearestCw(a.tileX, a.tileY).d <= D.BARROW_RANGE && !M.targeted(label))
             return { label, x = a.tileX, y = a.tileY, units = a.unitCount }
     }
@@ -545,7 +546,7 @@ function offerBarrow() {
         M.offer("barrow", { key = st.label, span = D.BARROW_TURNS, target = { label = st.label, x = st.x, y = st.y }, data = { existing = true, units = st.units } })
         return true
     }
-    if (T.aliveFaction("undead") == null)
+    if (K.alive("dead").len() == 0)
         return false
     // a barrow out in the land beyond one of our towns
     let towns = cwTowns()

@@ -102,9 +102,15 @@ function realmName() {
 
 function snapshot(f) {
     local pop = 0
-    for (local i = 0; i < f.settlementCount; ++i)
-        pop += f.settlement(i)?.population ?? 0
-    return { prov = f.settlementCount, pop, rank = rankNow(), realm = realmName(), seq = A().seq() }
+    local prov = 0
+    for (local i = 0; i < f.settlementCount; ++i) {
+        let s = f.settlement(i)
+        if (require("ss63.outposts").isOpen(s))      // a foundry is no conquest (2026-12-18)
+            continue
+        prov++
+        pop += s?.population ?? 0
+    }
+    return { prov, pop, rank = rankNow(), realm = realmName(), seq = A().seq() }
 }
 
 // letters go out on the player's own turn (a death in the AI's turn waits for it)
@@ -283,11 +289,11 @@ let VERDICT_TITLES = [
     "The Chronicle Has Spoken"
 ]
 let V_END = [
-    @(n, a, b) $"Here ends the reign of {n}, {a} to {b} PDI."
-    @(n, a, b) $"The reign of {n} is over: {a} to {b} PDI."
-    @(n, a, b) $"{n} held the crown from {a} to {b} PDI, and holds it no longer."
-    @(n, a, b) $"The Chronicle closes the book on {n}, King from {a} to {b} PDI."
-    @(n, a, b) $"From {a} to {b} PDI the Commonwealth had {n} for its king."
+    @(n, a, b) $"Here ends the reign of {n}, CF {a} to {b}."
+    @(n, a, b) $"The reign of {n} is over: CF {a} to {b}."
+    @(n, a, b) $"{n} held the crown from CF {a} to {b}, and holds it no longer."
+    @(n, a, b) $"The Chronicle closes the book on {n}, King from CF {a} to {b}."
+    @(n, a, b) $"From CF {a} to {b} the Commonwealth had {n} for its king."
 ]
 // y = "12 years", d = "he won 3 battles and lost 1, took 2 cities, and saw X become Y"
 let V_DEEDS = [
@@ -549,7 +555,7 @@ function applyMood(tier, half, rec) {
         let towns = []
         for (local i = 0; i < f.settlementCount; ++i) {
             let s = f.settlement(i)
-            if (s != null)
+            if (s != null && !require("ss63.outposts").isOpen(s))
                 towns.append([s, s.stats()?.publicOrder ?? 100])
         }
         towns.sort(@(a, b) a[1] <=> b[1])
@@ -966,7 +972,7 @@ function crownSeats() {
     let all = []
     for (local i = 0; i < f.settlementCount; ++i) {
         let s = f.settlement(i)
-        if (s != null)
+        if (s != null && !require("ss63.outposts").isOpen(s))
             all.append({ name = s.name, shown = seatShown(s), capital = s.name == capName, pop = s?.population ?? 0 })
     }
     all.sort(@(a, b) ((b.capital ? 1 : 0) <=> (a.capital ? 1 : 0)) || (b.pop <=> a.pop) || (a.shown <=> b.shown))
@@ -1361,4 +1367,4 @@ function letterSamples() {
 }
 
 return { isKing, kingSchool, view, back, honour, usable, BODYGUARD, pendingRegent = @() S().pending?.regent ?? "", judge, succession, electionTick, all = @() S(),
-    unseat, LEADER_TRAITS, verdictLetter, summonsText, acclaimText, chosenText, letterSamples, crownSeats, crownAt, setCrownAt }
+    unseat, LEADER_TRAITS, verdictLetter, summonsText, acclaimText, chosenText, letterSamples, snapshot, crownSeats, crownAt, setCrownAt }

@@ -2,6 +2,7 @@
 //   feminine("Pruski")            -> "Pruska"
 //   genitive("Andrzej Sapieha")   -> "Andrzeja Sapiehy"      (first name and surname, singular)
 //   pluralGenitive("Sapieha")     -> "Sapiehów"              (possessive plural: "Batalion Sapiehów")
+//   "z Olesnicy" stays as it is; its plural is "Panów z Olesnicy"
 // Rules cover Slavic names; foreign names (Smith, Orwell) fall through to the "+a" / "+ów" defaults.
 // Only the ENDING bytes are inspected, so UTF-8 diacritics in the stem are harmless.
 
@@ -10,6 +11,9 @@ let FIRST_GEN = { // exceptions to the first-name rules
     "Kuba" : "Kuby", "Bogdan" : "Bogdana"
 }
 let LAST_GEN = { "Wróbel" : "Wróbla", "Kozioł" : "Kozła", "Pies" : "Psa" }
+// Latin and German names in -o that decline with an n: Cato -> Catona. The other foreign ones do not: Marco -> Marca.
+let N_STEM = ["Cato", "Cicero", "Scipio", "Varro", "Piso", "Caeso", "Nero", "Leo", "Naso", "Otto", "Odo", "Udo", "Hugo", "Bruno",
+    "Kuno", "Theo", "Thilo", "Hamo", "Serlo"]
 let LAST_PL = { "Wróbel" : "Wróbli", "Kozioł" : "Kozłów" }
 
 function ends(s, suffix) {
@@ -20,6 +24,16 @@ function ends(s, suffix) {
 
 function cut(s, k) {
     return s.slice(0, s.len() - k)
+}
+
+// a lord known by his seat: "z Olesnicy", "ze Zbojna"
+function seated(s) {
+    return s.indexof("z ") == 0 || s.indexof("ze ") == 0
+}
+
+// what the endings go on: Cato -> Caton, Marco -> Marc
+function oStem(s) {
+    return N_STEM.indexof(s) != null ? s + "n" : cut(s, 1)
 }
 
 function adjectival(s) { // Potocki, Kowalski, Dąbrowski, Zbaraski
@@ -41,12 +55,18 @@ function genitiveFirst(s) {
         return s + "ego"
     if (ends(s, "a"))
         return cut(s, 1) + "y"
+    if (ends(s, "ao"))
+        return s // Joao
+    if (ends(s, "o"))
+        return oStem(s) + "a"
     return s + "a"
 }
 
 function genitiveLast(s) {
     if (s in LAST_GEN)
         return LAST_GEN[s]
+    if (seated(s))
+        return s
     if (adjectival(s))
         return s + "ego" // Zamoyski -> Zamoyskiego
     if (ends(s, "y") && !ends(s, "ky") && !ends(s, "gy"))
@@ -57,8 +77,10 @@ function genitiveLast(s) {
         let stem = cut(s, 1)
         return stem + ((ends(stem, "k") || ends(stem, "g")) ? "i" : "y")
     }
-    if (ends(s, "ko") || ends(s, "go"))
-        return cut(s, 1) + "i"
+    if (ends(s, "ko"))
+        return cut(s, 1) + "i" // Kovalenko -> Kovalenki
+    if (ends(s, "o"))
+        return oStem(s) + "a"
     if (ends(s, "e"))
         return s // foreign surnames in -e do not decline (Mandeville)
     return s + "a"
@@ -75,15 +97,19 @@ function genitive(full) {
 function pluralGenitive(s) {
     if (s in LAST_PL)
         return LAST_PL[s]
+    if (seated(s))
+        return $"Panów {s}"
     if (adjectival(s))
         return cut(s, 1) + "ich"
     if (ends(s, "y") && !ends(s, "ky") && !ends(s, "gy"))
         return s + "ch"
     if (ends(s, "ek"))
         return cut(s, 2) + "ków"
-    if (ends(s, "a") || ends(s, "o"))
+    if (ends(s, "o"))
+        return oStem(s) + "ów"
+    if (ends(s, "a"))
         return cut(s, 1) + "ów"
     return s + "ów"
 }
 
-return { feminine, genitive, genitiveFirst, genitiveLast, pluralGenitive }
+return { seated, feminine, genitive, genitiveFirst, genitiveLast, pluralGenitive }

@@ -1,0 +1,73 @@
+{
+  "_doc": "Role tags for family units (spec: Rosters and new units -> Tags). Claude's per-role picks with the user's armour rulings 2026-12-11. Columns: social, kind, level, armour, helmet, homeland, species, nation. Units not listed keep their guesses/picks (forest Gor/Ungor/Bestigor/Minotaurs, marsh knights, drowned, sand dead, the shared basic skeletons, daedroths, armoured trolls).",
+  "_roles": {
+    "beast_thrall":  ["slave", "none", "none"],
+    "beast_militia": ["peasant", "militia", "recruit"],
+    "beast_line":    ["soldier", "professional", "professional"],
+    "beast_veteran": ["soldier", "professional", "veteran"],
+    "beast_guard":   ["noble", "oldguard", "elite"],
+    "dead_recruit":  ["slave", "militia", "recruit"],
+    "dead_line":     ["slave", "militia", "professional"],
+    "dead_veteran":  ["slave", "militia", "veteran"],
+    "dead_elite":    ["slave", "militia", "elite"]
+  },
+  "units": {
+    "Warrior of chaos of Nurgl":  ["dead_elite", "advplate", "advanced", "coast", "Drowned Lords"],
+    "hs_barrow_elite_swords":     ["dead_elite", "advplate", "advanced", "coast", "Drowned Lords"],
+    "hs_barrow_elite_axes":       ["dead_elite", "advplate", "advanced", "coast", "Drowned Lords"],
+    "hs_barrow_elite_spears":     ["dead_elite", "advplate", "advanced", "coast", "Drowned Lords"],
+    "hs_barrow_elite_xbows":      ["dead_elite", "advplate", "advanced", "coast", "Drowned Lords"],
+    "tw_draugr":                  ["dead_line", "chainmail", "full", "coast", "Draugr"],
+    "tw_draugr_archers":          ["dead_line", "chainmail", "full", "coast", "Draugr"],
+    "tw_draugr_spearmen":         ["dead_line", "chainmail", "full", "coast", "Draugr"],
+    "hs_barrow_axes":             ["dead_line", "chainmail", "full", "coast", "Draugr"],
+
+    "bt_high_elf_spears":         ["dead_recruit", "plate", "full", "forest", "Undead Elves"],
+    "bt_high_elf_archers":        ["dead_recruit", "plate", "full", "forest", "Undead Elves"],
+    "bt_bleakswords":             ["dead_line", "plate", "full", "forest", "Undead Elves"],
+    "bt_dreadspears":             ["dead_line", "plate", "full", "forest", "Undead Elves"],
+    "hs_deadelf_riders":          ["dead_line", "plate", "full", "forest", "Undead Elves"],
+    "bt_har_ganeth_executioners": ["dead_veteran", "plate", "full", "forest", "Undead Elves"],
+    "bt_druchii_nobles":          ["dead_elite", "plate", "full", "forest", "Undead Elves"],
+    "bt_crypt_horrors":           ["dead_veteran", "none", "none", "forest", "Big Beast"],
+
+    "tw_garlythi_chosen":         ["dead_veteran", "plate", "full", "rural", "Armoured Dead"],
+    "tw_montalion_grave_company": ["dead_veteran", "plate", "full", "rural", "Armoured Dead"],
+    "tw_thrafey_sentinels":       ["dead_veteran", "plate", "full", "rural", "Armoured Dead"],
+    "tw_khulari_landsknechts":    ["dead_elite", "plate", "full", "rural", "Armoured Dead"],
+    "tw_vraseth_blood_knights":   ["dead_elite", "plate", "full", "rural", "Armoured Dead"],
+
+    "bt_skavenslaves":            ["beast_thrall", "leather", "none", "hills", "Gnawing Swarm"],
+    "bt_skavenslave_spears":      ["beast_thrall", "leather", "none", "hills", "Gnawing Swarm"],
+    "bt_skavenslave_slingers":    ["beast_thrall", "leather", "none", "hills", "Gnawing Swarm"],
+
+    "bt_clanrats":                ["beast_line", "scaled", "half", "hills", "Rat Clans"],
+    "bt_clanrat_spears":          ["beast_line", "scaled", "half", "hills", "Rat Clans"],
+    "bt_warlords_guard":          ["beast_guard", "scaled", "full", "hills", "Rat Clans"],
+    "bt_rat_ogres":               ["beast_veteran", "none", "none", "hills", "Big Beast"],
+
+    "tw_argonian_lumbermen":      ["beast_militia", "none", "none", "riverside", "Marsh Kin"],
+    "hs_marsh_lumber_swords":     ["beast_militia", "none", "none", "riverside", "Marsh Kin"],
+    "hs_marsh_lumber_spears":     ["beast_militia", "none", "none", "riverside", "Marsh Kin"],
+    "hs_marsh_lumber_bows":       ["beast_militia", "none", "none", "riverside", "Marsh Kin"],
+    "tw_argonian_swordsmen":      ["beast_line", "scaled", "half", "riverside", "Marsh Kin"],
+    "hs_marsh_sword_axes":        ["beast_line", "scaled", "half", "riverside", "Marsh Kin"],
+    "hs_marsh_sword_spears":      ["beast_line", "scaled", "half", "riverside", "Marsh Kin"],
+    "hs_marsh_sword_bows":        ["beast_line", "scaled", "half", "riverside", "Marsh Kin"],
+
+    "bt_skink_cohort":            ["beast_militia", "leather", "none", "riverside", "Lizard Hordes"],
+    "hs_skink_spears":            ["beast_militia", "leather", "none", "riverside", "Lizard Hordes"],
+    "hs_skink_warriors":          ["beast_militia", "leather", "none", "riverside", "Lizard Hordes"],
+    "bt_kroxigors":               ["beast_veteran", "none", "none", "riverside", "Big Beast"],
+
+    "bt_saurus":                  ["beast_line", "chainmail", "none", "forest", "Scaled Host"],
+    "bt_saurus_spears":           ["beast_line", "chainmail", "none", "forest", "Scaled Host"],
+    "bt_cold_one_riders":         ["beast_veteran", "chainmail", "none", "forest", "Scaled Host"],
+    "bt_carnosaur":               ["beast_veteran", "chainmail", "none", "forest", "Scaled Host"],
+    "bt_saurus_scar_veterans":    ["beast_guard", "chainmail", "none", "forest", "Scaled Host"],
+    "bt_stegadon":                ["beast_militia", "leather", "none", "forest", "Scaled Host"],
+
+    "bt_dryads":                  ["beast_veteran", "scaled", "none", "forest", "Beastmen"],
+    "bt_tree_kin":                ["beast_veteran", "none", "none", "forest", "Big Beast"]
+  }
+}

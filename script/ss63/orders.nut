@@ -5,11 +5,11 @@
 // (Teutons 20, the rest 10). Refilling: the Sejm petition (one order back to full, ALL recruiting stops for 3 turns), or
 // refusing rewards (every 3rd refusal gives the emptiest order 2 companies).
 // Characteristics (one company = the full effect; land effects need a company in any Commonwealth army in the province):
-//   Templars / Red Cross / Dawnguard: Hell / beastmen / undead lose 10% of their men at the start of a FOUGHT battle
+//   Templars / Eagle Watch / Dawnguard: Hell / beastmen / undead lose 10% of their men at the start of a FOUGHT battle
 //     (autoresolve has no battle ticks; shrinking units while a battle is set up asserts in the engine)
 //   St Lazarus: after a battle the army survives, 15% of each non-order unit's losses come back (snapshot when the
 //     prebattle panel opens, so fought and autoresolved battles of the player both count)
-//   Livonians: +20% campaign movement (every unit's movePoints and the characters' pools, at the Commonwealth turn start)
+//   Knights of the Tau: +20% campaign movement (every unit's movePoints and the characters' pools, at the Commonwealth turn start)
 //   Montesa: +20% public order through the script-planted building order_montesa (edb area)
 //   Hospitallers: scars heal +3 a turn faster (scars.heal asks healBonus)
 //   Santiago: every non-Polish faith -2 points a turn, Polish gains them; Hunters' Order: beastmen faith -3, Polish gains
@@ -418,16 +418,16 @@ function landTick() {
     say($"land: santiago {santiago}, hunters {hunters}, montesa {want.len()}")
 }
 
-// Livonians: every unit of the stack and the characters with it get 20% more movement this turn (hell_march's pattern:
+// Knights of the Tau: every unit of the stack and the characters with it get 20% more movement this turn (hell_march's pattern:
 // read every character pool first, scale every unit, then SET the characters to the scaled value read)
-function livonianTick() {
+function tauTick() {
     let f = cw()
     if (f == null)
         return
     local stacks = 0
     for (local i = 0; i < f.armyCount; ++i) {
         let a = f.army(i)
-        if (a == null || !a.valid || a.isNavy || !(ordersIn(a)?.livonian ?? false))
+        if (a == null || !a.valid || a.isNavy || !(ordersIn(a)?.tau ?? false))
             continue
         let chars = []
         if (a.leader != null)
@@ -441,15 +441,15 @@ function livonianTick() {
             let u = a.unit(k)
             let mp = u?.movePoints ?? 0
             if (mp > 0)
-                u.movePoints = mp * D.LIVONIAN_MOVE
+                u.movePoints = mp * D.TAU_MOVE
         }
         foreach (cp in chars)
             if (cp[1] > 0)
-                U.setMovement(cp[0], cp[1] * D.LIVONIAN_MOVE)
+                U.setMovement(cp[0], cp[1] * D.TAU_MOVE)
         stacks++
     }
     if (stacks > 0)
-        say($"livonian march: {stacks} stacks")
+        say($"tau march: {stacks} stacks")
 }
 
 ::events.on("FactionTurnStart", function(e) {
@@ -457,13 +457,13 @@ function livonianTick() {
     if (D == null || f == null || f.name != CW || f.id != ::game.localFactionId() || !U.mapUp())
         return
     presenceTurn = -1
-    foreach (job in [freezeTick, landTick, livonianTick]) {
+    foreach (job in [freezeTick, landTick, tauTick]) {
         try { job() } catch (err) { say($"turn job failed: {err}") }
     }
 })
 
 // --- battles ----------------------------------------------------------------------------------------------------------
-// Templars / Red Cross / Dawnguard: the dark loses PREKILL_SHARE of its men once, at the first deployment tick
+// Templars / Eagle Watch / Dawnguard: the dark loses PREKILL_SHARE of its men once, at the first deployment tick
 local killedFor = null
 ::events.on("PreBattle", function(...) { killedFor = null })
 
@@ -498,7 +498,8 @@ function prekill(b) {
         let side = b.side(s)
         for (local a = 0; a < (side?.armyCount ?? 0); ++a) {
             let army = side.armySlot(a)?.army
-            if (army == null || !army.valid || !((army.faction?.name ?? "") in hits))
+            // horde split 2026-12-11: an order hunting "forest" / "undead" hunts every herd / dead domain
+            if (army == null || !army.valid || !(require("ss63.evil_kin").template(army.faction?.name ?? "") in hits))
                 continue
             for (local i = 0; i < army.unitCount; ++i) {
                 let u = army.unit(i)
@@ -617,6 +618,6 @@ function view() {
     }
 }
 
-return { queue, choose, refuse, petition, view, healBonus, ordersIn, present, freezeTick, landTick, livonianTick, prekill,
+return { queue, choose, refuse, petition, view, healBonus, ordersIn, present, freezeTick, landTick, tauTick, prekill,
     shiftFaith, faithIds,
     emptiest, ready = @() D != null }

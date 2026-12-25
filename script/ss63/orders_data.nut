@@ -6,11 +6,11 @@ return {
     FREEZE_TURNS = 3
     PREKILL_SHARE = 0.1
     LAZARUS_SHARE = 0.15
-    LIVONIAN_MOVE = 1.2
+    TAU_MOVE = 1.2
     SCAR_HEAL = 3
     SANTIAGO_FAITH = 0.02
     HUNTERS_FAITH = 0.03
-    PREKILL = { templar = "hell", redcross = "forest", dawnguard = "undead" }
+    PREKILL = { templar = "hell", eaglewatch = "forest", dawnguard = "undead" }
     MONTESA_CHAIN = "order_montesa"
     MONTESA_LEVEL = "montesa_encampment"
     ORDERS = [
@@ -19,20 +19,20 @@ return {
         { id = "hospitaller", name = "Hospitaller", title = "the Knights Hospitaller", pool = 10, trait = "War scars heal faster (+3 a turn) in a province where a Hospitaller company stands.",
           units = ["ord_hospitaller_spear", "ord_hospitaller_sword", "ord_hospitaller_bow", "ord_hospitaller_lcav", "ord_hospitaller_gun", "ord_hospitaller_knights", "ord_hospitaller_dism", "ord_hospitaller_xbow", "ord_hospitaller_twoh", "ord_hospitaller_halb"] }
         { id = "teutonic", name = "Teutonic", title = "the Teutonic Order", pool = 20, trait = "The greatest of the orders: twenty companies before it runs dry.",
-          units = ["ord_teutonic_spear", "ord_teutonic_sword", "ord_teutonic_bow", "ord_teutonic_lcav", "ord_teutonic_gun", "ord_teutonic_knights", "ord_teutonic_dism", "ord_teutonic_xbow", "ord_teutonic_twoh", "ord_teutonic_halb"] }
-        { id = "livonian", name = "Livonian", title = "the Livonian Order", pool = 10, trait = "An army with Livonians in it moves a fifth further each turn.",
-          units = ["ord_livonian_spear", "ord_livonian_sword", "ord_livonian_bow", "ord_livonian_lcav", "ord_livonian_gun", "ord_livonian_knights", "ord_livonian_dism", "ord_livonian_xbow", "ord_livonian_twoh", "ord_livonian_halb"] }
+          units = ["ord_teutonic_spear", "ord_teutonic_sword", "ord_teutonic_bow", "ord_teutonic_lcav", "ord_teutonic_gun", "ord_teutonic_knights", "ord_teutonic_dism", "ord_teutonic_xbow", "ord_teutonic_twoh", "ord_teutonic_halb", "ord_teutonic_sxbow"] }
+        { id = "tau", name = "Tau", title = "the Knights of the Tau", pool = 10, trait = "An army with the Tau in it moves a fifth further each turn.",
+          units = ["ord_tau_spear", "ord_tau_sword", "ord_tau_bow", "ord_tau_lcav", "ord_tau_gun", "ord_tau_knights", "ord_tau_dism", "ord_tau_xbow", "ord_tau_twoh", "ord_tau_halb", "ord_tau_sxbow", "ord_tau_tyr", "ord_tau_silverhand"] }
         { id = "santiago", name = "Santiago", title = "the Order of Santiago", pool = 10, trait = "Every faith but the Polish one fades (2 points a turn) in a province where a Santiago company stands.",
           units = ["ord_santiago_spear", "ord_santiago_sword", "ord_santiago_bow", "ord_santiago_lcav", "ord_santiago_gun", "ord_santiago_knights", "ord_santiago_dism", "ord_santiago_xbow", "ord_santiago_twoh", "ord_santiago_halb"] }
         { id = "montesa", name = "Montesa", title = "the Order of Montesa", pool = 10, trait = "Public order rises by a fifth in a province where a Montesa company stands.",
-          units = ["ord_montesa_spear", "ord_montesa_sword", "ord_montesa_bow", "ord_montesa_lcav", "ord_montesa_gun", "ord_montesa_knights", "ord_montesa_dism", "ord_montesa_xbow", "ord_montesa_twoh", "ord_montesa_halb"] }
+          units = ["ord_montesa_spear", "ord_montesa_sword", "ord_montesa_bow", "ord_montesa_lcav", "ord_montesa_gun", "ord_montesa_knights", "ord_montesa_dism", "ord_montesa_xbow", "ord_montesa_twoh", "ord_montesa_halb", "ord_montesa_sxbow"] }
         { id = "lazarus", name = "Lazarite", title = "the Order of Saint Lazarus", pool = 10, trait = "After a battle the army survives, 15% of its other units' losses come back.",
-          units = ["ord_lazarus_spear", "ord_lazarus_sword", "ord_lazarus_bow", "ord_lazarus_lcav", "ord_lazarus_gun", "ord_lazarus_knights", "ord_lazarus_dism", "ord_lazarus_xbow", "ord_lazarus_twoh", "ord_lazarus_halb"] }
-        { id = "redcross", name = "Red Cross", title = "the Order of the Red Cross", pool = 10, trait = "Beastmen lose a tenth of their men before a battle against an army with the Red Cross in it.",
-          units = ["ord_redcross_spear", "ord_redcross_sword", "ord_redcross_bow", "ord_redcross_lcav", "ord_redcross_gun", "ord_redcross_knights", "ord_redcross_dism", "ord_redcross_xbow", "ord_redcross_twoh", "ord_redcross_halb"] }
+          units = ["ord_lazarus_spear", "ord_lazarus_sword", "ord_lazarus_bow", "ord_lazarus_lcav", "ord_lazarus_gun", "ord_lazarus_knights", "ord_lazarus_dism", "ord_lazarus_xbow", "ord_lazarus_twoh", "ord_lazarus_halb", "ord_lazarus_sxbow", "ord_lazarus_marines", "ord_lazarus_vanguard", "ord_lazarus_royalguard"] }
+        { id = "eaglewatch", name = "Eagle Watch", title = "the Eagle Watch", pool = 10, trait = "The beasts lose a tenth of their men before a battle against an army with the Eagle Watch in it.",
+          units = ["ord_eaglewatch_spear", "ord_eaglewatch_sword", "ord_eaglewatch_bow", "ord_eaglewatch_lcav", "ord_eaglewatch_gun", "ord_eaglewatch_knights", "ord_eaglewatch_dism", "ord_eaglewatch_xbow", "ord_eaglewatch_twoh", "ord_eaglewatch_halb", "ord_eaglewatch_sxbow", "ord_eaglewatch_paladins"] }
         { id = "dawnguard", name = "Dawnguard", title = "the Dawnguard", pool = 10, trait = "The walking dead lose a tenth of their men before a battle against an army with the Dawnguard in it.",
           units = ["ord_dawnguard_spear", "ord_dawnguard_bow", "ord_dawnguard_lcav", "ord_dawnguard_gun", "ord_dawnguard_knights", "ord_dawnguard_dism", "ord_dawnguard_xbow", "ord_dawnguard_twoh", "ord_dawnguard_halb"] }
-        { id = "hunters", name = "Hunters' Order", title = "the Hunters' Order", pool = 10, trait = "The beastmen faith fades (3 points a turn) in a province where a Hunters' company stands.",
+        { id = "hunters", name = "Hunters' Order", title = "the Hunters' Order", pool = 10, trait = "The faith of the Beasts fades (3 points a turn) in a province where a Hunters' company stands.",
           units = ["ord_hunters_spear", "ord_hunters_bow", "ord_hunters_lcav", "ord_hunters_gun", "ord_hunters_knights", "ord_hunters_dism", "ord_hunters_xbow", "ord_hunters_twoh", "ord_hunters_halb"] }
     ]
     UNIT_ORDER = {
@@ -66,16 +66,20 @@ return {
         ["ord_teutonic_xbow"] = "teutonic",
         ["ord_teutonic_twoh"] = "teutonic",
         ["ord_teutonic_halb"] = "teutonic",
-        ["ord_livonian_spear"] = "livonian",
-        ["ord_livonian_sword"] = "livonian",
-        ["ord_livonian_bow"] = "livonian",
-        ["ord_livonian_lcav"] = "livonian",
-        ["ord_livonian_gun"] = "livonian",
-        ["ord_livonian_knights"] = "livonian",
-        ["ord_livonian_dism"] = "livonian",
-        ["ord_livonian_xbow"] = "livonian",
-        ["ord_livonian_twoh"] = "livonian",
-        ["ord_livonian_halb"] = "livonian",
+        ["ord_teutonic_sxbow"] = "teutonic",
+        ["ord_tau_spear"] = "tau",
+        ["ord_tau_sword"] = "tau",
+        ["ord_tau_bow"] = "tau",
+        ["ord_tau_lcav"] = "tau",
+        ["ord_tau_gun"] = "tau",
+        ["ord_tau_knights"] = "tau",
+        ["ord_tau_dism"] = "tau",
+        ["ord_tau_xbow"] = "tau",
+        ["ord_tau_twoh"] = "tau",
+        ["ord_tau_halb"] = "tau",
+        ["ord_tau_sxbow"] = "tau",
+        ["ord_tau_tyr"] = "tau",
+        ["ord_tau_silverhand"] = "tau",
         ["ord_santiago_spear"] = "santiago",
         ["ord_santiago_sword"] = "santiago",
         ["ord_santiago_bow"] = "santiago",
@@ -96,6 +100,7 @@ return {
         ["ord_montesa_xbow"] = "montesa",
         ["ord_montesa_twoh"] = "montesa",
         ["ord_montesa_halb"] = "montesa",
+        ["ord_montesa_sxbow"] = "montesa",
         ["ord_lazarus_spear"] = "lazarus",
         ["ord_lazarus_sword"] = "lazarus",
         ["ord_lazarus_bow"] = "lazarus",
@@ -106,16 +111,22 @@ return {
         ["ord_lazarus_xbow"] = "lazarus",
         ["ord_lazarus_twoh"] = "lazarus",
         ["ord_lazarus_halb"] = "lazarus",
-        ["ord_redcross_spear"] = "redcross",
-        ["ord_redcross_sword"] = "redcross",
-        ["ord_redcross_bow"] = "redcross",
-        ["ord_redcross_lcav"] = "redcross",
-        ["ord_redcross_gun"] = "redcross",
-        ["ord_redcross_knights"] = "redcross",
-        ["ord_redcross_dism"] = "redcross",
-        ["ord_redcross_xbow"] = "redcross",
-        ["ord_redcross_twoh"] = "redcross",
-        ["ord_redcross_halb"] = "redcross",
+        ["ord_lazarus_sxbow"] = "lazarus",
+        ["ord_lazarus_marines"] = "lazarus",
+        ["ord_lazarus_vanguard"] = "lazarus",
+        ["ord_lazarus_royalguard"] = "lazarus",
+        ["ord_eaglewatch_spear"] = "eaglewatch",
+        ["ord_eaglewatch_sword"] = "eaglewatch",
+        ["ord_eaglewatch_bow"] = "eaglewatch",
+        ["ord_eaglewatch_lcav"] = "eaglewatch",
+        ["ord_eaglewatch_gun"] = "eaglewatch",
+        ["ord_eaglewatch_knights"] = "eaglewatch",
+        ["ord_eaglewatch_dism"] = "eaglewatch",
+        ["ord_eaglewatch_xbow"] = "eaglewatch",
+        ["ord_eaglewatch_twoh"] = "eaglewatch",
+        ["ord_eaglewatch_halb"] = "eaglewatch",
+        ["ord_eaglewatch_sxbow"] = "eaglewatch",
+        ["ord_eaglewatch_paladins"] = "eaglewatch",
         ["ord_dawnguard_spear"] = "dawnguard",
         ["ord_dawnguard_bow"] = "dawnguard",
         ["ord_dawnguard_lcav"] = "dawnguard",

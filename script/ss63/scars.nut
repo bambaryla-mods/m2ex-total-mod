@@ -207,7 +207,7 @@ function razeLetter(razer, who, town, before, fled, ours, seed) {
     return {
         title = fitTitle(RAZE_T.map(@(f) f(town)), [seed, "title"])
         body = " ".join([C.draw(RAZE_TOOK, [seed, "took"])(who, town), C.draw(RAZE_COUNT, [seed, "count"])(before, fled),
-            C.draw(RAZE_COURT?[razer] ?? RAZE_COURT.other, [seed, "court"]), C.draw(ours ? RAZE_OURS : RAZE_NEAR, [seed, "after"])])
+            C.draw(RAZE_COURT?[razer] ?? RAZE_COURT?[require("ss63.evil_kin").template(razer)] ?? RAZE_COURT.other, [seed, "court"]), C.draw(ours ? RAZE_OURS : RAZE_NEAR, [seed, "after"])])
     }
 }
 
@@ -465,12 +465,13 @@ function effectsFor(name) {
         s.turmoil = 0
     else if ((s.turmoil ?? 0) < D.TURMOIL[tier])
         s.turmoil = D.TURMOIL[tier]
-    // the province's castle (castles.nut, 2026-11-26) shares its war damage: the same unrest floor. Razing, resettling
+    // the province's castles (castles.nut, 2026-11-26) share its war damage: the same unrest floor. Razing, resettling
     // and rushing act on the main town only.
-    local c = null
-    try { c = require("ss63.castles").castleOf(name) } catch (_e) {}
-    if (c != null && p.vetUntil < turnNow() && (c.turmoil ?? 0) < D.TURMOIL[tier])
-        c.turmoil = D.TURMOIL[tier]
+    local all = []
+    try { all = require("ss63.castles").castlesOf(name) } catch (_e) {}
+    foreach (c in all)
+        if (p.vetUntil < turnNow() && (c.turmoil ?? 0) < D.TURMOIL[tier])
+            c.turmoil = D.TURMOIL[tier]
 }
 
 // --- damage ---------------------------------------------------------------------------------------------------
@@ -900,7 +901,9 @@ function militiaOf(typeName) {
     let fam = UD?.family?[typeName]
     let prev = {}
     foreach (a, b in UD.next)
-        if (UD?.family?[a] == fam && fam != null)   // several chains can lead into one unit: stay in the regiment's family
+        // several chains can lead into one unit: stay in the regiment's family, and a militia unit wins
+        // (Greystokes Rifles must not fall back to Thunderers, 2026-12-23)
+        if (UD?.family?[a] == fam && fam != null && (!(b in prev) || UD?.tier?[a] == "militia"))
             prev[b] <- a
     local cur = typeName
     for (local i = 0; i < 6 && (cur in prev); ++i)
@@ -1311,6 +1314,8 @@ U.onBattleEnd("scars", function(b) {
 function onEvilTaken(s, f) {
     if (s == null || f == null || !(f.name in D.RAZERS))
         return false
+    if (s.isMinorSettlement)    // a castle or outpost is not its province's town: no ruins, and its marker buildings stay (2026-12-18)
+        return false
     let reg = ::stratMap.region(s.regionId)
     let was = S().owners?[reg?.name]
     local razed = false
@@ -1331,14 +1336,18 @@ function onEvilTaken(s, f) {
     return razed
 }
 
+// a castle or outpost that is sacked does not scar the town of its province
+function noteHit(s, kind) {
+    let r = s == null || s.isMinorSettlement ? null : ::stratMap.region(s.regionId)
+    if (r != null)
+        S().hits[r.name] <- kind
+}
+
 foreach (ev in [["SackSettlement", "sack"], ["ExterminatePopulation", "exterminate"]]) {
     let kind = ev[1]
     ::events.on(ev[0], function(p, ...) {
         try {
-            let s = p?.settlement ?? p?.region?.settlement
-            let r = s == null ? null : ::stratMap.region(s.regionId)
-            if (r != null)
-                S().hits[r.name] <- kind
+            noteHit(p?.settlement ?? p?.region?.settlement, kind)
         }
         catch (_e) {}
     })
@@ -1371,8 +1380,8 @@ U.onMapOpen("scars", function() {
 // the letter test harness (script/dev/letter_matrix.nut): every letter kind with hand-made inputs, no save needed
 function letterSamples() {
     let out = []
-    let towns = ["Gdansk", "the Ruins of Constantinople", "Thorn", "Smolensk"]
-    let razers = [["undead", "the Undead Scourge"], ["forest", "the Forest Hordes"], ["hell", "the Hell Host"], ["nosuchfaction", "Nosuchfaction"]]
+    let towns = ["Gdansk", "the Ruins of Constantinople", "Olsztyn", "Smolensk"]
+    let razers = [["undead", "the Dead Kings of the Sands"], ["forest", "the Forest Herds"], ["hell", "the Hell Host"], ["nosuchfaction", "Nosuchfaction"]]
     foreach (i, town in towns) {
         let seed = @(key) C.seedOf(key, 100 + i * 19, 500 + i, 250)
         foreach (j, r in razers) {
@@ -1393,4 +1402,4 @@ function letterSamples() {
 
 return { razeLetter, charterLetter, resettleLetter, vetsLetter, refugeesLetter, rebuiltLetter, letterSamples,
     damageOf, tierOf, ruinOf, namePrefix, addDamage, raze, resettle, costs, fund, rush, isBorder, settleCheck,
-    grantLand, onEvilTaken, onEstablished, card, tick, rushArmy, armyPoints, garrisonOf, bleed, upkeepOf, upkeepTick, flowsLastTurn = @() S().flows, rev = @() S().rev, flee, militiaOf }
+    grantLand, noteHit, hits = @() S().hits, onEvilTaken, onEstablished, card, tick, rushArmy, armyPoints, garrisonOf, bleed, upkeepOf, upkeepTick, flowsLastTurn = @() S().flows, rev = @() S().rev, flee, militiaOf }

@@ -87,7 +87,7 @@ function take(why) {
         st.list.remove(1)   // the first portrait stays: the world as the Chronicle found it
     st.last = c.turnNumber
     st.want = ""
-    require("ss63.annals").add("portrait", $"The World in {year}", $"The chroniclers drew the world as it stood in {year}: {held} provinces under our banners. (Chronicle, the World page.)")
+    require("ss63.annals").add("portrait", $"The World in CF {year}", $"The chroniclers drew the world as it stood in CF {year}: {held} provinces under our banners. (Chronicle, the World page.)")
     say($"portrait {year} ({why}): {fac.len()} holders")
 }
 

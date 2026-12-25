@@ -60,10 +60,7 @@ function rnd(n) {
 function isVolunteer(u) {
     if (u == null || !u.valid || u.general != null)
         return false
-    if ((u.type?.name ?? "") in require("ss63.volunteer_data").types)
-        return true
-    let key = L.unitKey(u)                   // a company registered by other code (the Sejm Levy) with its own term
-    return key != null && P().c?[key]?.term != null
+    return (u.type?.name ?? "") in require("ss63.volunteer_data").types
 }
 
 function schoolCount() {
@@ -119,26 +116,6 @@ function sweep() {
     }
 }
 
-// TESTWUP phase 3 (2026-11-27): other code signs a company up with its own term (the Sejm Levy: 12 turns). It ages even
-// before the first school, and pay / force renew it by its own term. Returns false when the unit has no key (no name).
-function register(u, home, term) {
-    if (u == null || !u.valid || u.general != null || (u?.isGeneralUnit ?? false))
-        return false
-    local key = L.unitKey(u)
-    if (key == null) {
-        try { require("ss63.unit_names").sweep() } catch (_e) {}
-        key = L.unitKey(u)
-    }
-    if (key == null) {
-        say($"register: {u?.type?.name} has no name yet")
-        return false
-    }
-    let now = turnNow()
-    P().c[key] <- { type = u.type.name, home, raised = now, ends = now + term, term, state = "serving", deadline = 0, missing = 0 }
-    say($"registered {key} for {term} turns (home {home})")
-    return true
-}
-
 function drop(key) {
     let v = P()
     if (key in v.c)
@@ -190,7 +167,7 @@ function pay(key) {
         return $"Not enough gold ({cost} needed)"
     f.money = f.money - cost
     ct.state = "serving"
-    ct.ends = turnNow() + (ct?.term ?? TERM)
+    ct.ends = turnNow() + TERM
     say($"{key}: paid {cost}, serves to turn {ct.ends}")
     return null
 }
@@ -210,7 +187,7 @@ function force(key) {
     if (lose > 0)
         u.soldiers = men - lose
     ct.state = "serving"
-    ct.ends = turnNow() + (ct?.term ?? TERM)
+    ct.ends = turnNow() + TERM
     say($"{key}: held by force, {lose} of {men} deserted ({pct}%)")
     return null
 }
@@ -249,12 +226,10 @@ function letGo(key) {
 }
 
 // --- the turn -----------------------------------------------------------------------------------------------------
-function age(ownTermOnly = false) {
+function age() {
     let v = P()
     let now = turnNow()
     foreach (key, ct in clone v.c) {
-        if (ownTermOnly && ct?.term == null)
-            continue
         if (ct.state == "serving" && ct.ends <= now) {
             ct.state = "asking"
             ct.deadline = now + 1
@@ -375,15 +350,13 @@ function turnStart() {
     let v = P()
     if (!v.started) {
         if (schoolCount() == 0) {
-            age(true)                        // registered companies (own term) serve their time regardless
             letter()
             return
         }
         v.started = true
         let now = turnNow()
         foreach (_k, ct in v.c)
-            if (ct?.term == null)
-                ct.ends = now + TERM
+            ct.ends = now + TERM
         say($"the first school: terms start for {v.c.len()} companies")
     }
     age()
@@ -428,11 +401,10 @@ function status(key) {
     let ct = v.c?[key]
     if (ct == null)
         return null
-    // a company with its own term (the Sejm Levy) serves from the day it is raised, school or no school
-    return ct.__merge({ started = v.started || ct?.term != null, turnsLeft = ct.ends - turnNow() })
+    return ct.__merge({ started = v.started, turnsLeft = ct.ends - turnNow() })
 }
 
-// the type column: volunteer_data's label, else the unit's own name (Sejm Levy companies)
+// the type column: volunteer_data's label, else the unit's own name
 function typeLabel(ct) {
     if (ct == null)
         return null
@@ -443,7 +415,7 @@ function typeLabel(ct) {
 function letterSamples() {
     let out = []
     let cases = [
-        ["ask", ["1. Hufiec \"Gdańsk\"", "3. Hufiec \"Toruń\""], [], 0],
+        ["ask", ["1. Hufiec \"Gdańsk\"", "3. Hufiec \"Olsztyn\""], [], 0],
         ["home", [], [["the Ruins of Constantinople", 120], ["Gdańsk", 64]], 0],
         ["both", ["2. Hufiec \"Elbląg\""], [["Kraków", 90]], 35],
         ["rest", [], [], 48]
@@ -456,5 +428,5 @@ function letterSamples() {
     return out
 }
 
-return { pay, force, letGo, status, typeLabel, costOf, isVolunteer, register, records = @() P().c, started = @() P().started,
+return { pay, force, letGo, status, typeLabel, costOf, isVolunteer, records = @() P().c, started = @() P().started,
     sweep, turnStart, TERM, FORCE_MIN, FORCE_MAX, letterText, letterSamples }

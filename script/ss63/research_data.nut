@@ -13,6 +13,12 @@
 // school's recruitment pools emptied and frozen). Order of the list = order on the ledger only.
 
 return {
+    // Foreign Legion Agreement (2026-12-14): no school's, so not in `proposals`; offered next to the schools' cards while a
+    // region is free for a headquarters (legion_agreements.canOffer). No step cap, no cost, a flat number of years.
+    agreement = { id = "legion_agreement", name = "Foreign Legion Agreement", years = 5,
+        flavour = "Envoys find captains abroad who would serve the Crown, if the Crown finds them a home.",
+        effect = "A foreign nation raises its troops in a region of your choice" }
+
     proposals = [
         // --- Polonus: farms, swords, cavalry charges ---
         { id = "pol_rotation", school = "polonus", name = "Three-Field Rotation", cost = "E", cap = 3,

@@ -217,7 +217,7 @@ function horde(c) {
     return res(0, $"Ulus of {c.capital}", "Bey %S")
 }
 
-// Rhudaur: a Northmen clan in the Norwegian valleys (user 2026-11-25: a Norse ladder)
+// Rhudaur: a Northmen clan, Hudson Bay since the faction moves 2026-12-18 (user 2026-11-25: a Norse ladder)
 function norse(c) {
     if (c.n >= 30)
         return res(4, $"High Kingdom of {c.stem}", "Overking %S")
@@ -228,6 +228,27 @@ function norse(c) {
     if (c.n >= 5)
         return res(1, $"Jarldom of {c.stem}", "Jarl %S")
     return res(0, $"Hold of {c.capital}", "Hersir %S")
+}
+
+// the two realms of the Americas (2026-12-18): a republic of Consuls, and a crown over four peoples
+function republic(c) {
+    if (c.n >= 30)
+        return res(4, $"Great Republic of {c.stem}", "Lord Protector %S")
+    if (coreHeld(c.owned, c.fname))
+        return res(3, $"Commonweal of {c.stem}", "First Consul %S")
+    if (c.n >= 10)
+        return res(2, $"United Provinces of {c.stem}", "First Consul %S")
+    return res(c.n >= 5 ? 1 : 0, $"Republic of {c.stem}", "First Consul %S")
+}
+
+function crown(c) {
+    if (c.n >= 30)
+        return res(4, $"Empire of {c.stem}", "Emperor %S")
+    if (coreHeld(c.owned, c.fname))
+        return res(3, $"High Crown of {c.stem}", "High King %S")
+    if (c.n >= 10)
+        return res(2, $"United Crowns of {c.stem}", "King %S")
+    return res(c.n >= 5 ? 1 : 0, $"Crown of {c.stem}", "King %S")
 }
 
 function dwarves(c) {
@@ -334,7 +355,7 @@ function evaluate(faction) {
     catch (e) {}
     let c = { fname = fname, stem = rs.stem, n = n, owned = owned, capital = (cap != null && cap != "") ? cap : rs.stem }
     // Quirrel has no switch statement
-    let ladders = { dunedain, northmen, southmen, angmari, orcs, elves, dwarves, europa, commonwealth, noldor, tribes, horde, norse }
+    let ladders = { dunedain, northmen, southmen, angmari, orcs, elves, dwarves, europa, commonwealth, noldor, tribes, horde, norse, republic, crown }
     let ladder = ladders?[rs.ruleset]
     return ladder == null ? null : ladder(c)
 }

@@ -78,7 +78,7 @@ function postedFrom(ch) {
     return s
 }
 
-// the nearest Commonwealth town with no governor, room for one more unit and no siege, or null
+// the nearest Commonwealth town or castle (no open outpost) with no governor, room for one more unit and no siege, or null
 function nearestOpen(from) {
     let f = U.factionNamed(FACTION)
     if (f == null)
@@ -86,7 +86,7 @@ function nearestOpen(from) {
     local best = null, bestD = 0
     for (local i = 0; i < f.settlementCount; ++i) {
         let s = f.settlement(i)
-        if (s == null || s.index == from.index || s.governor != null || (s.siegeCount ?? 0) > 0)
+        if (s == null || s.index == from.index || s.governor != null || (s.siegeCount ?? 0) > 0 || require("ss63.outposts").isOpen(s))
             continue
         if ((s.army?.unitCount ?? 0) >= STACK_MAX || besideTown(s) == null)
             continue
@@ -103,8 +103,18 @@ function nearestOpen(from) {
 // --- queue ---------------------------------------------------------------------------------------------------------
 
 // allegiance.detect calls this for every general it sees for the first time
+// a man sent to his place on purpose (Sejm officers, 2026-12-24) is never posted elsewhere
+function keep(label) {
+    let st = P()
+    if (!("stay" in st))
+        st.stay <- {}
+    st.stay[label] <- true
+    if (label in st.queue)
+        st.queue.$rawdelete(label)
+}
+
 function queue(label) {
-    if (label != null && label != "" && !(label in P().queue))
+    if (label != null && label != "" && !(label in P().queue) && !(label in (P()?.stay ?? {})))
         P().queue[label] <- turnNow()
 }
 
@@ -237,4 +247,4 @@ local ticks = 0
     job = null
 })
 
-return { queue, postedFrom, nearestOpen }
+return { queue, keep, postedFrom, nearestOpen }

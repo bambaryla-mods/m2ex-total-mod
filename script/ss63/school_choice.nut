@@ -104,6 +104,12 @@ function sync() {
         frame++
         if (frame % CHECK_FRAMES != 0)
             return {}
+        // a letter is open: the prompt and its map step back, and a check after the letter closes asks again
+        if (::ui.events.anyOpen() == true) {
+            if (current.get() != null)
+                closeAll()
+            return {}
+        }
         let onMap = hud.screen() == "campaign" && ::game.localFaction()?.name == FACTION
         local head = onMap ? S.queueHead() : null
         // a region pledged to a school by the Sejm (sejm.nut) takes it without the prompt

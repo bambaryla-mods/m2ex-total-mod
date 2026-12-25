@@ -12,6 +12,9 @@
 //  - The target unit must be unlocked: the escalation event counters of its Commonwealth recruit_pool lines (D.gate).
 //  - The unit must be at experience level 4 (to professional) or 7 (to elite) - minXpOf(), power pass 2026-11-22 - and loses 2 levels (XP_LOSS) when upgraded.
 //  - Generals' bodyguards are not offered here (they have the bodyguard window).
+//  - A done upgrade closes the window (2026-12-21); only a refusal keeps it open, with the reason.
+//  - plan(army) / upgradeAll(army): every unit of an army that may go up now, one step each (the "Upgrade all" button
+//    of build_menu.nut).
 
 let { sw, sh, flex } = require("daRg")
 let Behaviors = require("daRg.behaviors")
@@ -37,18 +40,21 @@ function say(msg) {
     println($"ss63.unit_upgrade: {msg}")
 }
 
-// the unit on the open info card if it may be upgraded here: ours, not a general's bodyguard, with a next step
-function currentUnit() {
-    let u = ui.unitScroll()?.unit
+// ours, not a general's bodyguard, with a next step
+function offered(u) {
     if (u == null || !u.valid)
-        return null
+        return false
     // a general's bodyguard belongs to the bodyguard window; isGeneralUnit reads false for some bodyguards, general is set
     if (u.isGeneralUnit || u.general != null || u.army?.faction?.name != FACTION)
-        return null
+        return false
     let name = u.type?.name
-    if (name == null || !(name in D.next))
-        return null
-    return u
+    return name != null && name in D.next
+}
+
+// the unit on the open info card if it may be upgraded here
+function currentUnit() {
+    let u = ui.unitScroll()?.unit
+    return offered(u) ? u : null
 }
 
 function priceOf(targetName) {
@@ -75,8 +81,8 @@ function unlocked(targetName) {
     return false
 }
 
-// Returns an error text or null.
-function upgrade(u) {
+// Why this unit cannot go up now, money aside, or null.
+function refusal(u) {
     let from = u.type?.name
     let to = D.next?[from]
     if (to == null)
@@ -87,9 +93,17 @@ function upgrade(u) {
         return "That unit is not unlocked yet"
     if (D.family?[from] != D.family?[to])
         return "Upgrades stay within one family"
+    return ::units.get(to) == null ? "Unknown unit type" : null
+}
+
+// Returns an error text or null.
+function upgrade(u) {
+    let err = refusal(u)
+    if (err != null)
+        return err
+    let from = u.type.name
+    let to = D.next[from]
     let ut = ::units.get(to)
-    if (ut == null)
-        return "Unknown unit type"
     let f = u.army.faction
     let price = priceOf(to)
     if (f.money < price)
@@ -109,6 +123,40 @@ function upgrade(u) {
     f.money = f.money - price
     say($"{from} -> {to} for {price} (men {men}, xp {xpBefore} -> {u.experience}, name '{u.name}')")
     return null
+}
+
+// the army's units that may go up now, and what they cost together
+function plan(army) {
+    let units = []
+    local cost = 0
+    for (local i = 0; i < (army?.unitCount ?? 0); ++i) {
+        let u = army.unit(i)
+        if (!offered(u) || refusal(u) != null)
+            continue
+        units.append(u)
+        cost += priceOf(D.next[u.type.name])
+    }
+    return { units, cost }
+}
+
+// one step for each of them, as far as the treasury goes: { done, left, cost, error }
+function upgradeAll(army) {
+    let units = plan(army).units      // listed first: a unit that went up must not go up twice
+    let r = { done = 0, left = 0, cost = 0, error = null }
+    foreach (u in units) {
+        let price = priceOf(D.next[u.type.name])
+        let err = upgrade(u)
+        if (err == null) {
+            r.done++
+            r.cost += price
+        }
+        else {
+            r.left++
+            r.error = err
+        }
+    }
+    say($"upgrade all: {r.done} done for {r.cost}, {r.left} left {r.error ?? ""}")
+    return r
 }
 
 // --- state ----------------------------------------------------------------------------------------------------
@@ -145,7 +193,11 @@ function doUpgrade() {
     if (u == null)
         return
     let err = upgrade(u)
-    message.set(err ?? "Done")
+    if (err == null) {
+        closeWindow()
+        return
+    }
+    message.set(err)
     rev.set(rev.get() + 1)
 }
 
@@ -231,4 +283,4 @@ let root = @() {
     ]
 }
 
-return { root, upgrade, currentUnit, forceOpen = @() open.set(true) }
+return { root, upgrade, currentUnit, offered, refusal, plan, upgradeAll, doUpgrade, isOpen = @() open.get(), forceOpen = @() open.set(true) }

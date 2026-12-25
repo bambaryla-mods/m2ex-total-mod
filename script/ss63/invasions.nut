@@ -447,6 +447,30 @@ function regate(gate = null) {
     return out
 }
 
+// one full stack of f's own roster at spawn point k of pts, or null when there is no room
+function raiseStack(f, rank, pts, k, seed, label, failed) {
+    let stack = pickStack(f.name, rank, seed)
+    let army = placeStack(f, spawnOrder(pts, k), stack, label, failed)
+    if (army == null)
+        return null
+    let made = Sp.fill(army, stack.units, 0)
+    if (made < stack.units.len())
+        say($"{label} has {1 + made} of {1 + stack.units.len()} units")
+    return army
+}
+
+// a single host on the Commonwealth's border, as near as it gets to `town` of ours; no war, no letter (provoke.nut,
+// 2026-12-25)
+function raiseHost(f, label, town) {
+    let cw = U.factionNamed(CW)
+    if (f == null || cw == null || town == null || !(f.name in R))
+        return null
+    let pts = spawnPoints(f, cw)
+    let far = @(p) max(abs(p[0] - town.tileX), abs(p[1] - town.tileY))
+    pts.front.sort(@(a, b) far(a) <=> far(b))
+    return raiseStack(f, require("ss63.difficulty").rank(), pts, 0, label, label, {})
+}
+
 function fire(name) {
     let out = { requested = 0, placed = 0, labels = [], x = -1, y = -1 }
     let f = U.factionNamed(name)
@@ -467,16 +491,12 @@ function fire(name) {
     let EM = require("ss63.evil_marches")
     let failed = {}
     for (local k = 0; k < out.requested; ++k) {
-        let stack = pickStack(name, rank, $"inv|{name}|{turn}|{k}")
         let label = $"ss63_inv_{name}_{turn}_{k}"
-        let army = placeStack(f, spawnOrder(pts, k), stack, label, failed)
+        let army = raiseStack(f, rank, pts, k, $"inv|{name}|{turn}|{k}", label, failed)
         if (army == null) {
             say($"fire {name}: stack {k} found no free tile (front {pts.front.len()}, rest {pts.rest.len()})")
             continue
         }
-        let made = Sp.fill(army, stack.units, 0)
-        if (made < stack.units.len())
-            say($"fire {name}: stack {k} has {1 + made} of {1 + stack.units.len()} units")
         EM.addHunter(label, "player")
         out.labels.append(label)
         out.placed++
@@ -610,4 +630,4 @@ U.onMapOpen("invasions", @() safe("relock", relockAll))
     })
 })
 
-return { stackCount, tierCounts, pickStack, regate, liveGate, fullRegions, spawnOrder, fire, schedule, state, letterSamples }
+return { stackCount, tierCounts, pickStack, regate, liveGate, fullRegions, spawnOrder, fire, raiseHost, schedule, state, letterSamples }

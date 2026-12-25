@@ -15,7 +15,7 @@ function res(prov) {
     if (reg == null)
         return "?"
     local s = ""
-    foreach (r in ["prot_gondor", "prot_lebennin", "school_native", "cw_mil", "region_full", "region_cap", "region_noncap"])
+    foreach (r in ["prot_eneidain", "school_native", "cw_mil", "region_full", "region_cap", "region_noncap"])
         s += $"{r}={reg.hasHiddenResource(r) ? 1 : 0} "
     return s
 }

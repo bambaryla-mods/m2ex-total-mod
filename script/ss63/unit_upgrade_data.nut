@@ -3,7 +3,6 @@
 return {
   next = {
     "Dunedain Heavy Infantry A" : "Dunedain Foot Soldiers B"
-    "Dol Amroth Knights" : "Riders of Lossarnach"
     "Dunedain Foot Soldiers A" : "Dunedain Heavy Infantry B"
     "Dunedain Foot Archers" : "Dunedain Heavy Archers"
     "Dunedain Heavy Cavalry A" : "Dunedain Heavy Cavalry B"
@@ -27,12 +26,12 @@ return {
     "Luchniki" : "Polish Knight Archers"
     "Polish Nobles" : "Polish Knights"
     "British Swordsmen of Empire" : "Greystokes Cuirassers"
-    "British Halberdmen" : "Noble Pikemen"
-    "British Empire archers" : "Scottish Crossbowmen"
-    "British Handgunners" : "Thunderers"
+    "British Halberdmen" : "Uhlan Spearmen"
+    "British Empire archers" : "Uhlan Crossbowmen"
+    "British Handgunners" : "Cuirassier Handgunners"
     "British Swordsmen of Empire mounted" : "Privateer Hussars"
-    "Dunedain Arquebusier Company" : "Thunderers"
-    "Northmen Bandolets" : "Thunderers"
+    "Dunedain Arquebusier Company" : "Greystokes Rifles"
+    "Northmen Bandolets" : "Greystokes Rifles"
     "Thunderers" : "Greystokes Rifles"
     "Elven Rifle Company" : "Greystokes Rifles"
     "Privateer Hussars" : "Britonus Mounted Knights"
@@ -310,1427 +309,1099 @@ return {
     "Volga Bulgar Medium Horse" : "Volga Bulgar Heavy Horse"
     "Volga Bulgar Archers" : "Volga Bulgar Heavy Archers"
     "Volga Bulgar Mounted Archers" : "Volga Bulgar Heavy Horse"
-    "Kingsguard" : "Fountain Guard"
-    "Gondor Arquebusiers" : "gun_gondor_rifle"
-    "Gondor Cavalry" : "Knights Minas Tirith"
-    "Gondor Scouts" : "Gondor Cavalry"
-    "Gondor Infantry" : "Winged Swordsmen"
-    "gondor light swordsmen" : "Winged Swordsmen"
-    "Gondor Pikemen" : "Kingsguard"
-    "Gondor Spearmen" : "Kingsguard"
-    "gondor guardsmen" : "Kingsguard"
-    "gondor yeomen archers" : "Citadel Guard Archers"
-    "me_lamedon_clansmen" : "me_lamedon_champions"
-    "gun_lebennin_arq" : "gun_lebennin_rifle"
-    "me_lebennin_marines" : "Pelspears"
-    "Pelspears" : "Lossarnach Axeguards"
-    "Lebennin Guardsmen" : "Pelspears"
-    "Pelswords" : "Lossarnach Axeguards"
-    "me_numenorean_marksmen" : "Citadel Guard Archers"
-    "me_pinnath_gelin_footmen" : "me_lamedon_champions"
-    "pinnath spearmen" : "me_lamedon_champions"
-    "me_riders_of_the_green_hills" : "Knights Minas Tirith"
-    "me_territorial_cavalry" : "Gondor Cavalry"
-    "Winged Swordsmen" : "me_pharazim_swordmasters"
-    "Dol Amroth Arquebusiers" : "gun_dol_amroth_rifle"
-    "Amrothian Guardsmen" : "Sea-ward Footmen"
-    "Sea-ward Footmen" : "Haven Guard"
-    "dol amroth men at arms" : "Haven Guard"
-    "Dol Amroth Dismounted Squires" : "Haven Guard"
-    "Amrothian Pikemen" : "Haven Guard"
-    "Amrothian Squires" : "Knights of the Silver Swan"
-    "Tirith Aear Knights" : "Knights of the Silver Swan"
-    "Sea-ward Lancers" : "Knights of the Silver Swan"
-    "Sea-ward Spearmen" : "Haven Guard"
-    "warriors" : "Special Axemen"
+    "warriors" : "Dismounted Royal Guard"
     "archers" : "aum Rohan Dismounted Royal Horsearcher"
-    "Rohan Axemen" : "Special Axemen"
     "militia" : "Special Axemen"
     "me_peasant_militia" : "Special Axemen"
     "me_peasant_militia_archers" : "aum Rohan Dismounted Royal Horsearcher"
     "Special Axemen" : "me_guard_of_the_caves"
-    "me_riddermark_cavalry" : "aum Rohan Mounted Axemen"
-    "aum Rohan Mounted Axemen" : "me_royal_guard"
-    "rohan rider" : "me_royal_guard"
-    "me_rohirrim_archers" : "aum Rohan Royal Horsearcher"
-    "aum Rohan Royal Horsearcher" : "rohirrim"
-    "rohan scouts" : "aum Rohan Mounted Axemen"
-    "eorlingas" : "me_royal_guard"
-    "me_eored_swordsmen" : "Special Axemen"
-    "me_dunedain_armsmen" : "me_dunedain_axemen"
-    "Arnor Arquebusiers" : "gun_arthedain_rifle"
-    "me_dunedain_axemen" : "aum Arnor Dismounted Knights"
-    "me_dunedain_blademasters" : "aum Arnor Dismounted Knights"
-    "me_annuminas_gateguards" : "aum Arnor Dismounted Knights"
-    "aum Arnor Heavy MAA" : "aum Arnor Dismounted Knights"
-    "Dismounted Arnor MAA" : "me_dunedain_axemen"
-    "Arnor Militia" : "me_annuminas_gateguards"
-    "Arnor Pikemen" : "me_annuminas_gateguards"
-    "me_dunedain_scouts" : "Arnor Knights"
-    "Arnor Sergeants" : "Arnor Knights"
-    "aum Arnor MAA Spear" : "aum Arnor Dismounted Knights"
-    "me_dunedain_steelbowmen" : "aum Arnor Heavy Archers"
-    "me_dunedain_volunteers" : "me_dunedain_axemen"
-    "Arnorian Archers" : "aum Arnor Heavy Archers"
-    "Arnorian Heavy Archers" : "aum Arnor Heavy Archers"
-    "Dismounted Dunedain Knights" : "aum Arnor Dismounted Knights"
-    "me_sons_of_numenor" : "aum Arnor Dismounted Knights"
-    "me_sworn_defenders" : "me_dunedain_axemen"
-    "me_sworn_spearmen" : "me_annuminas_gateguards"
-    "Bree Archer Militia" : "Woodland Hunters"
-    "Breeland Militia" : "Merchant Militia"
-    "me_cardolan_men_at_arms" : "me_helm_s_hammers"
-    "me_breeland_militia" : "Merchant Militia"
-    "Arnor Militia me" : "Merchant Militia"
-    "me_farmhand_pikemen" : "Merchant Militia"
-    "Lumbermen" : "Merchant Militia"
-    "Merchant Militia" : "BR Dunedain"
-    "Merchants" : "Greenway Guards"
-    "me_ruffians" : "Woodland Hunters"
-    "me_watchmen_axeguard" : "BR Dunedain"
-    "me_watchmen_bowguard" : "Woodland Hunters"
-    "me_watchmen_swordguard" : "BR Dunedain"
+    "rohan rider" : "eorlingas"
+    "rohan scouts" : "rohan rider"
+    "eorlingas" : "Royal Guard"
+    "Breeland Militia" : "Greenway Sentries"
+    "Lumbermen" : "me_watchmen_swordguard"
+    "me_watchmen_bowguard" : "me_gate_keepers"
+    "me_watchmen_swordguard" : "me_merchant_infantry"
     "Horseguards" : "Earls"
-    "Dale Cavalry" : "Horseguards"
-    "Dale Longbowmen" : "Athala Rangers"
-    "me_northmen_militia" : "Dalesmen"
-    "Rivermen" : "Dalesmen"
-    "Watchmen" : "me_lake_town_pikemen"
+    "Rivermen" : "Dale Swordmasters"
+    "Watchmen" : "me_dalian_billmen"
     "Dale Woodsmen" : "Athala Rangers"
     "Dale Yeomen" : "Horseguards"
-    "Dalesmen" : "Dismounted Earls"
     "me_dalian_billmen" : "Rhovanion"
-    "me_lake_town_pikemen" : "Rhovanion"
     "Athala Rangers" : "me_hearthguard"
-    "Dale Swordmasters" : "Dismounted Earls"
-    "Axeguard of Erebor" : "Iron Fist Hammers"
-    "me_iron_pikemen" : "Axeguard of Erebor"
-    "Kings Axes" : "Axeguard of Erebor"
-    "Kings Shields" : "Axeguard of Erebor"
-    "Erebor Axethrowers" : "Kings Warriors"
-    "Erebor Infantry" : "Axeguard of Erebor"
-    "Clan Warriors" : "Axeguard of Erebor"
+    "Dale Swordmasters" : "Barding Hird"
+    "me_iron_pikemen" : "Kings Axes"
+    "Kings Axes" : "Kings Shields"
+    "Erebor Infantry" : "Iron Guard"
     "Dwarven Halberdmen" : "Erebor Infantry"
-    "Stiffbeard Archers" : "Kings Warriors"
-    "Stonefoot Spearmen" : "Axeguard of Erebor"
     "First Legion" : "Balins Guard"
     "Khazad Sentries" : "First Legion"
-    "Khazad Volunteers" : "Khazad-dum Guardians"
-    "Khazad-dum Guardians" : "Balins Guard"
-    "Khazad-dum Reclaimers" : "Balins Guard"
     "Legion Deeping Guard" : "Balins Guard"
-    "Legion Hammerguard" : "Balins Guard"
-    "Legion Shieldguard" : "Balins Guard"
-    "gun_dorwinion_arq" : "Thorn Riflemen"
+    "Legion Shieldguard" : "Khazad-dum Guardians"
     "me_lumbermen" : "me_moriquendi_glademasters"
-    "me_nandor_gladeguard" : "me_moriquendi_glademasters"
-    "me_elvellyn_infantry" : "me_moriquendi_glademasters"
-    "me_elvellyn_marksmen" : "Moriquendi Sentinels"
-    "me_moriquendi_protectors" : "Avari Warriors"
-    "me_moriquendi_sentinels" : "Moriquendi Sentinels"
-    "Avari Shadows" : "Moriquendi Sentinels"
-    "Avari Spearmen" : "Avari Warriors"
     "Thorn Bladesmen" : "me_moriquendi_glademasters"
-    "Thorn Crossbowmen" : "Regent Bowguard"
-    "Thorn Guard" : "me_moriquendi_glademasters"
-    "Thorn Patrolers" : "Privateer Cavalry"
-    "Privateer Cavalry" : "me_moriquendi_gladelords"
-    "Thorn Riders" : "Privateer Cavalry"
-    "Vineyard Bowmen" : "me_elvellyn_marksmen"
-    "Dorwinion Infantry" : "me_moriquendi_protectors"
-    "Vineyard Levies" : "me_moriquendi_protectors"
-    "Regent Axeguard" : "Avari Warriors"
-    "Regent Bowguard" : "Moriquendi Sentinels"
-    "Regent Spearguard" : "Avari Warriors"
-    "me_dubhshith_elders" : "me_enedwaith_guardsmen"
+    "Thorn Crossbowmen" : "me_moriquendi_sentinels"
+    "Thorn Patrolers" : "me_moriquendi_stalkers"
+    "Thorn Riders" : "Vintner-Court Paladins"
+    "Vineyard Bowmen" : "Thorn Crossbowmen"
+    "Regent Axeguard" : "Vintner-Court Knights"
+    "Regent Spearguard" : "me_moriquendi_glademasters"
     "me_dubhshith_foresters" : "me_enedwaith_marksmen"
     "me_faolan_borderguard" : "me_liadan_spearmen"
-    "me_faolan_warriors" : "me_dubhshith_elders"
     "me_fylani_herders" : "me_enedwaith_cavalry"
-    "me_keefei_huntsmen" : "me_enedwaith_marksmen"
-    "me_liadan_billmen" : "me_enedwaith_guardsmen"
-    "Isenmach Axemen" : "me_enedwaith_guardsmen"
     "me_liadan_spearmen" : "me_enedwaith_guardsmen"
-    "Tribal Pikemen" : "me_enedwaith_guardsmen"
-    "me_mochaini_ambaxtoi" : "me_enedwaith_guardsmen"
     "Noble Swordsmen" : "me_enedwaith_guardsmen"
-    "me_mochaini_touta" : "me_dubhshith_elders"
-    "me_mordag_fishermen" : "me_enedwaith_marksmen"
+    "me_mochaini_touta" : "Noble Swordsmen"
     "me_mordag_skirmishers" : "me_enedwaith_marksmen"
-    "me_tir_croicoill_cosantoiri" : "me_enedwaith_guardsmen"
-    "me_amanyar_pikes" : "rivendell spearmen"
     "me_amanyar_riders" : "Eldar Cavalry"
-    "Elf Archer3" : "Homeguard Warriors"
-    "me_noldorin_archers" : "Homeguard Warriors"
-    "rivendell spearmen" : "aum Eldar Shieldsword"
+    "rivendell spearmen" : "Elven Smiths"
     "Elf Spear" : "aum Eldar Shieldsword"
-    "me_elderinwe_tirno" : "aum Eldar Shieldsword"
-    "gun_imladris_arq" : "Eldar Riflemen"
-    "Imladris Riders" : "Homeguard Cavalry"
-    "Elf Archer2" : "Elf Archer3"
-    "High Sword" : "Elf Nobel"
-    "me_mounted_quendi" : "Eldar Cavalry"
-    "Elf Nobel" : "aum Eldar Shieldsword"
+    "Imladris Riders" : "Eldar Cavalry"
+    "Elf Archer2" : "me_noldorin_archers"
     "me_hitherbin" : "me_galadhrim_cavalry"
     "me_yavannas_chosen" : "me_galadhrim_pikes"
     "Lorien Archer" : "me_berio_i_ngelaidh"
-    "me_sentinels_of_cerin_amroth" : "Silvan Heavy Swordsmen"
-    "Lorien Infantry" : "Silvan Heavy Swordsmen"
-    "me_lorien_sentries" : "Silvan Heavy Swordsmen"
+    "me_sentinels_of_cerin_amroth" : "me_galadhrim_swordsmen"
+    "me_lorien_sentries" : "me_sentinels_of_cerin_amroth"
     "Lorien Spear" : "me_galadhrim_pikes"
-    "me_gurdhinen" : "Silvan Heavy Swordsmen"
-    "me_lorien_warders" : "me_galadhrim_pikes"
-    "me_galadhrim_horsearcher" : "me_galadhrim_cavalry"
-    "me_lorien_scouts" : "me_galadhrim_cavalry"
     "me_elder_council" : "Galadhrim Heavy Swordsmen"
     "Galadhrim Heavy Spearmen" : "Galadhrim Heavy Swordsmen"
-    "Silvan Horsearchers" : "me_elven_bow_stagriders"
     "me_elven_bow_stagriders" : "me_heavy_spear_stagriders"
     "Silvan Archer" : "Galadhrim Heavy Archers"
-    "Elf Archer" : "Galadhrim Heavy Archers"
     "Mirkwood Stalkers" : "Galadhrim Heavy Swordsmen"
     "Mirkwood Rangers" : "Galadhrim Heavy Archers"
     "Silvan Spear" : "me_elder_council"
     "Silvan Sword" : "Galadhrim Heavy Swordsmen"
-    "me_beekeepers" : "me_greenwood_foresters"
-    "me_beorning_defenders" : "me_framsguard_dismounted_axemen"
-    "me_beorning_axemen" : "me_framsguard_dismounted_axemen"
-    "me_vale_archers" : "me_greenwood_foresters"
-    "me_woodman_defenders" : "me_framsguard_dismounted_axemen"
     "me_woodman_hunters" : "me_greenwood_foresters"
-    "me_woodman_trackers" : "me_greenwood_foresters"
-    "me_woodman_wardens" : "me_greenwood_foresters"
     "me_woodman_warriors" : "me_framsguard_dismounted_axemen"
-    "me_eotheod_archers" : "me_framsguard"
-    "me_eotheod_horsemen" : "me_framsguard"
+    "me_eotheod_archers" : "me_eotheod_cavalry"
+    "me_falas_lords" : "me_eregion_warriors"
+    "me_sindar_archers" : "me_heavy_falathrim_archers"
+    "me_lindar_bowmen" : "me_sindar_archers"
+    "me_lindon_longspears" : "me_sindar_spearmen"
+    "me_sindar_spearmen" : "me_heavy_falathrim_spears"
+    "me_lindar_guards" : "me_sindar_axemen"
+    "me_sindar_axemen" : "me_falas_lords"
+    "me_heavy_falathrim_skirmishers" : "me_lindon_chariot"
+    "me_heavy_falathrim_spears" : "me_eregion_warriors"
+    "Firebeard Warriors" : "Gabilgathol Guard"
+    "Gabilgathol Guard" : "Dragonslayers"
+    "me_gabilgathol_pikemen" : "Longbeard Phalanx"
+    "Longbeard Crossbows" : "me_buzradum_ziraknazg"
+    "Longbeard Phalanx" : "Dragonslayers"
+    "Dwarven Travellers" : "Longbeard Crossbows"
+    "Ered Luin Militia" : "Firebeard Warriors"
+    "num_mil_crossbowmen" : "num_sol_crossbowmen"
+    "num_mil_light_cavalry" : "tw_yrch_stomper_plate_cavalry"
+    "num_mil_spearmen" : "num_sol_halberdiers"
+    "num_sol_crossbowmen" : "tw_republican_guard_archers"
+    "num_sol_halberdiers" : "tw_republican_guard_pikemen"
+    "tw_yrch_stomper_plate_cavalry" : "tw_republican_guard_lancers"
+    "tw_yrch_stompers" : "tw_republican_guard"
+    "tw_cascadian_legion_archers" : "sud_elf_archers"
+    "tw_cascadian_legion_cavalry" : "sud_orc_cavalry"
+    "tw_cascadian_legion_phalanx" : "sud_elf_spearmen"
+    "tw_cascadian_legion_swordsmen" : "tw_orc_ref_berserkers"
+    "sud_elf_archers" : "tw_ondonti_remnant_crossbowmen"
+    "sud_elf_spearmen" : "tw_ondonti_remnant_guards"
+    "tw_orc_ref_berserkers" : "tw_ondonti_remnant_infantry"
+    "sud_orc_cavalry" : "tw_ondonti_knights"
+    "Uhlan Spearmen" : "Noble Pikemen"
+    "Uhlan Crossbowmen" : "Scottish Crossbowmen"
+    "Cuirassier Greatswords" : "Greystokes Cuirassers"
+    "Cuirassier Handgunners" : "Greystokes Rifles"
   }
   cost = {
-    "gondor light swordsmen" : 200
-    "Gondor Infantry" : 300
-    "Gondor Spearmen" : 300
-    "gondor guardsmen" : 200
-    "Gondor Pikemen" : 500
-    "Kingsguard" : 1200
-    "Citadel Guard Archers" : 3000
-    "Winged Swordsmen" : 300
-    "Fountain Guard" : 3000
-    "Dismounted Bodyguards" : 6000
-    "Minas Ithil Guardians" : 3000
-    "Osgiliath Pikemen" : 3000
-    "gondor yeomen archers" : 200
-    "Blackroot Archers" : 450
-    "Gondor Archers" : 1200
-    "Ithilien Rangers" : 750
-    "Master Rangers" : 750
-    "Gondor Cavalry" : 500
-    "Gondor Scouts" : 200
-    "Knights Minas Tirith" : 6000
-    "militia" : 300
-    "Rohan Axemen" : 300
-    "Dismounted Eored Lancers" : 3000
-    "Special Axemen" : 750
-    "warriors" : 750
-    "Dismounted Royal Guard" : 6000
-    "archers" : 300
-    "rohirrim archers" : 1800
-    "rohan scouts" : 200
-    "rohan rider" : 300
-    "Rohan Horsearchers" : 3000
-    "rohirrim" : 1800
-    "eorlingas" : 500
-    "Royal Guard" : 6000
-    "rivendell spearmen" : 1200
-    "Elf Archer2" : 200
-    "Homeguard Warriors" : 6000
-    "Elf Archer3" : 3000
-    "High Sword" : 200
-    "Elf Spear" : 3000
-    "Elf Nobel" : 450
-    "Elven Smiths" : 2000
-    "Imladris Riders" : 900
-    "Eldar Cavalry" : 6000
-    "Silvan Axemen" : 3000
+    "militia" : 370
+    "Special Axemen" : 570
+    "warriors" : 660
+    "Dismounted Royal Guard" : 770
+    "archers" : 600
+    "rohan scouts" : 400
+    "rohan rider" : 710
+    "Rohan Horsearchers" : 880
+    "eorlingas" : 850
+    "Royal Guard" : 1110
+    "rivendell spearmen" : 370
+    "Elf Archer2" : 460
+    "Elf Spear" : 320
+    "Elven Smiths" : 440
+    "Imladris Riders" : 560
+    "Eldar Cavalry" : 580
     "Silvan Archer" : 300
-    "Elf Archer" : 200
-    "Mirkwood Forest Wardens" : 450
-    "Mirkwood Rangers" : 450
-    "Mirkwood Stalkers" : 300
-    "Mirkwood Nobles" : 1350
-    "Silvan Spear" : 300
-    "Silvan Sword" : 300
-    "Silvan Horsearchers" : 300
-    "Galadhrim Heavy Swordsmen" : 3000
-    "Galadhrim Heavy Spearmen" : 3000
-    "Galadhrim Heavy Archers" : 3000
-    "Lorien Archer" : 200
+    "Mirkwood Rangers" : 340
+    "Mirkwood Stalkers" : 260
+    "Mirkwood Nobles" : 320
+    "Silvan Spear" : 200
+    "Silvan Sword" : 210
+    "Galadhrim Heavy Swordsmen" : 310
+    "Galadhrim Heavy Spearmen" : 330
+    "Galadhrim Heavy Archers" : 420
+    "Lorien Archer" : 350
     "Lorien Spear" : 200
-    "Lothlorien Ranger" : 200
-    "Lorien Infantry" : 200
-    "Silvan Heavy Swordsmen" : 3000
-    "Iron Guard" : 3000
-    "Watchmen" : 200
-    "Rivermen" : 200
-    "Dale Woodsmen" : 200
-    "Dalesmen" : 200
-    "Rhovanion" : 1800
-    "Barding Hird" : 3000
-    "Dale Swordmasters" : 450
-    "Dismounted Earls" : 2250
-    "Dale Longbowmen" : 200
-    "Bardian Archers2" : 3000
-    "Athala Rangers" : 450
-    "Dale Yeomen" : 200
-    "Horseguards" : 960
-    "Earls" : 2250
-    "Breeland Militia" : 200
-    "Lumbermen" : 200
-    "Greenway Sentries" : 450
-    "Merchant Militia" : 500
-    "BR Dunedain" : 6000
-    "Bree Archer Militia" : 200
-    "Woodland Hunters" : 1200
-    "Greenway Guards" : 450
-    "Merchants" : 500
-    "Mounted Dunedain" : 6000
-    "Arnorian Archers" : 225
-    "Arnorian Heavy Archers" : 1800
-    "Dismounted Arnor MAA" : 1800
-    "Arnor Pikemen" : 1800
-    "Dismounted Dunedain Knights" : 6000
-    "Arnor Sergeants" : 1800
-    "Arnor Knights" : 6000
-    "Dunedain Knights2" : 6000
-    "Dale Cavalry" : 525
-    "Marines" : 3000
-    "Pelspears" : 1350
-    "Lebennin Guardsmen" : 3000
-    "Pelargir Archers" : 1350
-    "Pelswords" : 1350
-    "aum Eldar Shieldsword" : 3000
-    "aum Arnor Heavy MAA" : 3000
-    "aum Arnor Heavy Archers" : 3000
-    "aum Arnor MAA Spear" : 3000
-    "aum Arnor Dismounted Knights" : 6000
-    "aum Arnor Dismounted Knights me" : 6000
-    "aum Rohan Royal Horsearcher" : 1200
-    "aum Rohan Dismounted Royal Horsearcher" : 1200
-    "aum Rohan Mounted Axemen" : 450
-    "Lossarnach Axeguards" : 3000
-    "Lossarnach Nobles" : 1500
-    "Axemen of Lossarnach" : 3000
-    "Riders of Lossarnach" : 1800
-    "Dol Amroth Knights" : 1500
-    "Khazad-dum Guardians" : 3000
-    "Erebor Infantry" : 225
-    "Clan Warriors" : 750
-    "Dwarven Halberdmen" : 300
-    "Kings Shields" : 750
-    "Axemen of Erebor" : 6000
-    "Kings Axes" : 750
-    "Kings Warriors" : 3000
-    "Erebor Axethrowers" : 450
-    "Axeguard of Erebor" : 3000
-    "Sons of the Fallen" : 3000
-    "Stonefoot Spearmen" : 225
-    "Stiffbeard Archers" : 450
-    "Iron Fist Hammers" : 3000
-    "Hammers of Gundabad" : 6000
-    "Balins Guard" : 6000
-    "Khazad Volunteers" : 225
-    "Khazad Sentries" : 225
-    "Hithaeglir Beast Hunters" : 450
-    "Legion Shieldguard" : 750
-    "Legion Deeping Guard" : 750
-    "Legion Hammerguard" : 750
-    "Khazad-dum Reclaimers" : 3000
-    "First Legion" : 3000
-    "Amrothian Guardsmen" : 200
-    "Amrothian Archers" : 3000
-    "Sea-ward Footmen" : 3000
-    "dol amroth men at arms" : 3000
-    "Dol Amroth Dismounted Squires" : 900
-    "Amrothian Pikemen" : 3000
-    "Sea-ward Spearmen" : 3000
-    "Tirith Aear Wardens" : 3000
-    "Haven Guard" : 3000
-    "Talon Knights" : 6000
-    "Amrothian Squires" : 900
-    "Sea-ward Lancers" : 1500
-    "Tirith Aear Knights" : 1500
-    "Knights of the Silver Swan" : 6000
-    "Coastal Wardens" : 3000
-    "Nimrodel Mariners" : 3000
-    "Vineyard Levies" : 230
-    "Vineyard Bowmen" : 230
-    "Thorn Guard" : 345
-    "Thorn Bladesmen" : 520
-    "Thorn Crossbowmen" : 345
-    "Dorwinion Infantry" : 630
-    "Regent Spearguard" : 860
-    "Regent Axeguard" : 1035
-    "Regent Bowguard" : 860
-    "Vintner-Court Knights" : 1725
-    "Thorn Riders" : 345
-    "Thorn Patrolers" : 520
-    "Privateer Cavalry" : 1035
-    "Vintner-Court Paladins" : 1725
-    "Gondor Arquebusiers" : 490
-    "Arnor Arquebusiers" : 815
-    "Dol Amroth Arquebusiers" : 770
-    "Rohan Bandolet Infantry" : 220
-    "Dale Bandolet Infantry" : 310
-    "Eriador Bandolet Infantry" : 260
-    "Erynnor Riflemen" : 815
-    "Eldar Riflemen" : 2050
-    "Lorien Bandolet Infantry" : 235
-    "Thorn Riflemen" : 1415
-    "Polish Swordsmen of Empire" : 300
-    "Polish Halberdmen" : 300
-    "Polish Empire archers" : 300
-    "Polish Handgunners" : 300
-    "Polish Swordsmen of Empire mounted" : 300
-    "Dismounted Polish Nobles" : 1200
-    "Noble Spearmen" : 1200
-    "Luchniki" : 1200
-    "Piechota" : 1200
-    "Polish Nobles" : 1200
-    "Dismounted Polish Knights" : 3000
-    "Dismounted Armored Clergy" : 3000
-    "Polish Knight Halberdiers" : 3000
-    "Polish Knight Archers" : 3000
-    "Polish Knights" : 3000
-    "Heavy Hussars" : 3000
-    "Late Hussars" : 3000
-    "Armored Clergy" : 3000
-    "British Swordsmen of Empire" : 300
-    "British Halberdmen" : 300
-    "British Empire archers" : 300
-    "British Handgunners" : 300
-    "British Swordsmen of Empire mounted" : 300
-    "Dunedain Arquebusier Company" : 690
-    "Northmen Bandolets" : 275
-    "Thunderers" : 1200
-    "Elven Rifle Company" : 1200
-    "Privateer Hussars" : 1200
-    "Cuirassiers" : 1200
-    "Greystokes Cuirassers" : 3000
-    "Noble Pikemen" : 3000
-    "Scottish Crossbowmen" : 3000
-    "Greystokes Rifles" : 3000
-    "Britonus Mounted Knights" : 4500
-    "Roman Swordsmen of Empire" : 300
-    "Roman Halberdmen" : 300
-    "Roman Empire archers" : 300
-    "Roman Handgunners" : 300
-    "Roman Swordsmen of Empire mounted" : 300
-    "Roman legion" : 1200
-    "Northmen Legionnaires" : 1200
-    "Legio Polonica" : 1200
-    "Dunedain Legionnaires" : 1200
-    "Triarii" : 1200
-    "Hastati Bowmen" : 1200
-    "Triarii Handgunners" : 1200
-    "Romanus Equites" : 1200
-    "Pretorian Guard" : 3000
-    "Veteran Legions" : 3000
-    "Byzantine Guard Archers" : 3000
-    "Roman Arquebusiers" : 3000
-    "Roman Medieval Praetorian Cavalry" : 3000
-    "Swordsmen of Empire" : 750
-    "Halberdmen" : 300
-    "Empire archers" : 300
-    "Burgher Town Watch" : 300
-    "Swordsmen of Empire mounted" : 1500
-    "Swordsmen of Empire Hv" : 1200
-    "Polonus Professional Infantry" : 1200
-    "Ostland spearman" : 1200
-    "Polonus Professional Archers" : 1200
-    "Burgher City Handguns" : 1200
-    "Swordsmen of Empire mounted Hv" : 1200
-    "Polonus Professional Heavy Cavalry" : 1200
-    "Knights of origo" : 3000
-    "dismounted Reiksguard" : 3000
-    "Order Spearmen" : 3000
-    "Order Crossbowmen" : 3000
-    "Order Handgunners" : 3000
-    "Kislev Grifon legio" : 3000
-    "Reiksguard" : 3000
-    "Northmen Heavy Infantry A" : 800
-    "Northmen Heavy Infantry B" : 624
-    "Northmen Foot Soldiers" : 200
-    "Northmen Foot Archers" : 300
-    "Northmen Light Cavalry" : 450
-    "Northmen Heavy Cavalry" : 700
-    "Dunedain Heavy Infantry A" : 500
-    "Dunedain Heavy Infantry B" : 681
-    "Dunedain Foot Soldiers A" : 200
-    "Dunedain Foot Soldiers B" : 350
-    "Dunedain Foot Archers" : 225
-    "Dunedain Heavy Archers" : 700
-    "Dunedain Heavy Cavalry A" : 600
-    "Dunedain Heavy Cavalry B" : 1003
-    "Elven Light Infantry" : 300
-    "Elven Heavy Infantry A" : 900
-    "Elven Heavy Infantry B" : 600
-    "Elven Heavy Infantry C" : 1000
-    "Elven Archers" : 250
-    "Elven Heavy Archers" : 847
-    "Dwarven Militia Mix" : 225
-    "Dwarven Spear Militia Mix" : 225
-    "Dwarven Shieldwall Mix" : 702
-    "Dwarven Line Infantry Mix" : 594
-    "Dwarven Swordguard Mix" : 1000
-    "Dwarven Guardians Mix" : 1161
-    "Dwarven Hammerguard Mix" : 1100
+    "Lothlorien Ranger" : 440
+    "Iron Guard" : 610
+    "Watchmen" : 340
+    "Rivermen" : 650
+    "Dale Woodsmen" : 410
+    "Rhovanion" : 620
+    "Barding Hird" : 740
+    "Dale Swordmasters" : 570
+    "Athala Rangers" : 710
+    "Dale Yeomen" : 290
+    "Horseguards" : 840
+    "Earls" : 950
+    "Breeland Militia" : 400
+    "Lumbermen" : 300
+    "Greenway Sentries" : 530
+    "Woodland Hunters" : 350
+    "Greenway Guards" : 580
+    "Mounted Dunedain" : 890
+    "aum Eldar Shieldsword" : 410
+    "aum Rohan Royal Horsearcher" : 990
+    "aum Rohan Dismounted Royal Horsearcher" : 890
+    "Khazad-dum Guardians" : 600
+    "Erebor Infantry" : 390
+    "Dwarven Halberdmen" : 410
+    "Kings Shields" : 510
+    "Axemen of Erebor" : 540
+    "Kings Axes" : 520
+    "Kings Warriors" : 790
+    "Balins Guard" : 630
+    "Khazad Sentries" : 360
+    "Hithaeglir Beast Hunters" : 620
+    "Legion Shieldguard" : 570
+    "Legion Deeping Guard" : 590
+    "First Legion" : 510
+    "Vineyard Bowmen" : 370
+    "Thorn Bladesmen" : 550
+    "Thorn Crossbowmen" : 690
+    "Regent Spearguard" : 490
+    "Regent Axeguard" : 690
+    "Vintner-Court Knights" : 770
+    "Thorn Riders" : 570
+    "Thorn Patrolers" : 800
+    "Vintner-Court Paladins" : 860
+    "Rohan Bandolet Infantry" : 900
+    "Dale Bandolet Infantry" : 940
+    "Eriador Bandolet Infantry" : 910
+    "Erynnor Riflemen" : 470
+    "Eldar Riflemen" : 550
+    "Thorn Riflemen" : 910
+    "Polish Swordsmen of Empire" : 590
+    "Polish Halberdmen" : 590
+    "Polish Empire archers" : 930
+    "Polish Handgunners" : 1090
+    "Polish Swordsmen of Empire mounted" : 760
+    "Dismounted Polish Nobles" : 570
+    "Noble Spearmen" : 690
+    "Luchniki" : 650
+    "Piechota" : 880
+    "Polish Nobles" : 890
+    "Dismounted Polish Knights" : 750
+    "Dismounted Armored Clergy" : 840
+    "Polish Knight Halberdiers" : 670
+    "Polish Knight Archers" : 840
+    "Polish Knights" : 1110
+    "Heavy Hussars" : 1140
+    "Late Hussars" : 1240
+    "Armored Clergy" : 1150
+    "British Swordsmen of Empire" : 690
+    "British Halberdmen" : 650
+    "British Empire archers" : 860
+    "British Handgunners" : 1160
+    "British Swordsmen of Empire mounted" : 850
+    "Dunedain Arquebusier Company" : 750
+    "Northmen Bandolets" : 840
+    "Thunderers" : 720
+    "Elven Rifle Company" : 500
+    "Privateer Hussars" : 490
+    "Cuirassiers" : 680
+    "Greystokes Cuirassers" : 700
+    "Noble Pikemen" : 570
+    "Scottish Crossbowmen" : 1090
+    "Greystokes Rifles" : 1070
+    "Britonus Mounted Knights" : 820
+    "Roman Swordsmen of Empire" : 760
+    "Roman Halberdmen" : 710
+    "Roman Empire archers" : 1050
+    "Roman Handgunners" : 1160
+    "Roman Swordsmen of Empire mounted" : 850
+    "Roman legion" : 1000
+    "Northmen Legionnaires" : 810
+    "Legio Polonica" : 1020
+    "Dunedain Legionnaires" : 810
+    "Triarii" : 770
+    "Hastati Bowmen" : 760
+    "Triarii Handgunners" : 1210
+    "Romanus Equites" : 880
+    "Pretorian Guard" : 1140
+    "Veteran Legions" : 1150
+    "Byzantine Guard Archers" : 1090
+    "Roman Arquebusiers" : 1190
+    "Roman Medieval Praetorian Cavalry" : 1030
+    "Swordsmen of Empire" : 670
+    "Halberdmen" : 470
+    "Empire archers" : 650
+    "Burgher Town Watch" : 1000
+    "Swordsmen of Empire mounted" : 1080
+    "Swordsmen of Empire Hv" : 540
+    "Polonus Professional Infantry" : 680
+    "Ostland spearman" : 400
+    "Polonus Professional Archers" : 830
+    "Burgher City Handguns" : 910
+    "Swordsmen of Empire mounted Hv" : 610
+    "Polonus Professional Heavy Cavalry" : 840
+    "Knights of origo" : 800
+    "dismounted Reiksguard" : 1320
+    "Order Spearmen" : 800
+    "Order Crossbowmen" : 1040
+    "Order Handgunners" : 1150
+    "Kislev Grifon legio" : 1090
+    "Reiksguard" : 1100
+    "Northmen Heavy Infantry A" : 620
+    "Northmen Heavy Infantry B" : 620
+    "Northmen Foot Soldiers" : 390
+    "Northmen Foot Archers" : 800
+    "Northmen Light Cavalry" : 610
+    "Northmen Heavy Cavalry" : 740
+    "Dunedain Heavy Infantry A" : 330
+    "Dunedain Heavy Infantry B" : 530
+    "Dunedain Foot Soldiers A" : 280
+    "Dunedain Foot Soldiers B" : 470
+    "Dunedain Foot Archers" : 680
+    "Dunedain Heavy Archers" : 620
+    "Dunedain Heavy Cavalry A" : 420
+    "Dunedain Heavy Cavalry B" : 770
+    "Elven Light Infantry" : 260
+    "Elven Heavy Infantry A" : 360
+    "Elven Heavy Infantry B" : 390
+    "Elven Heavy Infantry C" : 460
+    "Elven Archers" : 360
+    "Elven Heavy Archers" : 500
+    "Dwarven Militia Mix" : 300
+    "Dwarven Spear Militia Mix" : 250
+    "Dwarven Shieldwall Mix" : 360
+    "Dwarven Line Infantry Mix" : 410
+    "Dwarven Swordguard Mix" : 600
+    "Dwarven Guardians Mix" : 640
+    "Dwarven Hammerguard Mix" : 610
     "Dwarven Throwing Guard Mix" : 700
-    "Dwarven Crossbowmen Mix" : 450
-    "Dwarven Archers Mix" : 450
-    "Almohadi Light Spears" : 300
-    "Almohadi Light Halberds" : 300
-    "Almohadi Light Swords" : 300
-    "Almohadi Light Crossbows" : 300
-    "Almohadi Light Horse" : 300
-    "Almohadi Medium Swords" : 1200
-    "Almohadi Medium Halberds" : 1200
-    "Almohadi Pikes" : 1200
-    "Almohadi Medium Horse" : 1200
-    "Almohadi Archers" : 1200
-    "Almohadi Mounted Archers" : 1200
-    "Almohadi Heavy Crossbows" : 3000
-    "Almohadi Heavy Swords" : 3000
-    "Almohadi Heavy Spears" : 3000
-    "Almohadi Heavy Horse" : 3000
-    "Almohadi Heavy Lancers" : 3000
-    "English Light Spears" : 300
-    "English Light Halberds" : 300
-    "English Light Swords" : 300
-    "English Light Archers" : 300
-    "English Light Horse" : 300
-    "English Medium Swords" : 1200
-    "English Medium Halberds" : 1200
-    "English Pikes" : 1200
-    "English Medium Horse" : 1200
-    "English Archers" : 1200
-    "English Heavy Swords" : 3000
-    "English Heavy Spears" : 3000
-    "English Heavy Halberds" : 3000
-    "English Heavy Horse" : 3000
-    "English Heavy Lancers" : 3000
-    "Aragonese Light Spears" : 300
-    "Aragonese Light Halberds" : 300
-    "Aragonese Light Swords" : 793
-    "Aragonese Light Crossbows" : 347
-    "Aragonese Light Horse" : 513
-    "Aragonese Medium Swords" : 1200
-    "Aragonese Medium Halberds" : 1200
-    "Aragonese Pikes" : 1200
-    "Aragonese Noble Court" : 1200
-    "Aragonese Archers" : 1200
-    "Aragonese Mounted Crossbows" : 1200
-    "Aragonese Heavy Crossbows" : 3000
-    "Aragonese Heavy Swords" : 3000
-    "Aragonese Heavy Spears" : 3000
-    "Aragonese Heavy Horse" : 3000
-    "Aragonese Heavy Lancers" : 3000
-    "Bulgarian Light Spears" : 300
-    "Bulgarian Light Halberds" : 300
-    "Bulgarian Light Swords" : 300
-    "Bulgarian Light Archers" : 300
-    "Bulgarian Light Horse" : 300
-    "Bulgarian Medium Swords" : 1200
-    "Bulgarian Pikes" : 1200
-    "Bulgarian Medium Horse" : 1200
-    "Bulgarian Archers" : 1200
-    "Bulgarian Mounted Archers" : 1200
-    "Bulgarian Heavy Archers" : 3000
-    "Bulgarian Heavy Swords" : 3000
-    "Bulgarian Heavy Spears" : 3000
-    "Bulgarian Heavy Horse" : 3000
-    "Bulgarian Heavy Lancers" : 3000
-    "Byzantine Light Spears" : 300
-    "Byzantine Light Halberds" : 300
-    "Byzantine Light Swords" : 300
-    "Byzantine Light Archers" : 300
-    "Byzantine Light Horse" : 300
-    "Byzantine Medium Swords" : 1200
-    "Byzantine Medium Spears" : 1200
-    "Byzantine Pikes" : 1200
-    "Byzantine Medium Horse" : 1200
-    "Byzantine Archers" : 1200
-    "Byzantine Mounted Archers" : 1200
-    "Byzantine Heavy Crossbows" : 3000
-    "Byzantine Heavy Swords" : 3000
-    "Byzantine Heavy Spears" : 3000
-    "Byzantine Heavy Horse" : 3000
-    "Byzantine Heavy Lancers" : 3000
-    "Cilician Light Spears" : 300
-    "Cilician Light Halberds" : 300
-    "Cilician Light Swords" : 300
-    "Cilician Light Archers" : 300
-    "Cilician Light Horse" : 300
-    "Cilician Pikes" : 1200
-    "Cilician Medium Horse" : 1200
-    "Cilician Archers" : 1200
-    "Cilician Mounted Archers" : 1200
-    "Danish Light Spears" : 300
-    "Danish Light Archers" : 300
-    "Danish Light Horse" : 300
-    "Danish Medium Swords" : 1200
-    "Danish Medium Halberds" : 1200
-    "Danish Noble Court" : 1200
-    "Danish Archers" : 1200
-    "Danish Mounted Crossbows" : 1200
-    "Danish Heavy Swords" : 3000
-    "Danish Heavy Spears" : 3000
-    "Danish Heavy Lancers" : 2519
-    "French Light Spears" : 300
-    "French Light Halberds" : 300
-    "French Light Swords" : 300
-    "French Light Horse" : 300
-    "French Medium Swords" : 1200
-    "French Medium Halberds" : 1200
-    "French Pikes" : 1200
-    "French Noble Court" : 1200
-    "French Archers" : 1200
-    "French Heavy Crossbows" : 1975
-    "French Heavy Swords" : 3000
-    "French Heavy Spears" : 3000
-    "French Heavy Horse" : 3000
-    "French Heavy Lancers" : 3000
-    "Georgian Light Spears" : 300
-    "Georgian Light Halberds" : 300
-    "Georgian Light Swords" : 300
-    "Georgian Light Archers" : 300
+    "Dwarven Crossbowmen Mix" : 670
+    "Dwarven Archers Mix" : 600
+    "Almohadi Light Spears" : 420
+    "Almohadi Light Halberds" : 480
+    "Almohadi Light Swords" : 350
+    "Almohadi Light Crossbows" : 560
+    "Almohadi Light Horse" : 330
+    "Almohadi Medium Swords" : 440
+    "Almohadi Medium Halberds" : 490
+    "Almohadi Pikes" : 440
+    "Almohadi Medium Horse" : 460
+    "Almohadi Archers" : 550
+    "Almohadi Mounted Archers" : 780
+    "Almohadi Heavy Crossbows" : 740
+    "Almohadi Heavy Swords" : 520
+    "Almohadi Heavy Spears" : 530
+    "Almohadi Heavy Horse" : 630
+    "Almohadi Heavy Lancers" : 670
+    "English Light Spears" : 360
+    "English Light Halberds" : 280
+    "English Light Swords" : 360
+    "English Light Archers" : 500
+    "English Light Horse" : 350
+    "English Medium Swords" : 490
+    "English Medium Halberds" : 490
+    "English Pikes" : 410
+    "English Medium Horse" : 500
+    "English Archers" : 470
+    "English Heavy Swords" : 510
+    "English Heavy Spears" : 520
+    "English Heavy Halberds" : 530
+    "English Heavy Horse" : 640
+    "English Heavy Lancers" : 720
+    "Aragonese Light Spears" : 340
+    "Aragonese Light Halberds" : 250
+    "Aragonese Light Swords" : 480
+    "Aragonese Light Crossbows" : 720
+    "Aragonese Light Horse" : 550
+    "Aragonese Medium Swords" : 490
+    "Aragonese Medium Halberds" : 480
+    "Aragonese Pikes" : 330
+    "Aragonese Noble Court" : 510
+    "Aragonese Archers" : 560
+    "Aragonese Mounted Crossbows" : 830
+    "Aragonese Heavy Crossbows" : 640
+    "Aragonese Heavy Swords" : 530
+    "Aragonese Heavy Spears" : 500
+    "Aragonese Heavy Horse" : 650
+    "Aragonese Heavy Lancers" : 690
+    "Bulgarian Light Spears" : 350
+    "Bulgarian Light Halberds" : 420
+    "Bulgarian Light Swords" : 440
+    "Bulgarian Light Archers" : 520
+    "Bulgarian Light Horse" : 330
+    "Bulgarian Medium Swords" : 510
+    "Bulgarian Pikes" : 320
+    "Bulgarian Medium Horse" : 540
+    "Bulgarian Archers" : 620
+    "Bulgarian Mounted Archers" : 800
+    "Bulgarian Heavy Archers" : 700
+    "Bulgarian Heavy Swords" : 530
+    "Bulgarian Heavy Spears" : 520
+    "Bulgarian Heavy Horse" : 690
+    "Bulgarian Heavy Lancers" : 690
+    "Byzantine Light Spears" : 360
+    "Byzantine Light Halberds" : 450
+    "Byzantine Light Swords" : 360
+    "Byzantine Light Archers" : 450
+    "Byzantine Light Horse" : 350
+    "Byzantine Medium Swords" : 520
+    "Byzantine Medium Spears" : 490
+    "Byzantine Pikes" : 490
+    "Byzantine Medium Horse" : 660
+    "Byzantine Archers" : 640
+    "Byzantine Mounted Archers" : 790
+    "Byzantine Heavy Crossbows" : 770
+    "Byzantine Heavy Swords" : 560
+    "Byzantine Heavy Spears" : 520
+    "Byzantine Heavy Horse" : 700
+    "Byzantine Heavy Lancers" : 720
+    "Cilician Light Spears" : 400
+    "Cilician Light Halberds" : 510
+    "Cilician Light Swords" : 370
+    "Cilician Light Archers" : 560
+    "Cilician Light Horse" : 440
+    "Cilician Pikes" : 420
+    "Cilician Medium Horse" : 560
+    "Cilician Archers" : 560
+    "Cilician Mounted Archers" : 860
+    "Danish Light Spears" : 360
+    "Danish Light Archers" : 530
+    "Danish Light Horse" : 280
+    "Danish Medium Swords" : 520
+    "Danish Medium Halberds" : 480
+    "Danish Noble Court" : 600
+    "Danish Archers" : 600
+    "Danish Mounted Crossbows" : 770
+    "Danish Heavy Swords" : 530
+    "Danish Heavy Spears" : 510
+    "Danish Heavy Lancers" : 580
+    "French Light Spears" : 370
+    "French Light Halberds" : 290
+    "French Light Swords" : 370
+    "French Light Horse" : 400
+    "French Medium Swords" : 510
+    "French Medium Halberds" : 450
+    "French Pikes" : 420
+    "French Noble Court" : 620
+    "French Archers" : 510
+    "French Heavy Crossbows" : 570
+    "French Heavy Swords" : 530
+    "French Heavy Spears" : 530
+    "French Heavy Horse" : 670
+    "French Heavy Lancers" : 740
+    "Georgian Light Spears" : 330
+    "Georgian Light Halberds" : 420
+    "Georgian Light Swords" : 350
+    "Georgian Light Archers" : 560
     "Georgian Light Horse" : 300
-    "Georgian Medium Swords" : 1200
-    "Georgian Medium Halberds" : 1200
-    "Georgian Pikes" : 1200
-    "Georgian Medium Horse" : 1200
-    "Georgian Archers" : 1200
-    "Georgian Mounted Archers" : 1200
-    "Georgian Heavy Archers" : 3000
-    "Georgian Heavy Swords" : 3000
-    "Georgian Heavy Spears" : 3000
-    "Georgian Heavy Horse" : 3000
-    "Georgian Heavy Lancers" : 3000
-    "Imperial Light Spears" : 300
+    "Georgian Medium Swords" : 510
+    "Georgian Medium Halberds" : 450
+    "Georgian Pikes" : 390
+    "Georgian Medium Horse" : 700
+    "Georgian Archers" : 620
+    "Georgian Mounted Archers" : 790
+    "Georgian Heavy Archers" : 630
+    "Georgian Heavy Swords" : 530
+    "Georgian Heavy Spears" : 500
+    "Georgian Heavy Horse" : 760
+    "Georgian Heavy Lancers" : 760
+    "Imperial Light Spears" : 380
     "Imperial Light Halberds" : 300
-    "Imperial Light Swords" : 300
-    "Imperial Light Horse" : 300
-    "Imperial Medium Swords" : 1200
-    "Imperial Medium Halberds" : 1200
-    "Imperial Pikes" : 1200
-    "Imperial Noble Court" : 1200
-    "Imperial Archers (HRE)" : 1200
-    "Imperial Mounted Crossbows" : 1200
-    "Imperial Heavy Crossbows" : 3000
-    "Imperial Heavy Swords" : 3000
-    "Imperial Heavy Spears" : 3000
-    "Imperial Heavy Horse" : 3000
-    "Imperial Heavy Lancers" : 3000
-    "Hungarian Light Spears" : 300
-    "Hungarian Light Halberds" : 300
-    "Hungarian Light Swords" : 300
-    "Hungarian Light Archers" : 300
-    "Hungarian Light Horse" : 300
-    "Hungarian Medium Swords" : 1200
-    "Hungarian Medium Halberds" : 1200
-    "Hungarian Pikes" : 1200
-    "Hungarian Noble Court" : 1200
-    "Hungarian Archers" : 1200
-    "Hungarian Heavy Crossbows" : 3000
-    "Hungarian Heavy Swords" : 3000
-    "Hungarian Heavy Spears" : 3000
-    "Hungarian Heavy Horse" : 3000
-    "Hungarian Heavy Lancers" : 3000
-    "Outremer Light Spears" : 300
-    "Outremer Light Halberds" : 300
-    "Outremer Light Swords" : 300
-    "Outremer Light Archers" : 300
-    "Outremer Light Crossbows" : 300
-    "Outremer Light Horse" : 300
-    "Outremer Medium Swords" : 1200
-    "Outremer Medium Halberds" : 1200
-    "Outremer Medium Spears" : 1200
-    "Outremer Noble Court" : 1200
-    "Outremer Archers" : 1200
-    "Outremer Heavy Crossbows" : 3000
-    "Outremer Heavy Swords" : 3000
-    "Outremer Heavy Spears" : 3000
-    "Outremer Noble Court (Elite)" : 3000
-    "Outremer Heavy Lancers" : 3000
-    "Khwarazmian Light Halberds" : 593
-    "Khwarazmian Light Swords" : 300
-    "Khwarazmian Light Archers" : 300
-    "Khwarazmian Light Horse" : 300
-    "Khwarazmian Medium Swords" : 1428
-    "Khwarazmian Medium Horse" : 1200
-    "Khwarazmian Mounted Archers" : 1200
-    "Khwarazmian Heavy Archers" : 3000
-    "Khwarazmian Heavy Swords" : 3000
-    "Khwarazmian Heavy Spears" : 3000
-    "Khwarazmian Heavy Horse" : 3000
-    "Khwarazmian Heavy Lancers" : 3000
-    "Kievan Light Spears" : 300
-    "Kievan Light Halberds" : 300
-    "Kievan Light Swords" : 300
-    "Kievan Light Archers" : 300
-    "Kievan Light Horse" : 300
-    "Kievan Medium Swords" : 1200
-    "Kievan Pikes" : 1200
-    "Kievan Medium Horse" : 1200
-    "Kievan Crossbows" : 1200
-    "Kievan Heavy Swords" : 3000
-    "Kievan Heavy Spears" : 3000
-    "Kievan Heavy Horse" : 3000
-    "Kievan Heavy Lancers" : 3000
-    "Kipchak Light Spears" : 300
-    "Kipchak Light Halberds" : 300
-    "Kipchak Light Swords" : 300
-    "Kipchak Light Archers" : 300
-    "Kipchak Light Horse" : 300
-    "Kipchak Medium Swords" : 1200
-    "Kipchak Medium Halberds" : 1200
-    "Kipchak Pikes" : 1200
-    "Kipchak Medium Horse" : 1200
-    "Kipchak Archers" : 1200
-    "Kipchak Mounted Archers" : 1200
-    "Kipchak Heavy Swords" : 3000
-    "Kipchak Heavy Spears" : 3000
-    "Kipchak Heavy Horse" : 3000
-    "Castilian Light Spears" : 300
-    "Castilian Light Halberds" : 300
-    "Castilian Light Swords" : 300
-    "Castilian Light Horse" : 300
-    "Castilian Medium Swords" : 1200
-    "Castilian Medium Halberds" : 1200
-    "Castilian Noble Court" : 1200
-    "Castilian Mounted Archers" : 1200
-    "Castilian Heavy Crossbows" : 3000
-    "Castilian Heavy Horse" : 3000
-    "Lithuanian Light Spears" : 300
-    "Lithuanian Light Halberds" : 300
-    "Lithuanian Light Swords" : 300
-    "Lithuanian Light Archers" : 300
-    "Lithuanian Light Horse" : 300
-    "Lithuanian Medium Swords" : 1200
-    "Lithuanian Medium Halberds" : 1200
-    "Lithuanian Pikes" : 1200
-    "Lithuanian Medium Horse" : 1200
-    "Lithuanian Archers" : 1200
-    "Lithuanian Mounted Archers" : 1200
-    "Lithuanian Heavy Crossbows" : 3000
-    "Lithuanian Heavy Swords" : 3000
-    "Lithuanian Heavy Spears" : 3000
-    "Lithuanian Heavy Horse" : 3000
-    "Lithuanian Heavy Lancers" : 3000
-    "Milanese Light Spears" : 300
-    "Milanese Light Halberds" : 300
-    "Milanese Light Swords" : 300
-    "Milanese Light Archers" : 300
-    "Milanese Light Horse" : 300
-    "Milanese Medium Swords" : 1200
-    "Milanese Pikes" : 1200
-    "Milanese Noble Court" : 1200
-    "Milanese Crossbows" : 1200
-    "Milanese Mounted Crossbows" : 1200
-    "Milanese Heavy Swords" : 3000
-    "Milanese Heavy Spears" : 3000
-    "Milanese Heavy Horse" : 3000
-    "Milanese Heavy Lancers" : 3000
-    "Norse Light Spears" : 300
-    "Norse Light Halberds" : 300
-    "Norse Light Swords" : 300
-    "Norse Light Crossbows" : 300
-    "Norse Light Horse" : 300
-    "Norse Medium Swords" : 1200
-    "Norse Pikes" : 1200
-    "Norse Crossbows" : 1200
-    "Norse Heavy Archers" : 1800
-    "Norse Heavy Swords" : 3000
-    "Norse Heavy Spears" : 3000
-    "Norse Heavy Horse" : 3000
-    "Norse Heavy Lancers" : 3000
-    "Portuguese Light Spears" : 300
-    "Portuguese Light Halberds" : 300
-    "Portuguese Light Swords" : 300
-    "Portuguese Medium Swords" : 1200
-    "Portuguese Noble Court" : 1200
-    "Portuguese Archers" : 1200
-    "Portuguese Mounted Archers" : 1200
-    "Portuguese Heavy Swords" : 3000
-    "Portuguese Heavy Spears" : 3000
-    "Portuguese Heavy Horse" : 3000
-    "Portuguese Heavy Lancers" : 3000
-    "Pskovian Light Spears" : 300
-    "Pskovian Light Halberds" : 300
-    "Pskovian Light Swords" : 300
-    "Pskovian Light Archers" : 300
-    "Pskovian Light Horse" : 300
-    "Pskovian Medium Swords" : 1200
-    "Pskovian Pikes" : 1200
-    "Pskovian Medium Horse" : 1200
-    "Pskovian Crossbows" : 1200
-    "Pskovian Mounted Archers" : 1200
-    "Pskovian Heavy Archers" : 3000
-    "Pskovian Heavy Swords" : 3000
-    "Pskovian Heavy Spears" : 3000
-    "Pskovian Heavy Horse" : 3000
-    "Pskovian Heavy Lancers" : 3000
-    "Scottish Light Spears" : 300
-    "Scottish Light Swords" : 300
-    "Scottish Light Archers" : 300
-    "Scottish Light Horse" : 300
-    "Scottish Medium Swords" : 1200
-    "Scottish Medium Halberds" : 1200
-    "Scottish Pikes" : 1200
-    "Scottish Noble Court" : 1200
-    "Scottish Archers" : 1200
-    "Scottish Heavy Swords" : 3000
-    "Scottish Heavy Spears" : 3000
-    "Scottish Heavy Horse" : 3000
-    "Scottish Heavy Lancers" : 3000
-    "Serbian Light Spears" : 300
-    "Serbian Light Halberds" : 300
-    "Serbian Light Swords" : 300
-    "Serbian Light Archers" : 300
-    "Serbian Light Horse" : 300
-    "Serbian Medium Swords" : 1200
-    "Serbian Medium Halberds" : 1200
-    "Serbian Pikes" : 1200
-    "Serbian Medium Horse" : 1200
-    "Serbian Mounted Archers" : 1200
-    "Serbian Heavy Archers" : 3000
-    "Serbian Heavy Swords" : 3000
-    "Serbian Heavy Spears" : 3000
-    "Serbian Noble Court" : 3000
-    "Serbian Heavy Lancers" : 3000
-    "Sicilian Light Swords" : 300
-    "Sicilian Light Crossbows" : 300
-    "Sicilian Light Horse" : 300
-    "Sicilian Medium Swords" : 1200
-    "Sicilian Medium Halberds" : 1200
-    "Sicilian Pikes" : 1200
-    "Sicilian Noble Court" : 1200
-    "Sicilian Archers" : 1200
-    "Sicilian Mounted Crossbows" : 1200
-    "Sicilian Heavy Archers" : 3000
-    "Sicilian Heavy Swords" : 3000
-    "Sicilian Heavy Spears" : 3000
-    "Sicilian Heavy Horse" : 3000
-    "Sicilian Heavy Lancers" : 3000
-    "Toulousian Light Spears" : 300
-    "Toulousian Light Halberds" : 300
-    "Toulousian Light Swords" : 300
-    "Toulousian Light Crossbows" : 300
-    "Toulousian Light Horse" : 300
-    "Toulousian Medium Swords" : 1200
-    "Toulousian Medium Halberds" : 1200
-    "Toulousian Pikes" : 1200
-    "Toulousian Medium Horse" : 1200
-    "Toulousian Archers" : 1200
-    "Toulousian Mounted Crossbows" : 1200
-    "Toulousian Heavy Archers" : 3000
-    "Toulousian Heavy Swords" : 3000
-    "Toulousian Heavy Spears" : 3000
-    "Toulousian Heavy Horse" : 3000
-    "Toulousian Heavy Lancers" : 3000
-    "Venetian Light Spears" : 300
-    "Venetian Light Halberds" : 300
-    "Venetian Light Swords" : 300
-    "Venetian Light Archers" : 300
-    "Venetian Light Horse" : 300
-    "Venetian Medium Swords" : 1200
-    "Venetian Medium Halberds" : 1200
-    "Venetian Pikes" : 1200
-    "Venetian Noble Court" : 1200
-    "Venetian Crossbows" : 1200
-    "Venetian Mounted Crossbows" : 1200
-    "Venetian Heavy Crossbows" : 3000
-    "Venetian Heavy Swords" : 3000
-    "Venetian Heavy Spears" : 3000
-    "Venetian Heavy Horse" : 3000
-    "Venetian Heavy Lancers" : 3000
-    "Vladimir Light Spears" : 300
-    "Vladimir Light Halberds" : 300
-    "Vladimir Light Swords" : 300
-    "Vladimir Light Archers" : 300
-    "Vladimir Light Horse" : 300
-    "Vladimir Medium Swords" : 1200
-    "Vladimir Medium Halberds" : 1200
-    "Vladimir Pikes" : 1200
-    "Vladimir Medium Horse" : 1200
-    "Vladimir Archers" : 1200
-    "Vladimir Mounted Archers" : 1200
-    "Vladimir Heavy Archers" : 3000
-    "Vladimir Heavy Swords" : 3000
-    "Vladimir Heavy Spears" : 3000
-    "Vladimir Heavy Horse" : 3000
-    "Vladimir Heavy Lancers" : 3000
-    "Volga Bulgar Light Spears" : 300
-    "Volga Bulgar Light Halberds" : 300
-    "Volga Bulgar Light Swords" : 300
-    "Volga Bulgar Light Archers" : 300
-    "Volga Bulgar Light Horse" : 300
-    "Volga Bulgar Medium Swords" : 1200
-    "Volga Bulgar Medium Halberds" : 1200
-    "Volga Bulgar Pikes" : 1200
-    "Volga Bulgar Medium Horse" : 1200
-    "Volga Bulgar Archers" : 1200
-    "Volga Bulgar Mounted Archers" : 1200
-    "Volga Bulgar Heavy Archers" : 3000
-    "Volga Bulgar Heavy Swords" : 3000
-    "Volga Bulgar Heavy Spears" : 3000
-    "Volga Bulgar Heavy Horse" : 3000
-    "Volga Bulgar Heavy Lancers" : 3000
-    "me_lamedon_clansmen" : 585
-    "me_lebennin_marines" : 300
-    "me_territorial_cavalry" : 200
-    "me_pinnath_gelin_footmen" : 585
-    "pinnath spearmen" : 1200
-    "me_pinnath_gelin_cavalry" : 3900
-    "me_riders_of_the_green_hills" : 850
-    "me_lamedon_champions" : 3000
-    "me_lossarnach_household_guard" : 3000
-    "me_boromir_s_company" : 3000
-    "me_osgiliath_veterans" : 1200
-    "me_dunedain_volunteers" : 1800
-    "me_sworn_spearmen" : 1800
-    "me_sworn_defenders" : 1800
-    "me_dunedain_scouts" : 1800
-    "me_dunedain_armsmen" : 1800
-    "me_dunedain_blademasters" : 6000
-    "me_dunedain_axemen" : 6000
-    "me_sons_of_numenor" : 6000
-    "me_annuminas_gateguards" : 3000
-    "me_dunedain_steelbowmen" : 2100
-    "me_arthedain_royal_guard" : 6000
-    "me_farmhand_pikemen" : 200
-    "me_breeland_militia" : 200
-    "me_ruffians" : 200
-    "me_watchmen_swordguard" : 500
-    "me_watchmen_axeguard" : 500
-    "me_cardolan_men_at_arms" : 500
-    "me_tharbad_tollkeepers" : 1150
-    "me_watchmen_bowguard" : 200
-    "me_merchant_infantry" : 6000
-    "me_gate_keepers" : 450
-    "me_cardolan_sharpshooters" : 450
-    "me_tharbad_warhammer" : 6000
-    "me_peasant_militia" : 585
-    "me_peasant_militia_archers" : 585
-    "me_rohirrim_archers" : 200
-    "me_eored_swordsmen" : 525
-    "me_riddermark_cavalry" : 450
-    "me_guard_of_the_golden_hall" : 1800
-    "me_guard_of_the_caves" : 4500
-    "me_royal_guard" : 6000
-    "me_the_red_shields_of_erkenbrand" : 1800
-    "me_helm_s_hammers" : 4500
-    "me_northmen_militia" : 200
-    "me_dalian_billmen" : 620
-    "me_lake_town_pikemen" : 1150
-    "me_hearthguard" : 3000
-    "me_lumbermen" : 345
-    "me_nandor_gladeguard" : 345
-    "me_nandor_glade_riders" : 1380
-    "me_elvellyn_infantry" : 520
-    "me_moriquendi_protectors" : 745
-    "me_moriquendi_glademasters" : 1898
-    "me_elvellyn_marksmen" : 860
-    "me_moriquendi_sentinels" : 2100
-    "me_moriquendi_gladelords" : 1380
-    "me_moriquendi_stalkers" : 1380
-    "me_elvellyn_hammerguard" : 1898
-    "me_mounted_quendi" : 300
-    "me_amanyar_pikes" : 200
-    "me_amanyar_riders" : 500
-    "me_noldorin_veterans" : 3000
-    "me_noldorin_archers" : 3000
-    "me_elderinwe_tirno" : 1200
-    "me_lorien_warders" : 200
-    "me_lorien_sentries" : 200
-    "me_gurdhinen" : 200
-    "me_lorien_scouts" : 300
-    "me_sentinels_of_cerin_amroth" : 200
-    "me_yavannas_chosen" : 200
-    "me_hitherbin" : 500
-    "me_galadhrim_guards" : 450
-    "me_galadhrim_swordsmen" : 3000
-    "me_galadhrim_cavalry" : 6000
-    "me_galadhrim_horsearcher" : 900
-    "me_galadhrim_pikes" : 1200
-    "me_berio_i_ngelaidh" : 180
-    "me_gurveleg" : 180
-    "me_elder_council" : 1200
-    "me_elven_bow_stagriders" : 480
-    "me_elvenkings_axeguard" : 3000
-    "me_elvenking_s_zweiguard" : 3000
-    "me_hin_e_daur" : 1350
-    "me_heavy_spear_stagriders" : 6000
-    "me_blacklock_engineers" : 3000
-    "me_iron_pikemen" : 750
-    "me_iron_crossbowmen" : 3000
-    "me_king_s_mounted_hammerguard" : 1400
-    "me_king_s_war_goat_spearguard" : 480
-    "me_legionaries_of_erebor" : 3000
-    "me_legion_crossbows" : 450
-    "me_khazad_war_goat_spearguard" : 480
-    "me_dragonslayers" : 6000
-    "me_faolan_borderguard" : 215
-    "me_mordag_fishermen" : 215
-    "me_mochaini_touta" : 345
-    "me_keefei_huntsmen" : 215
-    "me_liadan_billmen" : 496
-    "Isenmach Axemen" : 3000
-    "me_faolan_warriors" : 289
-    "me_mordag_skirmishers" : 215
-    "me_fylani_herders" : 200
-    "me_liadan_spearmen" : 750
-    "Tribal Pikemen" : 200
-    "me_dubhshith_elders" : 1411
-    "me_mochaini_ambaxtoi" : 475
-    "Noble Swordsmen" : 450
-    "me_fylani_war_wagons" : 450
-    "me_enedwaith_guardsmen" : 2070
-    "me_tir_croicoill_cosantoiri" : 1411
-    "me_enedwaith_marksmen" : 1643
-    "me_dubhshith_foresters" : 279
-    "me_enedwaith_cavalry" : 1383
-    "me_beorning_axemen" : 345
-    "me_vale_archers" : 215
-    "me_beekeepers" : 215
-    "me_woodman_warriors" : 345
-    "me_woodman_defenders" : 345
-    "me_woodman_hunters" : 215
-    "me_beorning_defenders" : 345
-    "me_beorning_spearmen" : 750
-    "me_woodman_wardens" : 215
-    "me_woodman_trackers" : 215
-    "me_eotheod_cavalry" : 450
-    "me_eotheod_horsemen" : 520
-    "me_eotheod_archers" : 520
-    "me_framsguard_dismounted_axemen" : 2070
-    "me_framsguard_dismounted_spearmen" : 1418
-    "me_greenwood_foresters" : 450
-    "me_framsguard" : 1988
-    "gun_gondor_rifle" : 1465
-    "gun_lebennin_arq" : 490
-    "gun_lebennin_rifle" : 1465
-    "gun_lamedon_arq" : 490
-    "gun_amroth_rifle" : 2380
-    "gun_arthedain_rifle" : 2895
-    "gun_cardolan_arq" : 260
-    "gun_dorwinion_arq" : 415
-    "gun_imladris_arq" : 560
-    "gun_lorien_rifle" : 790
-    "gun_woodland_arq" : 325
-    "gun_anduin_arq" : 285
-    "Polish Light Spears" : 300
-    "Polish Light Halberds" : 300
-    "Polish Light Horse" : 300
-    "Polish Medium Swords" : 1200
-    "Polish Pikes" : 1200
-    "Polish Medium Horse" : 1200
-    "Polish Mounted Crossbows" : 300
-    "Polish Heavy Crossbows" : 3000
-    "Polish Heavy Swords" : 3000
-    "Polish Heavy Spears" : 3000
-    "Polish Heavy Horse" : 3000
-    "Polish Heavy Lancers" : 3000
-    "tw_cascadian_legion_swordsmen" : 1200
-    "tw_cascadian_legion_archers" : 1200
-    "tw_cascadian_legion_phalanx" : 1200
-    "tw_cascadian_legion_cavalry" : 1200
-    "tw_cascadian_legion_elite_infantry" : 3000
-    "tw_cascadian_legion_swordmasters" : 3000
-    "tw_cascadian_legion_elite_archers" : 3000
-    "tw_cascadian_legion_elite_cavalry" : 3000
-    "tw_cascadian_legion_knights" : 3000
-    "tw_republican_guard" : 1200
-    "tw_republican_guard_pikemen" : 1200
-    "tw_republican_guard_archers" : 1200
-    "tw_republican_guard_lancers" : 1200
-    "tw_yrch_stompers" : 3000
-    "tw_yrch_stomper_plate_warriors" : 3000
-    "tw_yrch_stomper_plate_cavalry" : 3000
-    "tw_ondonti_remnant_infantry" : 1200
-    "tw_ondonti_remnant_crushers" : 1200
-    "tw_ondonti_remnant_guards" : 1200
-    "tw_ondonti_remnant_crossbowmen" : 1200
-    "tw_ondonti_knights" : 1200
-    "cw_gondor_militia" : 200
-    "cw_gondor_cavalry_militia" : 500
-    "Bohemian Light Spears" : 542
-    "Bohemian Light Swords" : 300
-    "Bohemian Light Archers" : 300
-    "Bohemian Light Horse" : 300
-    "Bohemian Medium Swords" : 1200
-    "Bohemian Medium Spears" : 877
-    "Bohemian Medium Halberds" : 1200
-    "Bohemian Medium Horse" : 1758
-    "Bohemian Crossbows" : 1200
-    "Bohemian Heavy Crossbows" : 3000
-    "Bohemian Heavy Axes" : 3000
-    "Bohemian Heavy Spears" : 3000
-    "Bohemian Noble Court" : 3000
-    "Bohemian Heavy Lancers" : 2519
+    "Imperial Light Swords" : 380
+    "Imperial Light Horse" : 350
+    "Imperial Medium Swords" : 520
+    "Imperial Medium Halberds" : 540
+    "Imperial Pikes" : 430
+    "Imperial Noble Court" : 600
+    "Imperial Archers (HRE)" : 550
+    "Imperial Mounted Crossbows" : 760
+    "Imperial Heavy Crossbows" : 640
+    "Imperial Heavy Swords" : 530
+    "Imperial Heavy Spears" : 530
+    "Imperial Heavy Horse" : 660
+    "Imperial Heavy Lancers" : 720
+    "Hungarian Light Spears" : 670
+    "Hungarian Light Halberds" : 700
+    "Hungarian Light Swords" : 530
+    "Hungarian Light Archers" : 1000
+    "Hungarian Light Horse" : 730
+    "Hungarian Medium Swords" : 560
+    "Hungarian Medium Halberds" : 590
+    "Hungarian Pikes" : 540
+    "Hungarian Noble Court" : 840
+    "Hungarian Archers" : 800
+    "Hungarian Heavy Crossbows" : 970
+    "Hungarian Heavy Swords" : 660
+    "Hungarian Heavy Spears" : 590
+    "Hungarian Heavy Horse" : 870
+    "Hungarian Heavy Lancers" : 930
+    "Outremer Light Spears" : 540
+    "Outremer Light Halberds" : 620
+    "Outremer Light Swords" : 750
+    "Outremer Light Archers" : 880
+    "Outremer Light Crossbows" : 1010
+    "Outremer Light Horse" : 840
+    "Outremer Medium Swords" : 660
+    "Outremer Medium Halberds" : 590
+    "Outremer Medium Spears" : 670
+    "Outremer Noble Court" : 790
+    "Outremer Archers" : 730
+    "Outremer Heavy Crossbows" : 960
+    "Outremer Heavy Swords" : 720
+    "Outremer Heavy Spears" : 700
+    "Outremer Noble Court (Elite)" : 880
+    "Outremer Heavy Lancers" : 900
+    "Khwarazmian Light Halberds" : 530
+    "Khwarazmian Light Swords" : 340
+    "Khwarazmian Light Archers" : 500
+    "Khwarazmian Light Horse" : 260
+    "Khwarazmian Medium Swords" : 610
+    "Khwarazmian Medium Horse" : 640
+    "Khwarazmian Mounted Archers" : 900
+    "Khwarazmian Heavy Archers" : 710
+    "Khwarazmian Heavy Swords" : 550
+    "Khwarazmian Heavy Spears" : 510
+    "Khwarazmian Heavy Horse" : 720
+    "Khwarazmian Heavy Lancers" : 720
+    "Kievan Light Spears" : 750
+    "Kievan Light Halberds" : 830
+    "Kievan Light Swords" : 800
+    "Kievan Light Archers" : 1090
+    "Kievan Light Horse" : 760
+    "Kievan Medium Swords" : 600
+    "Kievan Pikes" : 590
+    "Kievan Medium Horse" : 820
+    "Kievan Crossbows" : 950
+    "Kievan Heavy Swords" : 750
+    "Kievan Heavy Spears" : 660
+    "Kievan Heavy Horse" : 900
+    "Kievan Heavy Lancers" : 930
+    "Kipchak Light Spears" : 340
+    "Kipchak Light Halberds" : 430
+    "Kipchak Light Swords" : 340
+    "Kipchak Light Archers" : 560
+    "Kipchak Light Horse" : 330
+    "Kipchak Medium Swords" : 420
+    "Kipchak Medium Halberds" : 440
+    "Kipchak Pikes" : 400
+    "Kipchak Medium Horse" : 590
+    "Kipchak Archers" : 550
+    "Kipchak Mounted Archers" : 840
+    "Kipchak Heavy Swords" : 520
+    "Kipchak Heavy Spears" : 500
+    "Kipchak Heavy Horse" : 670
+    "Castilian Light Spears" : 380
+    "Castilian Light Halberds" : 280
+    "Castilian Light Swords" : 410
+    "Castilian Light Horse" : 240
+    "Castilian Medium Swords" : 520
+    "Castilian Medium Halberds" : 510
+    "Castilian Noble Court" : 660
+    "Castilian Mounted Archers" : 900
+    "Castilian Heavy Crossbows" : 640
+    "Castilian Heavy Horse" : 680
+    "Lithuanian Light Spears" : 720
+    "Lithuanian Light Halberds" : 770
+    "Lithuanian Light Swords" : 730
+    "Lithuanian Light Archers" : 860
+    "Lithuanian Light Horse" : 840
+    "Lithuanian Medium Swords" : 640
+    "Lithuanian Medium Halberds" : 670
+    "Lithuanian Pikes" : 460
+    "Lithuanian Medium Horse" : 730
+    "Lithuanian Archers" : 740
+    "Lithuanian Mounted Archers" : 1130
+    "Lithuanian Heavy Crossbows" : 920
+    "Lithuanian Heavy Swords" : 660
+    "Lithuanian Heavy Spears" : 670
+    "Lithuanian Heavy Horse" : 890
+    "Lithuanian Heavy Lancers" : 860
+    "Milanese Light Spears" : 470
+    "Milanese Light Halberds" : 430
+    "Milanese Light Swords" : 380
+    "Milanese Light Archers" : 480
+    "Milanese Light Horse" : 460
+    "Milanese Medium Swords" : 490
+    "Milanese Pikes" : 530
+    "Milanese Noble Court" : 600
+    "Milanese Crossbows" : 740
+    "Milanese Mounted Crossbows" : 780
+    "Milanese Heavy Swords" : 530
+    "Milanese Heavy Spears" : 550
+    "Milanese Heavy Horse" : 720
+    "Milanese Heavy Lancers" : 740
+    "Norse Light Spears" : 360
+    "Norse Light Halberds" : 410
+    "Norse Light Swords" : 430
+    "Norse Light Crossbows" : 640
+    "Norse Light Horse" : 310
+    "Norse Medium Swords" : 450
+    "Norse Pikes" : 410
+    "Norse Crossbows" : 760
+    "Norse Heavy Archers" : 440
+    "Norse Heavy Swords" : 510
+    "Norse Heavy Spears" : 490
+    "Norse Heavy Horse" : 680
+    "Norse Heavy Lancers" : 680
+    "Portuguese Light Spears" : 380
+    "Portuguese Light Halberds" : 450
+    "Portuguese Light Swords" : 410
+    "Portuguese Medium Swords" : 520
+    "Portuguese Noble Court" : 660
+    "Portuguese Archers" : 570
+    "Portuguese Mounted Archers" : 900
+    "Portuguese Heavy Swords" : 550
+    "Portuguese Heavy Spears" : 490
+    "Portuguese Heavy Horse" : 660
+    "Portuguese Heavy Lancers" : 730
+    "Pskovian Light Spears" : 720
+    "Pskovian Light Halberds" : 800
+    "Pskovian Light Swords" : 730
+    "Pskovian Light Archers" : 1090
+    "Pskovian Light Horse" : 760
+    "Pskovian Medium Swords" : 580
+    "Pskovian Pikes" : 560
+    "Pskovian Medium Horse" : 790
+    "Pskovian Crossbows" : 950
+    "Pskovian Mounted Archers" : 1130
+    "Pskovian Heavy Archers" : 820
+    "Pskovian Heavy Swords" : 690
+    "Pskovian Heavy Spears" : 670
+    "Pskovian Heavy Horse" : 880
+    "Pskovian Heavy Lancers" : 880
+    "Scottish Light Spears" : 410
+    "Scottish Light Swords" : 380
+    "Scottish Light Archers" : 520
+    "Scottish Light Horse" : 310
+    "Scottish Medium Swords" : 520
+    "Scottish Medium Halberds" : 490
+    "Scottish Pikes" : 330
+    "Scottish Noble Court" : 580
+    "Scottish Archers" : 650
+    "Scottish Heavy Swords" : 520
+    "Scottish Heavy Spears" : 500
+    "Scottish Heavy Horse" : 640
+    "Scottish Heavy Lancers" : 700
+    "Serbian Light Spears" : 400
+    "Serbian Light Halberds" : 480
+    "Serbian Light Swords" : 370
+    "Serbian Light Archers" : 490
+    "Serbian Light Horse" : 370
+    "Serbian Medium Swords" : 490
+    "Serbian Medium Halberds" : 450
+    "Serbian Pikes" : 470
+    "Serbian Medium Horse" : 620
+    "Serbian Mounted Archers" : 900
+    "Serbian Heavy Archers" : 690
+    "Serbian Heavy Swords" : 530
+    "Serbian Heavy Spears" : 530
+    "Serbian Noble Court" : 710
+    "Serbian Heavy Lancers" : 710
+    "Sicilian Light Swords" : 450
+    "Sicilian Light Crossbows" : 640
+    "Sicilian Light Horse" : 350
+    "Sicilian Medium Swords" : 500
+    "Sicilian Medium Halberds" : 510
+    "Sicilian Pikes" : 330
+    "Sicilian Noble Court" : 660
+    "Sicilian Archers" : 610
+    "Sicilian Mounted Crossbows" : 770
+    "Sicilian Heavy Archers" : 650
+    "Sicilian Heavy Swords" : 570
+    "Sicilian Heavy Spears" : 520
+    "Sicilian Heavy Horse" : 720
+    "Sicilian Heavy Lancers" : 720
+    "Toulousian Light Spears" : 350
+    "Toulousian Light Halberds" : 440
+    "Toulousian Light Swords" : 400
+    "Toulousian Light Crossbows" : 590
+    "Toulousian Light Horse" : 370
+    "Toulousian Medium Swords" : 490
+    "Toulousian Medium Halberds" : 500
+    "Toulousian Pikes" : 440
+    "Toulousian Medium Horse" : 590
+    "Toulousian Archers" : 570
+    "Toulousian Mounted Crossbows" : 720
+    "Toulousian Heavy Archers" : 610
+    "Toulousian Heavy Swords" : 540
+    "Toulousian Heavy Spears" : 430
+    "Toulousian Heavy Horse" : 690
+    "Toulousian Heavy Lancers" : 710
+    "Venetian Light Spears" : 360
+    "Venetian Light Halberds" : 280
+    "Venetian Light Swords" : 470
+    "Venetian Light Archers" : 560
+    "Venetian Light Horse" : 390
+    "Venetian Medium Swords" : 500
+    "Venetian Medium Halberds" : 510
+    "Venetian Pikes" : 380
+    "Venetian Noble Court" : 660
+    "Venetian Crossbows" : 780
+    "Venetian Mounted Crossbows" : 770
+    "Venetian Heavy Crossbows" : 820
+    "Venetian Heavy Swords" : 530
+    "Venetian Heavy Spears" : 520
+    "Venetian Heavy Horse" : 740
+    "Venetian Heavy Lancers" : 760
+    "Vladimir Light Spears" : 700
+    "Vladimir Light Halberds" : 830
+    "Vladimir Light Swords" : 700
+    "Vladimir Light Archers" : 1030
+    "Vladimir Light Horse" : 840
+    "Vladimir Medium Swords" : 660
+    "Vladimir Medium Halberds" : 650
+    "Vladimir Pikes" : 540
+    "Vladimir Medium Horse" : 730
+    "Vladimir Archers" : 810
+    "Vladimir Mounted Archers" : 1100
+    "Vladimir Heavy Archers" : 800
+    "Vladimir Heavy Swords" : 660
+    "Vladimir Heavy Spears" : 670
+    "Vladimir Heavy Horse" : 880
+    "Vladimir Heavy Lancers" : 880
+    "Volga Bulgar Light Spears" : 350
+    "Volga Bulgar Light Halberds" : 440
+    "Volga Bulgar Light Swords" : 330
+    "Volga Bulgar Light Archers" : 530
+    "Volga Bulgar Light Horse" : 350
+    "Volga Bulgar Medium Swords" : 510
+    "Volga Bulgar Medium Halberds" : 490
+    "Volga Bulgar Pikes" : 400
+    "Volga Bulgar Medium Horse" : 530
+    "Volga Bulgar Archers" : 590
+    "Volga Bulgar Mounted Archers" : 900
+    "Volga Bulgar Heavy Archers" : 730
+    "Volga Bulgar Heavy Swords" : 540
+    "Volga Bulgar Heavy Spears" : 520
+    "Volga Bulgar Heavy Horse" : 720
+    "Volga Bulgar Heavy Lancers" : 720
+    "me_watchmen_swordguard" : 610
+    "me_watchmen_bowguard" : 670
+    "me_merchant_infantry" : 780
+    "me_gate_keepers" : 1280
+    "me_peasant_militia" : 240
+    "me_peasant_militia_archers" : 390
+    "me_guard_of_the_golden_hall" : 1140
+    "me_guard_of_the_caves" : 1060
+    "me_the_red_shields_of_erkenbrand" : 910
+    "me_helm_s_hammers" : 740
+    "me_dalian_billmen" : 510
+    "me_hearthguard" : 910
+    "me_lumbermen" : 360
+    "me_moriquendi_glademasters" : 470
+    "me_moriquendi_sentinels" : 560
+    "me_moriquendi_stalkers" : 480
+    "me_amanyar_riders" : 520
+    "me_noldorin_archers" : 550
+    "me_lorien_sentries" : 290
+    "me_sentinels_of_cerin_amroth" : 370
+    "me_yavannas_chosen" : 300
+    "me_hitherbin" : 360
+    "me_galadhrim_swordsmen" : 350
+    "me_galadhrim_cavalry" : 520
+    "me_galadhrim_horsearcher" : 570
+    "me_galadhrim_pikes" : 370
+    "me_berio_i_ngelaidh" : 730
+    "me_elder_council" : 380
+    "me_elven_bow_stagriders" : 360
+    "me_elvenking_s_zweiguard" : 270
+    "me_heavy_spear_stagriders" : 320
+    "me_iron_pikemen" : 420
+    "me_iron_crossbowmen" : 730
+    "me_king_s_war_goat_spearguard" : 570
+    "me_legion_crossbows" : 850
+    "me_khazad_war_goat_spearguard" : 810
+    "me_faolan_borderguard" : 600
+    "me_mochaini_touta" : 410
+    "me_mordag_skirmishers" : 940
+    "me_fylani_herders" : 970
+    "me_liadan_spearmen" : 550
+    "Noble Swordsmen" : 600
+    "me_fylani_war_wagons" : 1070
+    "me_enedwaith_guardsmen" : 1070
+    "me_enedwaith_marksmen" : 990
+    "me_dubhshith_foresters" : 560
+    "me_enedwaith_cavalry" : 820
+    "me_woodman_warriors" : 510
+    "me_woodman_hunters" : 500
+    "me_beorning_spearmen" : 530
+    "me_eotheod_cavalry" : 840
+    "me_eotheod_archers" : 710
+    "me_framsguard_dismounted_axemen" : 700
+    "me_greenwood_foresters" : 750
+    "gun_amroth_rifle" : 800
+    "gun_lorien_rifle" : 630
+    "gun_anduin_arq" : 1160
+    "Polish Light Spears" : 660
+    "Polish Light Halberds" : 800
+    "Polish Light Horse" : 990
+    "Polish Medium Swords" : 680
+    "Polish Pikes" : 470
+    "Polish Medium Horse" : 840
+    "Polish Mounted Crossbows" : 1140
+    "Polish Heavy Crossbows" : 850
+    "Polish Heavy Swords" : 710
+    "Polish Heavy Spears" : 610
+    "Polish Heavy Horse" : 940
+    "Polish Heavy Lancers" : 980
+    "Bohemian Light Spears" : 650
+    "Bohemian Light Swords" : 770
+    "Bohemian Light Archers" : 1030
+    "Bohemian Light Horse" : 950
+    "Bohemian Medium Swords" : 680
+    "Bohemian Medium Spears" : 800
+    "Bohemian Medium Halberds" : 560
+    "Bohemian Medium Horse" : 940
+    "Bohemian Crossbows" : 990
+    "Bohemian Heavy Crossbows" : 950
+    "Bohemian Heavy Axes" : 700
+    "Bohemian Heavy Spears" : 670
+    "Bohemian Noble Court" : 890
+    "Bohemian Heavy Lancers" : 800
     "Austrian Light Halberds" : 300
-    "Austrian Light Two-Handers" : 793
-    "Austrian Medium Two-Handers" : 1200
-    "Austrian Medium Halberds" : 1200
-    "Austrian Pikes" : 1200
-    "Austrian Medium Horse" : 1200
-    "Austrian Crossbows" : 1200
-    "Austrian Mounted Crossbows" : 1200
-    "Austrian Heavy Crossbows" : 3000
-    "Austrian Heavy Maces" : 3000
-    "Austrian Heavy Spears" : 3000
-    "Austrian Heavy Halberds" : 3000
-    "Austrian Heavy Pikes" : 3000
-    "Austrian Noble Court" : 3000
-    "Bavarian Light Spears" : 300
-    "Bavarian Light Crossbows" : 300
-    "Bavarian Light Horse" : 300
-    "Bavarian Medium Swords" : 1428
-    "Bavarian Medium Billmen" : 1428
-    "Bavarian Medium Horse" : 1200
-    "Bavarian Crossbows" : 1200
-    "Bavarian Mounted Crossbows" : 1200
-    "Bavarian Heavy Crossbows" : 3000
-    "Bavarian Heavy Swords" : 3000
-    "Bavarian Heavy Spears" : 3000
-    "Bavarian Noble Court" : 3000
-    "Bavarian Heavy Lancers" : 3000
-    "Romanian Light Spears" : 300
-    "Romanian Light Swords" : 300
-    "Romanian Light Archers" : 300
-    "Romanian Light Horse" : 300
-    "Romanian Medium Infantry" : 1200
-    "Romanian Pikes" : 1200
-    "Romanian Medium Horse" : 1200
-    "Romanian Crossbows" : 1200
-    "Romanian Mounted Archers" : 1200
-    "Romanian Heavy Archers" : 2229
-    "Romanian Heavy Double Axes" : 3000
-    "Romanian Heavy Spears" : 3000
-    "Romanian Heavy Horse" : 3000
-    "Romanian Heavy Lancers" : 3000
-    "Vlach Light Archers" : 300
+    "Austrian Light Two-Handers" : 520
+    "Austrian Medium Two-Handers" : 490
+    "Austrian Medium Halberds" : 480
+    "Austrian Pikes" : 360
+    "Austrian Medium Horse" : 550
+    "Austrian Crossbows" : 720
+    "Austrian Mounted Crossbows" : 710
+    "Austrian Heavy Crossbows" : 620
+    "Austrian Heavy Maces" : 550
+    "Austrian Heavy Spears" : 530
+    "Austrian Heavy Halberds" : 530
+    "Austrian Heavy Pikes" : 520
+    "Austrian Noble Court" : 720
+    "Bavarian Light Spears" : 340
+    "Bavarian Light Crossbows" : 520
+    "Bavarian Light Horse" : 470
+    "Bavarian Medium Swords" : 450
+    "Bavarian Medium Billmen" : 510
+    "Bavarian Medium Horse" : 560
+    "Bavarian Crossbows" : 720
+    "Bavarian Mounted Crossbows" : 710
+    "Bavarian Heavy Crossbows" : 620
+    "Bavarian Heavy Swords" : 430
+    "Bavarian Heavy Spears" : 510
+    "Bavarian Noble Court" : 720
+    "Bavarian Heavy Lancers" : 660
+    "Romanian Light Spears" : 350
+    "Romanian Light Swords" : 440
+    "Romanian Light Archers" : 410
+    "Romanian Light Horse" : 470
+    "Romanian Medium Infantry" : 510
+    "Romanian Pikes" : 390
+    "Romanian Medium Horse" : 590
+    "Romanian Crossbows" : 780
+    "Romanian Mounted Archers" : 800
+    "Romanian Heavy Archers" : 620
+    "Romanian Heavy Double Axes" : 470
+    "Romanian Heavy Spears" : 520
+    "Romanian Heavy Horse" : 690
+    "Romanian Heavy Lancers" : 680
+    "Vlach Light Archers" : 390
     "Vlach Light Horse" : 300
-    "Vlach Medium Axes" : 1200
-    "Vlach Mounted Archers" : 1200
-    "Vlach Heavy Archers" : 3000
-    "Vlach Heavy Spears" : 3000
-    "Vlach Heavy Horse" : 3000
-    "Albanian Light Archers" : 300
-    "Albanian Medium Swords" : 1200
-    "Albanian Medium Halberds" : 1200
-    "Albanian Medium Horse" : 1200
-    "Albanian Crossbows" : 1200
-    "Albanian Heavy Archers" : 3000
-    "Albanian Heavy Swords" : 3000
-    "Albanian Heavy Spears" : 3000
-    "Albanian Noble Court" : 3000
-    "Albanian Heavy Lancers" : 3000
-    "Bosnian Light Swords" : 300
-    "Bosnian Light Archers" : 300
-    "Bosnian Medium Swords" : 1200
-    "Bosnian Crossbows" : 1200
-    "Bosnian Heavy Archers" : 3000
-    "Bosnian Heavy Swords" : 3000
-    "Bosnian Heavy Spears" : 3000
-    "Bosnian Heavy Horse" : 3000
-    "Bosnian Noble Court" : 3000
-    "Croatian Light Spears" : 300
-    "Croatian Light Archers" : 300
-    "Croatian Medium Halberds" : 1200
-    "Croatian Pikes" : 1200
-    "Croatian Medium Horse" : 1200
-    "Croatian Crossbows" : 1200
-    "Croatian Mounted Arquebusiers" : 1200
-    "Croatian Heavy Crossbows" : 3000
-    "Croatian Heavy Spears" : 3000
-    "Genoese Light Crossbows" : 300
-    "Genoese Medium Swords" : 1200
-    "Genoese Pikes" : 1200
-    "Genoese Medium Horse" : 1200
-    "Genoese Crossbows" : 1200
-    "Genoese Heavy Crossbows" : 3000
-    "Genoese Heavy Swords" : 3000
-    "Genoese Heavy Horse" : 3000
-    "Genoese Heavy Lancers" : 3000
-    "Florentine Light Swords" : 300
-    "Florentine Medium Voulges" : 1200
-    "Florentine Pikes" : 1200
-    "Florentine Archers" : 1200
-    "Florentine Heavy Crossbows" : 3000
-    "Florentine Heavy Two-Handers" : 3000
-    "Florentine Heavy Pikes" : 3000
-    "Florentine Heavy Horse" : 3000
-    "Florentine Noble Court" : 3000
-    "Neapolitan Light Swords" : 300
-    "Neapolitan Light Horse" : 300
-    "Neapolitan Medium Swords" : 1200
-    "Neapolitan Medium Horse" : 1200
-    "Neapolitan Arquebusiers" : 1200
-    "Neapolitan Mounted Crossbows" : 1200
-    "Neapolitan Heavy Swords" : 3000
-    "Neapolitan Heavy Horse" : 3000
-    "Neapolitan Heavy Lancers" : 3000
-    "Papal Light Swords" : 593
-    "Papal Medium Swords" : 1200
-    "Papal Medium Halberds" : 1200
-    "Papal Heavy Handgunners" : 1985
-    "Papal Heavy Spears" : 3000
-    "Papal Heavy Horse" : 3000
-    "Papal Heavy Lancers" : 3000
-    "Karamanid Light Swords" : 300
-    "Karamanid Medium Swords" : 1200
-    "Karamanid Archers" : 1200
-    "Karamanid Mounted Archers" : 1200
-    "Karamanid Heavy Archers" : 3000
-    "Karamanid Heavy Swords" : 3000
-    "Karamanid Heavy Spears" : 3000
-    "Karamanid Heavy Horse" : 3000
-    "Karamanid Heavy Lancers" : 3000
-    "Tatar Light Spears" : 300
-    "Tatar Light Swords" : 300
-    "Tatar Light Horse" : 300
-    "Tatar Medium Swords" : 1200
-    "Tatar Medium Spears" : 1200
-    "Tatar Medium Horse" : 1200
-    "Tatar Archers" : 1200
-    "Tatar Mounted Archers" : 1200
-    "Tatar Heavy Archers" : 3000
-    "Tatar Heavy Swords" : 3000
-    "Tatar Heavy Spears" : 3000
-    "Tatar Heavy Lancers" : 3000
-    "tw_elf_ref_swordsmen_black" : 900
-    "tw_elf_ref_spearmen_black" : 900
-    "tw_elf_ref_archers_black" : 900
-    "tw_elf_ref_cavalry_black" : 1400
-    "tw_elf_ref_swordsmen_red" : 900
-    "tw_elf_ref_spearmen_red" : 900
-    "tw_elf_ref_archers_red" : 900
-    "tw_elf_ref_cavalry_red" : 1400
-    "tw_elf_ref_swordsmen_blue" : 900
-    "tw_elf_ref_spearmen_blue" : 900
-    "tw_elf_ref_archers_blue" : 900
-    "tw_elf_ref_cavalry_blue" : 1400
-    "tw_elf_ref_swordsmen_green" : 900
-    "tw_elf_ref_spearmen_green" : 900
-    "tw_elf_ref_archers_green" : 900
-    "tw_elf_ref_cavalry_green" : 1400
-    "Aragonese Line Musketeers" : 350
+    "Vlach Medium Axes" : 510
+    "Vlach Mounted Archers" : 670
+    "Vlach Heavy Archers" : 700
+    "Vlach Heavy Spears" : 460
+    "Vlach Heavy Horse" : 480
+    "Albanian Light Archers" : 420
+    "Albanian Medium Swords" : 440
+    "Albanian Medium Halberds" : 420
+    "Albanian Medium Horse" : 620
+    "Albanian Crossbows" : 660
+    "Albanian Heavy Archers" : 660
+    "Albanian Heavy Swords" : 500
+    "Albanian Heavy Spears" : 460
+    "Albanian Noble Court" : 710
+    "Albanian Heavy Lancers" : 660
+    "Bosnian Light Swords" : 410
+    "Bosnian Light Archers" : 420
+    "Bosnian Medium Swords" : 510
+    "Bosnian Crossbows" : 700
+    "Bosnian Heavy Archers" : 670
+    "Bosnian Heavy Swords" : 520
+    "Bosnian Heavy Spears" : 500
+    "Bosnian Heavy Horse" : 620
+    "Bosnian Noble Court" : 700
+    "Croatian Light Spears" : 400
+    "Croatian Light Archers" : 390
+    "Croatian Medium Halberds" : 420
+    "Croatian Pikes" : 390
+    "Croatian Medium Horse" : 560
+    "Croatian Crossbows" : 610
+    "Croatian Mounted Arquebusiers" : 740
+    "Croatian Heavy Crossbows" : 700
+    "Croatian Heavy Spears" : 500
+    "Genoese Light Crossbows" : 670
+    "Genoese Medium Swords" : 500
+    "Genoese Pikes" : 410
+    "Genoese Medium Horse" : 590
+    "Genoese Crossbows" : 820
+    "Genoese Heavy Crossbows" : 800
+    "Genoese Heavy Swords" : 550
+    "Genoese Heavy Horse" : 740
+    "Genoese Heavy Lancers" : 780
+    "Florentine Light Swords" : 470
+    "Florentine Medium Voulges" : 430
+    "Florentine Pikes" : 310
+    "Florentine Archers" : 540
+    "Florentine Heavy Crossbows" : 760
+    "Florentine Heavy Two-Handers" : 560
+    "Florentine Heavy Pikes" : 550
+    "Florentine Heavy Horse" : 720
+    "Florentine Noble Court" : 760
+    "Neapolitan Light Swords" : 380
+    "Neapolitan Light Horse" : 400
+    "Neapolitan Medium Swords" : 490
+    "Neapolitan Medium Horse" : 510
+    "Neapolitan Arquebusiers" : 740
+    "Neapolitan Mounted Crossbows" : 790
+    "Neapolitan Heavy Swords" : 550
+    "Neapolitan Heavy Horse" : 720
+    "Neapolitan Heavy Lancers" : 760
+    "Papal Light Swords" : 430
+    "Papal Medium Swords" : 520
+    "Papal Medium Halberds" : 440
+    "Papal Heavy Handgunners" : 680
+    "Papal Heavy Spears" : 520
+    "Papal Heavy Horse" : 720
+    "Papal Heavy Lancers" : 730
+    "Karamanid Light Swords" : 460
+    "Karamanid Medium Swords" : 530
+    "Karamanid Archers" : 600
+    "Karamanid Mounted Archers" : 880
+    "Karamanid Heavy Archers" : 730
+    "Karamanid Heavy Swords" : 540
+    "Karamanid Heavy Spears" : 500
+    "Karamanid Heavy Horse" : 680
+    "Karamanid Heavy Lancers" : 720
+    "Tatar Light Spears" : 280
+    "Tatar Light Swords" : 320
+    "Tatar Light Horse" : 240
+    "Tatar Medium Swords" : 490
+    "Tatar Medium Spears" : 380
+    "Tatar Medium Horse" : 580
+    "Tatar Archers" : 530
+    "Tatar Mounted Archers" : 880
+    "Tatar Heavy Archers" : 710
+    "Tatar Heavy Swords" : 530
+    "Tatar Heavy Spears" : 500
+    "Tatar Heavy Lancers" : 710
+    "Aragonese Line Musketeers" : 630
     "Aragonese Line Halberdiers" : 350
-    "Aragonese Mounted Arquebusiers" : 450
-    "Aragonese Line Cavalry" : 450
-    "Castilian Line Musketeers" : 350
-    "Castilian Line Halberdiers" : 350
-    "Castilian Mounted Arquebusiers" : 450
-    "Castilian Line Cavalry" : 450
-    "Portuguese Line Musketeers" : 350
-    "Portuguese Line Halberdiers" : 350
-    "Portuguese Mounted Arquebusiers" : 450
-    "Portuguese Line Cavalry" : 450
-    "Danish Line Musketeers" : 350
-    "Danish Line Halberdiers" : 350
-    "Danish Mounted Pistoliers" : 450
-    "Danish Line Cavalry" : 450
-    "Norse Line Musketeers" : 350
-    "Norse Line Halberdiers" : 350
-    "Norse Mounted Pistoliers" : 450
-    "Norse Line Cavalry" : 450
-    "French Line Musketeers" : 350
-    "French Line Pikemen" : 350
-    "French Mounted Arquebusiers" : 450
-    "French Line Cavalry" : 450
-    "Toulousian Line Musketeers" : 350
-    "Toulousian Line Pikemen" : 350
-    "Toulousian Mounted Arquebusiers" : 450
-    "Toulousian Line Cavalry" : 450
-    "Imperial Line Musketeers" : 350
-    "Imperial Line Halberdiers" : 350
-    "Imperial Mounted Pistoliers" : 450
-    "Imperial Line Cavalry" : 450
-    "Austrian Line Musketeers" : 350
-    "Austrian Line Halberdiers" : 350
-    "Austrian Mounted Pistoliers" : 450
-    "Austrian Line Cavalry" : 450
-    "Bavarian Line Musketeers" : 350
-    "Bavarian Line Halberdiers" : 350
-    "Bavarian Mounted Pistoliers" : 450
-    "Bavarian Line Cavalry" : 450
-    "Bohemian Line Musketeers" : 350
-    "Bohemian Line Halberdiers" : 350
-    "Bohemian Mounted Pistoliers" : 450
-    "Bohemian Line Cavalry" : 450
-    "Vlach Line Musketeers" : 350
-    "Vlach Line Spearmen" : 350
-    "Vlach Mounted Arquebusiers" : 450
-    "Vlach Line Cavalry" : 450
-    "Romanian Line Musketeers" : 350
-    "Romanian Line Spearmen" : 350
-    "Romanian Mounted Arquebusiers" : 450
-    "Romanian Line Cavalry" : 450
-    "Hungarian Line Musketeers" : 350
-    "Hungarian Line Spearmen" : 350
-    "Hungarian Mounted Arquebusiers" : 450
-    "Hungarian Line Cavalry" : 450
-    "Kievan Line Musketeers" : 350
-    "Kievan Line Spearmen" : 350
-    "Kievan Mounted Pistoliers" : 450
-    "Kievan Line Cavalry" : 450
-    "Kipchak Line Musketeers" : 350
-    "Kipchak Line Spearmen" : 350
-    "Kipchak Mounted Pistoliers" : 450
-    "Kipchak Line Cavalry" : 450
-    "Georgian Line Musketeers" : 500
-    "Georgian Line Spearmen" : 500
-    "Georgian Mounted Pistoliers" : 650
-    "Georgian Line Cavalry" : 650
-    "Cilician Line Musketeers" : 500
-    "Cilician Line Spearmen" : 500
-    "Cilician Mounted Pistoliers" : 650
-    "Cilician Line Cavalry" : 650
-    "Bulgarian Line Musketeers" : 500
-    "Bulgarian Line Spearmen" : 500
-    "Bulgarian Mounted Pistoliers" : 650
-    "Bulgarian Line Cavalry" : 650
-    "Serbian Line Musketeers" : 500
-    "Serbian Line Spearmen" : 500
-    "Serbian Mounted Pistoliers" : 650
-    "Serbian Line Cavalry" : 650
-    "Karamanid Line Musketeers" : 350
-    "Karamanid Line Halberdiers" : 350
-    "Karamanid Mounted Arquebusiers" : 450
-    "Karamanid Line Cavalry" : 450
-    "Tatar Line Musketeers" : 350
+    "Aragonese Mounted Arquebusiers" : 640
+    "Aragonese Line Cavalry" : 220
+    "Castilian Line Musketeers" : 680
+    "Castilian Line Halberdiers" : 390
+    "Castilian Mounted Arquebusiers" : 690
+    "Castilian Line Cavalry" : 280
+    "Portuguese Line Musketeers" : 700
+    "Portuguese Line Halberdiers" : 390
+    "Portuguese Mounted Arquebusiers" : 700
+    "Portuguese Line Cavalry" : 250
+    "Danish Line Musketeers" : 700
+    "Danish Line Halberdiers" : 370
+    "Danish Mounted Pistoliers" : 650
+    "Danish Line Cavalry" : 220
+    "Norse Line Musketeers" : 700
+    "Norse Line Halberdiers" : 370
+    "Norse Mounted Pistoliers" : 650
+    "Norse Line Cavalry" : 220
+    "French Line Musketeers" : 610
+    "French Line Pikemen" : 200
+    "French Mounted Arquebusiers" : 720
+    "French Line Cavalry" : 210
+    "Toulousian Line Musketeers" : 610
+    "Toulousian Line Pikemen" : 200
+    "Toulousian Mounted Arquebusiers" : 720
+    "Toulousian Line Cavalry" : 170
+    "Imperial Line Musketeers" : 670
+    "Imperial Line Halberdiers" : 420
+    "Imperial Mounted Pistoliers" : 680
+    "Imperial Line Cavalry" : 220
+    "Austrian Line Musketeers" : 590
+    "Austrian Line Halberdiers" : 400
+    "Austrian Mounted Pistoliers" : 610
+    "Austrian Line Cavalry" : 190
+    "Bavarian Line Musketeers" : 630
+    "Bavarian Line Halberdiers" : 370
+    "Bavarian Mounted Pistoliers" : 640
+    "Bavarian Line Cavalry" : 220
+    "Bohemian Line Musketeers" : 1070
+    "Bohemian Line Halberdiers" : 670
+    "Bohemian Mounted Pistoliers" : 1120
+    "Bohemian Line Cavalry" : 620
+    "Vlach Line Musketeers" : 610
+    "Vlach Line Spearmen" : 310
+    "Vlach Mounted Arquebusiers" : 690
+    "Vlach Line Cavalry" : 230
+    "Romanian Line Musketeers" : 650
+    "Romanian Line Spearmen" : 330
+    "Romanian Mounted Arquebusiers" : 730
+    "Romanian Line Cavalry" : 260
+    "Hungarian Line Musketeers" : 1040
+    "Hungarian Line Spearmen" : 580
+    "Hungarian Mounted Arquebusiers" : 1110
+    "Hungarian Line Cavalry" : 670
+    "Kievan Line Musketeers" : 1040
+    "Kievan Line Spearmen" : 450
+    "Kievan Mounted Pistoliers" : 1040
+    "Kievan Line Cavalry" : 690
+    "Kipchak Line Musketeers" : 590
+    "Kipchak Line Spearmen" : 140
+    "Kipchak Mounted Pistoliers" : 630
+    "Kipchak Line Cavalry" : 260
+    "Georgian Line Musketeers" : 720
+    "Georgian Line Spearmen" : 390
+    "Georgian Mounted Pistoliers" : 750
+    "Georgian Line Cavalry" : 540
+    "Cilician Line Musketeers" : 720
+    "Cilician Line Spearmen" : 390
+    "Cilician Mounted Pistoliers" : 750
+    "Cilician Line Cavalry" : 510
+    "Bulgarian Line Musketeers" : 720
+    "Bulgarian Line Spearmen" : 400
+    "Bulgarian Mounted Pistoliers" : 750
+    "Bulgarian Line Cavalry" : 510
+    "Serbian Line Musketeers" : 720
+    "Serbian Line Spearmen" : 400
+    "Serbian Mounted Pistoliers" : 750
+    "Serbian Line Cavalry" : 540
+    "Karamanid Line Musketeers" : 650
+    "Karamanid Line Halberdiers" : 380
+    "Karamanid Mounted Arquebusiers" : 670
+    "Karamanid Line Cavalry" : 260
+    "Tatar Line Musketeers" : 600
     "Tatar Line Halberdiers" : 350
-    "Tatar Mounted Arquebusiers" : 450
-    "Tatar Line Cavalry" : 450
-    "Pskovian Line Musketeers" : 350
-    "Pskovian Line Spearmen" : 350
-    "Pskovian Mounted Arquebusiers" : 450
-    "Pskovian Line Cavalry" : 450
-    "Vladimir Line Musketeers" : 350
-    "Vladimir Line Spearmen" : 350
-    "Vladimir Mounted Arquebusiers" : 450
-    "Vladimir Line Cavalry" : 450
-    "gun_gondor_cannon" : 560
-    "Gondor Mortar" : 2000
-    "gun_lamedon_cannon" : 560
-    "gun_lebennin_cannon" : 560
-    "me_numenorean_marksmen" : 300
-    "me_pharazim_swordmasters" : 1800
-    "gun_amroth_cannon" : 560
-    "Dol Amroth Mortar" : 2000
-    "gun_dol_amroth_rifle" : 2380
+    "Tatar Mounted Arquebusiers" : 640
+    "Tatar Line Cavalry" : 220
+    "Pskovian Line Musketeers" : 1130
+    "Pskovian Line Spearmen" : 710
+    "Pskovian Mounted Arquebusiers" : 1250
+    "Pskovian Line Cavalry" : 760
+    "Vladimir Line Musketeers" : 1130
+    "Vladimir Line Spearmen" : 710
+    "Vladimir Mounted Arquebusiers" : 1250
+    "Vladimir Line Cavalry" : 760
+    "me_numenorean_marksmen" : 940
+    "me_pharazim_swordmasters" : 670
     "gun_rohan_cannon" : 560
-    "Rohirrim Ribault" : 560
-    "Arnor Militia" : 200
-    "Arnorian Mortar" : 2000
-    "gun_arthedain_cannon" : 560
-    "gun_cardolan_cannon" : 560
     "gun_eriador_cannon" : 560
-    "Eriador Ribault" : 560
-    "Arnor Militia me" : 200
     "gun_dale_cannon" : 560
-    "Dale Ribault" : 560
     "Erebor Mortar" : 2000
     "Khazad-dum Mortar" : 2000
     "gun_dorwinion_cannon" : 560
-    "Moriquendi Sentinels" : 1380
-    "Avari Shadows" : 860
-    "Avari Spearmen" : 1035
-    "Avari Warriors" : 1380
-    "Thorn Rocket Launcher" : 560
-    "Thorn Serpentine" : 560
-    "Eldar Serpentine" : 560
+    "Moriquendi Sentinels" : 670
+    "Avari Shadows" : 460
+    "Avari Spearmen" : 610
+    "Avari Warriors" : 400
     "gun_imladris_cannon" : 560
-    "Homeguard Cavalry" : 6000
     "gun_lorien_cannon" : 560
-    "Lorien Rocket Launcher" : 560
-    "Lorien Serpentine" : 560
     "gun_woodland_cannon" : 560
-    "Woodland Serpentine" : 560
     "gun_anduin_cannon" : 560
+    "gun_lindon_cannon" : 560
+    "me_eregion_warriors" : 650
+    "me_falas_lords" : 430
+    "gun_lindon_rifle" : 720
+    "me_sindar_archers" : 520
+    "me_lindar_bowmen" : 480
+    "me_lindon_longspears" : 300
+    "me_sindar_spearmen" : 380
+    "me_lindar_guards" : 350
+    "me_sindar_axemen" : 380
+    "me_lindon_chariot" : 2750
+    "me_heavy_falathrim_skirmishers" : 590
+    "me_heavy_falathrim_archers" : 610
+    "me_heavy_falathrim_spears" : 500
+    "Dragonslayers" : 540
+    "Firebeard Warriors" : 470
+    "me_buzradum_ziraknazg" : 670
+    "Gabilgathol Guard" : 520
+    "me_gabilgathol_pikemen" : 460
+    "Longbeard Crossbows" : 660
+    "Longbeard Phalanx" : 430
+    "Ered Luin Mortar" : 2000
+    "Dwarven Travellers" : 530
+    "me_eredluin_boar_riders" : 680
+    "Ered Luin Militia" : 320
+    "num_mil_crossbowmen" : 670
+    "num_mil_light_cavalry" : 420
+    "num_mil_spearmen" : 450
+    "num_sol_crossbowmen" : 1060
+    "num_sol_halberdiers" : 730
+    "tw_yrch_stomper_plate_cavalry" : 1070
+    "tw_yrch_stompers" : 750
+    "tw_republican_guard" : 760
+    "tw_republican_guard_archers" : 900
+    "tw_republican_guard_lancers" : 1030
+    "tw_republican_guard_pikemen" : 660
+    "tw_cascadian_legion_archers" : 1010
+    "tw_cascadian_legion_cavalry" : 1040
+    "tw_cascadian_legion_phalanx" : 630
+    "tw_cascadian_legion_swordsmen" : 760
+    "sud_elf_archers" : 570
+    "sud_elf_spearmen" : 390
+    "tw_ondonti_remnant_crossbowmen" : 850
+    "tw_ondonti_remnant_guards" : 680
+    "tw_ondonti_remnant_infantry" : 690
+    "tw_ondonti_knights" : 930
+    "tw_orc_ref_berserkers" : 590
+    "sud_orc_cavalry" : 920
+    "Uhlan Spearmen" : 420
+    "Uhlan Crossbowmen" : 810
+    "Cuirassier Greatswords" : 640
+    "Cuirassier Handgunners" : 1140
   }
   family = {
-    "gondor light swordsmen" : "protectorate:gondor"
-    "Gondor Infantry" : "protectorate:gondor"
-    "Gondor Spearmen" : "protectorate:gondor"
-    "gondor guardsmen" : "protectorate:gondor"
-    "Gondor Pikemen" : "protectorate:gondor"
-    "Kingsguard" : "protectorate:gondor"
-    "Citadel Guard Archers" : "protectorate:gondor"
-    "Winged Swordsmen" : "protectorate:gondor"
-    "Fountain Guard" : "protectorate:gondor"
-    "Dismounted Bodyguards" : "protectorate:gondor"
-    "Minas Ithil Guardians" : "protectorate:gondor"
-    "Osgiliath Pikemen" : "protectorate:gondor"
-    "gondor yeomen archers" : "protectorate:gondor"
-    "Blackroot Archers" : "protectorate:lamedon"
-    "Gondor Archers" : "protectorate:gondor"
-    "Ithilien Rangers" : "protectorate:gondor"
-    "Master Rangers" : "protectorate:gondor"
-    "Gondor Cavalry" : "protectorate:gondor"
-    "Gondor Scouts" : "protectorate:gondor"
-    "Knights Minas Tirith" : "protectorate:gondor"
     "militia" : "protectorate:rohan"
-    "Rohan Axemen" : "protectorate:rohan"
-    "Dismounted Eored Lancers" : "protectorate:rohan"
     "Special Axemen" : "protectorate:rohan"
     "warriors" : "protectorate:rohan"
     "Dismounted Royal Guard" : "protectorate:rohan"
     "archers" : "protectorate:rohan"
-    "rohirrim archers" : "protectorate:rohan"
     "rohan scouts" : "protectorate:rohan"
     "rohan rider" : "protectorate:rohan"
     "Rohan Horsearchers" : "protectorate:rohan"
-    "rohirrim" : "protectorate:rohan"
     "eorlingas" : "protectorate:rohan"
     "Royal Guard" : "protectorate:rohan"
     "rivendell spearmen" : "protectorate:imladris"
     "Elf Archer2" : "protectorate:imladris"
-    "Homeguard Warriors" : "protectorate:imladris"
-    "Elf Archer3" : "protectorate:imladris"
-    "High Sword" : "protectorate:imladris"
     "Elf Spear" : "protectorate:imladris"
-    "Elf Nobel" : "protectorate:imladris"
     "Elven Smiths" : "protectorate:imladris"
     "Imladris Riders" : "protectorate:imladris"
     "Eldar Cavalry" : "protectorate:imladris"
-    "Silvan Axemen" : "protectorate:woodland"
     "Silvan Archer" : "protectorate:woodland"
-    "Elf Archer" : "protectorate:woodland"
-    "Mirkwood Forest Wardens" : "protectorate:woodland"
     "Mirkwood Rangers" : "protectorate:woodland"
     "Mirkwood Stalkers" : "protectorate:woodland"
     "Mirkwood Nobles" : "protectorate:woodland"
     "Silvan Spear" : "protectorate:woodland"
     "Silvan Sword" : "protectorate:woodland"
-    "Silvan Horsearchers" : "protectorate:woodland"
     "Galadhrim Heavy Swordsmen" : "protectorate:woodland"
     "Galadhrim Heavy Spearmen" : "protectorate:woodland"
     "Galadhrim Heavy Archers" : "protectorate:woodland"
     "Lorien Archer" : "protectorate:lorien"
     "Lorien Spear" : "protectorate:lorien"
     "Lothlorien Ranger" : "protectorate:lorien"
-    "Lorien Infantry" : "protectorate:lorien"
-    "Silvan Heavy Swordsmen" : "protectorate:lorien"
     "Iron Guard" : "protectorate:erebor"
     "Watchmen" : "protectorate:dale"
     "Rivermen" : "protectorate:dale"
     "Dale Woodsmen" : "protectorate:dale"
-    "Dalesmen" : "protectorate:dale"
     "Rhovanion" : "protectorate:dale"
     "Barding Hird" : "protectorate:dale"
     "Dale Swordmasters" : "protectorate:dale"
-    "Dismounted Earls" : "protectorate:dale"
-    "Dale Longbowmen" : "protectorate:dale"
-    "Bardian Archers2" : "protectorate:dale"
     "Athala Rangers" : "protectorate:dale"
     "Dale Yeomen" : "protectorate:dale"
     "Horseguards" : "protectorate:dale"
@@ -1738,104 +1409,39 @@ return {
     "Breeland Militia" : "protectorate:eriador"
     "Lumbermen" : "protectorate:eriador"
     "Greenway Sentries" : "protectorate:eriador"
-    "Merchant Militia" : "protectorate:eriador"
-    "BR Dunedain" : "protectorate:eriador"
-    "Bree Archer Militia" : "protectorate:eriador"
     "Woodland Hunters" : "protectorate:eriador"
     "Greenway Guards" : "protectorate:eriador"
-    "Merchants" : "protectorate:eriador"
-    "Mounted Dunedain" : "protectorate:cardolan"
-    "Arnorian Archers" : "protectorate:arthedain"
-    "Arnorian Heavy Archers" : "protectorate:arthedain"
-    "Dismounted Arnor MAA" : "protectorate:arthedain"
-    "Arnor Pikemen" : "protectorate:arthedain"
-    "Dismounted Dunedain Knights" : "protectorate:arthedain"
-    "Arnor Sergeants" : "protectorate:arthedain"
-    "Arnor Knights" : "protectorate:arthedain"
-    "Dunedain Knights2" : "protectorate:arthedain"
-    "Dale Cavalry" : "protectorate:dale"
-    "Marines" : "protectorate:lebennin"
-    "Pelspears" : "protectorate:lebennin"
-    "Lebennin Guardsmen" : "protectorate:lebennin"
-    "Pelargir Archers" : "protectorate:lebennin"
-    "Pelswords" : "protectorate:lebennin"
+    "Mounted Dunedain" : "protectorate:eriador"
     "aum Eldar Shieldsword" : "protectorate:imladris"
-    "aum Arnor Heavy MAA" : "protectorate:arthedain"
-    "aum Arnor Heavy Archers" : "protectorate:arthedain"
-    "aum Arnor MAA Spear" : "protectorate:arthedain"
-    "aum Arnor Dismounted Knights" : "protectorate:arthedain"
-    "aum Arnor Dismounted Knights me" : "protectorate:arthedain"
     "aum Rohan Royal Horsearcher" : "protectorate:rohan"
     "aum Rohan Dismounted Royal Horsearcher" : "protectorate:rohan"
-    "aum Rohan Mounted Axemen" : "protectorate:rohan"
-    "Lossarnach Axeguards" : "protectorate:lebennin"
-    "Lossarnach Nobles" : "protectorate:lebennin"
-    "Axemen of Lossarnach" : "protectorate:lebennin"
-    "Riders of Lossarnach" : "protectorate:lebennin"
-    "Dol Amroth Knights" : "protectorate:lebennin"
     "Khazad-dum Guardians" : "protectorate:khazad_dum"
     "Erebor Infantry" : "protectorate:erebor"
-    "Clan Warriors" : "protectorate:erebor"
     "Dwarven Halberdmen" : "protectorate:erebor"
     "Kings Shields" : "protectorate:erebor"
     "Axemen of Erebor" : "protectorate:erebor"
     "Kings Axes" : "protectorate:erebor"
     "Kings Warriors" : "protectorate:erebor"
-    "Erebor Axethrowers" : "protectorate:erebor"
-    "Axeguard of Erebor" : "protectorate:erebor"
-    "Sons of the Fallen" : "protectorate:erebor"
-    "Stonefoot Spearmen" : "protectorate:erebor"
-    "Stiffbeard Archers" : "protectorate:erebor"
-    "Iron Fist Hammers" : "protectorate:erebor"
-    "Hammers of Gundabad" : "protectorate:khazad_dum"
     "Balins Guard" : "protectorate:khazad_dum"
-    "Khazad Volunteers" : "protectorate:khazad_dum"
     "Khazad Sentries" : "protectorate:khazad_dum"
     "Hithaeglir Beast Hunters" : "protectorate:khazad_dum"
     "Legion Shieldguard" : "protectorate:khazad_dum"
     "Legion Deeping Guard" : "protectorate:khazad_dum"
-    "Legion Hammerguard" : "protectorate:khazad_dum"
-    "Khazad-dum Reclaimers" : "protectorate:khazad_dum"
     "First Legion" : "protectorate:khazad_dum"
-    "Amrothian Guardsmen" : "protectorate:amroth"
-    "Amrothian Archers" : "protectorate:amroth"
-    "Sea-ward Footmen" : "protectorate:amroth"
-    "dol amroth men at arms" : "protectorate:amroth"
-    "Dol Amroth Dismounted Squires" : "protectorate:amroth"
-    "Amrothian Pikemen" : "protectorate:amroth"
-    "Sea-ward Spearmen" : "protectorate:amroth"
-    "Tirith Aear Wardens" : "protectorate:amroth"
-    "Haven Guard" : "protectorate:amroth"
-    "Talon Knights" : "protectorate:amroth"
-    "Amrothian Squires" : "protectorate:amroth"
-    "Sea-ward Lancers" : "protectorate:amroth"
-    "Tirith Aear Knights" : "protectorate:amroth"
-    "Knights of the Silver Swan" : "protectorate:amroth"
-    "Coastal Wardens" : "protectorate:amroth"
-    "Nimrodel Mariners" : "protectorate:amroth"
-    "Vineyard Levies" : "protectorate:dorwinion"
     "Vineyard Bowmen" : "protectorate:dorwinion"
-    "Thorn Guard" : "protectorate:dorwinion"
     "Thorn Bladesmen" : "protectorate:dorwinion"
     "Thorn Crossbowmen" : "protectorate:dorwinion"
-    "Dorwinion Infantry" : "protectorate:dorwinion"
     "Regent Spearguard" : "protectorate:dorwinion"
     "Regent Axeguard" : "protectorate:dorwinion"
-    "Regent Bowguard" : "protectorate:dorwinion"
     "Vintner-Court Knights" : "protectorate:dorwinion"
     "Thorn Riders" : "protectorate:dorwinion"
     "Thorn Patrolers" : "protectorate:dorwinion"
-    "Privateer Cavalry" : "protectorate:dorwinion"
     "Vintner-Court Paladins" : "protectorate:dorwinion"
-    "Gondor Arquebusiers" : "protectorate:gondor"
-    "Arnor Arquebusiers" : "protectorate:arthedain"
-    "Dol Amroth Arquebusiers" : "protectorate:amroth"
     "Rohan Bandolet Infantry" : "protectorate:rohan"
     "Dale Bandolet Infantry" : "protectorate:dale"
     "Eriador Bandolet Infantry" : "protectorate:eriador"
     "Erynnor Riflemen" : "protectorate:woodland"
     "Eldar Riflemen" : "protectorate:imladris"
-    "Lorien Bandolet Infantry" : "protectorate:lorien"
     "Thorn Riflemen" : "protectorate:dorwinion"
     "Polish Swordsmen of Empire" : "polonus"
     "Polish Halberdmen" : "polonus"
@@ -2336,148 +1942,62 @@ return {
     "Volga Bulgar Heavy Spears" : "protectorate:volga_bulgharia"
     "Volga Bulgar Heavy Horse" : "protectorate:volga_bulgharia"
     "Volga Bulgar Heavy Lancers" : "protectorate:volga_bulgharia"
-    "me_lamedon_clansmen" : "protectorate:lamedon"
-    "me_lebennin_marines" : "protectorate:lebennin"
-    "me_territorial_cavalry" : "protectorate:gondor"
-    "me_pinnath_gelin_footmen" : "protectorate:lamedon"
-    "pinnath spearmen" : "protectorate:lamedon"
-    "me_pinnath_gelin_cavalry" : "protectorate:lamedon"
-    "me_riders_of_the_green_hills" : "protectorate:gondor"
-    "me_lamedon_champions" : "protectorate:lamedon"
-    "me_lossarnach_household_guard" : "protectorate:lebennin"
-    "me_boromir_s_company" : "native"
-    "me_osgiliath_veterans" : "protectorate:gondor"
-    "me_dunedain_volunteers" : "protectorate:arthedain"
-    "me_sworn_spearmen" : "protectorate:arthedain"
-    "me_sworn_defenders" : "protectorate:arthedain"
-    "me_dunedain_scouts" : "protectorate:arthedain"
-    "me_dunedain_armsmen" : "protectorate:arthedain"
-    "me_dunedain_blademasters" : "protectorate:arthedain"
-    "me_dunedain_axemen" : "protectorate:arthedain"
-    "me_sons_of_numenor" : "protectorate:arthedain"
-    "me_annuminas_gateguards" : "protectorate:arthedain"
-    "me_dunedain_steelbowmen" : "protectorate:arthedain"
-    "me_arthedain_royal_guard" : "protectorate:arthedain"
-    "me_farmhand_pikemen" : "protectorate:eriador"
-    "me_breeland_militia" : "protectorate:eriador"
-    "me_ruffians" : "protectorate:eriador"
     "me_watchmen_swordguard" : "protectorate:eriador"
-    "me_watchmen_axeguard" : "protectorate:eriador"
-    "me_cardolan_men_at_arms" : "protectorate:cardolan"
-    "me_tharbad_tollkeepers" : "protectorate:cardolan"
     "me_watchmen_bowguard" : "protectorate:eriador"
     "me_merchant_infantry" : "protectorate:eriador"
     "me_gate_keepers" : "protectorate:eriador"
-    "me_cardolan_sharpshooters" : "protectorate:cardolan"
-    "me_tharbad_warhammer" : "protectorate:cardolan"
     "me_peasant_militia" : "protectorate:rohan"
     "me_peasant_militia_archers" : "protectorate:rohan"
-    "me_rohirrim_archers" : "protectorate:rohan"
-    "me_eored_swordsmen" : "protectorate:rohan"
-    "me_riddermark_cavalry" : "protectorate:rohan"
     "me_guard_of_the_golden_hall" : "protectorate:rohan"
     "me_guard_of_the_caves" : "protectorate:rohan"
-    "me_royal_guard" : "protectorate:rohan"
     "me_the_red_shields_of_erkenbrand" : "protectorate:rohan"
-    "me_helm_s_hammers" : "protectorate:cardolan"
-    "me_northmen_militia" : "protectorate:dale"
+    "me_helm_s_hammers" : "protectorate:eriador"
     "me_dalian_billmen" : "protectorate:dale"
-    "me_lake_town_pikemen" : "protectorate:dale"
     "me_hearthguard" : "protectorate:dale"
     "me_lumbermen" : "protectorate:dorwinion"
-    "me_nandor_gladeguard" : "protectorate:dorwinion"
-    "me_nandor_glade_riders" : "protectorate:dorwinion"
-    "me_elvellyn_infantry" : "protectorate:dorwinion"
-    "me_moriquendi_protectors" : "protectorate:dorwinion"
     "me_moriquendi_glademasters" : "protectorate:dorwinion"
-    "me_elvellyn_marksmen" : "protectorate:dorwinion"
     "me_moriquendi_sentinels" : "protectorate:dorwinion"
-    "me_moriquendi_gladelords" : "protectorate:dorwinion"
     "me_moriquendi_stalkers" : "protectorate:dorwinion"
-    "me_elvellyn_hammerguard" : "protectorate:dorwinion"
-    "me_mounted_quendi" : "protectorate:imladris"
-    "me_amanyar_pikes" : "protectorate:imladris"
     "me_amanyar_riders" : "protectorate:imladris"
-    "me_noldorin_veterans" : "protectorate:imladris"
     "me_noldorin_archers" : "protectorate:imladris"
-    "me_elderinwe_tirno" : "protectorate:imladris"
-    "me_lorien_warders" : "protectorate:lorien"
     "me_lorien_sentries" : "protectorate:lorien"
-    "me_gurdhinen" : "protectorate:lorien"
-    "me_lorien_scouts" : "protectorate:lorien"
     "me_sentinels_of_cerin_amroth" : "protectorate:lorien"
     "me_yavannas_chosen" : "protectorate:lorien"
     "me_hitherbin" : "protectorate:lorien"
-    "me_galadhrim_guards" : "protectorate:lorien"
     "me_galadhrim_swordsmen" : "protectorate:lorien"
     "me_galadhrim_cavalry" : "protectorate:lorien"
     "me_galadhrim_horsearcher" : "protectorate:lorien"
     "me_galadhrim_pikes" : "protectorate:lorien"
     "me_berio_i_ngelaidh" : "protectorate:lorien"
-    "me_gurveleg" : "protectorate:lorien"
     "me_elder_council" : "protectorate:woodland"
     "me_elven_bow_stagriders" : "protectorate:woodland"
-    "me_elvenkings_axeguard" : "protectorate:woodland"
     "me_elvenking_s_zweiguard" : "protectorate:woodland"
-    "me_hin_e_daur" : "protectorate:woodland"
     "me_heavy_spear_stagriders" : "protectorate:woodland"
-    "me_blacklock_engineers" : "protectorate:erebor"
     "me_iron_pikemen" : "protectorate:erebor"
     "me_iron_crossbowmen" : "protectorate:erebor"
-    "me_king_s_mounted_hammerguard" : "protectorate:erebor"
     "me_king_s_war_goat_spearguard" : "protectorate:erebor"
-    "me_legionaries_of_erebor" : "protectorate:erebor"
     "me_legion_crossbows" : "protectorate:khazad_dum"
     "me_khazad_war_goat_spearguard" : "protectorate:khazad_dum"
-    "me_dragonslayers" : "protectorate:khazad_dum"
     "me_faolan_borderguard" : "protectorate:enedwaith"
-    "me_mordag_fishermen" : "protectorate:enedwaith"
     "me_mochaini_touta" : "protectorate:enedwaith"
-    "me_keefei_huntsmen" : "protectorate:enedwaith"
-    "me_liadan_billmen" : "protectorate:enedwaith"
-    "Isenmach Axemen" : "protectorate:enedwaith"
-    "me_faolan_warriors" : "protectorate:enedwaith"
     "me_mordag_skirmishers" : "protectorate:enedwaith"
     "me_fylani_herders" : "protectorate:enedwaith"
     "me_liadan_spearmen" : "protectorate:enedwaith"
-    "Tribal Pikemen" : "protectorate:enedwaith"
-    "me_dubhshith_elders" : "protectorate:enedwaith"
-    "me_mochaini_ambaxtoi" : "protectorate:enedwaith"
     "Noble Swordsmen" : "protectorate:enedwaith"
     "me_fylani_war_wagons" : "protectorate:enedwaith"
     "me_enedwaith_guardsmen" : "protectorate:enedwaith"
-    "me_tir_croicoill_cosantoiri" : "protectorate:enedwaith"
     "me_enedwaith_marksmen" : "protectorate:enedwaith"
     "me_dubhshith_foresters" : "protectorate:enedwaith"
     "me_enedwaith_cavalry" : "protectorate:enedwaith"
-    "me_beorning_axemen" : "protectorate:anduin"
-    "me_vale_archers" : "protectorate:anduin"
-    "me_beekeepers" : "protectorate:anduin"
     "me_woodman_warriors" : "protectorate:anduin"
-    "me_woodman_defenders" : "protectorate:anduin"
     "me_woodman_hunters" : "protectorate:anduin"
-    "me_beorning_defenders" : "protectorate:anduin"
     "me_beorning_spearmen" : "protectorate:anduin"
-    "me_woodman_wardens" : "protectorate:anduin"
-    "me_woodman_trackers" : "protectorate:anduin"
     "me_eotheod_cavalry" : "protectorate:anduin"
-    "me_eotheod_horsemen" : "protectorate:anduin"
     "me_eotheod_archers" : "protectorate:anduin"
     "me_framsguard_dismounted_axemen" : "protectorate:anduin"
-    "me_framsguard_dismounted_spearmen" : "protectorate:anduin"
     "me_greenwood_foresters" : "protectorate:anduin"
-    "me_framsguard" : "protectorate:anduin"
-    "gun_gondor_rifle" : "protectorate:gondor"
-    "gun_lebennin_arq" : "protectorate:lebennin"
-    "gun_lebennin_rifle" : "protectorate:lebennin"
-    "gun_lamedon_arq" : "protectorate:lamedon"
-    "gun_amroth_rifle" : "native"
-    "gun_arthedain_rifle" : "protectorate:arthedain"
-    "gun_cardolan_arq" : "protectorate:cardolan"
-    "gun_dorwinion_arq" : "protectorate:dorwinion"
-    "gun_imladris_arq" : "protectorate:imladris"
+    "gun_amroth_rifle" : "protectorate:eneidain"
     "gun_lorien_rifle" : "protectorate:lorien"
-    "gun_woodland_arq" : "protectorate:woodland"
     "gun_anduin_arq" : "protectorate:anduin"
     "Polish Light Spears" : "protectorate:poland"
     "Polish Light Halberds" : "protectorate:poland"
@@ -2491,29 +2011,6 @@ return {
     "Polish Heavy Spears" : "protectorate:poland"
     "Polish Heavy Horse" : "protectorate:poland"
     "Polish Heavy Lancers" : "protectorate:poland"
-    "tw_cascadian_legion_swordsmen" : "native"
-    "tw_cascadian_legion_archers" : "native"
-    "tw_cascadian_legion_phalanx" : "native"
-    "tw_cascadian_legion_cavalry" : "native"
-    "tw_cascadian_legion_elite_infantry" : "native"
-    "tw_cascadian_legion_swordmasters" : "native"
-    "tw_cascadian_legion_elite_archers" : "native"
-    "tw_cascadian_legion_elite_cavalry" : "native"
-    "tw_cascadian_legion_knights" : "native"
-    "tw_republican_guard" : "native"
-    "tw_republican_guard_pikemen" : "native"
-    "tw_republican_guard_archers" : "native"
-    "tw_republican_guard_lancers" : "native"
-    "tw_yrch_stompers" : "native"
-    "tw_yrch_stomper_plate_warriors" : "native"
-    "tw_yrch_stomper_plate_cavalry" : "native"
-    "tw_ondonti_remnant_infantry" : "native"
-    "tw_ondonti_remnant_crushers" : "native"
-    "tw_ondonti_remnant_guards" : "native"
-    "tw_ondonti_remnant_crossbowmen" : "native"
-    "tw_ondonti_knights" : "native"
-    "cw_gondor_militia" : "native"
-    "cw_gondor_cavalry_militia" : "native"
     "Bohemian Light Spears" : "native"
     "Bohemian Light Swords" : "native"
     "Bohemian Light Archers" : "native"
@@ -2659,22 +2156,6 @@ return {
     "Tatar Heavy Swords" : "native"
     "Tatar Heavy Spears" : "native"
     "Tatar Heavy Lancers" : "native"
-    "tw_elf_ref_swordsmen_black" : "burgher"
-    "tw_elf_ref_spearmen_black" : "burgher"
-    "tw_elf_ref_archers_black" : "burgher"
-    "tw_elf_ref_cavalry_black" : "burgher"
-    "tw_elf_ref_swordsmen_red" : "romanus"
-    "tw_elf_ref_spearmen_red" : "romanus"
-    "tw_elf_ref_archers_red" : "romanus"
-    "tw_elf_ref_cavalry_red" : "romanus"
-    "tw_elf_ref_swordsmen_blue" : "polonus"
-    "tw_elf_ref_spearmen_blue" : "polonus"
-    "tw_elf_ref_archers_blue" : "polonus"
-    "tw_elf_ref_cavalry_blue" : "polonus"
-    "tw_elf_ref_swordsmen_green" : "british"
-    "tw_elf_ref_spearmen_green" : "british"
-    "tw_elf_ref_archers_green" : "british"
-    "tw_elf_ref_cavalry_green" : "british"
     "Aragonese Line Musketeers" : "native"
     "Aragonese Line Halberdiers" : "native"
     "Aragonese Mounted Arquebusiers" : "native"
@@ -2771,26 +2252,9 @@ return {
     "Vladimir Line Spearmen" : "native"
     "Vladimir Mounted Arquebusiers" : "native"
     "Vladimir Line Cavalry" : "native"
-    "gun_gondor_cannon" : "protectorate:gondor"
-    "Gondor Mortar" : "protectorate:gondor"
-    "gun_lamedon_cannon" : "protectorate:lamedon"
-    "gun_lebennin_cannon" : "protectorate:lebennin"
-    "me_numenorean_marksmen" : "protectorate:gondor"
-    "me_pharazim_swordmasters" : "protectorate:gondor"
-    "gun_amroth_cannon" : "protectorate:amroth"
-    "Dol Amroth Mortar" : "protectorate:amroth"
-    "gun_dol_amroth_rifle" : "protectorate:amroth"
     "gun_rohan_cannon" : "protectorate:rohan"
-    "Rohirrim Ribault" : "protectorate:rohan"
-    "Arnor Militia" : "protectorate:arthedain"
-    "Arnorian Mortar" : "protectorate:arthedain"
-    "gun_arthedain_cannon" : "protectorate:arthedain"
-    "gun_cardolan_cannon" : "protectorate:cardolan"
     "gun_eriador_cannon" : "protectorate:eriador"
-    "Eriador Ribault" : "protectorate:eriador"
-    "Arnor Militia me" : "protectorate:eriador"
     "gun_dale_cannon" : "protectorate:dale"
-    "Dale Ribault" : "protectorate:dale"
     "Erebor Mortar" : "protectorate:erebor"
     "Khazad-dum Mortar" : "protectorate:khazad_dum"
     "gun_dorwinion_cannon" : "protectorate:dorwinion"
@@ -2798,17 +2262,62 @@ return {
     "Avari Shadows" : "protectorate:dorwinion"
     "Avari Spearmen" : "protectorate:dorwinion"
     "Avari Warriors" : "protectorate:dorwinion"
-    "Thorn Rocket Launcher" : "protectorate:dorwinion"
-    "Thorn Serpentine" : "protectorate:dorwinion"
-    "Eldar Serpentine" : "protectorate:imladris"
     "gun_imladris_cannon" : "protectorate:imladris"
-    "Homeguard Cavalry" : "protectorate:imladris"
     "gun_lorien_cannon" : "protectorate:lorien"
-    "Lorien Rocket Launcher" : "protectorate:lorien"
-    "Lorien Serpentine" : "protectorate:lorien"
     "gun_woodland_cannon" : "protectorate:woodland"
-    "Woodland Serpentine" : "protectorate:woodland"
     "gun_anduin_cannon" : "protectorate:anduin"
+    "gun_lindon_cannon" : "protectorate:lindon"
+    "me_eregion_warriors" : "protectorate:lindon"
+    "me_falas_lords" : "protectorate:lindon"
+    "gun_lindon_rifle" : "protectorate:lindon"
+    "me_sindar_archers" : "protectorate:lindon"
+    "me_lindar_bowmen" : "protectorate:lindon"
+    "me_lindon_longspears" : "protectorate:lindon"
+    "me_sindar_spearmen" : "protectorate:lindon"
+    "me_lindar_guards" : "protectorate:lindon"
+    "me_sindar_axemen" : "protectorate:lindon"
+    "me_lindon_chariot" : "protectorate:lindon"
+    "me_heavy_falathrim_skirmishers" : "protectorate:lindon"
+    "me_heavy_falathrim_archers" : "protectorate:lindon"
+    "me_heavy_falathrim_spears" : "protectorate:lindon"
+    "Dragonslayers" : "protectorate:alpenluin"
+    "Firebeard Warriors" : "protectorate:alpenluin"
+    "me_buzradum_ziraknazg" : "protectorate:alpenluin"
+    "Gabilgathol Guard" : "protectorate:alpenluin"
+    "me_gabilgathol_pikemen" : "protectorate:alpenluin"
+    "Longbeard Crossbows" : "protectorate:alpenluin"
+    "Longbeard Phalanx" : "protectorate:alpenluin"
+    "Ered Luin Mortar" : "protectorate:alpenluin"
+    "Dwarven Travellers" : "protectorate:alpenluin"
+    "me_eredluin_boar_riders" : "protectorate:alpenluin"
+    "Ered Luin Militia" : "protectorate:alpenluin"
+    "num_mil_crossbowmen" : "protectorate:numeriil"
+    "num_mil_light_cavalry" : "protectorate:numeriil"
+    "num_mil_spearmen" : "protectorate:numeriil"
+    "num_sol_crossbowmen" : "protectorate:numeriil"
+    "num_sol_halberdiers" : "protectorate:numeriil"
+    "tw_yrch_stomper_plate_cavalry" : "protectorate:numeriil"
+    "tw_yrch_stompers" : "protectorate:numeriil"
+    "tw_republican_guard" : "protectorate:numeriil"
+    "tw_republican_guard_archers" : "protectorate:numeriil"
+    "tw_republican_guard_lancers" : "protectorate:numeriil"
+    "tw_republican_guard_pikemen" : "protectorate:numeriil"
+    "tw_cascadian_legion_archers" : "protectorate:sudmerigo"
+    "tw_cascadian_legion_cavalry" : "protectorate:sudmerigo"
+    "tw_cascadian_legion_phalanx" : "protectorate:sudmerigo"
+    "tw_cascadian_legion_swordsmen" : "protectorate:sudmerigo"
+    "sud_elf_archers" : "protectorate:sudmerigo"
+    "sud_elf_spearmen" : "protectorate:sudmerigo"
+    "tw_ondonti_remnant_crossbowmen" : "protectorate:sudmerigo"
+    "tw_ondonti_remnant_guards" : "protectorate:sudmerigo"
+    "tw_ondonti_remnant_infantry" : "protectorate:sudmerigo"
+    "tw_ondonti_knights" : "protectorate:sudmerigo"
+    "tw_orc_ref_berserkers" : "protectorate:sudmerigo"
+    "sud_orc_cavalry" : "protectorate:sudmerigo"
+    "Uhlan Spearmen" : "british"
+    "Uhlan Crossbowmen" : "british"
+    "Cuirassier Greatswords" : "british"
+    "Cuirassier Handgunners" : "british"
   }
   gate = {
     "Almohadi Archers" : [["ESC_ANGMAR"]]
@@ -2825,10 +2334,7 @@ return {
     "Aragonese Heavy Swords" : [["ESC_ANGMAR"]]
     "Aragonese Medium Swords" : [["ESC_ANGMAR"]]
     "Aragonese Noble Court" : [["ESC_ANGMAR"]]
-    "Arnor Knights" : [["ESC_ANGMAR"]]
     "Athala Rangers" : [["ESC_ANGMAR"]]
-    "Axeguard of Erebor" : [["ESC_ANGMAR"]]
-    "BR Dunedain" : [["ESC_ANGMAR"]]
     "Balins Guard" : [["ESC_ANGMAR"]]
     "Bulgarian Archers" : [["ESC_ANGMAR"]]
     "Bulgarian Heavy Archers" : [["ESC_ANGMAR"]]
@@ -2849,13 +2355,10 @@ return {
     "Castilian Noble Court" : [["ESC_ANGMAR"]]
     "Cilician Archers" : [["ESC_ANGMAR"]]
     "Cilician Medium Horse" : [["ESC_ANGMAR"]]
-    "Citadel Guard Archers" : [["ESC_ANGMAR"]]
-    "Dalesmen" : [["ESC_ANGMAR"]]
     "Danish Archers" : [["ESC_ANGMAR"]]
     "Danish Heavy Spears" : [["ESC_ANGMAR"]]
     "Danish Heavy Swords" : [["ESC_ANGMAR"]]
     "Danish Noble Court" : [["ESC_ANGMAR"]]
-    "Dismounted Earls" : [["ESC_ANGMAR"]]
     "Dunedain Heavy Archers" : [["ESC_ANGMAR"]]
     "Dunedain Heavy Cavalry B" : [["ESC_DOMINION"]]
     "Dunedain Heavy Infantry B" : [["ESC_ANGMAR"]]
@@ -2865,8 +2368,6 @@ return {
     "Dwarven Throwing Guard Mix" : [["ESC_ANGMAR"]]
     "Earls" : [["ESC_ANGMAR"]]
     "Eldar Cavalry" : [["ESC_ANGMAR"]]
-    "Elf Archer3" : [["ESC_ANGMAR"]]
-    "Elf Nobel" : [["ESC_ANGMAR"]]
     "Elven Heavy Archers" : [["ESC_LEVIES"]]
     "Elven Heavy Infantry A" : [["ESC_LEVIES"]]
     "Elven Heavy Infantry B" : [["ESC_ANGMAR"]]
@@ -2877,8 +2378,6 @@ return {
     "English Heavy Swords" : [["ESC_ANGMAR"]]
     "English Medium Horse" : [["ESC_ANGMAR"]]
     "English Medium Swords" : [["ESC_ANGMAR"]]
-    "Fountain Guard" : [["ESC_ANGMAR"]]
-    "Dismounted Bodyguards" : [["ESC_ANGMAR"]]
     "French Heavy Horse" : [["ESC_ANGMAR"]]
     "French Heavy Spears" : [["ESC_ANGMAR"]]
     "French Heavy Swords" : [["ESC_ANGMAR"]]
@@ -2894,9 +2393,6 @@ return {
     "Georgian Medium Horse" : [["ESC_ANGMAR"]]
     "Georgian Medium Swords" : [["ESC_ANGMAR"]]
     "Greenway Guards" : [["ESC_ANGMAR"]]
-    "Haven Guard" : [["ESC_ANGMAR"]]
-    "Homeguard Cavalry" : [["ESC_DOMINION"]]
-    "Homeguard Warriors" : [["ESC_ANGMAR"]]
     "Horseguards" : [["ESC_DOMINION"]]
     "Hungarian Archers" : [["ESC_ANGMAR"]]
     "Hungarian Heavy Crossbows" : [["ESC_ANGMAR"]]
@@ -2911,7 +2407,6 @@ return {
     "Imperial Heavy Swords" : [["ESC_ANGMAR"]]
     "Imperial Medium Swords" : [["ESC_ANGMAR"]]
     "Imperial Noble Court" : [["ESC_ANGMAR"]]
-    "Iron Fist Hammers" : [["ESC_ANGMAR"]]
     "Khazad-dum Guardians" : [["ESC_ANGMAR"]]
     "Khwarazmian Heavy Horse" : [["ESC_ANGMAR"]]
     "Khwarazmian Heavy Swords" : [["ESC_ANGMAR"]]
@@ -2930,8 +2425,6 @@ return {
     "Kipchak Heavy Swords" : [["ESC_ANGMAR"]]
     "Kipchak Medium Horse" : [["ESC_ANGMAR"]]
     "Kipchak Medium Swords" : [["ESC_ANGMAR"]]
-    "Knights Minas Tirith" : [["ESC_ANGMAR"]]
-    "Knights of the Silver Swan" : [["ESC_ANGMAR"]]
     "Lithuanian Archers" : [["ESC_ANGMAR"]]
     "Lithuanian Heavy Crossbows" : [["ESC_ANGMAR"]]
     "Lithuanian Heavy Horse" : [["ESC_ANGMAR"]]
@@ -2939,8 +2432,6 @@ return {
     "Lithuanian Heavy Swords" : [["ESC_ANGMAR"]]
     "Lithuanian Medium Horse" : [["ESC_ANGMAR"]]
     "Lithuanian Medium Swords" : [["ESC_ANGMAR"]]
-    "Lossarnach Axeguards" : [["ESC_ANGMAR"]]
-    "Merchant Militia" : [["ESC_ANGMAR"]]
     "Milanese Crossbows" : [["ESC_LEVIES"]]
     "Milanese Heavy Horse" : [["ESC_ANGMAR"]]
     "Milanese Heavy Spears" : [["ESC_ANGMAR"]]
@@ -2968,7 +2459,6 @@ return {
     "Portuguese Heavy Horse" : [["ESC_ANGMAR"]]
     "Portuguese Heavy Swords" : [["ESC_ANGMAR"]]
     "Portuguese Medium Swords" : [["ESC_ANGMAR"]]
-    "Privateer Cavalry" : [["ESC_ANGMAR"]]
     "Pskovian Crossbows" : [["ESC_LEVIES"]]
     "Pskovian Heavy Archers" : [["ESC_ANGMAR"]]
     "Pskovian Heavy Horse" : [["ESC_ANGMAR"]]
@@ -2976,7 +2466,6 @@ return {
     "Pskovian Heavy Swords" : [["ESC_ANGMAR"]]
     "Pskovian Medium Horse" : [["ESC_ANGMAR"]]
     "Pskovian Medium Swords" : [["ESC_ANGMAR"]]
-    "Regent Bowguard" : [["ESC_LEVIES"]]
     "Rhovanion" : [["ESC_ANGMAR"]]
     "Scottish Archers" : [["ESC_ANGMAR"]]
     "Scottish Heavy Horse" : [["ESC_ANGMAR"]]
@@ -2996,7 +2485,6 @@ return {
     "Sicilian Heavy Swords" : [["ESC_ANGMAR"]]
     "Sicilian Medium Swords" : [["ESC_ANGMAR"]]
     "Sicilian Noble Court" : [["ESC_ANGMAR"]]
-    "Silvan Heavy Swordsmen" : [["ESC_ANGMAR"]]
     "Special Axemen" : [["ESC_ANGMAR"]]
     "Toulousian Archers" : [["ESC_ANGMAR"]]
     "Toulousian Heavy Archers" : [["ESC_ANGMAR"]]
@@ -3026,23 +2514,15 @@ return {
     "Volga Bulgar Heavy Swords" : [["ESC_ANGMAR"]]
     "Volga Bulgar Medium Horse" : [["ESC_ANGMAR"]]
     "Volga Bulgar Medium Swords" : [["ESC_ANGMAR"]]
-    "Winged Swordsmen" : [["ESC_ANGMAR"]]
     "Woodland Hunters" : [["ESC_ANGMAR"]]
-    "aum Arnor Dismounted Knights" : [["ESC_ANGMAR"]]
-    "aum Arnor Heavy Archers" : [["ESC_ANGMAR"]]
     "aum Eldar Shieldsword" : [["ESC_ANGMAR"]]
     "aum Rohan Dismounted Royal Horsearcher" : [["ESC_ANGMAR"]]
-    "aum Rohan Mounted Axemen" : [["ESC_ANGMAR"]]
     "aum Rohan Royal Horsearcher" : [["ESC_DOMINION"]]
     "me_berio_i_ngelaidh" : [["ESC_ANGMAR"]]
-    "me_dubhshith_elders" : [["ESC_ANGMAR"]]
-    "me_dunedain_axemen" : [["ESC_ANGMAR"]]
-    "me_elvellyn_marksmen" : [["ESC_ANGMAR"]]
     "me_elven_bow_stagriders" : [["ESC_ANGMAR"]]
     "me_enedwaith_cavalry" : [["ESC_ANGMAR"]]
     "me_enedwaith_guardsmen" : [["ESC_ANGMAR"]]
     "me_enedwaith_marksmen" : [["ESC_ANGMAR"]]
-    "me_framsguard" : [["ESC_ANGMAR"]]
     "me_framsguard_dismounted_axemen" : [["ESC_ANGMAR"]]
     "me_galadhrim_cavalry" : [["ESC_ANGMAR"]]
     "me_galadhrim_pikes" : [["ESC_ANGMAR"]]
@@ -3050,14 +2530,53 @@ return {
     "me_guard_of_the_caves" : [["ESC_ANGMAR"]]
     "me_hearthguard" : [["ESC_ANGMAR"]]
     "me_heavy_spear_stagriders" : [["ESC_ANGMAR"]]
-    "me_helm_s_hammers" : [["ESC_ANGMAR"]]
-    "me_lamedon_champions" : [["ESC_ANGMAR"]]
-    "me_moriquendi_gladelords" : [["ESC_ANGMAR"]]
     "me_moriquendi_glademasters" : [["ESC_ANGMAR"]]
-    "me_royal_guard" : [["ESC_ANGMAR"]]
-    "rohirrim" : [["ESC_DOMINION"]]
+    "Barding Hird" : [["ESC_ANGMAR"]]
+    "Dale Swordmasters" : [["ESC_ANGMAR"]]
+    "Dismounted Royal Guard" : [["ESC_ANGMAR"]]
+    "Elven Smiths" : [["ESC_ANGMAR"]]
+    "Greenway Sentries" : [["ESC_ANGMAR"]]
+    "Iron Guard" : [["ESC_ANGMAR"]]
+    "Noble Swordsmen" : [["ESC_ANGMAR"]]
+    "Royal Guard" : [["ESC_ANGMAR"]]
+    "Vintner-Court Knights" : [["ESC_ANGMAR"]]
+    "Vintner-Court Paladins" : [["ESC_ANGMAR"]]
+    "eorlingas" : [["ESC_ANGMAR"]]
+    "me_eotheod_cavalry" : [["ESC_ANGMAR"]]
+    "me_galadhrim_swordsmen" : [["ESC_ANGMAR"]]
+    "me_gate_keepers" : [["ESC_LEVIES"]]
+    "me_merchant_infantry" : [["ESC_ANGMAR"]]
+    "me_moriquendi_sentinels" : [["ESC_ANGMAR"]]
+    "me_moriquendi_stalkers" : [["ESC_DOMINION"]]
+    "me_noldorin_archers" : [["ESC_ANGMAR"]]
+    "me_watchmen_swordguard" : [["ESC_ANGMAR"]]
+    "rohan rider" : [["ESC_ANGMAR"]]
+    "Dragonslayers" : [["ESC_ANGMAR"]]
+    "Gabilgathol Guard" : [["ESC_ANGMAR"]]
+    "Longbeard Phalanx" : [["ESC_ANGMAR"]]
+    "me_buzradum_ziraknazg" : [["ESC_ANGMAR"]]
+    "me_eregion_warriors" : [["ESC_ANGMAR"]]
+    "me_falas_lords" : [["ESC_ANGMAR"]]
+    "me_heavy_falathrim_archers" : [["ESC_ANGMAR"]]
+    "me_heavy_falathrim_spears" : [["ESC_ANGMAR"]]
+    "me_lindon_chariot" : [["ESC_ANGMAR"]]
+    "tw_ondonti_knights" : [["ESC_ANGMAR"]]
+    "tw_ondonti_remnant_crossbowmen" : [["ESC_ANGMAR"]]
+    "tw_ondonti_remnant_guards" : [["ESC_ANGMAR"]]
+    "tw_ondonti_remnant_infantry" : [["ESC_ANGMAR"]]
+    "tw_republican_guard" : [["ESC_ANGMAR"]]
+    "tw_republican_guard_archers" : [["ESC_ANGMAR"]]
+    "tw_republican_guard_lancers" : [["ESC_ANGMAR"]]
+    "tw_republican_guard_pikemen" : [["ESC_ANGMAR"]]
   }
   tier = {
+    "ene_ref_swordsmen" : "prof"
+    "ene_ref_halberdiers" : "prof"
+    "ene_ref_archers" : "prof"
+    "ene_ref_crossbowmen" : "prof"
+    "ene_ref_lancers" : "elite"
+    "ene_ref_mounted_arquebusiers" : "elite"
+    "gun_amroth_rifle" : "prof"
     "Polish Swordsmen of Empire" : "militia"
     "Polish Halberdmen" : "militia"
     "Polish Empire archers" : "militia"
@@ -3539,367 +3058,210 @@ return {
     "Volga Bulgar Heavy Spears" : "elite"
     "Volga Bulgar Heavy Horse" : "elite"
     "Volga Bulgar Heavy Lancers" : "elite"
-    "Lossarnach Axeguards" : "elite"
-    "Axemen of Lossarnach" : "elite"
-    "Blackroot Archers" : "militia"
-    "Kingsguard" : "prof"
-    "Citadel Guard Archers" : "prof"
-    "Fountain Guard" : "elite"
-    "Dismounted Bodyguards" : "royal"
-    "Gondor Archers" : "prof"
-    "Gondor Arquebusiers" : "militia"
-    "gun_gondor_cannon" : "prof"
-    "Gondor Cavalry" : "prof"
-    "Gondor Scouts" : "militia"
-    "Gondor Infantry" : "militia"
-    "gondor light swordsmen" : "militia"
-    "Gondor Mortar" : "prof"
-    "Gondor Pikemen" : "militia"
-    "gun_gondor_rifle" : "prof"
-    "Gondor Spearmen" : "militia"
-    "gondor guardsmen" : "prof"
-    "gondor yeomen archers" : "militia"
-    "Osgiliath Pikemen" : "elite"
-    "Ithilien Rangers" : "prof"
-    "Knights Minas Tirith" : "elite"
-    "gun_lamedon_arq" : "militia"
-    "gun_lamedon_cannon" : "prof"
-    "me_lamedon_champions" : "elite"
-    "me_lamedon_clansmen" : "militia"
-    "Pelargir Archers" : "prof"
-    "gun_lebennin_arq" : "militia"
-    "gun_lebennin_cannon" : "prof"
-    "me_lebennin_marines" : "militia"
-    "gun_lebennin_rifle" : "prof"
-    "Pelspears" : "prof"
-    "Lebennin Guardsmen" : "militia"
-    "Pelswords" : "prof"
-    "me_lossarnach_household_guard" : "elite"
-    "Lossarnach Nobles" : "elite"
-    "Master Rangers" : "prof"
-    "Minas Ithil Guardians" : "elite"
     "me_numenorean_marksmen" : "militia"
-    "me_osgiliath_veterans" : "prof"
-    "Marines" : "elite"
     "me_pharazim_swordmasters" : "elite"
-    "me_pinnath_gelin_cavalry" : "elite"
-    "me_pinnath_gelin_footmen" : "militia"
-    "pinnath spearmen" : "prof"
-    "Riders of Lossarnach" : "prof"
-    "Dol Amroth Knights" : "militia"
-    "me_riders_of_the_green_hills" : "prof"
-    "me_territorial_cavalry" : "militia"
-    "Winged Swordsmen" : "prof"
-    "Amrothian Archers" : "militia"
-    "Coastal Wardens" : "militia"
-    "Dol Amroth Arquebusiers" : "militia"
-    "gun_amroth_cannon" : "prof"
-    "Amrothian Guardsmen" : "militia"
-    "Sea-ward Footmen" : "prof"
-    "dol amroth men at arms" : "prof"
-    "Dol Amroth Dismounted Squires" : "prof"
-    "Dol Amroth Mortar" : "prof"
-    "Amrothian Pikemen" : "prof"
-    "gun_dol_amroth_rifle" : "prof"
-    "Amrothian Squires" : "prof"
-    "Haven Guard" : "elite"
-    "Knights of the Silver Swan" : "elite"
-    "Tirith Aear Knights" : "prof"
-    "Nimrodel Mariners" : "militia"
-    "Sea-ward Lancers" : "prof"
-    "Sea-ward Spearmen" : "prof"
-    "Talon Knights" : "elite"
-    "Tirith Aear Wardens" : "elite"
-    "Dismounted Royal Guard" : "elite"
-    "aum Rohan Dismounted Royal Horsearcher" : "prof"
-    "warriors" : "militia"
-    "archers" : "militia"
-    "Rohan Axemen" : "militia"
+    "Dismounted Royal Guard" : "royal"
+    "aum Rohan Dismounted Royal Horsearcher" : "royal"
+    "warriors" : "elite"
+    "archers" : "prof"
     "militia" : "militia"
-    "Dismounted Eored Lancers" : "elite"
     "me_guard_of_the_caves" : "elite"
-    "me_guard_of_the_golden_hall" : "prof"
-    "rohirrim archers" : "prof"
-    "me_royal_guard" : "elite"
+    "me_guard_of_the_golden_hall" : "elite"
     "me_peasant_militia" : "militia"
     "me_peasant_militia_archers" : "militia"
     "Special Axemen" : "prof"
-    "me_riddermark_cavalry" : "militia"
-    "rohirrim" : "elite"
-    "aum Rohan Mounted Axemen" : "prof"
-    "Rohan Bandolet Infantry" : "militia"
+    "Rohan Bandolet Infantry" : "prof"
     "gun_rohan_cannon" : "prof"
     "rohan rider" : "prof"
-    "me_rohirrim_archers" : "militia"
-    "Rohirrim Ribault" : "prof"
-    "Royal Guard" : "elite"
-    "aum Rohan Royal Horsearcher" : "prof"
+    "Royal Guard" : "royal"
+    "aum Rohan Royal Horsearcher" : "royal"
     "rohan scouts" : "militia"
     "me_the_red_shields_of_erkenbrand" : "elite"
-    "eorlingas" : "prof"
-    "Rohan Horsearchers" : "elite"
-    "me_eored_swordsmen" : "militia"
-    "me_dunedain_armsmen" : "militia"
-    "Arnor Arquebusiers" : "militia"
-    "me_dunedain_axemen" : "prof"
-    "me_dunedain_blademasters" : "prof"
-    "me_annuminas_gateguards" : "prof"
-    "aum Arnor Heavy MAA" : "prof"
-    "Arnor Knights" : "elite"
-    "Dismounted Arnor MAA" : "militia"
-    "Arnor Militia" : "militia"
-    "Arnor Pikemen" : "militia"
-    "me_arthedain_royal_guard" : "elite"
-    "me_dunedain_scouts" : "prof"
-    "Arnor Sergeants" : "prof"
-    "aum Arnor MAA Spear" : "prof"
-    "me_dunedain_steelbowmen" : "militia"
-    "me_dunedain_volunteers" : "militia"
-    "Arnorian Archers" : "militia"
-    "Arnorian Heavy Archers" : "militia"
-    "Arnorian Mortar" : "prof"
-    "gun_arthedain_cannon" : "prof"
-    "gun_arthedain_rifle" : "prof"
-    "aum Arnor Dismounted Knights" : "elite"
-    "aum Arnor Dismounted Knights me" : "elite"
-    "Dismounted Dunedain Knights" : "prof"
-    "aum Arnor Heavy Archers" : "prof"
-    "Dunedain Knights2" : "elite"
-    "me_sons_of_numenor" : "prof"
-    "me_sworn_defenders" : "militia"
-    "me_sworn_spearmen" : "militia"
-    "Bree Archer Militia" : "militia"
+    "eorlingas" : "elite"
+    "Rohan Horsearchers" : "prof"
     "Breeland Militia" : "militia"
-    "gun_cardolan_arq" : "militia"
-    "gun_cardolan_cannon" : "prof"
-    "me_cardolan_men_at_arms" : "prof"
-    "me_cardolan_sharpshooters" : "prof"
-    "me_tharbad_tollkeepers" : "elite"
-    "Eriador Bandolet Infantry" : "militia"
+    "Eriador Bandolet Infantry" : "prof"
     "gun_eriador_cannon" : "prof"
-    "Woodland Hunters" : "prof"
-    "me_breeland_militia" : "militia"
-    "Eriador Ribault" : "prof"
-    "BR Dunedain" : "elite"
-    "Arnor Militia me" : "militia"
-    "me_farmhand_pikemen" : "militia"
-    "me_gate_keepers" : "prof"
-    "Greenway Sentries" : "elite"
-    "Greenway Guards" : "elite"
+    "Woodland Hunters" : "militia"
+    "me_gate_keepers" : "elite"
+    "Greenway Sentries" : "prof"
+    "Greenway Guards" : "prof"
     "Lumbermen" : "militia"
     "me_merchant_infantry" : "elite"
-    "Merchant Militia" : "prof"
-    "Merchants" : "prof"
     "Mounted Dunedain" : "elite"
-    "me_ruffians" : "militia"
-    "me_helm_s_hammers" : "elite"
-    "me_tharbad_warhammer" : "elite"
-    "me_watchmen_axeguard" : "prof"
-    "me_watchmen_bowguard" : "militia"
+    "me_helm_s_hammers" : "royal"
+    "me_watchmen_bowguard" : "prof"
     "me_watchmen_swordguard" : "prof"
     "gun_dale_cannon" : "prof"
-    "Dismounted Earls" : "elite"
     "Earls" : "elite"
-    "Barding Hird" : "elite"
+    "Barding Hird" : "royal"
     "Horseguards" : "prof"
     "me_hearthguard" : "elite"
-    "Bardian Archers2" : "elite"
     "Rhovanion" : "elite"
-    "Dale Cavalry" : "militia"
-    "Dale Longbowmen" : "militia"
-    "me_northmen_militia" : "militia"
     "Rivermen" : "militia"
     "Watchmen" : "militia"
     "Dale Woodsmen" : "militia"
     "Dale Yeomen" : "militia"
     "Dale Bandolet Infantry" : "prof"
-    "Dalesmen" : "prof"
     "me_dalian_billmen" : "prof"
-    "me_lake_town_pikemen" : "prof"
     "Athala Rangers" : "prof"
     "Dale Swordmasters" : "prof"
-    "Dale Ribault" : "prof"
-    "Axeguard of Erebor" : "prof"
-    "me_blacklock_engineers" : "prof"
     "Erebor Mortar" : "prof"
     "me_iron_crossbowmen" : "prof"
-    "Iron Fist Hammers" : "elite"
     "Iron Guard" : "elite"
-    "me_iron_pikemen" : "militia"
-    "Kings Axes" : "militia"
-    "Kings Shields" : "militia"
+    "me_iron_pikemen" : "prof"
+    "Kings Axes" : "elite"
+    "Kings Shields" : "royal"
     "Axemen of Erebor" : "royal"
-    "me_king_s_mounted_hammerguard" : "militia"
-    "me_king_s_war_goat_spearguard" : "militia"
-    "Kings Warriors" : "prof"
-    "me_legionaries_of_erebor" : "elite"
-    "Erebor Axethrowers" : "militia"
-    "Erebor Infantry" : "militia"
-    "Clan Warriors" : "prof"
+    "me_king_s_war_goat_spearguard" : "prof"
+    "Kings Warriors" : "elite"
+    "Erebor Infantry" : "prof"
     "Dwarven Halberdmen" : "militia"
-    "Sons of the Fallen" : "elite"
-    "Stiffbeard Archers" : "militia"
-    "Stonefoot Spearmen" : "militia"
     "Balins Guard" : "elite"
-    "me_dragonslayers" : "elite"
     "First Legion" : "prof"
-    "Hammers of Gundabad" : "elite"
-    "Hithaeglir Beast Hunters" : "militia"
+    "Hithaeglir Beast Hunters" : "prof"
     "Khazad Sentries" : "militia"
-    "Khazad Volunteers" : "militia"
-    "me_khazad_war_goat_spearguard" : "militia"
+    "me_khazad_war_goat_spearguard" : "elite"
     "Khazad-dum Mortar" : "prof"
-    "Khazad-dum Guardians" : "prof"
-    "Khazad-dum Reclaimers" : "prof"
-    "me_legion_crossbows" : "militia"
+    "Khazad-dum Guardians" : "royal"
+    "me_legion_crossbows" : "elite"
     "Legion Deeping Guard" : "prof"
-    "Legion Hammerguard" : "prof"
-    "Legion Shieldguard" : "prof"
-    "gun_dorwinion_arq" : "militia"
+    "Legion Shieldguard" : "elite"
     "gun_dorwinion_cannon" : "prof"
     "me_lumbermen" : "militia"
-    "me_nandor_gladeguard" : "militia"
-    "me_moriquendi_gladelords" : "elite"
     "me_moriquendi_glademasters" : "elite"
-    "me_nandor_glade_riders" : "elite"
-    "me_elvellyn_hammerguard" : "elite"
-    "me_elvellyn_infantry" : "militia"
-    "me_elvellyn_marksmen" : "prof"
-    "me_moriquendi_protectors" : "prof"
     "Moriquendi Sentinels" : "elite"
-    "me_moriquendi_sentinels" : "prof"
+    "me_moriquendi_sentinels" : "elite"
     "Avari Shadows" : "prof"
     "Avari Spearmen" : "prof"
     "me_moriquendi_stalkers" : "elite"
     "Avari Warriors" : "elite"
-    "Thorn Bladesmen" : "militia"
-    "Thorn Crossbowmen" : "militia"
-    "Thorn Guard" : "militia"
-    "Thorn Patrolers" : "militia"
-    "Privateer Cavalry" : "prof"
-    "Thorn Riders" : "militia"
-    "Thorn Riflemen" : "prof"
-    "Thorn Rocket Launcher" : "prof"
-    "Thorn Serpentine" : "prof"
+    "Thorn Bladesmen" : "prof"
+    "Thorn Crossbowmen" : "prof"
+    "Thorn Patrolers" : "prof"
+    "Thorn Riders" : "prof"
+    "Thorn Riflemen" : "elite"
     "Vineyard Bowmen" : "militia"
-    "Dorwinion Infantry" : "militia"
-    "Vineyard Levies" : "militia"
-    "Regent Axeguard" : "prof"
-    "Regent Bowguard" : "prof"
-    "Vintner-Court Knights" : "elite"
+    "Regent Axeguard" : "elite"
+    "Vintner-Court Knights" : "royal"
     "Vintner-Court Paladins" : "elite"
     "Regent Spearguard" : "prof"
-    "me_dubhshith_elders" : "prof"
     "me_dubhshith_foresters" : "militia"
     "me_enedwaith_cavalry" : "elite"
     "me_enedwaith_guardsmen" : "elite"
-    "me_enedwaith_marksmen" : "prof"
+    "me_enedwaith_marksmen" : "elite"
     "me_faolan_borderguard" : "militia"
-    "me_faolan_warriors" : "militia"
-    "me_fylani_herders" : "prof"
-    "me_fylani_war_wagons" : "elite"
-    "me_keefei_huntsmen" : "militia"
-    "me_liadan_billmen" : "prof"
-    "Isenmach Axemen" : "prof"
+    "me_fylani_herders" : "militia"
+    "me_fylani_war_wagons" : "prof"
     "me_liadan_spearmen" : "prof"
-    "Tribal Pikemen" : "prof"
-    "me_mochaini_ambaxtoi" : "prof"
     "Noble Swordsmen" : "prof"
     "me_mochaini_touta" : "militia"
-    "me_mordag_fishermen" : "militia"
-    "me_mordag_skirmishers" : "militia"
-    "me_tir_croicoill_cosantoiri" : "prof"
-    "me_amanyar_pikes" : "militia"
-    "me_amanyar_riders" : "militia"
-    "Elf Archer3" : "prof"
-    "me_noldorin_archers" : "prof"
-    "rivendell spearmen" : "prof"
+    "me_mordag_skirmishers" : "prof"
+    "me_amanyar_riders" : "prof"
+    "me_noldorin_archers" : "elite"
+    "rivendell spearmen" : "elite"
     "Eldar Cavalry" : "elite"
     "Eldar Riflemen" : "prof"
-    "Eldar Serpentine" : "prof"
     "aum Eldar Shieldsword" : "elite"
     "Elf Spear" : "prof"
-    "me_noldorin_veterans" : "elite"
-    "me_elderinwe_tirno" : "prof"
-    "gun_imladris_arq" : "militia"
     "gun_imladris_cannon" : "prof"
-    "Imladris Riders" : "militia"
-    "Elf Archer2" : "militia"
-    "High Sword" : "militia"
-    "me_mounted_quendi" : "militia"
-    "Elf Nobel" : "prof"
-    "Homeguard Cavalry" : "elite"
-    "Homeguard Warriors" : "elite"
-    "Elven Smiths" : "elite"
+    "Imladris Riders" : "prof"
+    "Elf Archer2" : "prof"
+    "Elven Smiths" : "royal"
     "gun_lorien_cannon" : "prof"
-    "me_berio_i_ngelaidh" : "prof"
-    "Silvan Heavy Swordsmen" : "elite"
-    "me_galadhrim_guards" : "elite"
+    "me_berio_i_ngelaidh" : "royal"
     "me_galadhrim_cavalry" : "elite"
     "me_hitherbin" : "prof"
-    "me_gurveleg" : "prof"
-    "me_galadhrim_pikes" : "elite"
-    "gun_lorien_rifle" : "prof"
+    "me_galadhrim_pikes" : "royal"
+    "gun_lorien_rifle" : "royal"
     "me_galadhrim_swordsmen" : "elite"
-    "me_yavannas_chosen" : "militia"
+    "me_yavannas_chosen" : "prof"
     "Lorien Archer" : "militia"
-    "me_sentinels_of_cerin_amroth" : "militia"
-    "Lorien Infantry" : "militia"
+    "me_sentinels_of_cerin_amroth" : "prof"
     "me_lorien_sentries" : "militia"
     "Lorien Spear" : "militia"
-    "me_gurdhinen" : "militia"
-    "me_lorien_warders" : "militia"
-    "Lorien Bandolet Infantry" : "prof"
-    "me_galadhrim_horsearcher" : "prof"
+    "me_galadhrim_horsearcher" : "elite"
     "Lothlorien Ranger" : "prof"
-    "me_lorien_scouts" : "prof"
-    "Lorien Rocket Launcher" : "prof"
-    "Lorien Serpentine" : "prof"
     "me_elder_council" : "prof"
-    "Galadhrim Heavy Archers" : "prof"
-    "Galadhrim Heavy Spearmen" : "prof"
-    "Galadhrim Heavy Swordsmen" : "elite"
-    "Silvan Horsearchers" : "militia"
-    "Erynnor Riflemen" : "prof"
-    "me_hin_e_daur" : "prof"
+    "Galadhrim Heavy Archers" : "royal"
+    "Galadhrim Heavy Spearmen" : "elite"
+    "Galadhrim Heavy Swordsmen" : "royal"
+    "Erynnor Riflemen" : "elite"
     "me_elven_bow_stagriders" : "prof"
-    "Silvan Axemen" : "elite"
-    "me_elvenkings_axeguard" : "elite"
     "me_heavy_spear_stagriders" : "elite"
     "me_elvenking_s_zweiguard" : "elite"
-    "Mirkwood Forest Wardens" : "prof"
     "Silvan Archer" : "militia"
-    "Elf Archer" : "militia"
-    "Mirkwood Stalkers" : "militia"
-    "Mirkwood Nobles" : "prof"
-    "Mirkwood Rangers" : "militia"
+    "Mirkwood Stalkers" : "prof"
+    "Mirkwood Nobles" : "elite"
+    "Mirkwood Rangers" : "prof"
     "Silvan Spear" : "militia"
     "Silvan Sword" : "militia"
-    "gun_woodland_arq" : "prof"
     "gun_woodland_cannon" : "prof"
-    "Woodland Serpentine" : "prof"
     "gun_anduin_arq" : "prof"
     "gun_anduin_cannon" : "prof"
-    "me_beekeepers" : "militia"
-    "me_beorning_defenders" : "militia"
     "me_beorning_spearmen" : "elite"
-    "me_beorning_axemen" : "militia"
-    "me_framsguard" : "elite"
     "me_framsguard_dismounted_axemen" : "elite"
-    "me_framsguard_dismounted_spearmen" : "elite"
     "me_greenwood_foresters" : "prof"
-    "me_vale_archers" : "militia"
-    "me_woodman_defenders" : "militia"
     "me_woodman_hunters" : "militia"
-    "me_woodman_trackers" : "militia"
-    "me_woodman_wardens" : "militia"
     "me_woodman_warriors" : "militia"
     "me_eotheod_archers" : "prof"
     "me_eotheod_cavalry" : "elite"
-    "me_eotheod_horsemen" : "prof"
+    "gun_lindon_cannon" : "prof"
+    "me_eregion_warriors" : "royal"
+    "me_falas_lords" : "elite"
+    "gun_lindon_rifle" : "elite"
+    "me_sindar_archers" : "prof"
+    "me_lindar_bowmen" : "militia"
+    "me_lindon_longspears" : "militia"
+    "me_sindar_spearmen" : "prof"
+    "me_lindar_guards" : "militia"
+    "me_sindar_axemen" : "prof"
+    "me_lindon_chariot" : "royal"
+    "me_heavy_falathrim_skirmishers" : "elite"
+    "me_heavy_falathrim_archers" : "elite"
+    "me_heavy_falathrim_spears" : "elite"
+    "Dragonslayers" : "royal"
+    "Firebeard Warriors" : "prof"
+    "me_buzradum_ziraknazg" : "elite"
+    "Gabilgathol Guard" : "elite"
+    "me_gabilgathol_pikemen" : "prof"
+    "Longbeard Crossbows" : "prof"
+    "Longbeard Phalanx" : "elite"
+    "Ered Luin Mortar" : "prof"
+    "Dwarven Travellers" : "militia"
+    "me_eredluin_boar_riders" : "elite"
+    "Ered Luin Militia" : "militia"
+    "num_mil_crossbowmen" : "militia"
+    "num_mil_light_cavalry" : "militia"
+    "num_mil_spearmen" : "militia"
+    "num_sol_crossbowmen" : "prof"
+    "num_sol_halberdiers" : "prof"
+    "tw_yrch_stomper_plate_cavalry" : "prof"
+    "tw_yrch_stompers" : "prof"
+    "tw_republican_guard" : "elite"
+    "tw_republican_guard_archers" : "elite"
+    "tw_republican_guard_lancers" : "elite"
+    "tw_republican_guard_pikemen" : "elite"
+    "tw_cascadian_legion_archers" : "militia"
+    "tw_cascadian_legion_cavalry" : "militia"
+    "tw_cascadian_legion_phalanx" : "militia"
+    "tw_cascadian_legion_swordsmen" : "militia"
+    "sud_elf_archers" : "prof"
+    "sud_elf_spearmen" : "prof"
+    "tw_ondonti_remnant_crossbowmen" : "elite"
+    "tw_ondonti_remnant_guards" : "elite"
+    "tw_ondonti_remnant_infantry" : "elite"
+    "tw_ondonti_knights" : "elite"
+    "tw_orc_ref_berserkers" : "prof"
+    "sud_orc_cavalry" : "prof"
+    "Uhlan Spearmen" : "prof"
+    "Uhlan Crossbowmen" : "prof"
+    "Cuirassier Greatswords" : "prof"
+    "Cuirassier Handgunners" : "prof"
   }
   minXp = {
     "prof" : 4
     "elite" : 7
+    "royal" : 7
   }
 }

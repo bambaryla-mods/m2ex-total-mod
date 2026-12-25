@@ -144,11 +144,11 @@ let WISH_TITLES = [
     @(n) $"{n} Asks One Thing"
 ]
 let WISH_LEAD = [
-    @(f, h, p, y) $"Among the papers of {f}, who {h} near {p} in {y} PDI, the chancery found a letter for the Crown."
-    @(f, h, p, y) $"{f} {h} near {p} in {y} PDI, and left a sealed letter for the Crown among his papers."
-    @(f, h, p, y) $"His aides brought it to court unopened: the last letter of {f}, who {h} near {p} in {y} PDI."
-    @(f, h, p, y) $"The Crown has a letter from beyond the grave: {f} {h} near {p} in {y} PDI, and had written this first."
-    @(f, h, p, y) $"Sewn into the lining of his coat was a letter from {f}, who {h} near {p} in {y} PDI."
+    @(f, h, p, y) $"Among the papers of {f}, who {h} near {p} in CF {y}, the chancery found a letter for the Crown."
+    @(f, h, p, y) $"{f} {h} near {p} in CF {y}, and left a sealed letter for the Crown among his papers."
+    @(f, h, p, y) $"His aides brought it to court unopened: the last letter of {f}, who {h} near {p} in CF {y}."
+    @(f, h, p, y) $"The Crown has a letter from beyond the grave: {f} {h} near {p} in CF {y}, and had written this first."
+    @(f, h, p, y) $"Sewn into the lining of his coat was a letter from {f}, who {h} near {p} in CF {y}."
 ]
 // an avenge wish: who killed him, by the court's band (court.band; the respectful get their own)
 let WISH_FOE = {
@@ -217,7 +217,7 @@ let KEPT_REWARD = [
     @(g, t) $"His estate pays {g} gold into the treasury, and every town keeps +1 order for {t} years."
     @(g, t) $"His estate sends {g} gold, and every town is the calmer for it: +1 order for {t} years."
     @(g, t) $"The realm is the prouder for it: {g} gold from his estate, and +1 order in every town for {t} years."
-    @(g, t) $"The towns drink his health, +1 order everywhere for {t} years, and his heirs send {g} gold with their thanks."
+    @(g, t) $"The towns drink to his memory, +1 order everywhere for {t} years, and his heirs send {g} gold with their thanks."
 ]
 let KEPT_CLOSE = [
     "His school remembers it, and will remember it at the next Sejm."
@@ -431,7 +431,7 @@ function letterSamples() {
     let out = []
     // [school, kind, target name, foe faction, full name, short name, death kind, place, years]
     let cases = [
-        ["Polonus", "avenge", "Lord Ar-Belzagar", "adunaim", "Hetman Stanisław Koniecpolski", "Koniecpolski", "battle", "Toruń", 20],
+        ["Polonus", "avenge", "Lord Ar-Belzagar", "adunaim", "Hetman Stanisław Koniecpolski", "Koniecpolski", "battle", "Olsztyn", 20],
         ["Romanus", "avenge", "Gorbag the Flayer", "yrch", "Legatus Marek Żółkiewski", "Żółkiewski", "battle", "the Ruins of Constantinople", 20],
         ["Britonus", "avenge", "Captain Aldamir", "gondor", "Colonel Jan Chodkiewicz", "Chodkiewicz", "battle", "Pavia", 20],
         ["Burgensis", "take", "the Ruins of Constantinople", "", "Stanisław Koniecpolski", "", "plague", "Varna", 15],
@@ -446,7 +446,7 @@ function letterSamples() {
         let clause = D.WISH_CLAUSE[c[1]](c[2])
         let opener = D.VOICE[c[0]].wish(clause)
         foreach (turn in [31, 205, 412]) {
-            let t = wishText({ full = c[4], short = c[5] != "" ? c[5] : c[4], how = deaths[c[6]], place = c[7], year = 2137 + turn,
+            let t = wishText({ full = c[4], short = c[5] != "" ? c[5] : c[4], how = deaths[c[6]], place = c[7], year = 5 + turn,
                 turns = c[8], opener, line = D.WISH_LINE[c[1]], foe = c[3] }, CO.seedOf($"wish:{k}", turn))
             out.append({ family = $"wish_{c[1]}", title = t.title, body = t.body })
         }

@@ -1,13 +1,13 @@
 # Screenshots for the guides
 
-38 of 39 taken. Save each as `site/shots/<name>.png` (PNG, cropped to the feature, at most 1600 px wide), then run `python site/build_site.py`. This file is rewritten by that build.
+39 of 40 taken. Save each as `site/shots/<name>.png` (PNG, cropped to the feature, at most 1600 px wide), then run `python site/build_site.py`. This file is rewritten by that build.
 
 | Done | File | Page | What to show | How to get it on screen |
 |---|---|---|---|---|
 | x | `army-strip.png` | features | The honours strip on the unit info card | Right-click the card of a unit with an honour |
 | x | `army-window.png` | features | The Army window: honours and volunteer terms | Click [Army] in the map panel's button stack |
 | x | `bodyguards.png` | features | The bodyguard window: lines by tier | Open a general's character scroll, click the bodyguard button |
-| x | `castle-build.png` | features | The Raise a castle bar above the unit rack | Select a Commonwealth army in the field |
+| x | `castle-build.png` | features | The Build menu: seven kinds of settlement and a name | Select a Commonwealth army in the field and press Build here... |
 | x | `castle-map.png` | features | A raised castle beside its town on the campaign map | Campaign map, next to a town with a raised castle |
 | x | `chronicle.png` | features | The Chronicle book | Click [Chronicle] in the map panel's button stack |
 | x | `dark-attrition.png` | features | The dark-land plaque above the unit rack | Select an army on dark-held land |
@@ -30,6 +30,7 @@
 | x | `sejm.png` | features | The Sejm window: the motion catalogue | Click [Sejm] in the map panel's button stack |
 | x | `start-moved.png` | features | A Random: World start: the Commonwealth begins in Punjab, holding Multan and Lahore | Pick Random: World, start the campaign |
 | x | `start-panel.png` | features | The start panel on the main menu | Main menu |
+| x | `train-armies.png` | features | Three armies planned in three mustering grounds | Army window > Train an army, with two or more mustering grounds |
 | x | `unit-names.png` | features | Regiment names on the unit cards | Select an army; hover a unit card |
 | x | `unit-upgrade.png` | features | The upgrade window: the unit, what it becomes, the price | Right-click a unit card, click Upgrade |
 | x | `unsworn.png` | features | Unsworn generals and the ones with a higher bodyguard tier open | Army window, [Unsworn & upgrades] |
