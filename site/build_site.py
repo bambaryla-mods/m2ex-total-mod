@@ -198,6 +198,31 @@ FEATURES = [
          where="The Chronicle button in the strategy map panel's button stack.",
          adapt="Wording and tuning are in chronicle_data.nut.",
          shots=[("chronicle", "Click [Chronicle] in the map panel's button stack", "The Chronicle book")]),
+    dict(id="election", title="The Election Sejm and the King's Oath", modules=["reigns", "kings_oath", "kings_oath_rules"],
+         what="When a king dies, the Sejm elects the next one over three turns. Every candidate brings an oath: to liberate a "
+              "region, start no war, yield no province or take five provinces from the dark. The provinces vote by lot, and you "
+              "can pay to back a man three times. A king who keeps his oath gets an army of twenty Oathkeeper units; a "
+              "broken oath counts against him when the Chronicle judges his reign.",
+         where="The Chronicle's Election Sejm tab while the Sejm sits; the oaths sworn so far are on its Oaths tab.",
+         adapt="The choice of oaths and their wording are plain functions in kings_oath_rules.nut, with no game access. A script "
+               "that declares a war in the player's own turn should call kings_oath.notOurs() first, or the king is blamed for it.",
+         shots=[("election-sejm", "Chronicle, the Election Sejm tab while a Sejm sits", "An Election Sejm: four candidates, their oaths and the votes so far")]),
+    dict(id="peoples", title="Names and candidates of the freed peoples", modules=["peoples", "cw_generals", "cw_name_pools"],
+         what="A general takes a name of the people in whose land you swear him in: a Romanus general sworn in at Prague may become "
+              "Tribune Petr Pavel. Up to two men from random freed peoples also stand at each Election Sejm, so the "
+              "next king may be a Czech, a Hungarian or a Frenchman. There are name sets for 25 peoples.",
+         where="Swear a general in from the bodyguard window; the candidates are on the Chronicle's Election Sejm tab.",
+         adapt="peoples.nut lists which people lives in which region. The names are in burgher_name_pools.py; "
+               "add_burgher_names.py writes them into names.txt and descr_names.txt, because the game shows the raw key of a name "
+               "that is missing from either file.",
+         shots=[("czech-king", "Chronicle, the Reigns tab after a man of a freed people is crowned", "The Reigns page: a Czech king on the throne of the Commonwealth")]),
+    dict(id="free-world", title="The Free World", modules=["free_world", "world_parts"],
+         what="A map of the lands you have freed. A region is free once every one of its provinces is yours, and the page counts "
+              "them for each part of the world and lists what is nearest to freedom. The Chronicle records each freed region and "
+              "the king who freed it, and there is an ending for freeing the whole world.",
+         where="The Chronicle's Free World tab.",
+         adapt="world_parts.nut says which part of the world each region belongs to; gen_world_parts.py writes it.",
+         shots=[("free-world", "Chronicle, the Free World tab", "The Free World page at the start of a campaign")]),
     dict(id="legion", title="The King's Legion", modules=["legion_window", "legions"],
          what="At each crowning the king musters a legion from his realm's units; when the reign ends the men are "
               "settled back in the school's cities.",

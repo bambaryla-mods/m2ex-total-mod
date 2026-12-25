@@ -1,6 +1,6 @@
 # Screenshots for the guides
 
-42 of 43 taken. Save each as `site/shots/<name>.png` (PNG, cropped to the feature, at most 1600 px wide), then run `python site/build_site.py`. This file is rewritten by that build.
+45 of 46 taken. Save each as `site/shots/<name>.png` (PNG, cropped to the feature, at most 1600 px wide), then run `python site/build_site.py`. This file is rewritten by that build.
 
 | Done | File | Page | What to show | How to get it on screen |
 |---|---|---|---|---|
@@ -10,10 +10,13 @@
 | x | `castle-build.png` | features | The Build menu: seven kinds of settlement and a name | Select a Commonwealth army in the field and press Build here... |
 | x | `castle-map.png` | features | A raised castle beside its town on the campaign map | Campaign map, next to a town with a raised castle |
 | x | `chronicle.png` | features | The Chronicle book | Click [Chronicle] in the map panel's button stack |
+| x | `czech-king.png` | features | The Reigns page: a Czech king on the throne of the Commonwealth | Chronicle, the Reigns tab after a man of a freed people is crowned |
 | x | `dark-attrition.png` | features | The dark-land plaque above the unit rack | Select an army on dark-held land |
+| x | `election-sejm.png` | features | An Election Sejm: four candidates, their oaths and the votes so far | Chronicle, the Election Sejm tab while a Sejm sits |
 | x | `espionage.png` | features | The espionage window: every faction's money | Click [Espionage] in the map panel's button stack |
 | x | `events-panel.png` | features | The upcoming-events list above the date card | Click the date card on the campaign HUD |
 | x | `fort-recruit.png` | features | A fort's train disc opening the nearest town's recruitment | Select a fort, click the train disc |
+| x | `free-world.png` | features | The Free World page at the start of a campaign | Chronicle, the Free World tab |
 | x | `land-grant.png` | features | The land grant: veterans settled in a town for people, peace and local recruits | Select a unit in a town, click Settle beside Disband |
 | x | `legion.png` | features | The Legion muster window | Crown a new king (or use a dev hook) |
 | x | `letters.png` | features | A dynamic letter | End turns until a letter arrives, open it |
