@@ -144,11 +144,11 @@ return {
     { pool = "Northern_Germany_Numenor__Hannover_Province", idx = 64, unit = "Dunedain Heavy Archers", esc = "ESC_ANGMAR", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
     { pool = "Northern_Germany_Numenor__Hannover_Province", idx = 65, unit = "Dunedain Heavy Cavalry A", esc = "ESC_LEVIES", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
     { pool = "Northern_Germany_Numenor__Hannover_Province", idx = 66, unit = "Dunedain Heavy Cavalry B", esc = "ESC_DOMINION", max = 2, init = 0, r1 = 0.03, r2 = 0.1 }
-    { pool = "Northern_Germany_Numenor__Mainz_Province", idx = 62, unit = "Dunedain Heavy Infantry A", esc = "ESC_ANGMAR", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
-    { pool = "Northern_Germany_Numenor__Mainz_Province", idx = 63, unit = "Dunedain Heavy Infantry B", esc = "ESC_ANGMAR", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
-    { pool = "Northern_Germany_Numenor__Mainz_Province", idx = 64, unit = "Dunedain Heavy Archers", esc = "ESC_ANGMAR", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
-    { pool = "Northern_Germany_Numenor__Mainz_Province", idx = 65, unit = "Dunedain Heavy Cavalry A", esc = "ESC_LEVIES", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
-    { pool = "Northern_Germany_Numenor__Mainz_Province", idx = 66, unit = "Dunedain Heavy Cavalry B", esc = "ESC_DOMINION", max = 2, init = 0, r1 = 0.03, r2 = 0.1 }
+    { pool = "Northern_Germany_Numenor__Calais_Province", idx = 62, unit = "Dunedain Heavy Infantry A", esc = "ESC_ANGMAR", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
+    { pool = "Northern_Germany_Numenor__Calais_Province", idx = 63, unit = "Dunedain Heavy Infantry B", esc = "ESC_ANGMAR", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
+    { pool = "Northern_Germany_Numenor__Calais_Province", idx = 64, unit = "Dunedain Heavy Archers", esc = "ESC_ANGMAR", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
+    { pool = "Northern_Germany_Numenor__Calais_Province", idx = 65, unit = "Dunedain Heavy Cavalry A", esc = "ESC_LEVIES", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
+    { pool = "Northern_Germany_Numenor__Calais_Province", idx = 66, unit = "Dunedain Heavy Cavalry B", esc = "ESC_DOMINION", max = 2, init = 0, r1 = 0.03, r2 = 0.1 }
     { pool = "Northern_Germany_Numenor__Munster_Province", idx = 62, unit = "Dunedain Heavy Infantry A", esc = "ESC_ANGMAR", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
     { pool = "Northern_Germany_Numenor__Munster_Province", idx = 63, unit = "Dunedain Heavy Infantry B", esc = "ESC_ANGMAR", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
     { pool = "Northern_Germany_Numenor__Munster_Province", idx = 64, unit = "Dunedain Heavy Archers", esc = "ESC_ANGMAR", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
@@ -179,11 +179,11 @@ return {
     { pool = "Southern_Germany__Augsburg_Province", idx = 56, unit = "Dunedain Heavy Archers", esc = "ESC_ANGMAR", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
     { pool = "Southern_Germany__Augsburg_Province", idx = 57, unit = "Dunedain Heavy Cavalry A", esc = "ESC_LEVIES", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
     { pool = "Southern_Germany__Augsburg_Province", idx = 58, unit = "Dunedain Heavy Cavalry B", esc = "ESC_DOMINION", max = 2, init = 0, r1 = 0.03, r2 = 0.1 }
-    { pool = "Southern_Germany__Linz_Province", idx = 54, unit = "Dunedain Heavy Infantry A", esc = "ESC_ANGMAR", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
-    { pool = "Southern_Germany__Linz_Province", idx = 55, unit = "Dunedain Heavy Infantry B", esc = "ESC_ANGMAR", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
-    { pool = "Southern_Germany__Linz_Province", idx = 56, unit = "Dunedain Heavy Archers", esc = "ESC_ANGMAR", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
-    { pool = "Southern_Germany__Linz_Province", idx = 57, unit = "Dunedain Heavy Cavalry A", esc = "ESC_LEVIES", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
-    { pool = "Southern_Germany__Linz_Province", idx = 58, unit = "Dunedain Heavy Cavalry B", esc = "ESC_DOMINION", max = 2, init = 0, r1 = 0.03, r2 = 0.1 }
+    { pool = "Southern_Germany__Leszno_Province", idx = 54, unit = "Dunedain Heavy Infantry A", esc = "ESC_ANGMAR", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
+    { pool = "Southern_Germany__Leszno_Province", idx = 55, unit = "Dunedain Heavy Infantry B", esc = "ESC_ANGMAR", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
+    { pool = "Southern_Germany__Leszno_Province", idx = 56, unit = "Dunedain Heavy Archers", esc = "ESC_ANGMAR", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
+    { pool = "Southern_Germany__Leszno_Province", idx = 57, unit = "Dunedain Heavy Cavalry A", esc = "ESC_LEVIES", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
+    { pool = "Southern_Germany__Leszno_Province", idx = 58, unit = "Dunedain Heavy Cavalry B", esc = "ESC_DOMINION", max = 2, init = 0, r1 = 0.03, r2 = 0.1 }
     { pool = "Prussia_Northmen_EastEU__Mensk_Province", idx = 53, unit = "Northmen Heavy Infantry B", esc = "ESC_ANGMAR", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
     { pool = "Prussia_Northmen_EastEU__Mensk_Province", idx = 54, unit = "Northmen Light Cavalry", esc = "ESC_LEVIES", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
     { pool = "Prussia_Northmen_EastEU__Mensk_Province", idx = 55, unit = "Northmen Heavy Cavalry", esc = "ESC_LEVIES", max = 2, init = 1, r1 = 0.05, r2 = 0.15 }
@@ -1297,21 +1297,21 @@ return {
     { pool = "Northern_Germany_Numenor__Hamburg_Province", idx = 81, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Northern_Germany_Numenor__Hamburg_Province", idx = 82, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Northern_Germany_Numenor__Hamburg_Province", idx = 83, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 68, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 69, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 70, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 71, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 72, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 73, unit = "European Halberdiers", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 74, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 75, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 76, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 77, unit = "European Men-at-Arms", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 78, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 79, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 80, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 81, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 82, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 68, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 69, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Gniezno", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 70, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Gniezno", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 71, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 72, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 73, unit = "European Halberdiers", on = null, off = null, prot = "Gniezno", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 74, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 75, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 76, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Gniezno", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 77, unit = "European Men-at-Arms", on = null, off = null, prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 78, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 79, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Gniezno", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 80, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 81, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Gniezno", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Germany_Numenor__Wroclaw_Province", idx = 82, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Northern_Germany_Numenor__Hannover_Province", idx = 68, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Northern_Germany_Numenor__Hannover_Province", idx = 69, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Northern_Germany_Numenor__Hannover_Province", idx = 70, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
@@ -1334,17 +1334,17 @@ return {
     { pool = "Northern_Germany_Numenor__Hannover_Province", idx = 88, unit = "European Spearmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Northern_Germany_Numenor__Hannover_Province", idx = 89, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Northern_Germany_Numenor__Hannover_Province", idx = 90, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Germany_Numenor__Mainz_Province", idx = 68, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Frankfurt", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Germany_Numenor__Mainz_Province", idx = 69, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Frankfurt", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Germany_Numenor__Mainz_Province", idx = 70, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Frankfurt", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Germany_Numenor__Mainz_Province", idx = 71, unit = "European Crossbowmen", on = null, off = null, prot = "Frankfurt", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Germany_Numenor__Mainz_Province", idx = 72, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Frankfurt", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Germany_Numenor__Mainz_Province", idx = 73, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Frankfurt", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Germany_Numenor__Mainz_Province", idx = 74, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Frankfurt", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "Northern_Germany_Numenor__Mainz_Province", idx = 75, unit = "European Mounted Sergeants", on = null, off = null, prot = "Frankfurt", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Germany_Numenor__Mainz_Province", idx = 76, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Frankfurt", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Germany_Numenor__Mainz_Province", idx = 77, unit = "European Spearmen", on = null, off = null, prot = "Frankfurt", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Germany_Numenor__Mainz_Province", idx = 78, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Frankfurt", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Germany_Numenor__Calais_Province", idx = 68, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Germany_Numenor__Calais_Province", idx = 69, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Germany_Numenor__Calais_Province", idx = 70, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Germany_Numenor__Calais_Province", idx = 71, unit = "European Crossbowmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Germany_Numenor__Calais_Province", idx = 72, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Germany_Numenor__Calais_Province", idx = 73, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Germany_Numenor__Calais_Province", idx = 74, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "Northern_Germany_Numenor__Calais_Province", idx = 75, unit = "European Mounted Sergeants", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Germany_Numenor__Calais_Province", idx = 76, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Germany_Numenor__Calais_Province", idx = 77, unit = "European Spearmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Germany_Numenor__Calais_Province", idx = 78, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Northern_Germany_Numenor__Munster_Province", idx = 68, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Northern_Germany_Numenor__Munster_Province", idx = 69, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Northern_Germany_Numenor__Munster_Province", idx = 70, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
@@ -1360,53 +1360,53 @@ return {
     { pool = "Northern_Germany_Numenor__Munster_Province", idx = 81, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Northern_Germany_Numenor__Munster_Province", idx = 82, unit = "European Spearmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Northern_Germany_Numenor__Munster_Province", idx = 83, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Prague_Province", idx = 60, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Prague_Province", idx = 61, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Prague_Province", idx = 62, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Prague_Province", idx = 63, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Southern_Germany__Prague_Province", idx = 64, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Southern_Germany__Prague_Province", idx = 65, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Prague_Province", idx = 66, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Prague_Province", idx = 67, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Prague_Province", idx = 68, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Prague_Province", idx = 69, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Prague_Province", idx = 70, unit = "European Mounted Sergeants", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Prague_Province", idx = 71, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Prague_Province", idx = 72, unit = "European Spearmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Vienna_Province", idx = 60, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Vienna_Province", idx = 61, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Vienna_Province", idx = 62, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Vienna_Province", idx = 63, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Vienna_Province", idx = 64, unit = "European Crossbowmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Vienna_Province", idx = 65, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Southern_Germany__Vienna_Province", idx = 66, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Vienna_Province", idx = 67, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Vienna_Province", idx = 68, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "Southern_Germany__Vienna_Province", idx = 69, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Vienna_Province", idx = 70, unit = "European Mounted Sergeants", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Vienna_Province", idx = 71, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Vienna_Province", idx = 72, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Vienna_Province", idx = 73, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Vienna_Province", idx = 74, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Salzburg_Province", idx = 60, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Salzburg_Province", idx = 61, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Salzburg_Province", idx = 62, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Salzburg_Province", idx = 63, unit = "European Crossbowmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Salzburg_Province", idx = 64, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Southern_Germany__Salzburg_Province", idx = 65, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Southern_Germany__Salzburg_Province", idx = 66, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Salzburg_Province", idx = 67, unit = "European Halberdiers", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Salzburg_Province", idx = 68, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Salzburg_Province", idx = 69, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Salzburg_Province", idx = 70, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Salzburg_Province", idx = 71, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "Southern_Germany__Salzburg_Province", idx = 72, unit = "European Men-at-Arms", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Salzburg_Province", idx = 73, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Salzburg_Province", idx = 74, unit = "European Mounted Sergeants", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Salzburg_Province", idx = 75, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Salzburg_Province", idx = 76, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Salzburg_Province", idx = 77, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Salzburg_Province", idx = 78, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Prague_Province", idx = 60, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Prague", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Prague_Province", idx = 61, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Prague", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Prague_Province", idx = 62, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Prague", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Prague_Province", idx = 63, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Prague", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Southern_Germany__Prague_Province", idx = 64, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Prague", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Southern_Germany__Prague_Province", idx = 65, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Prague", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Prague_Province", idx = 66, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Prague", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Prague_Province", idx = 67, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Prague", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Prague_Province", idx = 68, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Prague", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Prague_Province", idx = 69, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Prague", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Prague_Province", idx = 70, unit = "European Mounted Sergeants", on = null, off = null, prot = "Prague", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Prague_Province", idx = 71, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Prague", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Prague_Province", idx = 72, unit = "European Spearmen", on = null, off = null, prot = "Prague", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Vienna_Province", idx = 60, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Vienna_Province", idx = 61, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Vienna", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Vienna_Province", idx = 62, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Vienna", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Vienna_Province", idx = 63, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Vienna_Province", idx = 64, unit = "European Crossbowmen", on = null, off = null, prot = "Vienna", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Vienna_Province", idx = 65, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Southern_Germany__Vienna_Province", idx = 66, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Vienna_Province", idx = 67, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Vienna", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Vienna_Province", idx = 68, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "Southern_Germany__Vienna_Province", idx = 69, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Vienna_Province", idx = 70, unit = "European Mounted Sergeants", on = null, off = null, prot = "Vienna", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Vienna_Province", idx = 71, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Vienna", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Vienna_Province", idx = 72, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Vienna", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Vienna_Province", idx = 73, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Vienna", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Vienna_Province", idx = 74, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Salzburg_Province", idx = 60, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Vienna", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Salzburg_Province", idx = 61, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Vienna", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Salzburg_Province", idx = 62, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Salzburg_Province", idx = 63, unit = "European Crossbowmen", on = null, off = null, prot = "Vienna", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Salzburg_Province", idx = 64, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Southern_Germany__Salzburg_Province", idx = 65, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Southern_Germany__Salzburg_Province", idx = 66, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Salzburg_Province", idx = 67, unit = "European Halberdiers", on = null, off = null, prot = "Vienna", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Salzburg_Province", idx = 68, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Salzburg_Province", idx = 69, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Salzburg_Province", idx = 70, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Salzburg_Province", idx = 71, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "Southern_Germany__Salzburg_Province", idx = 72, unit = "European Men-at-Arms", on = null, off = null, prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Salzburg_Province", idx = 73, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Salzburg_Province", idx = 74, unit = "European Mounted Sergeants", on = null, off = null, prot = "Vienna", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Salzburg_Province", idx = 75, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Salzburg_Province", idx = 76, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Vienna", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Salzburg_Province", idx = 77, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Salzburg_Province", idx = 78, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Southern_Germany__Munich_Province", idx = 60, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Munich", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Southern_Germany__Munich_Province", idx = 61, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Munich", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Southern_Germany__Munich_Province", idx = 62, unit = "European Crossbowmen", on = null, off = null, prot = "Munich", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
@@ -1435,24 +1435,24 @@ return {
     { pool = "Southern_Germany__Augsburg_Province", idx = 70, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Munich", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Southern_Germany__Augsburg_Province", idx = 71, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Munich", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Southern_Germany__Augsburg_Province", idx = 72, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Munich", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Linz_Province", idx = 60, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Linz_Province", idx = 61, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Linz_Province", idx = 62, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Linz_Province", idx = 63, unit = "European Crossbowmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Linz_Province", idx = 64, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Southern_Germany__Linz_Province", idx = 65, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Linz_Province", idx = 66, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Linz_Province", idx = 68, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Linz_Province", idx = 69, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Linz_Province", idx = 70, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "Southern_Germany__Linz_Province", idx = 71, unit = "European Men-at-Arms", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Linz_Province", idx = 72, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Linz_Province", idx = 73, unit = "European Mounted Sergeants", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Linz_Province", idx = 74, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Linz_Province", idx = 75, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany__Linz_Province", idx = 76, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Linz_Province", idx = 77, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany__Linz_Province", idx = 78, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Leszno_Province", idx = 60, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Leszno_Province", idx = 61, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Gniezno", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Leszno_Province", idx = 62, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Leszno_Province", idx = 63, unit = "European Crossbowmen", on = null, off = null, prot = "Gniezno", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Leszno_Province", idx = 64, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Southern_Germany__Leszno_Province", idx = 65, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Leszno_Province", idx = 66, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Leszno_Province", idx = 68, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Leszno_Province", idx = 69, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Leszno_Province", idx = 70, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "Southern_Germany__Leszno_Province", idx = 71, unit = "European Men-at-Arms", on = null, off = null, prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Leszno_Province", idx = 72, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Leszno_Province", idx = 73, unit = "European Mounted Sergeants", on = null, off = null, prot = "Gniezno", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Leszno_Province", idx = 74, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Gniezno", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Leszno_Province", idx = 75, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany__Leszno_Province", idx = 76, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Gniezno", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Leszno_Province", idx = 77, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Gniezno", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany__Leszno_Province", idx = 78, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Southern_Germany_Other__Nuremburg_Province", idx = 35, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Frankfurt", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Southern_Germany_Other__Nuremburg_Province", idx = 36, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Frankfurt", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Southern_Germany_Other__Nuremburg_Province", idx = 37, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Frankfurt", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
@@ -1489,22 +1489,22 @@ return {
     { pool = "Southern_Germany_Other__Staufen_Province", idx = 51, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Munich", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Southern_Germany_Other__Staufen_Province", idx = 52, unit = "European Spearmen", on = null, off = null, prot = "Munich", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Southern_Germany_Other__Staufen_Province", idx = 53, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Munich", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 35, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 36, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 37, unit = "European Crossbowmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 38, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 39, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 41, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 42, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 43, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 44, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 45, unit = "European Mounted Sergeants", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 46, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 47, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 48, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 49, unit = "European Spearmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 50, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 51, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 35, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Vienna", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 36, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 37, unit = "European Crossbowmen", on = null, off = null, prot = "Vienna", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 38, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 39, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 41, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 42, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 43, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 44, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 45, unit = "European Mounted Sergeants", on = null, off = null, prot = "Vienna", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 46, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 47, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Vienna", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 48, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Vienna", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 49, unit = "European Spearmen", on = null, off = null, prot = "Vienna", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 50, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Southern_Germany_Other__Innsbruck_Province", idx = 51, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Vienna", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Poland_EastEU__Riga_Province", idx = 49, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Poland_EastEU__Riga_Province", idx = 50, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Poland_EastEU__Riga_Province", idx = 51, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
@@ -1542,21 +1542,21 @@ return {
     { pool = "Poland_EastEU__Vilnius_Province", idx = 65, unit = "European Spearmen", on = null, off = null, prot = "Vilnius2", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Poland_EastEU__Vilnius_Province", idx = 66, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Vilnius2", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Poland_EastEU__Vilnius_Province", idx = 67, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Vilnius2", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Thorn_Province", idx = 49, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Thorn_Province", idx = 50, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Poland_EastEU__Thorn_Province", idx = 51, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Thorn_Province", idx = 52, unit = "European Halberdiers", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Thorn_Province", idx = 53, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Thorn_Province", idx = 55, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Thorn_Province", idx = 56, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "Poland_EastEU__Thorn_Province", idx = 57, unit = "European Men-at-Arms", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Thorn_Province", idx = 58, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Thorn_Province", idx = 59, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Thorn_Province", idx = 60, unit = "European Mounted Sergeants", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Thorn_Province", idx = 61, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Thorn_Province", idx = 62, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Thorn_Province", idx = 63, unit = "European Spearmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Thorn_Province", idx = 64, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Thorn_Province", idx = 49, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Thorn_Province", idx = 50, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Poland_EastEU__Thorn_Province", idx = 51, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Thorn_Province", idx = 52, unit = "European Halberdiers", on = null, off = null, prot = "Gdansk", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Thorn_Province", idx = 53, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Thorn_Province", idx = 55, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Gdansk", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Thorn_Province", idx = 56, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "Poland_EastEU__Thorn_Province", idx = 57, unit = "European Men-at-Arms", on = null, off = null, prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Thorn_Province", idx = 58, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Thorn_Province", idx = 59, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Thorn_Province", idx = 60, unit = "European Mounted Sergeants", on = null, off = null, prot = "Gdansk", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Thorn_Province", idx = 61, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Gdansk", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Thorn_Province", idx = 62, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Gdansk", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Thorn_Province", idx = 63, unit = "European Spearmen", on = null, off = null, prot = "Gdansk", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Thorn_Province", idx = 64, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Poland_EastEU__Halych_Province", idx = 49, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Poland_EastEU__Halych_Province", idx = 50, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Poland_EastEU__Halych_Province", idx = 51, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
@@ -1571,78 +1571,78 @@ return {
     { pool = "Poland_EastEU__Halych_Province", idx = 61, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Poland_EastEU__Halych_Province", idx = 62, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Poland_EastEU__Halych_Province", idx = 63, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Krakow_Province", idx = 49, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Krakow_Province", idx = 50, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Krakow_Province", idx = 51, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Krakow_Province", idx = 52, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Poland_EastEU__Krakow_Province", idx = 53, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Poland_EastEU__Krakow_Province", idx = 54, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Krakow_Province", idx = 56, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Krakow_Province", idx = 57, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Krakow_Province", idx = 58, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Krakow_Province", idx = 59, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Krakow_Province", idx = 60, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Krakow_Province", idx = 61, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Krakow_Province", idx = 62, unit = "European Spearmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Plock_Province", idx = 49, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Plock_Province", idx = 50, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Plock_Province", idx = 51, unit = "European Crossbowmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Plock_Province", idx = 52, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Poland_EastEU__Plock_Province", idx = 53, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Poland_EastEU__Plock_Province", idx = 54, unit = "European Halberdiers", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Plock_Province", idx = 55, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Plock_Province", idx = 57, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Plock_Province", idx = 58, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Plock_Province", idx = 59, unit = "European Men-at-Arms", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Plock_Province", idx = 60, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Plock_Province", idx = 61, unit = "European Mounted Sergeants", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Plock_Province", idx = 62, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Plock_Province", idx = 63, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Plock_Province", idx = 64, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Plock_Province", idx = 65, unit = "European Spearmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Plock_Province", idx = 66, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Gniezno_Province", idx = 49, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Gniezno_Province", idx = 50, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Gniezno_Province", idx = 51, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Gniezno_Province", idx = 52, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Gniezno_Province", idx = 53, unit = "European Crossbowmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Gniezno_Province", idx = 54, unit = "European Halberdiers", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Gniezno_Province", idx = 56, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Gniezno_Province", idx = 57, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "Poland_EastEU__Gniezno_Province", idx = 58, unit = "European Men-at-Arms", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Gniezno_Province", idx = 59, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Gniezno_Province", idx = 60, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Gniezno_Province", idx = 61, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Gniezno_Province", idx = 62, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Gniezno_Province", idx = 63, unit = "European Spearmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Gniezno_Province", idx = 64, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Gniezno_Province", idx = 65, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Lodz_Province", idx = 49, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Lodz_Province", idx = 50, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Lodz_Province", idx = 51, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Lodz_Province", idx = 52, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Lodz_Province", idx = 53, unit = "European Halberdiers", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Lodz_Province", idx = 54, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Lodz_Province", idx = 55, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Lodz_Province", idx = 56, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Lodz_Province", idx = 57, unit = "European Mounted Sergeants", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Lodz_Province", idx = 58, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Lodz_Province", idx = 59, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Lviv_Province", idx = 49, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Lviv_Province", idx = 50, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Lviv_Province", idx = 51, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Lviv_Province", idx = 52, unit = "European Crossbowmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Lviv_Province", idx = 53, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Poland_EastEU__Lviv_Province", idx = 54, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Lviv_Province", idx = 55, unit = "European Halberdiers", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Lviv_Province", idx = 56, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Lviv_Province", idx = 57, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Lviv_Province", idx = 58, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Lviv_Province", idx = 59, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_EastEU__Lviv_Province", idx = 60, unit = "European Mounted Sergeants", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Lviv_Province", idx = 61, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Lviv_Province", idx = 62, unit = "European Spearmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_EastEU__Lviv_Province", idx = 63, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Krakow_Province", idx = 49, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Krakow_Province", idx = 50, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Krakow_Province", idx = 51, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Krakow_Province", idx = 52, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Poland_EastEU__Krakow_Province", idx = 53, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Poland_EastEU__Krakow_Province", idx = 54, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Krakow_Province", idx = 56, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Krakow_Province", idx = 57, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Krakow_Province", idx = 58, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Krakow_Province", idx = 59, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Krakow_Province", idx = 60, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Krakow_Province", idx = 61, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Krakow_Province", idx = 62, unit = "European Spearmen", on = null, off = null, prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Plock_Province", idx = 49, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Plock_Province", idx = 50, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Plock_Province", idx = 51, unit = "European Crossbowmen", on = null, off = null, prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Plock_Province", idx = 52, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Poland_EastEU__Plock_Province", idx = 53, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Poland_EastEU__Plock_Province", idx = 54, unit = "European Halberdiers", on = null, off = null, prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Plock_Province", idx = 55, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Plock_Province", idx = 57, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Plock_Province", idx = 58, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Plock_Province", idx = 59, unit = "European Men-at-Arms", on = null, off = null, prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Plock_Province", idx = 60, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Plock_Province", idx = 61, unit = "European Mounted Sergeants", on = null, off = null, prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Plock_Province", idx = 62, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Plock_Province", idx = 63, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Plock_Province", idx = 64, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Plock_Province", idx = 65, unit = "European Spearmen", on = null, off = null, prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Plock_Province", idx = 66, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Gniezno_Province", idx = 49, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Gniezno_Province", idx = 50, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Gniezno", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Gniezno_Province", idx = 51, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Gniezno", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Gniezno_Province", idx = 52, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Gniezno_Province", idx = 53, unit = "European Crossbowmen", on = null, off = null, prot = "Gniezno", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Gniezno_Province", idx = 54, unit = "European Halberdiers", on = null, off = null, prot = "Gniezno", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Gniezno_Province", idx = 56, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Gniezno_Province", idx = 57, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "Poland_EastEU__Gniezno_Province", idx = 58, unit = "European Men-at-Arms", on = null, off = null, prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Gniezno_Province", idx = 59, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Gniezno_Province", idx = 60, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Gniezno", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Gniezno_Province", idx = 61, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Gniezno", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Gniezno_Province", idx = 62, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Gniezno", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Gniezno_Province", idx = 63, unit = "European Spearmen", on = null, off = null, prot = "Gniezno", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Gniezno_Province", idx = 64, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Gniezno_Province", idx = 65, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Gniezno", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Lodz_Province", idx = 49, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Lodz_Province", idx = 50, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Lodz_Province", idx = 51, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Lodz_Province", idx = 52, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Lodz_Province", idx = 53, unit = "European Halberdiers", on = null, off = null, prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Lodz_Province", idx = 54, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Lodz_Province", idx = 55, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Lodz_Province", idx = 56, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Lodz_Province", idx = 57, unit = "European Mounted Sergeants", on = null, off = null, prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Lodz_Province", idx = 58, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Lodz_Province", idx = 59, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Lviv_Province", idx = 49, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Lviv_Province", idx = 50, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Lviv_Province", idx = 51, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Lviv_Province", idx = 52, unit = "European Crossbowmen", on = null, off = null, prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Lviv_Province", idx = 53, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Poland_EastEU__Lviv_Province", idx = 54, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Lviv_Province", idx = 55, unit = "European Halberdiers", on = null, off = null, prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Lviv_Province", idx = 56, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Lviv_Province", idx = 57, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Lviv_Province", idx = 58, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Lviv_Province", idx = 59, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_EastEU__Lviv_Province", idx = 60, unit = "European Mounted Sergeants", on = null, off = null, prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Lviv_Province", idx = 61, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Lviv_Province", idx = 62, unit = "European Spearmen", on = null, off = null, prot = "Krakow", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_EastEU__Lviv_Province", idx = 63, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Krakow", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Poland_EastEU__Vilnius2_Province", idx = 49, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Vilnius2", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Poland_EastEU__Vilnius2_Province", idx = 50, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Vilnius2", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Poland_EastEU__Vilnius2_Province", idx = 51, unit = "European Crossbowmen", on = null, off = null, prot = "Vilnius2", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
@@ -1686,20 +1686,20 @@ return {
     { pool = "Prussia_Northmen_EastEU__Zhytomyr_Province", idx = 72, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Prussia_Northmen_EastEU__Zhytomyr_Province", idx = 73, unit = "European Spearmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Prussia_Northmen_EastEU__Zhytomyr_Province", idx = 74, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Prussia_EastEU__Palanga_Province", idx = 57, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Prussia_EastEU__Palanga_Province", idx = 58, unit = "European Crossbowmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Prussia_EastEU__Palanga_Province", idx = 59, unit = "European Halberdiers", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Prussia_EastEU__Palanga_Province", idx = 60, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Prussia_EastEU__Palanga_Province", idx = 62, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Prussia_EastEU__Palanga_Province", idx = 63, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Prussia_EastEU__Palanga_Province", idx = 64, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Prussia_EastEU__Palanga_Province", idx = 65, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "Prussia_EastEU__Palanga_Province", idx = 66, unit = "European Men-at-Arms", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Prussia_EastEU__Palanga_Province", idx = 67, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Prussia_EastEU__Palanga_Province", idx = 68, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Prussia_EastEU__Palanga_Province", idx = 69, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Prussia_EastEU__Palanga_Province", idx = 70, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Prussia_EastEU__Palanga_Province", idx = 71, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Prussia_EastEU__Palanga_Province", idx = 57, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Gdansk", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Prussia_EastEU__Palanga_Province", idx = 58, unit = "European Crossbowmen", on = null, off = null, prot = "Gdansk", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Prussia_EastEU__Palanga_Province", idx = 59, unit = "European Halberdiers", on = null, off = null, prot = "Gdansk", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Prussia_EastEU__Palanga_Province", idx = 60, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Prussia_EastEU__Palanga_Province", idx = 62, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Prussia_EastEU__Palanga_Province", idx = 63, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Gdansk", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Prussia_EastEU__Palanga_Province", idx = 64, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Prussia_EastEU__Palanga_Province", idx = 65, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "Prussia_EastEU__Palanga_Province", idx = 66, unit = "European Men-at-Arms", on = null, off = null, prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Prussia_EastEU__Palanga_Province", idx = 67, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Prussia_EastEU__Palanga_Province", idx = 68, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Prussia_EastEU__Palanga_Province", idx = 69, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Prussia_EastEU__Palanga_Province", idx = 70, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Gdansk", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Prussia_EastEU__Palanga_Province", idx = 71, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Prussia_EastEU__Pskov_Province", idx = 57, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Novgorod", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Prussia_EastEU__Pskov_Province", idx = 58, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Novgorod", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Prussia_EastEU__Pskov_Province", idx = 59, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Novgorod", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
@@ -2066,27 +2066,27 @@ return {
     { pool = "West_Balkans__Zara_Province", idx = 83, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Zagreb", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "West_Balkans__Zara_Province", idx = 84, unit = "European Spearmen", on = null, off = null, prot = "Zagreb", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "West_Balkans__Zara_Province", idx = 85, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Zagreb", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_East__Ragusa_Province", idx = 66, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Zagreb", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_East__Ragusa_Province", idx = 67, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Zagreb", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_East__Ragusa_Province", idx = 68, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Zagreb", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_East__Ragusa_Province", idx = 69, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Zagreb", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_East__Ragusa_Province", idx = 70, unit = "European Crossbowmen", on = null, off = null, prot = "Zagreb", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_East__Ragusa_Province", idx = 71, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Zagreb", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "West_Balkans_East__Ragusa_Province", idx = 72, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Zagreb", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "West_Balkans_East__Ragusa_Province", idx = 73, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Zagreb", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_East__Ragusa_Province", idx = 74, unit = "European Halberdiers", on = null, off = null, prot = "Zagreb", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_East__Ragusa_Province", idx = 75, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Zagreb", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_East__Ragusa_Province", idx = 76, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Zagreb", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_East__Ragusa_Province", idx = 77, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Zagreb", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_East__Ragusa_Province", idx = 78, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Zagreb", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_East__Ragusa_Province", idx = 79, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Zagreb", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "West_Balkans_East__Ragusa_Province", idx = 80, unit = "European Men-at-Arms", on = null, off = null, prot = "Zagreb", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_East__Ragusa_Province", idx = 81, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Zagreb", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_East__Ragusa_Province", idx = 82, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Zagreb", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_East__Ragusa_Province", idx = 83, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Zagreb", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_East__Ragusa_Province", idx = 84, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Zagreb", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_East__Ragusa_Province", idx = 85, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Zagreb", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_East__Ragusa_Province", idx = 86, unit = "European Spearmen", on = null, off = null, prot = "Zagreb", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_East__Ragusa_Province", idx = 66, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Bobovac", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_East__Ragusa_Province", idx = 67, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Bobovac", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_East__Ragusa_Province", idx = 68, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Bobovac", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_East__Ragusa_Province", idx = 69, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Bobovac", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_East__Ragusa_Province", idx = 70, unit = "European Crossbowmen", on = null, off = null, prot = "Bobovac", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_East__Ragusa_Province", idx = 71, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Bobovac", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "West_Balkans_East__Ragusa_Province", idx = 72, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Bobovac", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "West_Balkans_East__Ragusa_Province", idx = 73, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Bobovac", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_East__Ragusa_Province", idx = 74, unit = "European Halberdiers", on = null, off = null, prot = "Bobovac", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_East__Ragusa_Province", idx = 75, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Bobovac", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_East__Ragusa_Province", idx = 76, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Bobovac", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_East__Ragusa_Province", idx = 77, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Bobovac", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_East__Ragusa_Province", idx = 78, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Bobovac", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_East__Ragusa_Province", idx = 79, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Bobovac", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "West_Balkans_East__Ragusa_Province", idx = 80, unit = "European Men-at-Arms", on = null, off = null, prot = "Bobovac", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_East__Ragusa_Province", idx = 81, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Bobovac", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_East__Ragusa_Province", idx = 82, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Bobovac", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_East__Ragusa_Province", idx = 83, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Bobovac", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_East__Ragusa_Province", idx = 84, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Bobovac", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_East__Ragusa_Province", idx = 85, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Bobovac", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_East__Ragusa_Province", idx = 86, unit = "European Spearmen", on = null, off = null, prot = "Bobovac", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "West_Balkans_East__Nis_Province", idx = 66, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Belgrade", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "West_Balkans_East__Nis_Province", idx = 67, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Belgrade", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "West_Balkans_East__Nis_Province", idx = 68, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Belgrade", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
@@ -2150,26 +2150,26 @@ return {
     { pool = "West_Balkans_EastEU__Belgrade_Province", idx = 77, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Belgrade", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "West_Balkans_EastEU__Belgrade_Province", idx = 78, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Belgrade", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "West_Balkans_EastEU__Belgrade_Province", idx = 79, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Belgrade", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 63, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 64, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 65, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 66, unit = "European Crossbowmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 67, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 68, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 69, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 70, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 71, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 72, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 73, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 74, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 75, unit = "European Men-at-Arms", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 76, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 77, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 78, unit = "European Mounted Sergeants", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 79, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 80, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 81, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 82, unit = "European Spearmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 63, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Prague", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 64, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Prague", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 65, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Prague", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 66, unit = "European Crossbowmen", on = null, off = null, prot = "Prague", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 67, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Prague", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 68, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Prague", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 69, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Prague", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 70, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Prague", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 71, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Prague", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 72, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Prague", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 73, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Prague", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 74, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Prague", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 75, unit = "European Men-at-Arms", on = null, off = null, prot = "Prague", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 76, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Prague", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 77, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Prague", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 78, unit = "European Mounted Sergeants", on = null, off = null, prot = "Prague", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 79, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Prague", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 80, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Prague", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 81, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Prague", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_EastEU__Bratislava_Province", idx = 82, unit = "European Spearmen", on = null, off = null, prot = "Prague", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "West_Balkans_EastEU__Sopron_Province", idx = 63, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Esztergom", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "West_Balkans_EastEU__Sopron_Province", idx = 64, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Esztergom", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "West_Balkans_EastEU__Sopron_Province", idx = 65, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Esztergom", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
@@ -2188,15 +2188,15 @@ return {
     { pool = "West_Balkans_EastEU__Sopron_Province", idx = 79, unit = "European Spearmen", on = null, off = null, prot = "Esztergom", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "West_Balkans_EastEU__Sopron_Province", idx = 80, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Esztergom", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "West_Balkans_EastEU__Sopron_Province", idx = 81, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Esztergom", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_EastEU__Szeged_Province", idx = 63, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_EastEU__Szeged_Province", idx = 64, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_EastEU__Szeged_Province", idx = 65, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "West_Balkans_EastEU__Szeged_Province", idx = 66, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_EastEU__Szeged_Province", idx = 68, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_EastEU__Szeged_Province", idx = 69, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_EastEU__Szeged_Province", idx = 70, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_EastEU__Szeged_Province", idx = 71, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_EastEU__Szeged_Province", idx = 72, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_EastEU__Szeged_Province", idx = 63, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_EastEU__Szeged_Province", idx = 64, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_EastEU__Szeged_Province", idx = 65, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "West_Balkans_EastEU__Szeged_Province", idx = 66, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_EastEU__Szeged_Province", idx = 68, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Brasov", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_EastEU__Szeged_Province", idx = 69, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_EastEU__Szeged_Province", idx = 70, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Brasov", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_EastEU__Szeged_Province", idx = 71, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Brasov", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_EastEU__Szeged_Province", idx = 72, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "West_Balkans_EastEU__Vidin_Province", idx = 63, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Vidin", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "West_Balkans_EastEU__Vidin_Province", idx = 64, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Vidin", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "West_Balkans_EastEU__Vidin_Province", idx = 65, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Vidin", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
@@ -2214,42 +2214,42 @@ return {
     { pool = "West_Balkans_EastEU__Vidin_Province", idx = 77, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Vidin", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "West_Balkans_EastEU__Vidin_Province", idx = 78, unit = "European Spearmen", on = null, off = null, prot = "Vidin", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "West_Balkans_EastEU__Vidin_Province", idx = 79, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Vidin", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 65, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 66, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 67, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 68, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 69, unit = "European Halberdiers", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 70, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 71, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 72, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 73, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 74, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 75, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 76, unit = "European Mounted Sergeants", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 77, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 78, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 79, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 80, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 81, unit = "European Spearmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 82, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 63, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 64, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 65, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 66, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 67, unit = "European Crossbowmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 68, unit = "European Halberdiers", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 69, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 70, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 71, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 72, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 73, unit = "European Men-at-Arms", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 74, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 75, unit = "European Mounted Sergeants", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 76, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 77, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 78, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 79, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 80, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 65, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 66, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Brasov", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 67, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 68, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 69, unit = "European Halberdiers", on = null, off = null, prot = "Brasov", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 70, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 71, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 72, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Brasov", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 73, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 74, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 75, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 76, unit = "European Mounted Sergeants", on = null, off = null, prot = "Brasov", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 77, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Brasov", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 78, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 79, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Brasov", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 80, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Brasov", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 81, unit = "European Spearmen", on = null, off = null, prot = "Brasov", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Balkans_Dwarven_EastEU__Varad_Province", idx = 82, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 63, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Baia", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 64, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Baia", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 65, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Baia", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 66, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Baia", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 67, unit = "European Crossbowmen", on = null, off = null, prot = "Baia", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 68, unit = "European Halberdiers", on = null, off = null, prot = "Baia", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 69, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Baia", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 70, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Baia", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 71, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Baia", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 72, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Baia", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 73, unit = "European Men-at-Arms", on = null, off = null, prot = "Baia", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 74, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Baia", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 75, unit = "European Mounted Sergeants", on = null, off = null, prot = "Baia", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 76, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Baia", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 77, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Baia", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 78, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Baia", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 79, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Baia", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_Dwarven_EastEU__Baia_Province", idx = 80, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Baia", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "East_Balkans_Dwarven_EastEU__Kassa_Province", idx = 63, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Esztergom", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "East_Balkans_Dwarven_EastEU__Kassa_Province", idx = 64, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Esztergom", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "East_Balkans_Dwarven_EastEU__Kassa_Province", idx = 65, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Esztergom", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
@@ -2316,37 +2316,37 @@ return {
     { pool = "East_Balkans_East__Scopia_Province", idx = 71, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Belgrade", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "East_Balkans_East__Scopia_Province", idx = 72, unit = "European Spearmen", on = null, off = null, prot = "Belgrade", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "East_Balkans_East__Scopia_Province", idx = 73, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Belgrade", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 56, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 57, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 58, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 59, unit = "European Crossbowmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 60, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 61, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 62, unit = "European Halberdiers", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 63, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 64, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 65, unit = "European Men-at-Arms", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 66, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 67, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 68, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 69, unit = "European Spearmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 70, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 71, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 56, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 57, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 58, unit = "European Crossbowmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 59, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 60, unit = "European Halberdiers", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 61, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 63, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 64, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 65, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 66, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 67, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 68, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 69, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 70, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 71, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 56, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 57, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Brasov", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 58, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 59, unit = "European Crossbowmen", on = null, off = null, prot = "Brasov", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 60, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 61, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 62, unit = "European Halberdiers", on = null, off = null, prot = "Brasov", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 63, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Brasov", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 64, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 65, unit = "European Men-at-Arms", on = null, off = null, prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 66, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 67, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Brasov", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 68, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Brasov", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 69, unit = "European Spearmen", on = null, off = null, prot = "Brasov", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 70, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_EastEU__Brasov_Province", idx = 71, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Brasov", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 56, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Baia", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 57, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Baia", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 58, unit = "European Crossbowmen", on = null, off = null, prot = "Baia", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 59, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Baia", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 60, unit = "European Halberdiers", on = null, off = null, prot = "Baia", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 61, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Baia", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 63, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Baia", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 64, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Baia", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 65, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Baia", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 66, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Baia", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 67, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Baia", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 68, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Baia", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 69, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Baia", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 70, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Baia", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "East_Balkans_EastEU__Targoviste_Province", idx = 71, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Baia", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Spain_Elven__Leon_Province", idx = 69, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Leon", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Spain_Elven__Leon_Province", idx = 70, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Leon", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Spain_Elven__Leon_Province", idx = 71, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Leon", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
@@ -2654,140 +2654,140 @@ return {
     { pool = "Northern_Italy__Milan_Province", idx = 84, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Milan", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Northern_Italy__Milan_Province", idx = 85, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Northern_Italy__Milan_Province", idx = 86, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Venice_Province", idx = 74, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Venice_Province", idx = 75, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Milan", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Venice_Province", idx = 76, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Venice_Province", idx = 77, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Northern_Italy__Venice_Province", idx = 78, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Venice_Province", idx = 79, unit = "European Halberdiers", on = null, off = null, prot = "Milan", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Venice_Province", idx = 80, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Venice_Province", idx = 82, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Venice_Province", idx = 83, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "Northern_Italy__Venice_Province", idx = 84, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Venice_Province", idx = 85, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Venice_Province", idx = 86, unit = "European Mounted Sergeants", on = null, off = null, prot = "Milan", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Venice_Province", idx = 87, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Milan", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Venice_Province", idx = 88, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Venice_Province", idx = 89, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Milan", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Venice_Province", idx = 90, unit = "European Spearmen", on = null, off = null, prot = "Milan", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Venice_Province", idx = 91, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Venice_Province", idx = 92, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Genoa_Province", idx = 74, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Genoa_Province", idx = 75, unit = "European Crossbowmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Genoa_Province", idx = 76, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Northern_Italy__Genoa_Province", idx = 77, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Genoa_Province", idx = 78, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Genoa_Province", idx = 80, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Genoa_Province", idx = 81, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Genoa_Province", idx = 82, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Genoa_Province", idx = 83, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "Northern_Italy__Genoa_Province", idx = 84, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Genoa_Province", idx = 85, unit = "European Mounted Sergeants", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Genoa_Province", idx = 86, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Genoa_Province", idx = 87, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Genoa_Province", idx = 88, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Genoa_Province", idx = 89, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Aquileia_Province", idx = 74, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Aquileia_Province", idx = 75, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Milan", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Aquileia_Province", idx = 76, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Milan", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Aquileia_Province", idx = 77, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Aquileia_Province", idx = 78, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Northern_Italy__Aquileia_Province", idx = 79, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Aquileia_Province", idx = 80, unit = "European Halberdiers", on = null, off = null, prot = "Milan", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Aquileia_Province", idx = 81, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Aquileia_Province", idx = 83, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Aquileia_Province", idx = 84, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Milan", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Aquileia_Province", idx = 85, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "Northern_Italy__Aquileia_Province", idx = 86, unit = "European Men-at-Arms", on = null, off = null, prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Aquileia_Province", idx = 87, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Aquileia_Province", idx = 88, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Aquileia_Province", idx = 89, unit = "European Mounted Sergeants", on = null, off = null, prot = "Milan", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Aquileia_Province", idx = 90, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Milan", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Aquileia_Province", idx = 91, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Milan", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Aquileia_Province", idx = 92, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Aquileia_Province", idx = 93, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Rimini_Province", idx = 74, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Rimini_Province", idx = 75, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Rimini_Province", idx = 76, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Rimini_Province", idx = 77, unit = "European Crossbowmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Rimini_Province", idx = 78, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Northern_Italy__Rimini_Province", idx = 79, unit = "European Halberdiers", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Rimini_Province", idx = 80, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Rimini_Province", idx = 82, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Rimini_Province", idx = 83, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Rimini_Province", idx = 84, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "Northern_Italy__Rimini_Province", idx = 85, unit = "European Men-at-Arms", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Rimini_Province", idx = 86, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Rimini_Province", idx = 87, unit = "European Mounted Sergeants", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Rimini_Province", idx = 88, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy__Rimini_Province", idx = 89, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Rimini_Province", idx = 90, unit = "European Spearmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy__Rimini_Province", idx = 91, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Bologna_Province", idx = 42, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Bologna_Province", idx = 43, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy_Other__Bologna_Province", idx = 44, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Bologna_Province", idx = 45, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Northern_Italy_Other__Bologna_Province", idx = 46, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Northern_Italy_Other__Bologna_Province", idx = 47, unit = "European Halberdiers", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy_Other__Bologna_Province", idx = 48, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Bologna_Province", idx = 50, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Bologna_Province", idx = 51, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy_Other__Bologna_Province", idx = 52, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Bologna_Province", idx = 53, unit = "European Men-at-Arms", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Bologna_Province", idx = 54, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Bologna_Province", idx = 55, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Bologna_Province", idx = 56, unit = "European Mounted Sergeants", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy_Other__Bologna_Province", idx = 57, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Pisa_Province", idx = 42, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Pisa_Province", idx = 43, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy_Other__Pisa_Province", idx = 44, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Northern_Italy_Other__Pisa_Province", idx = 45, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Northern_Italy_Other__Pisa_Province", idx = 46, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Pisa_Province", idx = 47, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Pisa_Province", idx = 48, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy_Other__Pisa_Province", idx = 49, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "Northern_Italy_Other__Pisa_Province", idx = 50, unit = "European Men-at-Arms", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Pisa_Province", idx = 51, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Pisa_Province", idx = 52, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Pisa_Province", idx = 53, unit = "European Mounted Sergeants", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy_Other__Pisa_Province", idx = 54, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Pisa_Province", idx = 55, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy_Other__Pisa_Province", idx = 56, unit = "European Spearmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy_Other__Pisa_Province", idx = 57, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Rome_Province", idx = 42, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy_Other__Rome_Province", idx = 43, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy_Other__Rome_Province", idx = 44, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Rome_Province", idx = 45, unit = "European Crossbowmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy_Other__Rome_Province", idx = 46, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Northern_Italy_Other__Rome_Province", idx = 47, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Northern_Italy_Other__Rome_Province", idx = 48, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Rome_Province", idx = 49, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Rome_Province", idx = 51, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy_Other__Rome_Province", idx = 52, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Rome_Province", idx = 53, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Rome_Province", idx = 54, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Rome_Province", idx = 55, unit = "European Mounted Sergeants", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy_Other__Rome_Province", idx = 56, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy_Other__Rome_Province", idx = 57, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Northern_Italy_Other__Rome_Province", idx = 58, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Northern_Italy_Other__Rome_Province", idx = 59, unit = "European Spearmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily__Naples_Province", idx = 65, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily__Naples_Province", idx = 66, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily__Naples_Province", idx = 67, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Sicily__Naples_Province", idx = 68, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Sicily__Naples_Province", idx = 69, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily__Naples_Province", idx = 70, unit = "European Halberdiers", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily__Naples_Province", idx = 71, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily__Naples_Province", idx = 72, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily__Naples_Province", idx = 73, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "Sicily__Naples_Province", idx = 74, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily__Naples_Province", idx = 75, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily__Naples_Province", idx = 76, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily__Naples_Province", idx = 77, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily__Naples_Province", idx = 78, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily__Naples_Province", idx = 79, unit = "European Spearmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily__Naples_Province", idx = 80, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily__Naples_Province", idx = 81, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Venice_Province", idx = 74, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Venice_Province", idx = 75, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Venice", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Venice_Province", idx = 76, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Venice_Province", idx = 77, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Northern_Italy__Venice_Province", idx = 78, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Venice_Province", idx = 79, unit = "European Halberdiers", on = null, off = null, prot = "Venice", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Venice_Province", idx = 80, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Venice_Province", idx = 82, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Venice_Province", idx = 83, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "Northern_Italy__Venice_Province", idx = 84, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Venice_Province", idx = 85, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Venice_Province", idx = 86, unit = "European Mounted Sergeants", on = null, off = null, prot = "Venice", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Venice_Province", idx = 87, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Venice", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Venice_Province", idx = 88, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Venice_Province", idx = 89, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Venice", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Venice_Province", idx = 90, unit = "European Spearmen", on = null, off = null, prot = "Venice", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Venice_Province", idx = 91, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Venice_Province", idx = 92, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Genoa_Province", idx = 74, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Genoa_Province", idx = 75, unit = "European Crossbowmen", on = null, off = null, prot = "Genoa", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Genoa_Province", idx = 76, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Northern_Italy__Genoa_Province", idx = 77, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Genoa_Province", idx = 78, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Genoa_Province", idx = 80, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Genoa_Province", idx = 81, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Genoa", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Genoa_Province", idx = 82, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Genoa_Province", idx = 83, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "Northern_Italy__Genoa_Province", idx = 84, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Genoa_Province", idx = 85, unit = "European Mounted Sergeants", on = null, off = null, prot = "Genoa", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Genoa_Province", idx = 86, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Genoa_Province", idx = 87, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Genoa", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Genoa_Province", idx = 88, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Genoa", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Genoa_Province", idx = 89, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Aquileia_Province", idx = 74, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Aquileia_Province", idx = 75, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Venice", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Aquileia_Province", idx = 76, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Venice", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Aquileia_Province", idx = 77, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Aquileia_Province", idx = 78, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Northern_Italy__Aquileia_Province", idx = 79, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Aquileia_Province", idx = 80, unit = "European Halberdiers", on = null, off = null, prot = "Venice", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Aquileia_Province", idx = 81, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Aquileia_Province", idx = 83, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Aquileia_Province", idx = 84, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Venice", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Aquileia_Province", idx = 85, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "Northern_Italy__Aquileia_Province", idx = 86, unit = "European Men-at-Arms", on = null, off = null, prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Aquileia_Province", idx = 87, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Aquileia_Province", idx = 88, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Aquileia_Province", idx = 89, unit = "European Mounted Sergeants", on = null, off = null, prot = "Venice", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Aquileia_Province", idx = 90, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Venice", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Aquileia_Province", idx = 91, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Venice", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Aquileia_Province", idx = 92, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Aquileia_Province", idx = 93, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Venice", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Rimini_Province", idx = 74, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Rimini_Province", idx = 75, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Rome", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Rimini_Province", idx = 76, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Rimini_Province", idx = 77, unit = "European Crossbowmen", on = null, off = null, prot = "Rome", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Rimini_Province", idx = 78, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Northern_Italy__Rimini_Province", idx = 79, unit = "European Halberdiers", on = null, off = null, prot = "Rome", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Rimini_Province", idx = 80, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Rimini_Province", idx = 82, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Rimini_Province", idx = 83, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Rome", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Rimini_Province", idx = 84, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "Northern_Italy__Rimini_Province", idx = 85, unit = "European Men-at-Arms", on = null, off = null, prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Rimini_Province", idx = 86, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Rimini_Province", idx = 87, unit = "European Mounted Sergeants", on = null, off = null, prot = "Rome", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Rimini_Province", idx = 88, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy__Rimini_Province", idx = 89, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Rome", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Rimini_Province", idx = 90, unit = "European Spearmen", on = null, off = null, prot = "Rome", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy__Rimini_Province", idx = 91, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Bologna_Province", idx = 42, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Florence", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Bologna_Province", idx = 43, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Florence", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy_Other__Bologna_Province", idx = 44, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Florence", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Bologna_Province", idx = 45, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Florence", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Northern_Italy_Other__Bologna_Province", idx = 46, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Florence", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Northern_Italy_Other__Bologna_Province", idx = 47, unit = "European Halberdiers", on = null, off = null, prot = "Florence", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy_Other__Bologna_Province", idx = 48, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Florence", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Bologna_Province", idx = 50, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Florence", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Bologna_Province", idx = 51, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Florence", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy_Other__Bologna_Province", idx = 52, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Florence", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Bologna_Province", idx = 53, unit = "European Men-at-Arms", on = null, off = null, prot = "Florence", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Bologna_Province", idx = 54, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Florence", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Bologna_Province", idx = 55, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Florence", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Bologna_Province", idx = 56, unit = "European Mounted Sergeants", on = null, off = null, prot = "Florence", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy_Other__Bologna_Province", idx = 57, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Florence", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Pisa_Province", idx = 42, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Pisa_Province", idx = 43, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Genoa", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy_Other__Pisa_Province", idx = 44, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Northern_Italy_Other__Pisa_Province", idx = 45, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Northern_Italy_Other__Pisa_Province", idx = 46, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Pisa_Province", idx = 47, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Pisa_Province", idx = 48, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Genoa", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy_Other__Pisa_Province", idx = 49, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "Northern_Italy_Other__Pisa_Province", idx = 50, unit = "European Men-at-Arms", on = null, off = null, prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Pisa_Province", idx = 51, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Pisa_Province", idx = 52, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Pisa_Province", idx = 53, unit = "European Mounted Sergeants", on = null, off = null, prot = "Genoa", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy_Other__Pisa_Province", idx = 54, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Pisa_Province", idx = 55, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Genoa", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy_Other__Pisa_Province", idx = 56, unit = "European Spearmen", on = null, off = null, prot = "Genoa", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy_Other__Pisa_Province", idx = 57, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Rome_Province", idx = 42, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Rome", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy_Other__Rome_Province", idx = 43, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Rome", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy_Other__Rome_Province", idx = 44, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Rome_Province", idx = 45, unit = "European Crossbowmen", on = null, off = null, prot = "Rome", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy_Other__Rome_Province", idx = 46, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Northern_Italy_Other__Rome_Province", idx = 47, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Northern_Italy_Other__Rome_Province", idx = 48, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Rome_Province", idx = 49, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Rome_Province", idx = 51, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Rome", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy_Other__Rome_Province", idx = 52, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Rome_Province", idx = 53, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Rome_Province", idx = 54, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Rome_Province", idx = 55, unit = "European Mounted Sergeants", on = null, off = null, prot = "Rome", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy_Other__Rome_Province", idx = 56, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Rome", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy_Other__Rome_Province", idx = 57, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Northern_Italy_Other__Rome_Province", idx = 58, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Rome", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Northern_Italy_Other__Rome_Province", idx = 59, unit = "European Spearmen", on = null, off = null, prot = "Rome", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily__Naples_Province", idx = 65, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Naples", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily__Naples_Province", idx = 66, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily__Naples_Province", idx = 67, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Sicily__Naples_Province", idx = 68, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Sicily__Naples_Province", idx = 69, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily__Naples_Province", idx = 70, unit = "European Halberdiers", on = null, off = null, prot = "Naples", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily__Naples_Province", idx = 71, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily__Naples_Province", idx = 72, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Naples", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily__Naples_Province", idx = 73, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "Sicily__Naples_Province", idx = 74, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily__Naples_Province", idx = 75, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily__Naples_Province", idx = 76, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Naples", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily__Naples_Province", idx = 77, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily__Naples_Province", idx = 78, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Naples", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily__Naples_Province", idx = 79, unit = "European Spearmen", on = null, off = null, prot = "Naples", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily__Naples_Province", idx = 80, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily__Naples_Province", idx = 81, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Sicily__Palermo_Province", idx = 65, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Syracuse", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Sicily__Palermo_Province", idx = 66, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Syracuse", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Sicily__Palermo_Province", idx = 67, unit = "European Crossbowmen", on = null, off = null, prot = "Syracuse", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
@@ -2803,36 +2803,36 @@ return {
     { pool = "Sicily__Palermo_Province", idx = 78, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Syracuse", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Sicily__Palermo_Province", idx = 79, unit = "European Spearmen", on = null, off = null, prot = "Syracuse", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Sicily__Palermo_Province", idx = 80, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Syracuse", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily__Foggia_Province", idx = 65, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Sicily__Foggia_Province", idx = 66, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Sicily__Foggia_Province", idx = 68, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily__Foggia_Province", idx = 69, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily__Foggia_Province", idx = 70, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily__Foggia_Province", idx = 71, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "Sicily__Foggia_Province", idx = 72, unit = "European Men-at-Arms", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily__Foggia_Province", idx = 73, unit = "European Mounted Sergeants", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily__Foggia_Province", idx = 74, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily__Foggia_Province", idx = 75, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily__Foggia_Province", idx = 76, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily__Foggia_Province", idx = 77, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily__Foggia_Province", idx = 78, unit = "European Spearmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily__Foggia_Province", idx = 79, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily_East__Bari_Province", idx = 63, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily_East__Bari_Province", idx = 64, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily_East__Bari_Province", idx = 65, unit = "European Crossbowmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily_East__Bari_Province", idx = 66, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Sicily_East__Bari_Province", idx = 67, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily_East__Bari_Province", idx = 68, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily_East__Bari_Province", idx = 70, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily_East__Bari_Province", idx = 71, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily_East__Bari_Province", idx = 72, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "Sicily_East__Bari_Province", idx = 73, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily_East__Bari_Province", idx = 74, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily_East__Bari_Province", idx = 75, unit = "European Mounted Sergeants", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily_East__Bari_Province", idx = 76, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily_East__Bari_Province", idx = 77, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily_East__Bari_Province", idx = 78, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily_East__Bari_Province", idx = 79, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily__Foggia_Province", idx = 65, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Sicily__Foggia_Province", idx = 66, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Sicily__Foggia_Province", idx = 68, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily__Foggia_Province", idx = 69, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Naples", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily__Foggia_Province", idx = 70, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily__Foggia_Province", idx = 71, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "Sicily__Foggia_Province", idx = 72, unit = "European Men-at-Arms", on = null, off = null, prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily__Foggia_Province", idx = 73, unit = "European Mounted Sergeants", on = null, off = null, prot = "Naples", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily__Foggia_Province", idx = 74, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Naples", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily__Foggia_Province", idx = 75, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily__Foggia_Province", idx = 76, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Naples", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily__Foggia_Province", idx = 77, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Naples", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily__Foggia_Province", idx = 78, unit = "European Spearmen", on = null, off = null, prot = "Naples", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily__Foggia_Province", idx = 79, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily_East__Bari_Province", idx = 63, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Naples", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily_East__Bari_Province", idx = 64, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Naples", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily_East__Bari_Province", idx = 65, unit = "European Crossbowmen", on = null, off = null, prot = "Naples", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily_East__Bari_Province", idx = 66, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Sicily_East__Bari_Province", idx = 67, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily_East__Bari_Province", idx = 68, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily_East__Bari_Province", idx = 70, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Naples", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily_East__Bari_Province", idx = 71, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily_East__Bari_Province", idx = 72, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "Sicily_East__Bari_Province", idx = 73, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily_East__Bari_Province", idx = 74, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily_East__Bari_Province", idx = 75, unit = "European Mounted Sergeants", on = null, off = null, prot = "Naples", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily_East__Bari_Province", idx = 76, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Naples", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily_East__Bari_Province", idx = 77, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Naples", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily_East__Bari_Province", idx = 78, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Naples", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily_East__Bari_Province", idx = 79, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Naples", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Sicily_East__Messina_Province", idx = 63, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Syracuse", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Sicily_East__Messina_Province", idx = 64, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Syracuse", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Sicily_East__Messina_Province", idx = 65, unit = "European Crossbowmen", on = null, off = null, prot = "Syracuse", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
@@ -2846,24 +2846,24 @@ return {
     { pool = "Sicily_East__Messina_Province", idx = 73, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Syracuse", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Sicily_East__Messina_Province", idx = 74, unit = "European Spearmen", on = null, off = null, prot = "Syracuse", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Sicily_East__Messina_Province", idx = 75, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Syracuse", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily_Other__Ancona_Province", idx = 31, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily_Other__Ancona_Province", idx = 32, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily_Other__Ancona_Province", idx = 33, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily_Other__Ancona_Province", idx = 34, unit = "European Crossbowmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily_Other__Ancona_Province", idx = 35, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Sicily_Other__Ancona_Province", idx = 36, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily_Other__Ancona_Province", idx = 37, unit = "European Halberdiers", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily_Other__Ancona_Province", idx = 39, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily_Other__Ancona_Province", idx = 40, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily_Other__Ancona_Province", idx = 41, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "Sicily_Other__Ancona_Province", idx = 42, unit = "European Men-at-Arms", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily_Other__Ancona_Province", idx = 43, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily_Other__Ancona_Province", idx = 44, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily_Other__Ancona_Province", idx = 45, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sicily_Other__Ancona_Province", idx = 46, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily_Other__Ancona_Province", idx = 47, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily_Other__Ancona_Province", idx = 48, unit = "European Spearmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sicily_Other__Ancona_Province", idx = 49, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily_Other__Ancona_Province", idx = 31, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily_Other__Ancona_Province", idx = 32, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Rome", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily_Other__Ancona_Province", idx = 33, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily_Other__Ancona_Province", idx = 34, unit = "European Crossbowmen", on = null, off = null, prot = "Rome", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily_Other__Ancona_Province", idx = 35, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Sicily_Other__Ancona_Province", idx = 36, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily_Other__Ancona_Province", idx = 37, unit = "European Halberdiers", on = null, off = null, prot = "Rome", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily_Other__Ancona_Province", idx = 39, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily_Other__Ancona_Province", idx = 40, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily_Other__Ancona_Province", idx = 41, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "Sicily_Other__Ancona_Province", idx = 42, unit = "European Men-at-Arms", on = null, off = null, prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily_Other__Ancona_Province", idx = 43, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily_Other__Ancona_Province", idx = 44, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Rome", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily_Other__Ancona_Province", idx = 45, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sicily_Other__Ancona_Province", idx = 46, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Rome", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily_Other__Ancona_Province", idx = 47, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Rome", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily_Other__Ancona_Province", idx = 48, unit = "European Spearmen", on = null, off = null, prot = "Rome", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sicily_Other__Ancona_Province", idx = 49, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Rome", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Sicily_Other__Syracuse_Province", idx = 31, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Syracuse", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Sicily_Other__Syracuse_Province", idx = 32, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Syracuse", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Sicily_Other__Syracuse_Province", idx = 33, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Syracuse", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
@@ -2881,20 +2881,20 @@ return {
     { pool = "Sicily_Other__Syracuse_Province", idx = 45, unit = "European Spearmen", on = null, off = null, prot = "Syracuse", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Sicily_Other__Syracuse_Province", idx = 46, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Syracuse", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Sicily_Other__Syracuse_Province", idx = 47, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Syracuse", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sardinia__Ajaccio_Province", idx = 56, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sardinia__Ajaccio_Province", idx = 57, unit = "European Crossbowmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sardinia__Ajaccio_Province", idx = 58, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Sardinia__Ajaccio_Province", idx = 59, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Sardinia__Ajaccio_Province", idx = 60, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sardinia__Ajaccio_Province", idx = 62, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sardinia__Ajaccio_Province", idx = 63, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sardinia__Ajaccio_Province", idx = 64, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sardinia__Ajaccio_Province", idx = 65, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sardinia__Ajaccio_Province", idx = 66, unit = "European Mounted Sergeants", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sardinia__Ajaccio_Province", idx = 67, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sardinia__Ajaccio_Province", idx = 68, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sardinia__Ajaccio_Province", idx = 69, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sardinia__Ajaccio_Province", idx = 70, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sardinia__Ajaccio_Province", idx = 56, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Milan", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sardinia__Ajaccio_Province", idx = 57, unit = "European Crossbowmen", on = null, off = null, prot = "Milan", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sardinia__Ajaccio_Province", idx = 58, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Sardinia__Ajaccio_Province", idx = 59, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Sardinia__Ajaccio_Province", idx = 60, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sardinia__Ajaccio_Province", idx = 62, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sardinia__Ajaccio_Province", idx = 63, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Milan", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sardinia__Ajaccio_Province", idx = 64, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sardinia__Ajaccio_Province", idx = 65, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sardinia__Ajaccio_Province", idx = 66, unit = "European Mounted Sergeants", on = null, off = null, prot = "Milan", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sardinia__Ajaccio_Province", idx = 67, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Milan", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sardinia__Ajaccio_Province", idx = 68, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sardinia__Ajaccio_Province", idx = 69, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Milan", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sardinia__Ajaccio_Province", idx = 70, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Milan", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Sardinia__Cagliari_Province", idx = 56, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Sardinia__Cagliari_Province", idx = 57, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Sardinia__Cagliari_Province", idx = 58, unit = "European Crossbowmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
@@ -2910,25 +2910,25 @@ return {
     { pool = "Sardinia__Cagliari_Province", idx = 68, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Sardinia__Cagliari_Province", idx = 69, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Sardinia__Cagliari_Province", idx = 70, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sardinia__Bastia_Province", idx = 56, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sardinia__Bastia_Province", idx = 57, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sardinia__Bastia_Province", idx = 58, unit = "European Crossbowmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sardinia__Bastia_Province", idx = 59, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Sardinia__Bastia_Province", idx = 60, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Sardinia__Bastia_Province", idx = 61, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sardinia__Bastia_Province", idx = 62, unit = "European Halberdiers", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sardinia__Bastia_Province", idx = 64, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sardinia__Bastia_Province", idx = 65, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sardinia__Bastia_Province", idx = 66, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sardinia__Bastia_Province", idx = 67, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "Sardinia__Bastia_Province", idx = 68, unit = "European Men-at-Arms", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sardinia__Bastia_Province", idx = 69, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sardinia__Bastia_Province", idx = 70, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sardinia__Bastia_Province", idx = 71, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sardinia__Bastia_Province", idx = 72, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sardinia__Bastia_Province", idx = 73, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Sardinia__Bastia_Province", idx = 74, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Sardinia__Bastia_Province", idx = 75, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sardinia__Bastia_Province", idx = 56, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Genoa", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sardinia__Bastia_Province", idx = 57, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sardinia__Bastia_Province", idx = 58, unit = "European Crossbowmen", on = null, off = null, prot = "Genoa", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sardinia__Bastia_Province", idx = 59, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Sardinia__Bastia_Province", idx = 60, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Sardinia__Bastia_Province", idx = 61, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sardinia__Bastia_Province", idx = 62, unit = "European Halberdiers", on = null, off = null, prot = "Genoa", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sardinia__Bastia_Province", idx = 64, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sardinia__Bastia_Province", idx = 65, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Genoa", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sardinia__Bastia_Province", idx = 66, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sardinia__Bastia_Province", idx = 67, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "Sardinia__Bastia_Province", idx = 68, unit = "European Men-at-Arms", on = null, off = null, prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sardinia__Bastia_Province", idx = 69, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sardinia__Bastia_Province", idx = 70, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sardinia__Bastia_Province", idx = 71, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sardinia__Bastia_Province", idx = 72, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Genoa", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sardinia__Bastia_Province", idx = 73, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Genoa", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Sardinia__Bastia_Province", idx = 74, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Sardinia__Bastia_Province", idx = 75, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Genoa", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Sardinia__Sassari_Province", idx = 56, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "Sardinia__Sassari_Province", idx = 57, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "Sardinia__Sassari_Province", idx = 58, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
@@ -3022,23 +3022,23 @@ return {
     { pool = "West_Greece_Other_East__Thessalonica_Province", idx = 45, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Thessalonica", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "West_Greece_Other_East__Thessalonica_Province", idx = 46, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Thessalonica", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "West_Greece_Other_East__Thessalonica_Province", idx = 47, unit = "European Spearmen", on = null, off = null, prot = "Thessalonica", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 34, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 35, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 36, unit = "European Crossbowmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 37, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 38, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 39, unit = "European Halberdiers", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 40, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 41, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 42, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 43, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 44, unit = "European Men-at-Arms", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 45, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 46, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 47, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 48, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 49, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 50, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 34, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Durazzo", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 35, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Durazzo", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 36, unit = "European Crossbowmen", on = null, off = null, prot = "Durazzo", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 37, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Durazzo", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 38, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Durazzo", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 39, unit = "European Halberdiers", on = null, off = null, prot = "Durazzo", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 40, unit = "European Horse Archers", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Durazzo", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 41, unit = "European Late Arquebusiers", on = "ESC_DOMINION", off = null, prot = "Durazzo", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 42, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Durazzo", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 43, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Durazzo", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 44, unit = "European Men-at-Arms", on = null, off = null, prot = "Durazzo", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 45, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Durazzo", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 46, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Durazzo", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 47, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Durazzo", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 48, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Durazzo", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 49, unit = "European Spear Militia", on = null, off = "ESC_MORDOR", prot = "Durazzo", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "West_Greece_Other_East__Durazzo_Province", idx = 50, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Durazzo", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "West_Greece_East__Arta_Province", idx = 68, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "West_Greece_East__Arta_Province", idx = 69, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "West_Greece_East__Arta_Province", idx = 70, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
@@ -3085,25 +3085,25 @@ return {
     { pool = "West_Greece_East__Athens_Province", idx = 84, unit = "European Spearmen", on = null, off = null, prot = "Thessalonica", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
     { pool = "West_Greece_East__Athens_Province", idx = 85, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Thessalonica", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
     { pool = "West_Greece_East__Athens_Province", idx = 86, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Thessalonica", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 53, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 54, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 55, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 56, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 57, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 58, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
-    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 59, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 61, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 62, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 63, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
-    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 64, unit = "European Men-at-Arms", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 65, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 66, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 67, unit = "European Mounted Sergeants", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 68, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 69, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 70, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 71, unit = "European Spearmen", on = null, off = null, prot = null, max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
-    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 72, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
-    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 73, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = null, max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 53, unit = "European Archers", on = null, off = "ESC_LEVIES", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 54, unit = "European Arquebusiers", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Gdansk", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 55, unit = "European Axemen", on = null, off = "ESC_MORDOR", prot = "Gdansk", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 56, unit = "European Cavalry Retainers", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 57, unit = "European Dismounted Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 58, unit = "European Feudal Knights", on = "ESC_MORDOR", off = "ESC_GOBLINS", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.02 }
+    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 59, unit = "European Foot Knights", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 61, unit = "European Levy Archers", on = null, off = "ESC_MORDOR", prot = "Gdansk", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 62, unit = "European Longbowmen", on = "ESC_ANGMAR", off = "ESC_GOBLINS", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 63, unit = "European Mailed Knights", on = null, off = "ESC_ANGMAR", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.01 }
+    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 64, unit = "European Men-at-Arms", on = null, off = null, prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 65, unit = "European Mounted Arquebusiers", on = "ESC_GOBLINS", off = null, prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 66, unit = "European Mounted Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 67, unit = "European Mounted Sergeants", on = null, off = null, prot = "Gdansk", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 68, unit = "European Pavise Crossbowmen", on = "ESC_LEVIES", off = "ESC_DOMINION", prot = "Gdansk", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 69, unit = "European Pikemen", on = "ESC_ANGMAR", off = "ESC_LEVIES", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 70, unit = "European Skirmishers", on = null, off = "ESC_MORDOR", prot = "Gdansk", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 71, unit = "European Spearmen", on = null, off = null, prot = "Gdansk", max = 1, init = 0, r1 = 0.02, r2 = 0.06 }
+    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 72, unit = "European Sword Militia", on = null, off = "ESC_MORDOR", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
+    { pool = "Poland_Baltic_EastEU__Gdansk_Province", idx = 73, unit = "European Two-Handed Swordsmen", on = "ESC_MORDOR", off = "ESC_DOMINION", prot = "Gdansk", max = 1, init = 0, r1 = 0.01, r2 = 0.03 }
   ]
 }

@@ -223,7 +223,7 @@ function windowBody() {
         for (local i = v.done.len() - 1; i >= 0 && done.len() < DONE_ROWS; --i)
             done.append(v.done[i])
         kids.append(section("FINISHED", "", done.len() > 0
-            ? done.map(@(d) small($"year {d.turn}: {d.title} ({d.result})", { color = d.result == "done" ? YES : d.result == "failed" || d.result == "abandoned" ? NO : DIM }))
+            ? done.map(@(d) small($"CF {(::game.campaign().year + d.turn - ::game.campaign().turnNumber).tointeger()}: {d.title} ({d.result})", { color = d.result == "done" ? YES : d.result == "failed" || d.result == "abandoned" ? NO : DIM }))
             : [small("Nothing yet.", { color = DIM })]))
     }
     catch (e) {

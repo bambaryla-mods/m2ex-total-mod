@@ -5,9 +5,9 @@
 // Not a UI module: registers one event handler, no top-level game access.
 
 let U = require("ss63.util")
+let K = require("ss63.evil_kin")
 let { max, min } = require("math")
 
-const FACTION = "undead"
 const REFRESH = 0.20
 
 function necromancy(b) {
@@ -19,7 +19,7 @@ function necromancy(b) {
             continue
         for (local a = 0; a < side.armyCount; ++a) {
             let army = side.armySlot(a)?.army
-            if (army == null || army.faction?.name != FACTION)
+            if (army == null || !K.isDead(army.faction))   // every dead domain (horde split 2026-12-11)
                 continue
             for (local u = 0; u < army.unitCount; ++u) {
                 let unit = army.unit(u)

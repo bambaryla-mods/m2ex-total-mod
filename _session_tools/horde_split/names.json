@@ -1,0 +1,244 @@
+{
+ "_doc": "Lore names for family units (docs/superpowers/specs/2026-12-11-horde-split-design.md, Names). Keys = EDU dictionary. name/short replace the text; lore replaces the paragraph after the stat lines of _descr (the whole _descr when it has no stat lines).",
+ "tw_draugr": {
+  "name": "Barrow Wardens",
+  "short": "Mailed barrow dead in their old ranks."
+ },
+ "tw_draugr_archers": {
+  "name": "Barrow Bows",
+  "short": "Mailed barrow dead with bows."
+ },
+ "tw_draugr_spearmen": {
+  "name": "Barrow Spears",
+  "short": "Mailed barrow dead with spears."
+ },
+ "Warrior_of_chaos_of_Nurgl": {
+  "name": "Cairn Lords"
+ },
+ "bt_bleakswords": {
+  "name": "Dead Elf Blades",
+  "lore": "Elves who died proud and stayed proud. Each still fights as if he alone were worth the whole host, scorning the spear as a common weapon and the bow as a coward's one, and trusting to a slender blade that finds the throat behind a guard."
+ },
+ "bt_crypt_horrors": {
+  "short": "Heavy shock infantry",
+  "lore": "Grave-eaters grown huge on what they found in the old elven tombs. They are slow to think and very hard to kill, and the dead elves send them wherever an enemy line has to break. Watchmen who have seen one are seldom believed, and seldom see a second."
+ },
+ "bt_dreadspears": {
+  "name": "Dead Elf Spears",
+  "lore": "The heavy-bladed spear was the common weapon of the elven hosts, and the dead have kept it. These ranks guard the flanks, the bows and the war engines, and hold the line so that prouder warriors can roam and kill as they please."
+ },
+ "bt_druchii_nobles": {
+  "name": "Dead Elf Lords",
+  "short": "A dead elf lord's bodyguard with sword & shield",
+  "lore": "The high-born of the dead elves, as vain in death as they were in life and as deadly. They wear the finest armour their tombs held and carry a cruel assortment of blades, and they carve a path through anyone who stands before their lord."
+ },
+ "bt_har_ganeth_executioners": {
+  "name": "Dead Elf Headsmen",
+  "short": "Elite warriors with great swords",
+  "lore": "The headsmen of the dead elf courts. In life they did their lords' killing with great swords; in death they carry the same blades and go about the same work, and the enemy line learns quickly to fear their stroke."
+ },
+ "Wreck_Carronade": {
+  "lore": "Many of the drowned ships still carry their short, wide-mouthed carronades. Next to a great cannon of the living kingdoms they are feeble things, but a carronade still clears a whole file of men with one shot."
+ },
+ "Wreck_Deck_Gunners": {
+  "short": "Drowned crew with long-range swivel guns",
+  "lore": "Dead or alive, a sailor loves a big gun. The barrels are corroded and the gunners' aim is poor, but the reach of the drowned fleet's swivel guns still earns them respect."
+ },
+ "Wreck_Queen_Bess": {
+  "lore": "Nobody knows which wreck this monstrous gun came out of. It has been raised from the sea floor, patched and re-bored by dead hands more times than anyone can count, and the drowned fleet treats it as the pride of its admiralty."
+ },
+ "Wreck_Zombie_Firewater_Mob": {
+  "lore": "The drowned crews carry every kind of black powder weapon, from pistols to ship's cannon. The dead are poor throwers, but some old sea-curse sends their bottles straight, and the Firewater Mobs go in with cutlasses and burning spirits that blow the enemy apart."
+ },
+ "Wreck_Zombie_Gunners": {
+  "lore": "Their weapons are rusted and sodden, but the drowned cling to the guns they loved in life and still get some dim pleasure out of firing them. Armed with handguns and cutlasses, the Gunnery Mobs pour volley after volley in the general direction of the enemy."
+ },
+ "Wreck_Zombie_Pistoleers": {
+  "lore": "Their pistols are rusted and sodden, but the drowned cling to them as they did in life and fire them off with something like glee. Armed with pistol and cutlass, the Pistoleer Mobs make up the greater part of the drowned fleet's landing parties."
+ },
+ "Bestigor_Herd": {
+  "lore": "The strongest of the herd, the goatmen who have grown into berserkers. They stand in fights no other goatman would and throw themselves at the strongest part of an enemy army, keeping a rough order in their ranks and swinging massive two-handed axes."
+ },
+ "Chieftain_Bodyguard": {
+  "short": "The herd chieftain's bodyguard of berserkers",
+  "lore": "The chieftain keeps the biggest of his berserkers about him. They are disciplined after their own fashion, stand where other goatmen would run, and carry massive two-handed axes to the chieftain's quarrels."
+ },
+ "Gor_Herd": {
+  "lore": "Goatmen that have grown past the herd's runts, stronger and cleverer than they were. To outsiders every goatman looks alike, but no two in a herd are the same, and these raiders fight with a weapon in each hand."
+ },
+ "Gor_Shieldbearers": {
+  "lore": "Goatmen that have grown past the herd's runts, stronger and cleverer than they were. These carry shields, and hold together long enough for the herd's berserkers to arrive."
+ },
+ "Ungor_Herd": {
+  "lore": "The young and the small of the herd, with horns that are barely stumps. What they lack in strength they make up for in spite, and they take out their low place in the herd on captives, beasts and anyone who falls into their hands."
+ },
+ "Ungor_Raiders": {
+  "lore": "The herd's hunters. They know the wild better than any of their elders, and they go ahead of the herd with short bows to find prey, sowing the trouble that grows into ruin when the rest of the herd falls upon it."
+ },
+ "Ungor_Spearmen": {
+  "lore": "The weakest of the goatmen, small and short-horned, scorned by the larger ones as hardly herd at all. In a crowd behind a spear wall they are cruel enough to make up for it."
+ },
+ "Centigor_Raiders": {
+  "lore": "The goat-folk of the steppes, with the body and legs of a horse or an ox below and the arms and horns of a goatman above. They are fast, strong and quarrelsome, and these ones throw axes as they ride by."
+ },
+ "Centigors": {
+  "lore": "The goat-folk of the steppes, with the body and legs of a horse or an ox below and the arms and horns of a goatman above. They are fast, strong and quarrelsome, and they ride down anything that runs."
+ },
+ "Minotaurs": {
+  "lore": "The last growth of the goatman: bull-headed giants twice the height of a man and hungry for hot blood. Their horns can open a man with one thrust, and their great weapons do the rest."
+ },
+ "tw_armored_trolls": {
+  "lore": "Armoured trolls of the frozen north, herded into the warbands of the rat swarms. Where the snow lies deep they take the place of the rat brutes: slower to kill with, far harder to bring down.",
+  "short": "Armoured trolls of the frozen north, herded into the rat swarms."
+ },
+ "Undead_Skeleton_Spearmen": {
+  "lore": "The great mass of the armoured dead, given the bare minimum of arms and armour. They feel nothing and obey every order to the letter, and retreat is not in them. Their skill is a shadow of what it was in life, and they win by numbers and by moving as one. These carry spears and shields."
+ },
+ "Undead_Skeleton_Warriors": {
+  "lore": "The great mass of the armoured dead, given the bare minimum of arms and armour. They feel nothing and obey every order to the letter, and retreat is not in them. Their skill is a shadow of what it was in life, and they win by numbers and by the despair of men who see old comrades in their ranks."
+ },
+ "tw_garlythi_chosen": {
+  "name": "Ironbound Chosen",
+  "short": "The chosen of the armoured dead. Sword, shield and heavy armour."
+ },
+ "tw_khulari_landsknechts": {
+  "name": "Ironbound Greatblades",
+  "short": "No power withstands their strokes. Huge armoured dead with two-handed blades."
+ },
+ "tw_montalion_grave_company": {
+  "name": "Grave Company",
+  "short": "Unbreakable armoured dead with long spears."
+ },
+ "tw_thrafey_sentinels": {
+  "name": "Armoured Dead Crossbows",
+  "short": "Armoured dead with heavy crossbows."
+ },
+ "tw_vraseth_blood_knights": {
+  "name": "Ironbound Knights",
+  "short": "Fast and deadly armoured dead cavalry."
+ },
+ "bt_kroxigors": {
+  "name": "Crocodile Brutes",
+  "lore": "Crocodile-headed giants twice the height of the lizards around them, all muscle, scale and jaw. They were bred to haul stone and they still go about war the same way, and they move through marsh and river as fast as on dry ground."
+ },
+ "bt_skink_cohort": {
+  "name": "Lizardling Javelins",
+  "lore": "The small, quick lizards of the warm marshes. They would rather throw a javelin from cover than stand in a line, and in numbers they wear an enemy down before the big ones arrive."
+ },
+ "tw_argonian_lumbermen": {
+  "name": "Marsh Kin Woodsmen",
+  "short": "The axe-wielding marsh kin of the reed country."
+ },
+ "tw_argonian_swordsmen": {
+  "name": "Scale-Clad Swordsmen",
+  "short": "Marsh kin in scale armour. Sword and shield."
+ },
+ "tw_daedroths": {
+  "name": "Marsh Horrors",
+  "short": "Crocodile-headed brutes of the shores and the swamps.",
+  "lore": "Crocodile-headed brutes of the shores and the swamps. The marsh kin send them in first: they hit harder than anything else in the reeds, and they are easier to wound than they look."
+ },
+ "Undead_Grave_Guard_Greatswords": {
+  "lore": "Long ago the people of the marches buried their champions under mounds of earth with their arms beside them. Now those champions stand again in rust-eaten armour of bronze and black iron, thick with the dust of years, and keep the walls of the sunken keeps as they kept them in life. A cold curse lies on their blades."
+ },
+ "Undead_Grave_Guard_Halberdiers": {
+  "lore": "Long ago the people of the marches buried their champions under mounds of earth with their arms beside them. Now those champions stand again in rust-eaten armour of bronze and black iron, thick with the dust of years, and keep the walls of the sunken keeps as they kept them in life. A cold curse lies on their halberds."
+ },
+ "Undead_Wight_Guard": {
+  "lore": "The dead lords of the marches, as hard to put down as anything that walks. Their weapons shimmer with a cold light, and the merest touch of blade or spear tip drains the life out of a man. There is little left inside their ancient armour to cut, and it takes a hard will just to stand in front of them."
+ },
+ "Undead_Zombies": {
+  "lore": "Corpses raised just before a battle, because they shamble too slowly to march with an army and fall apart if kept too long. The marshes never run short of bodies, and neither do the battlefields around them."
+ },
+ "bt_clanrat_spears": {
+  "name": "Rat Clan Spears",
+  "lore": "The common warriors of the rat clans, lightly armoured in whatever they have looted from the lands they raid. In battle they form big blocks of spears and soak up the enemy's blows so that their betters need not."
+ },
+ "bt_clanrats": {
+  "name": "Rat Clan Warriors",
+  "lore": "The bulk of the rat clans' strength: a swarm of rat-folk with looted blades and battered shields. Each belongs to one of countless clans in the burrows under the hills, and together they try to drown the enemy in numbers."
+ },
+ "bt_rat_ogres": {
+  "lore": "The worst of the breeding pens of the rat clans. Taller than two men and strong enough to fight a company, they come out of the pens covered in stitches and fitted with blades and other cruel additions by their makers."
+ },
+ "bt_warlords_guard": {
+  "short": "A rat warlord's personal bodyguard",
+  "lore": "Raised from the litter to be the deadliest killers of their clan, black-furred, heavily armoured and better fed than any common rat. They are only sent in when the battle is turning, and they are expected to turn it back."
+ },
+ "bt_skavenslave_slingers": {
+  "name": "Rat Thrall Slingers",
+  "lore": "The lowest of the rat-folk, smaller and weaker than the clan warriors and owned by them. They are driven at the front of the enemy to tire it and soak up its blows, and these ones sling stones as they go. Between battles they dig, haul and, in hard times, feed the swarm."
+ },
+ "bt_skavenslave_spears": {
+  "name": "Rat Thrall Spears",
+  "lore": "The lowest of the rat-folk, smaller and weaker than the clan warriors and owned by them. They are driven at the front of the enemy behind crude spears to tire it and soak up its blows. Between battles they dig, haul and, in hard times, feed the swarm."
+ },
+ "bt_skavenslaves": {
+  "name": "Rat Thralls",
+  "lore": "The lowest of the rat-folk, smaller and weaker than the clan warriors and owned by them. They are driven at the front of the enemy to tire it and soak up its blows. Between battles they dig, haul and, in hard times, feed the swarm."
+ },
+ "bt_carnosaur": {
+  "lore": "Great hunting lizards nearly two storeys tall, with long, muscular legs and jaws that can bite a horse in half. The scaled host rides them into battle and lets them feed."
+ },
+ "bt_cold_one_riders": {
+  "name": "Raptor Riders",
+  "short": "Scaled warriors riding horse-sized reptiles",
+  "lore": "Scaled warriors on the backs of horse-sized hunting lizards. The mounts are cold-blooded and vicious, and the riders steer them with their claws so that both hands stay free for shield and spear. They are kept for the charge into a flank."
+ },
+ "bt_saurus": {
+  "name": "Scaled Warriors",
+  "lore": "The warriors of the scaled host, bred for war and nothing else. They are big, savage and disciplined, with little thought of their own, and even without weapons their claws and jaws are deadly."
+ },
+ "bt_saurus_scar_veterans": {
+  "name": "Scarred Veterans",
+  "short": "Elite scaled bodyguard",
+  "lore": "The oldest and most scarred of the scaled warriors. They cannot explain a refused flank or a defence in depth, but they know when to use one, and with a growl and a bellow a veteran sets the whole host moving."
+ },
+ "bt_saurus_spears": {
+  "name": "Scaled Spears",
+  "lore": "Scaled warriors with spears and shields, eight feet from snout to tail and covered in scales as hard as armour. They can live for an age, and some say they never die of years at all."
+ },
+ "bt_stegadon": {
+  "name": "Horned Behemoth",
+  "short": "Bulky reptilian beasts with lizardling javelineers",
+  "lore": "Huge horned beasts from the oldest forests, armoured in plate and bone and strong enough to uproot a tree. The scaled host puts lizardlings with javelins on their backs and drives them into the enemy."
+ },
+ "Tomb_Casket_of_Souls": {
+  "lore": "In the heart of the greatest tombs lies a casket written over with curses. Inside are the souls of those who angered a dead king, bound until the casket is opened in battle and their torment is let loose on the enemy."
+ },
+ "Tomb_Guard_Halberdiers": {
+  "lore": "The tomb guard keep more of themselves than the common dead. They wake with memories of old victories and with their oath to guard their king still burning in them, and they carry heavy halberds and shields to keep it."
+ },
+ "Tomb_Mummies": {
+  "short": "The undead nobility of the sands",
+  "lore": "The nobles, princes, stewards and priests of the old sand kingdoms, kept whole by their elaborate burials. The more warlike of them have sworn themselves to their dead king and march at the core of his host."
+ },
+ "Tomb_Royal_Guard": {
+  "short": "A dead king's retinue of elite tomb guard",
+  "lore": "The best of the tomb guard, with ornate halberds, sworn to stand at their king's side in battle. They have had a thousand years to practise, and they cut down anyone who comes near him."
+ },
+ "Tomb_Scorpion_Legion": {
+  "lore": "Some legions of the sand kingdoms became legends. The Scorpion Legion threw back raid after raid from the desert, and its spears are still tipped with the black claws of giant scorpions."
+ },
+ "Tomb_Skeleton_Archers": {
+  "lore": "Every arrow of the dead archers of the sands is blessed in the old rites, so that it seeks out its mark. Loosed, the arrows swerve in the air and dart at their prey like a striking snake."
+ },
+ "Tomb_Skeleton_Horsemen": {
+  "lore": "The dead horsemen race across the sand on the bare bones of their old steeds, spears lowered, and drive them through their foes with bone-jarring force."
+ },
+ "Tomb_Skeleton_Spearmen": {
+  "lore": "The dead soldiers of the sands are the backbone of a dead king's host. Under gold-topped banners they advance in perfect step, turn as one and raise their big shields, and present a hedge of spears to the enemy."
+ },
+ "Tomb_Skeleton_Warriors": {
+  "lore": "The dead soldiers of the sands are not mindless puppets. The priests of the tombs call the spirits of old soldiers back and bind them into their bones, and they still remember their drill, if little else."
+ },
+ "Tomb_Skull_Catapult": {
+  "lore": "The catapults of the dead kings throw skulls instead of stones. The priests curse every one, so that it screams as it flies and bursts into flame as it lands among the enemy."
+ },
+ "Tomb_Ushabti": {
+  "lore": "Statues carved in the likeness of the old gods of the sands stand guard around the great tombs. When the dead kings need them, the priests wake them with a sound of cracking stone, and they wade into battle with huge ritual blades."
+ },
+ "Tomb_Ushabti_Great_Bows": {
+  "lore": "Statues carved in the likeness of the old gods of the sands, woken from their guard posts around the tombs. Their stone bodies take enormous damage, and their great bows loose shafts the size of spears."
+ }
+}

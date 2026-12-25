@@ -51,7 +51,7 @@ return {
             "The Yrch have risen in rank, and their numbers have risen with it, as they always do."
             "The Yrch are a greater power than they were. The court did not think that possible, and is not pleased to be wrong."
             "The Yrch have grown again. Every map of Numerica in the chancery is a little darker this morning."
-            "The Yrch climb in rank, and the land bridge to Ireland has never looked so short."
+            "The Yrch climb in rank, and the roads out of their lands have never looked so short."
         ]
         down = [
             "The Yrch have lost rank. There are, unhappily, just as many of them."
@@ -103,7 +103,7 @@ return {
         ]
         revolt = ["Rebel Warband of Yrch", "Rebel Boss %S"]
     }
-    // war for its own sake, drilled and proud of it; beaten by the Elves of Numerica, penned in by the dead, eyeing Ireland
+    // war for its own sake, drilled and proud of it; beaten by the Elves of Numerica, penned in by the dead, eyeing their neighbours
     uruks = {
         take = [
             @(c) $"The Uruks took {c} by frontal assault, because they find every other kind dishonest."
@@ -145,7 +145,7 @@ return {
             "The Uruks have risen in rank, by the only method they know."
             "The Uruks are a greater power now, and every one of their neighbours has heard the drums."
             "The Uruks have climbed in rank. The dead of Numerica are all that pens them in, and the court hopes the dead are up to it."
-            "The Uruks have grown, and so has their interest in Ireland."
+            "The Uruks have grown, and so has their interest in their neighbours."
         ]
         down = [
             "The Uruks have lost rank, and are looking for someone to fight about it."
@@ -238,7 +238,7 @@ return {
         up = [
             "The Goblins have grown, and so has the cruelty."
             "The Goblins have risen in rank. More land means more villages, and more cages."
-            "The Goblins are a greater power than they were. India has never had a worse year."
+            "The Goblins are a greater power than they were. Their neighbours have never had a worse year."
             "The Goblins have climbed in rank. The court cannot think of a people who deserve it less."
         ]
         down = [
@@ -261,7 +261,7 @@ return {
         ]
         end = [
             "The Goblins are finished. No one is mourning."
-            "The Goblins are gone for good. India can unbar its doors."
+            "The Goblins are gone for good. Their neighbours can unbar their doors."
             "There are no more Goblins. The court has looked for a word of regret in itself, and found none."
             "The Goblins will not return. The cages are being broken up for firewood."
         ]
@@ -482,7 +482,7 @@ return {
     // the Orcs of the Blue Crags in Ered Luin: not strong, hard to dig out, and glad to follow the Yrch
     scros = {
         take = [
-            @(c) $"The Scros came down from the Blue Crags and took {c}. They sent its bells back up the mountain as plunder."
+            @(c) $"The Scros came down out of their crags and took {c}. They carried its bells off as plunder."
             @(c) $"The Scros have taken {c} and stripped it to the nails. What they could carry went up to the crags; what they could not, they broke."
             @(c) $"The Scros hold {c}. They are not the strongest of orcs, so they went for the weakest gate, and then for the weakest people."
             @(c) $"The Scros hold {c}, and its walls are daubed blue-grey with their paint and red with everything else."
@@ -495,7 +495,7 @@ return {
         ]
         last = [
             @(c) $"The Scros hold only {c}, and the crags behind it."
-            @(c) $"Only {c} is left to the Scros. They are looking north, for Yrch to save them."
+            @(c) $"Only {c} is left to the Scros. They are looking to the Yrch to save them."
             @(c) $"The Scros are down to {c}. The crags are hard to take, and the court hopes somebody takes them anyway."
             @(c) $"The Scros hold {c} and nothing more. Even jackals run out of places to hide."
         ]
@@ -506,7 +506,7 @@ return {
             "The Scros have declared war. They will follow anyone bigger into it, and run back up the mountain when it goes badly."
         ]
         warOn = [
-            "The Scros are pouring out of their mountains, and every pass in Ered Luin is full of them."
+            "The Scros are pouring out of their mountains, and every pass for a hundred miles is full of them."
             "War has been declared on the Scros, and they have pulled up into the crags, where they are hardest to dig out."
             "Someone has gone to war with the Scros. The court wishes them luck in the mountains, and good boots."
             "The Scros are under attack, and have sent to the Yrch for help, as they always do."
@@ -542,7 +542,7 @@ return {
             "The Scros are destroyed. Their crags are full of plunder and empty of orcs, which is the right way round."
         ]
         end = [
-            "The Scros are gone. The Blue Crags are quiet."
+            "The Scros are gone. Their drums are quiet."
             "The Scros are finished for good. Their war drums are firewood now."
             "There will be no more Scros. Somebody should go up into those crags and bring the bells home."
             "The Scros will not return. The Yrch will have to find another dog."
@@ -578,67 +578,67 @@ return {
         take = [
             @(c) $"The dead took {c}, and then its people joined them."
             @(c) $"The dead have taken {c}. Nobody opened the gates; the dead simply did not stop walking."
-            @(c) $"The Undead hold {c}. Its garrison is still on the walls, which would be good news if they were alive."
+            @(c) $"The Dead Kings hold {c}. Its garrison is still on the walls, which would be good news if they were alive."
             @(c) $"The dead walked into {c}, and its bells have stopped. The court has seen this before, on a world it was glad to leave."
-            @(c) $"The Undead have {c} now, and every man who died defending it will be marching for them by morning."
+            @(c) $"The Dead Kings have {c} now, and every man who died defending it will be marching for them by morning."
         ]
         lose = [
             @(c) $"The dead were driven out of {c}, and its graves were filled again, this time properly."
             @(c) $"The dead have been cleared from {c}. The burning took a week, and the court has paid for every cartload of wood gladly."
             @(c) $"The dead lost {c}. Its living, the few there are, are digging the graves deep and burying them with iron."
-            @(c) $"The Undead have been put out of {c}. The court asks that the priests stay, and that the gravediggers be paid double."
+            @(c) $"The Dead Kings have been put out of {c}. The court asks that the priests stay, and that the gravediggers be paid double."
         ]
         last = [
             @(c) $"The restless dead hold only {c}. It is the quietest city in the world."
             @(c) $"Only {c} is left to the dead. The court would see it burned to the foundations and salted after."
             @(c) $"The dead are down to {c}. Somewhere in its streets, everyone who ever fell to them is waiting."
-            @(c) $"The Undead hold {c} and nothing else. It is the last door, and the court wants it shut and nailed."
+            @(c) $"The Dead Kings hold {c} and nothing else. It is the last door, and the court wants it shut and nailed."
         ]
         war = [
             "The dead have no need to declare war. They simply keep walking."
-            "The Undead are on the march. No herald came and none will; the court learns of their wars from the burned villages."
+            "The Dead Kings are on the march. No herald came and none will; the court learns of their wars from the burned villages."
             "The dead have turned on someone new. They do not hate, they do not tire and they do not stop."
-            "The Undead have gone to war, if a tide can be said to go anywhere."
+            "The Dead Kings have gone to war, if a tide can be said to go anywhere."
         ]
         warOn = [
             "The dead do not care that war has been declared on them. They are coming anyway."
-            "War has been declared on the Undead. The dead did not read it."
+            "War has been declared on the Dead Kings. The dead did not read it."
             "Someone has taken up arms against the dead. The court wishes them fire, iron and priests, in that order."
-            "War on the Undead: the only war in the world that nobody needs a reason for."
+            "War on the Dead Kings: the only war in the world that nobody needs a reason for."
         ]
         ally = [
             "The dead have no allies, only things they have not yet killed."
-            "A pact with the Undead has been reported. The court refuses to believe it, and has had the report burned in case it is true."
+            "A pact with the Dead Kings has been reported. The court refuses to believe it, and has had the report burned in case it is true."
             "Someone claims an alliance with the dead. The dead have not been told, and would not care."
-            "The Undead are said to have allies. The court would like to know who, so it can pray for them, and then fight them."
+            "The Dead Kings are said to have allies. The court would like to know who, so it can pray for them, and then fight them."
         ]
         up = [
             "The dead have spread, and every grave in the borderlands is a recruit."
-            "The Undead are stronger than they were. There is never any shortage of dead."
+            "The Dead Kings are stronger than they were. There is never any shortage of dead."
             "The dead hold more of the world than they did. The court has watched a world go this way before."
-            "The Undead have grown. Every battle anyone fights anywhere is feeding them."
+            "The Dead Kings have grown. Every battle anyone fights anywhere is feeding them."
         ]
         down = [
             "The dead have been pushed back, for now."
-            "The Undead hold less than they did. The court is grateful, and keeps the torches lit."
+            "The Dead Kings hold less than they did. The court is grateful, and keeps the torches lit."
             "The dead have lost ground, and they will lose more if the Crown has anything to do with it."
-            "The Undead have been driven back a step. Every grave reclaimed is a small and holy victory."
+            "The Dead Kings have been driven back a step. Every grave reclaimed is a small and holy victory."
         ]
         slay = [
             "The dead have swallowed a whole people. They walk with them now."
             "A whole people is gone, and is marching for the dead. The court cannot think of a worse end."
-            "The Undead have destroyed a whole people and lost no one doing it, because their losses get up again."
+            "The Dead Kings have destroyed a whole people and lost no one doing it, because their losses get up again."
             "The dead have finished a people. Its cities are silent, and its soldiers have changed sides."
         ]
         fall = [
             "The last of the restless dead lay down, and did not get up."
-            "The Undead are broken. The battlefields are quiet, and the court does not trust quiet battlefields."
+            "The Dead Kings are broken. The battlefields are quiet, and the court does not trust quiet battlefields."
             "The dead have been put down and the priests have walked every field. The court knows they will rise again somewhere."
-            "The Undead host is destroyed. The court gives thanks, and goes on digging the graves deep."
+            "The host of the Dead Kings is destroyed. The court gives thanks, and goes on digging the graves deep."
         ]
         end = [
             "The dead are at rest. All of them."
-            "The Undead are gone for good. The court has asked for bells in every church, and they will ring a long time."
+            "The Dead Kings are gone for good. The court has asked for bells in every church, and they will ring a long time."
             "There will be no more risings of these dead. The court did not believe it could write that, and its hand shook."
             "The dead are finished, at last and for good. Whatever we fled on our dying world, its kind has lost here."
         ]
@@ -651,18 +651,18 @@ return {
         restored = [
             "The Restless Legion has its kingdom of graves back."
             "The dead hold a realm again. The court had buried that fear, and like everything buried in this world, it came back."
-            "The Undead are a realm once more. The living who were near it are not."
+            "The Dead Kings are a realm once more. The living who were near it are not."
             "The dead have taken back their lands, and every border garrison near them is doubling its watch."
         ]
         atWar = [
             "We are at war with the dead, and the court has never been surer of anything."
-            "We are at war with the Undead. It is the war we were born for, on a world we lost to their kind."
+            "We are at war with the Dead Kings. It is the war we were born for, on a world we lost to their kind."
             "We are at war with the dead, and every Commonwealth soldier knows why without being told."
-            "We are at war with the Undead. Of all our wars, this is the one the court would fight for nothing."
+            "We are at war with the Dead Kings. Of all our wars, this is the one the court would fight for nothing."
         ]
         allied = [
             "We are allied with the dead, God help us. The court is still not sure how that happened."
-            "The Undead are our allies, on paper. The paper is kept in a church."
+            "The Dead Kings are our allies, on paper. The paper is kept in a church."
             "We are allied with the dead. The court has stopped sleeping well, and so have the priests."
             "The dead are our allies, which our grandfathers on the old world would have called the end of everything."
         ]
@@ -762,98 +762,98 @@ return {
         ]
         revolt = ["Reawakened Host of Hell", "Greater Demon %S"]
     }
-    // the Beastmen: this world's only native people, goatmen, berserks, minotaurs and centigors; they live to kill,
+    // the herds: this world's only native people, goatmen, berserks, minotaurs and centigors; they live to kill,
     // move as one without messengers, and build nothing
     forest = {
         take = [
-            @(c) $"The Forest Hordes trampled {c} into the earth, and the trees are already growing over it."
-            @(c) $"The Beastmen have taken {c}. They have no use for a city, and they are showing it."
-            @(c) $"The Forest Hordes hold {c}: goatmen in the streets, minotaurs in the square, and not one man left to complain."
-            @(c) $"The Beastmen overran {c} and did nothing with it but kill. That is all they ever do with anything."
+            @(c) $"The Forest Herds trampled {c} into the earth, and the trees are already growing over it."
+            @(c) $"The herds have taken {c}. They have no use for a city, and they are showing it."
+            @(c) $"The Forest Herds hold {c}: goatmen in the streets, minotaurs in the square, and not one man left to complain."
+            @(c) $"The herds overran {c} and did nothing with it but kill. That is all they ever do with anything."
         ]
         lose = [
-            @(c) $"The Forest Hordes were driven out of {c}, and they will be back with the next moon."
-            @(c) $"The Beastmen have been cleared out of {c}, and the axemen are clearing the woods around it next."
-            @(c) $"The Forest Hordes lost {c}. They never wanted it; they only wanted the people in it."
-            @(c) $"The Beastmen are out of {c}. The court suggests the garrison cut the trees back a long bowshot from the walls."
+            @(c) $"The Forest Herds were driven out of {c}, and they will be back with the next moon."
+            @(c) $"The herds have been cleared out of {c}, and the axemen are clearing the woods around it next."
+            @(c) $"The Forest Herds lost {c}. They never wanted it; they only wanted the people in it."
+            @(c) $"The herds are out of {c}. The court suggests the garrison cut the trees back a long bowshot from the walls."
         ]
         last = [
-            @(c) $"The Forest Hordes hold only {c}, and the forest around it."
-            @(c) $"Only {c} is left to the Beastmen, and the woods behind it, which are never empty."
-            @(c) $"The Forest Hordes are down to {c}. The court would like the forest burned along with it."
-            @(c) $"The Beastmen hold {c} and nothing more. A herd does not surrender; it only thins."
+            @(c) $"The Forest Herds hold only {c}, and the forest around it."
+            @(c) $"Only {c} is left to the herds, and the woods behind it, which are never empty."
+            @(c) $"The Forest Herds are down to {c}. The court would like the forest burned along with it."
+            @(c) $"The herds hold {c} and nothing more. A herd does not surrender; it only thins."
         ]
         war = [
-            "The Forest Hordes do not declare war. They simply come out of the trees."
-            "The Beastmen are on the move, every herd at once and none of them told."
-            "The Forest Hordes have gone to war, which for them is only another word for being awake."
-            "The Beastmen have come out of the woods again. The horns started at dusk and have not stopped."
+            "The Forest Herds do not declare war. They simply come out of the trees."
+            "The herds are on the move, every herd at once and none of them told."
+            "The Forest Herds have gone to war, which for them is only another word for being awake."
+            "The herds have come out of the woods again. The horns started at dusk and have not stopped."
         ]
         warOn = [
-            "The Forest Hordes have melted back into the trees, which is where they are strongest."
-            "War has been declared on the Beastmen, who cannot read it and would not care."
-            "Someone has gone to war with the Forest Hordes. The court recommends axes, for the trees as much as the goats."
-            "The Beastmen are under attack, and every herd for a hundred miles has turned to answer it as one."
+            "The Forest Herds have melted back into the trees, which is where they are strongest."
+            "War has been declared on the herds, who cannot read it and would not care."
+            "Someone has gone to war with the Forest Herds. The court recommends axes, for the trees as much as the goats."
+            "The herds are under attack, and every herd for a hundred miles has turned to answer it as one."
         ]
         ally = [
-            "The Forest Hordes have made a pact, for whatever a pact is worth to a herd of beasts."
-            "An alliance with the Beastmen has been reported. The court would very much like to know how anyone explained it to them."
-            "The Forest Hordes have allies, it seems. The goats have not noticed."
-            "The Beastmen have sworn an alliance, or something that looked like one from a safe distance."
+            "The Forest Herds have made a pact, for whatever a pact is worth to a herd of beasts."
+            "An alliance with the herds has been reported. The court would very much like to know how anyone explained it to them."
+            "The Forest Herds have allies, it seems. The goats have not noticed."
+            "The herds have sworn an alliance, or something that looked like one from a safe distance."
         ]
         up = [
-            "The Forest Hordes have spread, and the woods with them."
-            "The Beastmen are stronger than they were. More goatmen means more berserks, and more berserks means minotaurs."
-            "The Forest Hordes have grown. The court wants the woodcutters paid by the acre."
-            "The Beastmen hold more of the world than they did. It is their world, they would say, if they said anything."
+            "The Forest Herds have spread, and the woods with them."
+            "The herds are stronger than they were. More goatmen means more berserks, and more berserks means minotaurs."
+            "The Forest Herds have grown. The court wants the woodcutters paid by the acre."
+            "The herds hold more of the world than they did. It is their world, they would say, if they said anything."
         ]
         down = [
-            "The Forest Hordes have been driven back into the deep woods."
-            "The Beastmen have lost ground. The court is glad, and sends more axes."
-            "The Forest Hordes are weaker than they were. Somewhere a village has its fields back."
-            "The Beastmen have fallen back, and the horns are quieter at night, for now."
+            "The Forest Herds have been driven back into the deep woods."
+            "The herds have lost ground. The court is glad, and sends more axes."
+            "The Forest Herds are weaker than they were. Somewhere a village has its fields back."
+            "The herds have fallen back, and the horns are quieter at night, for now."
         ]
         slay = [
-            "The Forest Hordes have trampled a whole people into the earth."
-            "The Beastmen have destroyed a whole people, not out of hate, only because it was there."
-            "A whole people is gone under the hooves of the Forest Hordes, and the forest is already growing over its towns."
-            "The Beastmen have ended a people. They did not want its lands or its gold, only its blood."
+            "The Forest Herds have trampled a whole people into the earth."
+            "The herds have destroyed a whole people, not out of hate, only because it was there."
+            "A whole people is gone under the hooves of the Forest Herds, and the forest is already growing over its towns."
+            "The herds have ended a people. They did not want its lands or its gold, only its blood."
         ]
         fall = [
-            "The last of the Forest Hordes went back into the deep woods, and the woods went quiet."
-            "The Beastmen are broken. The court knows better than to think the forest is empty."
-            "The Forest Hordes have been beaten back into the trees. The trees, unfortunately, are still there."
-            "The Beastmen are destroyed in the field. The herds have scattered, and the court would like them hunted."
+            "The last of the Forest Herds went back into the deep woods, and the woods went quiet."
+            "The herds are broken. The court knows better than to think the forest is empty."
+            "The Forest Herds have been beaten back into the trees. The trees, unfortunately, are still there."
+            "The herds are destroyed in the field. The herds have scattered, and the court would like them hunted."
         ]
         end = [
-            "The Forest Hordes are gone. The forest is only a forest now."
-            "The Beastmen are finished for good. For the first time since this world began, its woods are safe to walk."
-            "There will be no more Forest Hordes. The horns have stopped, and the court finds it can sleep."
-            "The Beastmen will not return. This world's oldest people is gone, and the court is not sorry."
+            "The Forest Herds are gone. The forest is only a forest now."
+            "The herds are finished for good. For the first time since this world began, its woods are safe to walk."
+            "There will be no more Forest Herds. The horns have stopped, and the court finds it can sleep."
+            "The herds will not return. This world's oldest people is gone, and the court is not sorry."
         ]
         rise = [
-            @(c) $"The horns are sounding again in the woods around {c}. The Forest Hordes are back."
-            @(c) $"The Beastmen have come out of the trees before {c} again, every herd at once."
+            @(c) $"The horns are sounding again in the woods around {c}. The Forest Herds are back."
+            @(c) $"The herds have come out of the trees before {c} again, every herd at once."
             @(c) $"Hoofprints the size of shields have been found outside {c}. The minotaurs are back."
-            @(c) $"The Forest Hordes are gathering at {c}. Nobody saw them come, as usual."
+            @(c) $"The Forest Herds are gathering at {c}. Nobody saw them come, as usual."
         ]
         restored = [
             "The Rewilding Herds have their forests back."
-            "The Beastmen hold a realm again, if a realm is the word for it."
-            "The Forest Hordes have won back their lands, and the trees are already closing over the roads."
-            "The Beastmen are a power again. The court wants more axes, and more torches."
+            "The herds hold a realm again, if a realm is the word for it."
+            "The Forest Herds have won back their lands, and the trees are already closing over the roads."
+            "The herds are a power again. The court wants more axes, and more torches."
         ]
         atWar = [
-            "We are at war with the Beastmen, and the court is glad of every one our men bring down."
-            "We are at war with the Forest Hordes. No terms, no truce and no regrets."
-            "We are at war with the Beastmen. The court does not hate them, any more than one hates a wolf; it simply wants the wolf dead."
-            "We are at war with the Forest Hordes, and the Crown has never had a war so easy to explain to its villages."
+            "We are at war with the herds, and the court is glad of every one our men bring down."
+            "We are at war with the Forest Herds. No terms, no truce and no regrets."
+            "We are at war with the herds. The court does not hate them, any more than one hates a wolf; it simply wants the wolf dead."
+            "We are at war with the Forest Herds, and the Crown has never had a war so easy to explain to its villages."
         ]
         allied = [
-            "We are allied with the Beastmen, God help us, if they even know it."
-            "The Forest Hordes are our allies. Nobody at court can say how, and nobody wants to."
-            "We are allied with the Beastmen. Our envoys to them have not come back to report, and the court has stopped sending them."
-            "The Forest Hordes are our allies, which means only that they have not eaten us yet."
+            "We are allied with the herds, God help us, if they even know it."
+            "The Forest Herds are our allies. Nobody at court can say how, and nobody wants to."
+            "We are allied with the herds. Our envoys to them have not come back to report, and the court has stopped sending them."
+            "The Forest Herds are our allies, which means only that they have not eaten us yet."
         ]
         revolt = ["Rewilding Herds", "Great Beast %S"]
     }

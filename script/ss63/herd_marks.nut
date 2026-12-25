@@ -18,10 +18,10 @@ let M = require("ss63.missions")
 let D = require("ss63.taint_data")
 let T = require("ss63.taint")
 let WOOD = require("ss63.herd_forest_data")
+let K = require("ss63.evil_kin")   // horde split 2026-12-11: every herd wears the woods; the nearest herd comes out
 let { max, min } = require("math")
 
 const CW = "commonwealth"
-const BEASTS = "forest"
 
 function say(msg) {
     error($"ss63.herd_marks: {msg}\n")
@@ -44,7 +44,7 @@ function level(prov) {
 
 function frontier(reg) {
     let o = reg.faction?.name
-    if (o != BEASTS)
+    if (!K.isBeast(o))
         return true
     for (local i = 0; i < reg.neighbourCount; ++i) {
         let n = reg.neighbour(i)?.region
@@ -86,7 +86,7 @@ function isForestTile(t) {
 
 ::events.on("FactionTurnEnd", function(p) {
     let f = p?.faction
-    if (f?.name != BEASTS || !U.mapUp())
+    if (!K.isBeast(f) || !U.mapUp())
         return
     try {
         let hit = {}
@@ -128,7 +128,8 @@ function isForestTile(t) {
 // herds out of the marked woods, at the forest's own turn start
 ::events.on("FactionTurnStart", function(p) {
     let f = p?.faction
-    if (f?.name != BEASTS || !U.mapUp() || (f.status ?? 0) != 0)
+    // once a round, on the first living herd's turn; each mark's herd belongs to the herd nearest to its heart
+    if (!K.isBeast(f) || !U.mapUp() || (f.status ?? 0) != 0 || f.name != K.firstAlive("beast"))
         return
     try {
         let now = M.turn()
@@ -138,7 +139,8 @@ function isForestTile(t) {
             let band = D.MARK_BAND[e.m]
             let n = band[0] + T.rnd(band[1] - band[0] + 1)
             let label = $"ss63_herd_{now}_{prov}"
-            let army = T.spawnHost(f, e.heart[0], e.heart[1], n, D.HOST_POOL.forest, "Chieftain Bodyguard", label)
+            let owner = K.holderAt(e.heart[0], e.heart[1], "beast") ?? f
+            let army = T.spawnHost(owner, e.heart[0], e.heart[1], n, D.HOST_POOL.forest, "Chieftain Bodyguard", label)
             e.lastHerd = now
             if (army == null)
                 continue
@@ -172,7 +174,7 @@ M.kind("herd_mark", {
     giver = "order", forced = false
     onAccept = function(m) {
         let e = S()?[m.target.prov]
-        let f = T.aliveFaction(BEASTS)
+        let f = (e == null || e.heart == null) ? null : K.holderAt(e.heart[0], e.heart[1], "beast")
         if (e == null || f == null || e.heart == null)
             return
         let label = $"ss63_herdstone_{M.turn()}_{m.id}"

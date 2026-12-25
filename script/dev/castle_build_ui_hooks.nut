@@ -1,3 +1,4 @@
+// DEAD since 2026-12-18: the bar became the Build menu (build_menu.nut), tested by outposts_menu_test.nut.
 // DEV TEST (2026-11-27, plan Task 4): the "Raise a castle" bar (ss63/castle_build_ui.nut) and the Army window's
 // Castles tab. On saves/claude_test.sav. Curland handed to the Commonwealth; a general placed there and selected.
 // The turn-1 Schools of the Realm popups are answered (Polonus, in memory only: nothing is saved).

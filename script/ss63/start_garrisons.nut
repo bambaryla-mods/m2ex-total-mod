@@ -18,7 +18,7 @@ function say(msg) {
 // the units a settlement's starting garrison gets (beast-remapped), or null when the table has none; a town a moved
 // start changed hands (start_move.nut) gets its new holder's units, not the table's
 function unitsFor(name) {
-    let unit = require("ss63.start_move").garrisonFor(name) ?? DATA?[name]
+    let unit = require("ss63.start_move").garrisonFor(name) ?? require("ss63.start_shuffle").garrisonFor(name) ?? DATA?[name]
     if (unit == null)
         return null
     // a table entry is one unit name, or an array of them for a strong garrison
@@ -39,11 +39,18 @@ function apply() {
             continue
         if ((s.army?.unitCount ?? 0) > 0)
             continue
-        let units = unitsFor(s.name)
+        local units = unitsFor(s.name)
+        // horde split 2026-12-11: a herd's or dead domain's town gets its own units (the table and the overrides
+        // were written for the old forest/undead)
+        let K = require("ss63.evil_kin")
+        let own = s.owner?.name ?? ""
+        if (units != null && K.isDark(own))
+            units = K.translate(own, units)
         if (units == null) {
             failed.append($"{s.name} (no unit in table)")
             continue
         }
+        units = require("ss63.monster_gate").swapAll(units)   // no trolls at the start
         let a = s.createGarrisonArmy()
         local ok = 0
         foreach (un in units) {

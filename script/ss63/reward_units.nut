@@ -32,12 +32,12 @@ function cheb(ax, ay, bx, by) {
     return adx > ady ? adx : ady
 }
 
-// Commonwealth settlements, nearest to (x, y) first
+// Commonwealth towns and castles (no open outposts), nearest to (x, y) first
 function townsByDistance(f, x, y) {
     let out = []
     for (local i = 0; i < f.settlementCount; ++i) {
         let s = f.settlement(i)
-        if (s != null)
+        if (s != null && !require("ss63.outposts").isOpen(s))
             out.append({ s, d = cheb(x, y, s.tileX, s.tileY) })
     }
     out.sort(@(a, b) a.d <=> b.d)
@@ -106,4 +106,4 @@ function toNearestTown(f, x, y, make) {
     return null
 }
 
-return { give, toNearestTown }
+return { give, toNearestTown, townsByDistance }

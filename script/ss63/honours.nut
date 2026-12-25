@@ -2,7 +2,7 @@
 //
 // After a HARD Commonwealth victory the 1-3 regiments that did the most earn a battle honour named after the nearest
 // settlement (in a siege: the besieged town). The first honour goes into the name, Polish style:
-// "3. Brygada Toruńska spod Torunia" (genitive from city_genitive_data.nut; a town without one gives " (Kalisz)").
+// "3. Brygada Olsztyńska spod Olsztyna" (genitive from city_genitive_data.nut; a town without one gives " (Kalisz)").
 // Later honours only go into the roll. Each of the first three honours gives +1 chevron at once, and the regiment's
 // chevrons never fall below its honour count (re-applied at every Commonwealth turn start).
 // A general's company is keyed "bg:<label>" and carries its honours with him; unit_names asks decorate() for its name.
@@ -318,7 +318,7 @@ function turnStart() {
 function letterSamples() {
     let out = []
     let cases = [
-        ["Toruń", "3. Brygada Toruńska spod Torunia, 1. Hufiec \"Gdańsk\"", false, "adunaim"],
+        ["Olsztyn", "3. Brygada Olsztyńska spod Olsztyna, 1. Hufiec \"Gdańsk\"", false, "adunaim"],
         ["the Ruins of Constantinople", "1. Pułk Husarski spod Konstantynopola, 2. Hufiec \"Elbląg\", 4. Legio Polonica", true, "yrch"],
         ["Kalisz", "2. Regiment of Foot (Kalisz)", false, "gondor"],
         ["Lwów", "5. Hufiec \"Lwów\", 1. Brygada Kujawska", true, "europa"],

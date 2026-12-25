@@ -1,7 +1,9 @@
 // Undead collapse (2026-11-30, kept alone on 2026-12-01 when the battle doctrines were dropped).
 //   An undead unit (any EDU type the undead faction owns, battle_roster_data.nut, whoever fields it, player included)
-//   that routs falls dead on the spot. The killing goes through soldiersInBattle (the engine's casualty path, lands a
-//   second or so later); Unit.kill() in battle crashes the game. Elite undead keep lock_morale in the EDU and never rout.
+//   that routs falls dead on the spot, all but one man, who flees. The killing goes through soldiersInBattle (the
+//   engine's casualty path, lands a second or so later); Unit.kill() in battle crashes the game, and so did writing 0
+//   here (2026-12-14, Tomb Skeleton Horsemen: riders still followed a route the engine had dropped with the unit).
+//   Elite undead keep lock_morale in the EDU and never rout.
 // Not a UI module: event handlers only, no saved state. Per-battle state lives in B and is rebuilt for each battle.
 
 let RD = require("ss63.battle_roster_data")
@@ -10,6 +12,7 @@ let battleApi = require("game.battle")
 const POLL_SECS = 0.5      // battle seconds between checks
 const SCAN_SECS = 20.0     // armies are re-read this often (reinforcements arrive mid-battle)
 const PHASE_CONFLICT = 5   // Battle.phase: conflict
+const SURVIVORS = 1        // men left alive in a collapsed unit; never 0 (crash, see above)
 
 function say(msg) {
     error($"ss63 undead: {msg}\n")
@@ -53,10 +56,10 @@ function collapse() {
         if (!u.valid || u.isDead)
             continue
         let men = u.soldiersInBattle ?? 0
-        if (men <= 0 || u.morale != routing)
+        if (men <= SURVIVORS || u.morale != routing)
             continue
         B.collapsed[key] <- true
-        u.soldiersInBattle = 0
+        u.soldiersInBattle = SURVIVORS
         say($"collapse {u.type?.name} ({e.faction}) men={men}")
     }
 }

@@ -3,10 +3,16 @@
 // offers a legion of his school, sized by the realm rank. The player picks its maniples in the muster window
 // (legion_window.nut) before the crowning turn ends; no muster = no legion this reign. Pure rules: legion_rules.nut.
 //
+// The Sejm Muster (2026-12-18, docs/superpowers/specs/2026-12-18-numeriil-sudmerigo-design.md): a passed Levy motion musters a
+// second kind of legion through the same window: sejm = true on the pending plan, the legion, its stacks and its settling. Its
+// school is the ruler's, every stack (0 too) is led by a new Legatus and gathers at a mustering ground the player picks (outposts, 2026-12-18), it outlives the king, a dead
+// Legatus's maniples serve on and never desert, and only one can exist at a time (sejmBusy).
+//
 // State (saved): ::persistent.legions = {
-//   pending = null | { king, kingName, school, line, rank, tpl, look, turn, ownTurn, starts, stacks = [ { counts = { "<tier>|<role>" -> n } } ] }
+//   pending = null | { king, kingName, school, line, rank, tpl, look, turn, ownTurn, starts, stacks = [ { counts = { "<tier>|<role>" -> n } } ], at }   (at = a Sejm plan's mustering ground)
 //   active  = [ L ], fates = { kingLabel -> { verdict, line, wins, losses, why, men } }, done = { kingLabel -> true },
 //   settling = null | { king, kingName, school, men, turn, ownTurn, starts, cities = [ { prov, name, pct } ] },
+//   queue = [ pending plans behind the open one ],
 //   dismissed = { legatusLabel -> true } }   (Legati sent home: company_survival must not keep their companies)
 //   L = { king, kingName, school, line, look, rank, raised, wins, losses, stacks = [ { cmd, chev, bankW, bankL,
 //         units = [ { name, unitType, sep } ] } ] }   (stack 0 = the king's; cmd = the commander's label)
@@ -16,6 +22,7 @@ let U = require("ss63.util")
 let RL = require("ss63.legion_rules")
 
 const CW = "commonwealth"
+const SERVICE = 20     // years a legion serves
 // the 12 escalation surges (descr_events historic events, turns 55-555): how many have fired picks the armour look
 let ESCALATIONS = ["ESC_ANGMAR", "ESC_MORDOR", "ESC_SVARTA", "ESC_ISENGARD", "ESC_GOBLINS", "ESC_TANARUKK", "ESC_DOMINION",
     "ESC_ADUNAIM", "ESC_EUROPA", "ESC_IMPERIUM", "ESC_UNDEAD", "ESC_HELLHOST"]
@@ -34,7 +41,7 @@ function say(msg) {
 }
 
 function S() {
-    return U.saved("legions", { pending = null, active = [], fates = {}, done = {}, settling = null, dismissed = {} })
+    return U.saved("legions", { pending = null, active = [], fates = {}, done = {}, settling = null, queue = [], dismissed = {} })
 }
 
 function C() {
@@ -138,7 +145,7 @@ function roomOf(si) {
     let p = S().pending
     if (p == null)
         return 0
-    if (si > 0)
+    if (si > 0 || p?.sejm)
         return RL.STACK
     let army = kingArmy(kingRec(p))
     if (army == null)
@@ -168,8 +175,32 @@ function setCount(si, tier, role, delta) {
     if (left(tier) <= 0)
         return $"No {tier} maniples left"
     if (placed(si) >= roomOf(si))
-        return si == 0 ? $"The king's army is full ({roomOf(0)} free)" : "This stack is full (19)"
+        return si == 0 && !p?.sejm ? $"The king's army is full ({roomOf(0)} free)" : "This stack is full (19)"
     counts[key] <- cur + 1
+    bump()
+    return null
+}
+
+// --- where the Sejm's legion gathers (outposts, 2026-12-18): one of our mustering grounds; the king's gathers at the king ---
+const NO_GROUND = "The Commonwealth has no mustering grounds"
+
+function grounds() {
+    return require("ss63.outposts").held("muster")
+}
+
+// the ground a Sejm plan gathers at: the chosen one, or the only one; null when the player has to choose (or has none)
+function groundOf(p) {
+    let gs = grounds()
+    return gs.findvalue(@(s) s.name == p?.at) ?? (gs.len() == 1 ? gs[0] : null)
+}
+
+function setGround(name) {
+    let p = S().pending
+    if (!(p?.sejm ?? false))
+        return "Nothing to muster"
+    if (grounds().findindex(@(s) s.name == name) == null)
+        return "No such mustering ground"
+    p.at <- name
     bump()
     return null
 }
@@ -179,6 +210,17 @@ function canMuster() {
     let p = S().pending
     if (p == null)
         return "Nothing to muster"
+    if (p?.sejm) {
+        let at = groundOf(p)
+        if (at == null)
+            return grounds().len() == 0 ? NO_GROUND : "Choose a mustering ground"
+        if ((at.siegeCount ?? 0) > 0)
+            return $"{at.displayName} is besieged"
+        foreach (si, _s in p.stacks)
+            if (placed(si) > 0)
+                return null
+        return "Choose at least one maniple"
+    }
     let rec = kingRec(p)
     if (rec == null || !rec.isAlive)
         return "The king is dead"
@@ -201,6 +243,77 @@ function canMuster() {
     }
     if (total == 0)
         return "Choose at least one maniple"
+    return null
+}
+
+// --- the plans waiting for the player ---
+// one plan is open at a time. The king's goes first; a Sejm plan waits behind it and is offered for a full year of its own
+function propose(p) {
+    let st = S()
+    let old = st.pending
+    if (old != null && (p?.sejm ?? false)) {
+        st.queue.append(p)
+        return
+    }
+    if (old?.sejm)
+        st.queue.append(old)
+    st.pending = p
+    bump()
+}
+
+function nextPlan() {
+    let st = S()
+    st.pending = null
+    if (st.queue.len() > 0) {
+        let p = st.queue[0]
+        st.queue.remove(0)
+        p.turn = turnNow()
+        p.ownTurn = C()?.currentFaction?.name == CW
+        p.starts = 0
+        p.tick = tickCount
+        st.pending = p
+    }
+    bump()
+}
+
+// why the Sejm cannot muster a legion now, or null (user: not while a levied legion already exists)
+function sejmBusy() {
+    let st = S()
+    if (st.pending?.sejm || st.queue.len() > 0)
+        return "The Sejm's Legion still waits to be mustered"
+    foreach (L in st.active)
+        if (L?.sejm) {
+            let n = L.raised + SERVICE - turnNow()
+            return $"The Sejm's Legion still serves, for {n} more {n == 1 ? "year" : "years"}"
+        }
+    return null
+}
+
+// a passed Sejm Muster: size 1-3 stacks of the ruler's school. fallback = the school that carried the vote. Returns a reason or null
+function onSejmMuster(size, fallback = null, opts = null) {
+    let busy = sejmBusy()
+    if (busy != null)
+        return busy
+    local school = null
+    local line = null
+    try { line = require("ss63.cw_generals").schoolOf(cw()?.leader) } catch (_e) {}
+    if (line != null && line != "")
+        school = schoolIdOf(line)
+    let SCH = require("ss63.schools").SCHOOLS
+    if (school == null) {
+        school = fallback in SCH ? fallback : "polonus"
+        line = SCH[school].trait
+    }
+    let rank = opts?.rank ?? (::persistent?.realms?.commonwealth?.rank ?? 0)
+    let tpl = RL.sejmTemplate(rank, size)
+    let stacks = []
+    for (local i = 0; i < tpl.stacks; ++i)
+        stacks.append({ counts = {} })
+    propose({ sejm = true, king = $"sejm_{turnNow()}", kingName = "the Sejm", school, line, rank, tpl, look = RL.lookOf(escalationsReached()),
+        turn = turnNow(), ownTurn = C()?.currentFaction?.name == CW, starts = 0, tick = tickCount, stacks })
+    letter($"legion:raise:sejm:{turnNow()}", "The Sejm's Legion",
+        $"The Sejm grants the Crown a {line} legion for {SERVICE} years. Open the Army window and choose its maniples before the year is out. It gathers at one of our mustering grounds, and its Legati come with it.")
+    say($"the Sejm's legion: {tpl.units} {line} maniples in {tpl.stacks} stack(s) wait to be mustered")
     return null
 }
 
@@ -232,9 +345,8 @@ function onCrowned(rec, how, opts = null) {
     for (local i = 0; i < tpl.stacks; ++i)
         stacks.append({ counts = {} })
     let c = C()
-    st.pending = { king = lbl, kingName = personal(rec), school, line, rank, tpl, look = RL.lookOf(escalationsReached()), turn = turnNow(),
-        ownTurn = cwLive && c?.currentFaction?.name == CW, starts = 0, tick = tickCount, stacks }
-    bump()
+    propose({ king = lbl, kingName = personal(rec), school, line, rank, tpl, look = RL.lookOf(escalationsReached()), turn = turnNow(),
+        ownTurn = cwLive && c?.currentFaction?.name == CW, starts = 0, tick = tickCount, stacks })
     letter($"legion:raise:{lbl}", $"The Legion of {personal(rec)}",
         "Your legion waits to be mustered: open the Army window and choose its maniples before the year is out.")
     say($"{personal(rec)} crowned ({how}): a {line} legion of {tpl.units} maniples in {tpl.stacks} stack(s) waits to be mustered")
@@ -252,7 +364,7 @@ function isLegatus(lbl) {
         return false
     foreach (L in S().active)
         foreach (si, s in L.stacks)
-            if (si > 0 && s.cmd == lbl)
+            if ((si > 0 || L?.sejm) && s.cmd == lbl)
                 return true
     return false
 }
@@ -285,7 +397,7 @@ function fillStack(army, counts, L, stack, legatusLast) {
                     continue
                 }
                 n++
-                u.name = RL.maniple(L.kingName, legatusLast, n)
+                u.name = RL.maniple(L?.sejm ? "Sejmu" : L.kingName, legatusLast, n)
                 stack.units.append({ name = u.name, unitType = ut, sep = 0 })
             }
         }
@@ -326,44 +438,60 @@ function muster() {
         return why
     let st = S()
     let p = st.pending
-    let rec = kingRec(p)
-    let army = kingArmy(rec)
+    let sejm = p?.sejm ?? false
     let f = cw()
+    local x = 0
+    local y = 0
     let L = { king = p.king, kingName = p.kingName, school = p.school, line = p.line, look = p.look, rank = p.rank, raised = turnNow(),
         wins = 0, losses = 0, stacks = [] }
-    let s0 = { cmd = p.king, chev = 0, bankW = 0, bankL = 0, units = [] }
-    fillStack(army, p.stacks[0].counts, L, s0, null)
-    L.stacks.append(s0)
-    let kc = rec.character
-    for (local si = 1; si < p.stacks.len(); ++si) {
+    if (sejm) {
+        L.sejm <- true
+        let at = groundOf(p)
+        x = at.tileX
+        y = at.tileY
+    }
+    else {
+        let rec = kingRec(p)
+        let s0 = { cmd = p.king, chev = 0, bankW = 0, bankL = 0, units = [] }
+        fillStack(kingArmy(rec), p.stacks[0].counts, L, s0, null)
+        L.stacks.append(s0)
+        x = rec.character.x
+        y = rec.character.y
+    }
+    for (local si = sejm ? 0 : 1; si < p.stacks.len(); ++si) {
         if (placed(si) == 0)
             continue
-        let la = spawnLegatus(f, L, si, kc.x, kc.y)
+        let la = spawnLegatus(f, L, si, x, y)
         if (la == null) {
             say($"{p.kingName}: no room for Legatus {si}: his maniples are lost")
             continue
         }
         let s = { cmd = labelOf(la.leader.record), chev = 0, bankW = 0, bankL = 0, units = [] }
+        if (sejm)
+            s.sejm <- true
         local shown = la.leader.record.displayLastName ?? ""
         foreach (o in L.stacks)
             if (o?.shown == shown)
                 shown = ""
         if (shown == "")
-            shown = RL.roman(si)   // no surname, or one another stack shows: the stack's numeral keeps the names apart
+            shown = RL.roman(sejm ? si + 1 : si)   // no surname, or one another stack shows: the stack's numeral keeps the names apart
         s.shown <- shown
         fillStack(la, p.stacks[si].counts, L, s, shown)
         L.stacks.append(s)
     }
-    st.pending = null
-    st.done[p.king] <- true
+    if (L.stacks.len() == 0)
+        return "There is no room near the mustering grounds to gather the legion"   // nothing made: the plan stays open
+    if (!sejm)
+        st.done[p.king] <- true
     st.active.append(L)
+    nextPlan()
     fwd.heirGuard()   // review finding 2: a fresh Legatus must not stay heir until the next turn start
-    bump()
     local n = 0
     foreach (s in L.stacks)
         n += s.units.len()
-    letter($"legion:mustered:{p.king}", $"The Legion of {p.kingName} Mustered",
-        $"{n} maniples of the {p.line} legion stand by the king, sworn to him for twenty years or until his death.")
+    letter($"legion:mustered:{p.king}", $"{RL.title(p)} Mustered", sejm
+        ? $"{n} maniples of the {p.line} legion have gathered, each stack under its own Legatus. They serve the Sejm for twenty years, whoever wears the crown."
+        : $"{n} maniples of the {p.line} legion stand by the king, sworn to him for twenty years or until his death.")
     say($"the legion of {p.kingName} mustered: {n} maniples in {L.stacks.len()} stack(s)")
     return null
 }
@@ -617,7 +745,7 @@ function settle() {
     st.settling = null
     bump()
     letter($"legion:settled:{s.king}", "The Legion Settles",
-        placed > 0 ? $"The veterans of {s.kingName}'s legion have settled: " + ", ".join(lines) + "." : $"None of {s.kingName}'s veterans found a home.")
+        placed > 0 ? $"The veterans of {RL.whose(s)} have settled: " + ", ".join(lines) + "." : $"None of the veterans of {RL.whose(s)} found a home.")
     say($"the legion of {s.kingName} settled {placed} of {s.men} men")
     return null
 }
@@ -633,7 +761,7 @@ function settleEvenly() {
     settle()
 }
 
-// The legion's service ends (why: "died", "served" or "disgraced"): every maniple leaves the map, every Legatus with
+// The legion's service ends (why: "died", "served", "disgraced" or, for a Sejm's legion with no company left, "lost"): every maniple leaves the map, every Legatus with
 // it, and the Chronicle gets its verdict. Returns the men who went home alive.
 function goHome(L, why) {
     let st = S()
@@ -656,7 +784,9 @@ function goHome(L, why) {
     let chars = []
     let guards = []
     foreach (si, s in L.stacks) {
-        let r = si > 0 ? C()?.findCharacterByLabel(s.cmd) : null
+        let r = si > 0 || L?.sejm ? C()?.findCharacterByLabel(s.cmd) : null
+        if (r != null && (r.isLeader() || r.isHeir()))
+            continue   // the crown fell to him while he served (reigns.legatusCrowned): he stays, only his maniples go
         if (r != null && r.isAlive && r.character != null) {
             chars.append(r.character)
             guards.append(r.character.bodyguard)
@@ -679,24 +809,27 @@ function goHome(L, why) {
     else
         dismiss()
     let v = why == "disgraced" ? "disgraced" : RL.verdict({ disbanded = false, wins = L.wins, losses = L.losses })
-    st.fates[L.king] <- { verdict = v, line = VERDICT_LINES[v], wins = L.wins, losses = L.losses, why, men }
-    if (why != "disgraced" && men > 0) {
+    let line = L?.sejm && v == "disgraced" ? "they were disgraced and disbanded after inept command" : VERDICT_LINES[v]
+    if (!L?.sejm)   // the Chronicle keeps these per king
+        st.fates[L.king] <- { verdict = v, line, wins = L.wins, losses = L.losses, why, men }
+    if (why != "disgraced" && why != "lost" && men > 0) {
         settleEvenly()   // an older settling still open is closed first
         let cities = schoolCities(L.school)
         if (cities.len() > 0) {
             let n = cities.len()
             foreach (i, c in cities)
                 c.pct = 100 / n + (i < 100 % n ? 1 : 0)
-            st.settling = { king = L.king, kingName = L.kingName, school = L.school, men, turn = turnNow(),
+            st.settling = { sejm = L?.sejm ?? false, king = L.king, kingName = L.kingName, school = L.school, men, turn = turnNow(),
                 ownTurn = cwLive && C()?.currentFaction?.name == CW, starts = 0, tick = tickCount, cities }
         }
         else
             say($"no {L.school} city is ours: the {men} men of {L.kingName}'s legion are lost")
     }
     bump()
-    let lead = why == "disgraced" ? $"The legion of {L.kingName} is no more: after defeat upon defeat"
-        : why == "died" ? $"With {L.kingName} dead, his legion goes home:" : $"Twenty years served, the legion of {L.kingName} goes home:"
-    letter($"legion:home:{L.king}", why == "disgraced" ? "The Legion Disbanded" : "The Legion Goes Home", $"{lead} {VERDICT_LINES[v]}.")
+    let body = why == "lost" ? "Not one company of the Sejm's legion is left, and its Legati have laid down their command. The Sejm may be asked for another."
+        : why == "disgraced" ? $"After defeat upon defeat, {RL.whose(L)} is no more: {line}."
+        : why == "died" ? $"With {L.kingName} dead, his legion goes home: {line}." : $"Twenty years served, {RL.whose(L)} goes home: {line}."
+    letter($"legion:home:{L.king}", why == "lost" ? "The Sejm's Legion Is Lost" : why == "disgraced" ? "The Legion Disbanded" : "The Legion Goes Home", body)
     say($"the legion of {L.kingName} went home ({why}, {v}): {men} men, {L.wins} wins, {L.losses} defeats")
     return men
 }
@@ -751,7 +884,7 @@ function onBattleRecord(rec) {
         foreach (s in fought)
             foreach (u in s.units)
                 foreach (lu in live?[u.name] ?? [])
-                    if (lu.valid && together(lu, s.cmd))
+                    if (lu.valid && (s?.sejm || together(lu, s.cmd)))
                         lu.experience = s.chev
     }
     if (fought.len() > 0) {
@@ -783,15 +916,25 @@ function turnTick() {
             settleEvenly()
     }
     foreach (L in clone st.active) {
-        if (!kingAlive(L.king))
+        if (!L?.sejm && !kingAlive(L.king))
             goHome(L, "died")
-        else if (turnNow() >= L.raised + 20)
+        else if (turnNow() >= L.raised + SERVICE)
             goHome(L, "served")
     }
     if (st.active.len() > 0) {
         let live = unitsByName()
         let claimed = {}
-        foreach (L in st.active) {
+        foreach (L in clone st.active) {
+            if (L?.sejm) {   // no desertion: whoever leads them leads them
+                local left = 0
+                foreach (s in L.stacks) {
+                    s.units = s.units.filter(@(u) u.name in live)
+                    left += s.units.len()
+                }
+                if (left == 0)
+                    goHome(L, "lost")
+                continue
+            }
             relinkFallen(L)
             separationPass(L, live, claimed)
         }
@@ -801,9 +944,9 @@ function turnTick() {
     if (p != null && (p?.tick ?? -1) != tickCount) {
         p.starts++
         if (RL.pendingExpired(p.ownTurn, p.starts)) {
-            st.pending = null
-            st.done[p.king] <- true
-            bump()
+            if (!p?.sejm)
+                st.done[p.king] <- true
+            nextPlan()
             letter($"legion:lost:{p.king}", "The Legion Never Mustered",
                 $"The year passed and no legion was mustered: the men went home without ever serving {p.kingName}.")
             say($"the legion of {p.kingName} was never mustered")
@@ -814,7 +957,7 @@ function turnTick() {
 fwd.heirGuard <- heirGuard
 fwd.homeDead <- function(st) {
     foreach (L in clone st.active)
-        if (!kingAlive(L.king))
+        if (!L?.sejm && !kingAlive(L.king))
             goHome(L, "died")
 }
 
@@ -857,10 +1000,10 @@ U.onMapReady("legions", function() {
     if (!playerIsCw())
         return
     let st = S()
-    if (st.pending != null) {
+    if (st.pending != null)
         bump()
+    if (st.pending != null && !st.pending?.sejm)
         return
-    }
     let cur = require("ss63.reigns").view()?.cur
     if (cur == null)
         return
@@ -869,7 +1012,7 @@ U.onMapReady("legions", function() {
         onCrowned(rec, "init")
 })
 
-return { state = S, pending, seq = @() bumps, setCount, left, roomOf, canMuster, onCrowned, turnTick, muster, armourFor, isLegatus,
+return { state = S, pending, seq = @() bumps, setCount, left, roomOf, canMuster, grounds, groundOf, setGround, NO_GROUND, onCrowned, onSejmMuster, sejmBusy, turnTick, muster, armourFor, isLegatus,
     legionOf, onBattleRecord, goHome, settling, setShare, settle, mustWait, wasLegatus = @(lbl) lbl in S().dismissed,
     setArmyHook = function(fn) { armyHook = fn },
     setKingAliveHook = function(fn) { kingAliveHook = fn } }

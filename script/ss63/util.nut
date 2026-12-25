@@ -35,6 +35,15 @@ function factionNamed(name) {
     return ::game.campaign()?.factionByName(name)
 }
 
+// the faction's main towns: castles and outposts are no measure of its power
+function towns(f) {
+    local n = 0
+    for (local i = 0; i < (f?.settlementCount ?? 0); ++i)
+        if (!(f.settlement(i)?.isMinorSettlement ?? true))
+            n++
+    return n
+}
+
 function ownedProvinces(f) {
     let out = {}
     let name = f?.name
@@ -247,7 +256,7 @@ local arrivalTable = null
 function waiting(name) {
     if (arrivalTable == null)
         arrivalTable = require("ss63.arrivals_data")
-    if (!(name in arrivalTable))
+    if (!(name in arrivalTable) || arrivalTable[name]?.present)   // present: holds its homes from turn 0 (Rhudaur)
         return false
     return !(name in saved("arrivals", { done = {}, pending = {}, surge = {} }).done)
 }
@@ -280,6 +289,6 @@ function setMovement(ch, mp) {
 }
 
 return {
-    saved, factionNamed, ownedProvinces, realms, CAREER_TRAITS, careerOf, mapUp, onMapReady, onMapOpen, onBattleEnd,
+    saved, factionNamed, towns, ownedProvinces, realms, CAREER_TRAITS, careerOf, mapUp, onMapReady, onMapOpen, onBattleEnd,
     battlePending, whenSafe, hash, waiting, arrived, setMovement
 }

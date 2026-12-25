@@ -1,7 +1,7 @@
 // DEV TEST (2026-11-27, TESTWUP phase 3 Tasks 4-7) on saves/claude_test.sav: reward units, wish reward, volunteer
-// registration and the Sejm Levy. Each case logs "ss63.twp3r: PASS|FAIL <case> ...". Copy to script/ss63/dev_hooks.nut
+// rewards. Each case logs "ss63.twp3r: PASS|FAIL <case> ...". Copy to script/ss63/dev_hooks.nut
 // to run; DELETE after testing. Run order: setup at tick 250, checks after the safe jobs ran (tick 400), then one end turn
-// for the volunteer ageing case, then DONE.
+// for the kept wish, then DONE.
 
 let D = require("ss63.taint_data")
 
@@ -69,7 +69,7 @@ function townTw(prefix) {
         let small = A.filter(@(a) a.unitCount <= 15)[0]
         let full = A.filter(@(a) a.unitCount > 15)?[0] ?? A.filter(@(a) a != small)[0]
         while (full.unitCount < 19)
-            full.createUnit("tw_sejm_levy_infantry", 0, 0, 0, -1)
+            full.createUnit("European Sword Militia", 0, 0, 0, -1)
         P.snap = { small, full, smallN = small.unitCount, dawnTowns = townTw("ord_dawnguard"), huntTowns = townTw("ord_hunters"),
                    oathTowns = townTw("ord_oathkeepers") }
         P.snap.a <- R.give(D.ORDER_UNITS.undead, 3, small, small.tileX, small.tileY, "test a")
@@ -85,18 +85,6 @@ function townTw(prefix) {
         let now = ::game.campaign().turnNumber
         ::persistent.wishes.open.append({ id = 99999, who = "", name = "Test General", school = "Polonus", lvl = 1, kind = "take",
             target = town.name, tname = town.name, x = town.tileX, y = town.tileY, t0 = now, due = now + 5, seq0 = 0, extra = "", year = 0 })
-        // c) Task 6: a registered company with a 1-turn term ages even before any school (started forced false)
-        let V = require("ss63.volunteers")
-        ::persistent.volunteers.started = false
-        local reg = null
-        for (local i = 0; i < full.unitCount; ++i)
-            if (full.unit(i)?.general == null) { reg = full.unit(i); break }
-        P.snap.regOk <- ("register" in V) ? V.register(reg, town.name, 1) : "no register()"
-        P.snap.regUnit <- reg
-        say($"register -> {P.snap.regOk}")
-        // i) Task 7: the Sejm Levy, 2 stacks
-        P.snap.armiesBefore <- cw().armyCount
-        require("ss63.sejm").grant("levy", 2, "polonus")
         P.step = "check"
         P.ticks = 0
     }
@@ -112,38 +100,8 @@ function townTw(prefix) {
         check(s.e.len() == 2, "e bogus type skipped, n still given from the known ones", s.e.len())
         check(s.f.indexof("Hunters") != null || s.f.indexof("Order") != null, "f text names the units", s.f)
         check(s.g.indexof("Dawnguard") != null, "g hell gives Dawnguard", s.g)
-        // i) levy stacks
-        let V = require("ss63.volunteers")
-        let L = require("ss63.battle_ledger")
-        let now = ::game.campaign().turnNumber
-        local stacks = 0
-        local bad = 0
-        local regd = 0
-        local units = 0
-        foreach (a in armies()) {
-            if (countTw(a, "tw_sejm_levy_") < 8)
-                continue
-            stacks++
-            say($"levy captain's unit (unit 0): {a.unit(0)?.type?.name} general={a.unit(0)?.general != null}")
-            if (V.records()?[L.unitKey(a.unit(0))] != null)
-                bad++                                         // the captain's bodyguard must not be a volunteer
-            for (local i = 0; i < a.unitCount; ++i)
-                if ((a.unit(i)?.type?.name ?? "").indexof("tw_sejm_levy_") != 0)
-                    bad++
-            for (local i = 1; i < a.unitCount; ++i) {
-                let u = a.unit(i)
-                units++
-                let r = V.records()?[L.unitKey(u)]
-                if (r != null && r?.term == 12 && r.ends == now + 12)
-                    regd++
-            }
-        }
-        check(stacks == 2 && bad == 0, "i levy = 2 levy-only stacks", $"stacks {stacks} foreign {bad}")
-        check(units == 16 && regd == 16, "i 16 levy companies registered for 12 turns", $"{regd}/{units}")
-        check(s.regOk == true, "c register returns true", s.regOk)
         P.snap.oathTowns2 <- townTw("ord_oathkeepers")
-        P.snap.regKey <- L.unitKey(s.regUnit)
-        P.turnSeen = now
+        P.turnSeen = ::game.campaign().turnNumber
         ::ui.events.clear()
         say($"endTurn -> {::ui.endTurn()}")
         P.step = "turn"
@@ -153,18 +111,7 @@ function townTw(prefix) {
         let t = ::game.campaign()?.turnNumber ?? -1
         if (t != P.turnSeen && P.ticks > 200 && P.ticks % 200 == 0) {
             let s = P.snap
-            let V = require("ss63.volunteers")
             check(townTw("ord_oathkeepers") - s.oathTowns2 == 1, "h kept wish gives 1 Oathkeeper", $"{s.oathTowns2} -> {townTw("ord_oathkeepers")}")
-            let r = V.records()?[s.regKey]
-            check(r?.state == "asking", "c 1-turn company asks before any school", r?.state)
-            let err = V.pay(s.regKey)
-            let r2 = V.records()?[s.regKey]
-            check(err == null && r2?.ends == t + 1, "e pay renews by its own term (1)", $"{err} ends {r2?.ends} now {t}")
-            local kept = 0
-            foreach (_k, rec in V.records())
-                if (rec?.term == 12)
-                    kept++
-            check(kept >= 16, "d levy records survive the turn-start sweep", kept)
             say("DONE")
             P.step = "done"
         }

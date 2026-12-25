@@ -1,45 +1,52 @@
 // Secondary castles (CORE module, 2026-11-26; docs/features/2026-11-26-secondary-castles-design.md).
 //
-// Every NATION province the Commonwealth conquers grows a castle - a SECONDARY settlement (Faction.foundSettlement) that
-// has to be taken on its own. Since 2026-11-27 (docs/features/2026-11-27-castle-placement-rework-design.md) only
-// provinces of realm regions with a regional nation (castle_data `nation`, 262 of 746) grow one; elsewhere the player
-// builds castles (castle_build.nut). The castle stands at the pass/valley site castle_sites.py found from the map
-// (castle_data `site`), else the nearest legal tile around it, else the old ring search around the town. 1-6 turns after the main town falls (1-12 for the provinces already held when this module
-// first runs) it rises for:
+// Since 2026-12-14 (docs/superpowers/specs/2026-12-14-foreign-legion-agreements-design.md) a castle rises only for the
+// HEADQUARTERS of a foreign legion: no conquest and no start of a campaign raises one any more. It is a SECONDARY
+// settlement (Faction.foundSettlement) that has to be taken before the region is whole again and the legion recruits.
+// Signing (legion_agreements.sign -> armHeadquarters) starts a countdown of 1-6 turns in the region's capital province, or
+// in the next province without a castle; with a castle in every province none rises and those serve. The countdown
+// waits while the province's main town is not ours. The castle stands at the pass/valley site castle_sites.py found from
+// the map (castle_data `site`), else the nearest legal tile around it, else the old ring search around the town; a
+// province that refuses TRIES times passes the countdown to the next one, and when all refuse the agreement is open
+// again (legion_agreements.release). Elsewhere the player builds castles (castle_build.nut). It rises for:
 //   - the Hell Host, once Hell has risen (arrivals), everywhere - with a forced Cut the Root mission (hunters.nut)
 //   - else the undead in desert provinces / the forest hordes in forest provinces (castle_data zone = the rehome rule)
 //     - with a forced Cut the Root mission
-//   - else the faction the province was taken FROM (the Commonwealth itself, a dead faction or Hell before it rose ->
-//     the rebels), with a "Last bastion of {faction} in {province}" letter (one letter a turn lists them all)
-// Level 3 (Castle) in a realm-region capital province, 1 (Motte and Bailey) elsewhere; garrison 8 / 16 units (2026-11-30). It then
+//   - else the faction the province was last taken FROM (the Commonwealth itself, a dead faction or Hell before it rose ->
+//     the rebels)
+// always with the letter "A Seat for the {nation} Legion".
+// Level 3 (Castle), 16 units. (castle_build.nut's are level 1 or 3; a garrison is 8 below level 3, 2026-11-30.) It then
 // grows with its main town (village/town 1, large town 2, city 3, large city 4, huge city 5), never down, and only while
-// its owner also holds the main town. Its only building is the Keep (castle_keep, _session_tools/castle_keep.py), whose
+// its owner also holds the main town. Since 2026-12-18 ours do not: the player builds the next Keep and the walls follow it. Its only building is the Keep (castle_keep, _session_tools/castle_keep.py), whose
 // level follows the castle's; the Keep carries every castle recruit line, and the EDB keeps every other building but
 // temples out of castles. A castle's net income is taken back from its owner each turn (no income, goal 5).
-// A castle never goes away (the engine cannot destroy a settlement). One per province, ever.
+// A castle never goes away (the engine cannot destroy a settlement). A legion's headquarters rises only in a province with
+// no castle; the player may build any number beside it (user 2026-12-18). Keys: "<Province>" for the first castle of a
+// province (settlement <Town>_Castle), "<Province>#2", "#3"... for the rest (<Town>_2_Castle...); provOf(key), noOf(key).
 // Evil garrisons (2026-11-30, docs/superpowers/specs/2026-11-30-evil-castle-garrisons-design.md): a castle held by the
 // forest / undead / Hell keeps 8 / 16 non-general units inside (movement 0 at the holder's turn start; generals, their
 // own units and extra units stay free; no pin under siege). No refill: castles standing when this shipped were topped up to 8 / 16 once (garrisonV2).
 //
 // State (saved): ::persistent.castles = {
-//   prov   = { "<Province>": { name, holder, risen } }     every castle that rose
-//   due    = { "<Province>": { turn, from, tries } }        countdowns (from = the faction the province was taken from)
+//   prov   = { "<key>": { name, holder, risen, hq } }       every castle that rose (hq = the region id it is the seat of)
+//   due    = { "<Province>": { turn, tries, region, tried } }  countdowns (tried = provinces of the region that refused)
+//   taken  = { "<Province>": faction }                      whom the Commonwealth last took the province from
 //   owners = { "<Province>": faction }                      region owners at the last player turn start (to see captures)
-//   migrated                                                the first run armed every province held then
-//   building = { "<Province>": {...} }                       player castle builds in progress (castle_build.nut)
+//   building = { "<key>": {...} }                            player castle builds in progress (castle_build.nut)
 //   garrisonV2                                              evil castles were topped up to 8 / 16 once
 // }
 
 let U = require("ss63.util")
 let D = require("ss63.castle_data")
+let K = require("ss63.evil_kin")
+let KD = require("ss63.evil_kin_data")
 
 const CW = "commonwealth"
 const KEEP = "castle_keep"
 let KEEP_LEVELS = ["keep_motte", "keep_wooden", "keep_castle", "keep_fortress", "keep_citadel"]
-const LIVE_MIN = 1
-const LIVE_MAX = 6
-const MIGRATE_MIN = 1
-const MIGRATE_MAX = 12
+const RISE_MIN = 1
+const RISE_MAX = 6
+const HQ_LEVEL = 3
 const TRIES = 3
 const SMALL_GARRISON = 8
 const BIG_GARRISON = 16
@@ -51,7 +58,7 @@ function say(msg) {
 }
 
 function S() {
-    return U.saved("castles", { prov = {}, due = {}, owners = {}, migrated = false, building = {}, garrisonV2 = false })
+    return U.saved("castles", { prov = {}, due = {}, owners = {}, taken = {}, building = {}, garrisonV2 = false })
 }
 
 function turnNow() {
@@ -59,13 +66,6 @@ function turnNow() {
 }
 
 let abs = @(v) v < 0 ? -v : v
-
-local TEXT = null
-function provinceText(prov) {
-    if (TEXT == null)
-        try { TEXT = require("ss63.settlement_text_data") } catch (_e) { TEXT = {} }
-    return TEXT?[prov] ?? prov
-}
 
 function alive(f) {
     return f != null && f.valid && f.status == 0
@@ -79,9 +79,43 @@ function isCastle(s) {
     return n.len() > 7 && n.slice(n.len() - 7) == "_Castle"
 }
 
-function castleOf(prov) {
-    let e = S().prov?[prov]
-    let reg = ::stratMap.findRegion(prov)
+// "#" numbers the castles of a province, "@" marks an open outpost's works (outposts.nut, 2026-12-18)
+function provOf(key) {
+    let i = key.indexof("#") ?? key.indexof("@")
+    return i == null ? key : key.slice(0, i)
+}
+
+// castle works only: a village being raised is no castle
+function castleWorks() {
+    return (S()?.building ?? {}).filter(@(b) (b?.kind ?? "fortress") == "fortress")
+}
+
+function noOf(key) {
+    let i = key.indexof("#")
+    return i == null ? 1 : key.slice(i + 1).tointeger()
+}
+
+// the key of the next castle of a province: the lowest number no castle, castle works or countdown has
+function nextKey(prov) {
+    let st = S()
+    let taken = @(k) k in st.prov || k in st.due || k in (st?.building ?? {})
+    if (!taken(prov))
+        return prov
+    local n = 2
+    while (taken($"{prov}#{n}"))
+        ++n
+    return $"{prov}#{n}"
+}
+
+function nameFor(key, main) {
+    let n = noOf(key)
+    return n == 1 ? $"{main}_Castle" : $"{main}_{n}_Castle"
+}
+
+// the castle behind a key (a bare province name with no entry: any castle standing there)
+function castleOf(key) {
+    let e = S().prov?[key]
+    let reg = ::stratMap.findRegion(provOf(key))
     if (reg == null)
         return null
     for (local i = 1; i < reg.settlementCount; ++i) {
@@ -92,18 +126,30 @@ function castleOf(prov) {
     return null
 }
 
+// every castle standing in a province
+function castlesOf(prov) {
+    let out = []
+    let reg = ::stratMap.findRegion(prov)
+    for (local i = 1; i < (reg?.settlementCount ?? 0); ++i) {
+        let s = reg.settlementAt(i)
+        if (isCastle(s))
+            out.append(s)
+    }
+    return out
+}
+
 // risen castles of a realm region: [{ prov, s }]
 function castlesIn(regionId) {
     let out = []
     let r = U.realms().byId?[regionId]
     if (r == null)
         return out
-    foreach (p in r.provinces) {
-        if (!(p in S().prov))
+    foreach (key, _ in S().prov) {
+        if (r.provinces.indexof(provOf(key)) == null)
             continue
-        let s = castleOf(p)
+        let s = castleOf(key)
         if (s != null)
-            out.append({ prov = p, s })
+            out.append({ prov = provOf(key), s })
     }
     return out
 }
@@ -114,28 +160,38 @@ function keepIndex(level) {
 }
 
 // --- who holds a new castle -------------------------------------------------------------------------------------------
+// An old holder the Commonwealth has made peace with gets no castle in our lands: the rebels do (2026-12-14).
+function atWar(name) {
+    let a = U.factionNamed(CW)
+    let b = U.factionNamed(name)
+    if (name == "slave" || a == null || b == null)
+        return name == "slave"
+    try { return ::game.campaign().checkStance(::Enum.DiplomaticRelation.war, a, b) } catch (_e) { return false }
+}
+
 // { faction = name, mission = bool }
 function holderFor(prov, from) {
     let hell = U.factionNamed("hell")
     if (alive(hell) && U.arrived(hell))
         return { faction = "hell", mission = true }
-    let z = D.prov?[prov]?.zone
+    local z = D.prov?[prov]?.zone
+    if (z == "forest" || z == "undead") {
+        // horde split 2026-12-11: the zone names a kind now; the herd / dead domain nearest to the province holds it
+        let s = ::stratMap.findRegion(prov)?.settlement
+        z = s == null ? null : K.holderAt(s.tileX, s.tileY, z == "forest" ? "beast" : "dead")?.name
+    }
     if (z != null && alive(U.factionNamed(z)))
         return { faction = z, mission = true }
     local f = from ?? ""
     if (f == "")
-        f = D.prov?[prov]?.start ?? "slave"
-    if (f == CW || f == "" || !alive(U.factionNamed(f)) || (["tanarukk", "europa", "imperium", "rhudaur", "hell"].indexof(f) != null && !U.arrived(U.factionNamed(f))))
+        f = require("ss63.start_shuffle").holderOf(D.prov?[prov]?.start ?? "slave")    // a shuffled start: the home's holder
+    if (f == CW || f == "" || !atWar(f) || !alive(U.factionNamed(f)) || (["tanarukk", "europa", "imperium", "rhudaur", "hell"].indexof(f) != null && !U.arrived(U.factionNamed(f))))
         f = "slave"
     return { faction = f, mission = false }
 }
 
 // --- rising -----------------------------------------------------------------------------------------------------------
-local bastions = []    // this turn's "Last bastion" lines: { faction, prov, s }
-
-function isNationProv(prov) {
-    return D.prov?[prov]?.nation ?? false
-}
+let test = { noSites = false }    // dev hooks: true = no tile takes a castle
 
 function freeTile(reg, x, y) {
     let t = ::stratMap.tile(x, y)
@@ -164,6 +220,8 @@ function ringTiles(reg, cx, cy, rMin, rMax, kind, out) {
 // town ("ring")
 function siteTiles(reg, prov, main) {
     let out = []
+    if (test.noSites)
+        return out
     let site = D.prov?[prov]?.site
     if (site != null) {
         let t = freeTile(reg, site[0], site[1])
@@ -174,17 +232,45 @@ function siteTiles(reg, prov, main) {
     return ringTiles(reg, main.tileX, main.tileY, SITE_MIN, SITE_MAX, "ring", out)
 }
 
-// "Castle of Kassa" (city_names adds ", Hungary"): the main town's English name, never the Polish one (user 2026-11-26)
-function castleTitle(prov, main = null) {
-    return $"Castle of {D.prov?[prov]?.name ?? main?.name ?? prov}"
+let ORDINALS = ["", "", "Second ", "Third ", "Fourth ", "Fifth ", "Sixth ", "Seventh ", "Eighth ", "Ninth ", "Tenth "]
+
+// "" for a province's first castle, "Second " for the next ...
+function ordinal(n) {
+    return n < 2 ? "" : ORDINALS?[n] ?? $"{n}th "
+}
+
+// the number in a castle's internal name: <Town>_Castle 1, <Town>_3_Castle 3
+function noOfName(name) {
+    let parts = name.split("_")
+    let n = parts.len() > 2 ? parts[parts.len() - 2] : ""
+    if (n == "")
+        return 1
+    foreach (c in n)
+        if (c < '0' || c > '9')
+            return 1
+    return n.tointeger()
+}
+
+// "Castle of Kassa", "Second Castle of Kassa" (city_names adds ", Hungary"): the main town's English name, never the
+// Polish one (user 2026-11-26)
+function castleTitle(key, main = null) {
+    let prov = provOf(key)
+    return $"{ordinal(noOf(key))}Castle of {D.prov?[prov]?.name ?? main?.name ?? prov}"
 }
 
 function garrisonUnits(prov, holder) {
     let d = D.prov?[prov]
     let BT = require("ss63.beast_terrain")          // Bestigors -> trolls / daedroths by terrain (2026-12-03)
-    if (d != null && d.start == holder && d.home.len() > 0)
-        return BT.remapAll(d.home, prov)
-    return BT.remapAll(D.garrison?[holder] ?? D.garrison.slave, prov)
+    // horde split 2026-12-11: castle_data names the old forest / undead; a herd or dead domain uses its kind's lists,
+    // re-cast into its own units (K.translate)
+    let dark = K.isDark(holder)
+    let key = dark ? K.template(holder) : holder
+    if (d != null && d.start == key && d.home.len() > 0) {
+        let home = BT.remapAll(d.home, prov)
+        return dark ? K.translate(holder, home) : home
+    }
+    let list = BT.remapAll(D.garrison?[holder] ?? D.garrison?[key] ?? D.garrison.slave, prov)
+    return dark ? K.translate(holder, list) : list
 }
 
 function garrisonSize(s) {
@@ -202,7 +288,7 @@ function garrisonUnitCount(a) {
 
 // tops the castle's garrison up to garrisonSize from the holder's list (creating the stack when it is gone); -> units added
 function fillGarrison(prov, s, holder) {
-    let units = garrisonUnits(prov, holder)
+    let units = require("ss63.monster_gate").swapAll(garrisonUnits(prov, holder))   // no trolls before turn 85
     if (units.len() == 0)
         return 0
     local g = s.army
@@ -217,16 +303,12 @@ function fillGarrison(prov, s, holder) {
     return made
 }
 
-// Raise the castle of `prov` for faction `holder` now. opts: { mission = bool, level = int } (level: default by
-// capital). Returns the castle, the existing one if the province already has one, or null (no site, refused).
+// Raise the castle of `prov` for faction `holder` now. opts: { mission = bool, level = int, hq = region id } (level:
+// default by capital). Returns the castle, the existing one if the province already has one, or null (no site, refused).
 function rise(prov, holder, opts = null) {
     let st = S()
     if (prov in st.prov)
         return castleOf(prov)
-    if (!isNationProv(prov)) {
-        say($"{prov}: not a nation province, no castle")
-        return null
-    }
     let reg = ::stratMap.findRegion(prov)
     let main = reg?.settlement
     let f = U.factionNamed(holder)
@@ -254,18 +336,21 @@ function rise(prov, holder, opts = null) {
     let made = fillGarrison(prov, s, holder)
     s.displayName = castleTitle(prov, main)
     st.prov[prov] <- { name, holder, risen = turnNow() }
+    if (opts?.hq != null)
+        st.prov[prov].hq <- opts.hq
     say($"{prov}: {name} rose for {holder} lvl {s.level} at ({s.tileX},{s.tileY}) [{kind}], keep {keep?.levelName}, garrison {made}/{n}")
     if (opts?.mission ?? false) {
         try { require("ss63.hunters").startCastleRoot(s, prov) } catch (e) { say($"{prov}: mission failed: {e}") }
     }
-    else if (opts?.bastion ?? false)
-        bastions.append({ faction = holder, prov, s })
     return s
 }
 
 function factionShown(name) {
     if (name == "slave")
         return "the Rebels"
+    let dark = name == "hell" ? "Hell Host" : KD.NAMES?[name]
+    if (dark != null)
+        return $"the {dark}"
     let f = U.factionNamed(name)
     local s = f?.displayName ?? name
     try {
@@ -277,58 +362,91 @@ function factionShown(name) {
     return s
 }
 
-function flushBastions() {
-    if (bastions.len() == 0)
-        return
-    let list = clone bastions
-    bastions.clear()
-    let first = list[0]
-    local title = ""
-    local body = ""
-    if (list.len() == 1) {
-        title = $"Last bastion of {factionShown(first.faction)} in {provinceText(first.prov)}"
-        body = $"The town is ours, but {factionShown(first.faction)} hold out in the {castleTitle(first.prov)}, in the hills of {provinceText(first.prov)}. Until it falls the province is not wholly ours."
-    }
-    else {
-        title = "Last Bastions"
-        let parts = list.map(@(b) $"{factionShown(b.faction)} in the {castleTitle(b.prov)} ({provinceText(b.prov)})")
-        body = "Our towns are taken, but the old holders hold out in their castles: " + ", ".join(parts) + ". Until they fall those provinces are not wholly ours."
-    }
+// the castle of a foreign legion stands: where it is and who sits in it
+function seatLetter(regionId, prov, s, holder) {
+    let L = require("ss63.legion_agreements")
+    let label = L.labelOf(L.nationOf(regionId))
     try {
-        require("ss63.letters").send($"castle_bastion_{turnNow()}", "horde_nearby", title, body,
-            { urgent = true, annal = "realm", x = first.s.tileX, y = first.s.tileY })
+        require("ss63.letters").send($"legion_castle_{regionId}", "horde_nearby", $"A Seat for the {label} Legion",
+            $"Sire, we have found a castle where the {label} legion can take root: the {castleTitle(prov)}, in {L.regionName(regionId)}. But it is held by {factionShown(holder)}. Until it falls, not one of them will muster there.",
+            { urgent = true, annal = "realm", x = s.tileX, y = s.tileY })
     }
     catch (e) { say($"letter failed: {e}") }
 }
 
-// --- countdowns -----------------------------------------------------------------------------------------------------
-function arm(prov, minT, maxT, from) {
+// no province of the region took a castle: the agreement is open again
+function noGroundLetter(regionId, nationId) {
+    let L = require("ss63.legion_agreements")
+    let label = L.labelOf(nationId)
+    try {
+        require("ss63.letters").send($"legion_noground_{regionId}_{turnNow()}", "great_council", $"No Ground for the {label} Legion",
+            $"Sire, our masons have searched all of {L.regionName(regionId)} and found no ground that will take a castle. The agreement is open again: choose another region for its headquarters.",
+            { annal = "realm" })
+    }
+    catch (e) { say($"letter failed: {e}") }
+}
+
+// --- headquarters countdowns ------------------------------------------------------------------------------------------
+// the provinces of the region that can still take a castle, the capital first
+function seatsLeft(regionId, tried) {
     let st = S()
-    if (prov in st.prov || prov in st.due || !isNationProv(prov))
-        return false
-    let span = maxT - minT + 1
-    let t = turnNow() + minT + (U.hash($"{prov}|{turnNow()}") % span)
-    st.due[prov] <- { turn = t, from = from ?? "", tries = 0 }
-    say($"{prov}: countdown armed, rises turn {t} (taken from {from ?? "?"})")
-    return true
+    let r = U.realms().byId?[regionId]
+    if (r == null)
+        return []
+    let works = {}
+    foreach (key, _ in castleWorks())
+        works[provOf(key)] <- true
+    return require("ss63.schools").orderOf(r).filter(@(p) !(p in st.prov) && !(p in st.due) && !(p in works)
+        && tried.indexof(p) == null && castleOf(p) == null)
+}
+
+// a foreign legion signed for the region: the countdown of its castle. Returns the province, or null when every
+// province has a castle already (or one being built): those serve.
+function armHeadquarters(regionId) {
+    let left = seatsLeft(regionId, [])
+    if (left.len() == 0) {
+        say($"{regionId}: every province has a castle, none rises for the legion")
+        return null
+    }
+    let prov = left[0]
+    let t = turnNow() + RISE_MIN + (U.hash($"{prov}|{turnNow()}") % (RISE_MAX - RISE_MIN + 1))
+    S().due[prov] <- { turn = t, tries = 0, region = regionId, tried = [] }
+    say($"{prov}: the castle of {regionId}'s legion rises turn {t}")
+    return prov
+}
+
+// { state = "awaited" | "risen" | "none", prov, s }
+function headquartersOf(regionId) {
+    let st = S()
+    foreach (p, d in st.due)
+        if (d?.region == regionId)
+            return { state = "awaited", prov = p, s = null }
+    foreach (p, e in st.prov)
+        if (e?.hq == regionId)
+            return { state = "risen", prov = p, s = castleOf(p) }
+    return { state = "none", prov = null, s = null }
+}
+
+// is the player building a castle of his own in the region?
+function buildingIn(regionId) {
+    let b = castleWorks()
+    let provinces = U.realms().byId?[regionId]?.provinces ?? []
+    foreach (key, _ in b)
+        if (provinces.indexof(provOf(key)) != null)
+            return true
+    return false
+}
+
+// a legion signed while the player's own castle was being built there: once it stands it serves, and if the work was
+// abandoned the legion's castle rises after all
+function seatPass() {
+    foreach (rid, e in require("ss63.legion_agreements").P().signed)
+        if (!e.rooted && headquartersOf(rid).state == "none" && !buildingIn(rid) && armHeadquarters(rid) == null)
+            e.rooted = true
 }
 
 function cwHolds(prov) {
     return ::stratMap.findRegion(prov)?.faction?.name == CW
-}
-
-// the first run: every province held now (the save does not know who it was taken from: descr_strat's owner)
-function migrate() {
-    let st = S()
-    if (st.migrated)
-        return 0
-    st.migrated = true
-    local n = 0
-    foreach (p, _ in U.ownedProvinces(U.factionNamed(CW)))
-        if (arm(p, MIGRATE_MIN, MIGRATE_MAX, D.prov?[p]?.start ?? ""))
-            n++
-    say($"migration: {n} countdown(s) armed")
-    return n
 }
 
 function snapshotOwners() {
@@ -342,33 +460,53 @@ function snapshotOwners() {
         let now = r.faction?.name ?? ""
         let was = st.owners?[r.name]
         if (!first && now == CW && was != null && was != CW)
-            arm(r.name, LIVE_MIN, LIVE_MAX, was)
+            st.taken[r.name] <- was
         st.owners[r.name] <- now
     }
 }
 
 function risePass() {
     let st = S()
+    let L = require("ss63.legion_agreements")
     let now = turnNow()
     foreach (p, d in clone st.due) {
-        if (d.turn > now)
-            continue
-        if (!cwHolds(p)) {
-            say($"{p}: main town lost before its castle rose; countdown dropped")
+        let rid = d?.region
+        if (rid == null || L.nationOf(rid) == null) {    // a conquest countdown of an older save, or no agreement any more
+            say($"{p}: countdown without a legion dropped")
             st.due.$rawdelete(p)
             continue
         }
-        let h = holderFor(p, d.from)
-        let s = rise(p, h.faction, { mission = h.mission, bastion = !h.mission })
+        if (d.turn > now || !cwHolds(p))    // the main town lost: the castle waits until it is ours again
+            continue
+        let h = holderFor(p, st.taken?[p])
+        let s = rise(p, h.faction, { mission = h.mission, level = HQ_LEVEL, hq = rid })
         if (s != null) {
             st.due.$rawdelete(p)
+            seatLetter(rid, p, s, h.faction)
             continue
         }
         d.tries++
         d.turn = now + 1
-        if (d.tries >= TRIES) {
-            say($"{p}: gave up after {d.tries} tries")
-            st.due.$rawdelete(p)
+        if (d.tries < TRIES)
+            continue
+        st.due.$rawdelete(p)
+        let tried = (clone d.tried).append(p)
+        let left = seatsLeft(rid, tried)
+        if (left.len() > 0) {
+            say($"{p}: no site after {d.tries} tries, on to {left[0]}")
+            st.due[left[0]] <- { turn = now + 1, tries = 0, region = rid, tried }
+        }
+        else if (buildingIn(rid))
+            say($"{p}: no site left in {rid}, waiting for the castle being built there")
+        else if (castlesIn(rid).len() > 0) {
+            say($"{p}: no site left in {rid}, the castles there serve")
+            L.P().signed[rid].rooted = true
+        }
+        else {
+            say($"{p}: no province of {rid} takes a castle")
+            let nat = L.nationOf(rid)
+            L.release(rid)
+            noGroundLetter(rid, nat)
         }
     }
 }
@@ -377,10 +515,17 @@ function risePass() {
 function growPass() {
     foreach (p, e in S().prov) {
         let s = castleOf(p)
-        let main = ::stratMap.findRegion(p)?.settlement
+        let main = ::stratMap.findRegion(provOf(p))?.settlement
         if (s == null || main == null)
             continue
-        if (s.owner?.name == main.owner?.name) {
+        // The Commonwealth raises its walls by hand, through the Keep (outposts, 2026-12-18); others grow with their town
+        if (s.owner?.name == CW) {
+            let want = (s.buildingOfChain(KEEP)?.level ?? 0) + 1
+            if (s.level < want) {
+                try { s.level = want } catch (ex) { say($"{p}: level {want} refused: {ex}") }
+            }
+        }
+        else if (s.owner?.name == main.owner?.name) {
             local want = main.level ?? 0
             want = want < 1 ? 1 : want > 5 ? 5 : want
             if (s.level < want) {
@@ -399,7 +544,7 @@ function growPass() {
 // --- a burden, not a holding (user 2026-11-26) -------------------------------------------------------------------------
 // Farm, trade and mining income of every secondary settlement scaled to 0 (engine multipliers, NOT saved: re-applied on
 // every map open). Taxes are not scaled by the engine: the Keep's taxable_income_bonus -100 removes them, and its
-// income_bonus -200..-800 is the Commonwealth's upkeep per castle (castle_keep.py).
+// income_bonus -70..-270 is the Commonwealth's upkeep per castle (outposts/rules.py KEEP_UPKEEP).
 function zeroIncome() {
     let ss = ::stratMap.secondarySettlements
     ss.setIncomeBase(0.0)
@@ -428,13 +573,13 @@ function convertCulture() {
 function tick() {
     if (::game.localFaction() == null)
         return
-    migrate()
     snapshotOwners()
+    seatPass()
     risePass()
     try { require("ss63.city_names").refresh() } catch (_e) {}
     growPass()
     convertCulture()
-    flushBastions()
+    require("ss63.legion_agreements").rootPass()
 }
 
 // --- evil garrisons (2026-11-30) ---------------------------------------------------------------------------------------
@@ -452,7 +597,7 @@ function topUpEvil() {
         try {
             let s = castleOf(prov)
             if (s != null && s.valid && isEvil(s.owner))
-                n += fillGarrison(prov, s, s.owner.name)
+                n += fillGarrison(provOf(prov), s, s.owner.name)
         }
         catch (ex) { say($"{prov}: top-up failed: {ex}") }
     }
@@ -495,13 +640,9 @@ foreach (ev in ["PreFactionTurnStart", "FactionTurnStart"])
         try { pinEvil(e?.faction) } catch (ex) { say($"pin: {ex}") }
     })
 
-// a load mid-turn has no turn start: arm the migration and take the first owner snapshot as soon as the map is up
+// a load mid-turn has no turn start: take the first owner snapshot as soon as the map is up
 U.onMapReady("castles", function() {
-    try {
-        migrate()
-        snapshotOwners()
-    }
-    catch (ex) { say($"map ready: {ex}") }
+    try { snapshotOwners() } catch (ex) { say($"map ready: {ex}") }
     try { topUpEvil() } catch (ex) { say($"evil top-up: {ex}") }
 })
 
@@ -521,17 +662,20 @@ U.onMapOpen("castles", function() {
     try {
         let s = e?.settlement
         if (s != null && isCastle(s) && e?.faction?.name == CW)
-            U.whenSafe("castles.culture", function() { convertCulture() })
+            U.whenSafe("castles.taken", function() {
+                convertCulture()
+                require("ss63.legion_agreements").rootPass()
+            })
         if (s == null || s.isMinorSettlement || e?.faction?.name != CW)
             return
         let prov = ::stratMap.region(s.regionId)?.name
         let from = e?.targetFaction?.name ?? ""
-        if (prov != null && from != CW) {
-            arm(prov, LIVE_MIN, LIVE_MAX, from)
+        if (prov != null && from != "" && from != CW) {
+            S().taken[prov] <- from
             S().owners[prov] <- CW
         }
     }
     catch (ex) { say($"capture: {ex}") }
 })
 
-return { garrisonSize, garrisonUnitCount, fillGarrison, topUpEvil, pinEvil, freeTile, isNationProv, isCastle, castleOf, castlesIn, castleTitle, holderFor, rise, arm, migrate, tick, growPass, zeroIncome, convertCulture, keepIndex, KEEP_LEVELS, S }
+return { atWar, garrisonSize, garrisonUnitCount, fillGarrison, topUpEvil, pinEvil, freeTile, isCastle, castleOf, castlesOf, castlesIn, castleTitle, ordinal, noOfName, provOf, noOf, nextKey, nameFor, holderFor, factionShown, rise, armHeadquarters, buildingIn, headquartersOf, test, tick, growPass, zeroIncome, convertCulture, keepIndex, KEEP_LEVELS, S }

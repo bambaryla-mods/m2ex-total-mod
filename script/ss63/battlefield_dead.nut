@@ -9,15 +9,18 @@
 // fires for AI-vs-AI battles too (13 autoresolved AI battles logged in one test turn), so nothing is missed. The old
 // whole-map walk read every tile, ~0.57 s per player turn on the 1674x887 map (measured 2026-11-15).
 //
-// State (saved): ::persistent.fieldDead = { seen = {key -> true}, pending = [ {x, y, dead, due} ],
-//   battles = { "x,y" -> {x, y, dead} } }  (init / lastBattle are left over from the whole-map version and unused)
+// State (saved): ::persistent.fieldDead = { seen = {key -> true}, pending = [ {x, y, dead, due, orcs, elves} ],
+//   battles = { "x,y" -> {x, y, dead, orcs, elves} } }  orcs / elves = how many sides were that (risen_kin.nut; absent
+//   in older saves)
+//    (init / lastBattle are left over from the whole-map version and unused)
 // Not a UI module: registers event handlers only, touches no game state at the top level.
 
 let U = require("ss63.util")
 let Spawn = require("ss63.spawn")
+let K = require("ss63.evil_kin")
+let R = require("ss63.risen_kin")
 let { abs, max, min, sqrt } = require("math")
 
-const FACTION = "undead"
 const DELAY_TURNS = 1       // turns between the marker appearing and the dead rising
 const MIN_UNITS = 6         // the smallest host
 const MAX_UNITS = 12        // the largest host (one stack)
@@ -63,7 +66,7 @@ U.onBattleEnd("fielddead", function(b) {
     let battles = S().battles
     let key = $"{x},{y}"
     if (dead > (battles?[key]?.dead ?? -1))
-        battles[key] <- { x, y, dead }
+        battles[key] <- { x, y, dead }.__update(R.sidesOf(b))
     say($"battle at {x},{y}: {dead} casualties")
 })
 
@@ -74,7 +77,6 @@ U.onBattleEnd("fielddead", function(b) {
 //   dark beat dark                -> nothing rises (the fallen were of the dark already)
 // The roll is a hash of the battlefield key, so a given battlefield always gets the same answer.
 
-const EVIL = ["undead", "hell", "forest"] // Undead, Hell Host, Forest Hordes
 const RISE_PLAIN = 80
 const RISE_DARK_WON = 50
 
@@ -115,8 +117,8 @@ function safeSide(v) {
 function outcome(site, key) {
     let win = safeSide(site?.victorFaction)
     let lose = safeSide(site?.loserFaction)
-    let winDark = win != null && EVIL.indexof(win) != null
-    let loseDark = lose != null && EVIL.indexof(lose) != null
+    let winDark = win != null && K.isDark(win)   // any herd, any dead domain, Hell (horde split 2026-12-11)
+    let loseDark = lose != null && K.isDark(lose)
     let roll = U.hash(key) % 100
     if (winDark && loseDark)
         return { kind = "dark_only", rises = false, win, lose, dark = win }
@@ -137,6 +139,16 @@ function deadAt(battles, x, y, site) {
             dead = b.dead
     }
     return dead > 0 ? dead : site.size
+}
+
+// orc and elven sides of the recorded battles that close, else of the two sides the marker names
+function kinAt(battles, x, y, o) {
+    local n = R.sidesNamed(o.win, o.lose)
+    foreach (_k, b in battles) {
+        if (abs(b.x - x) <= MATCH_RADIUS && abs(b.y - y) <= MATCH_RADIUS)
+            n = R.most(n, b)
+    }
+    return n
 }
 
 function scanSites() {
@@ -161,7 +173,7 @@ function scanSites() {
                 let dead = deadAt(battles, x, y, site)
                 let o = outcome(site, key)
                 if (o.rises) {
-                    st.pending.append({ x, y, dead, due = ::game.campaign().turnNumber + DELAY_TURNS })
+                    st.pending.append({ x, y, dead, due = ::game.campaign().turnNumber + DELAY_TURNS }.__update(kinAt(battles, x, y, o)))
                     found++
                 }
                 try {
@@ -202,14 +214,14 @@ function composition(n) {
 }
 
 function raise(job) {
-    let f = U.factionNamed(FACTION)
+    let f = K.holderAt(job.x, job.y, "dead")   // the land decides: the nearest dead domain raises them
     if (f == null) {
-        say("no undead faction in this campaign")
+        say("no living dead faction in this campaign")
         return
     }
     let n = min(MIN_UNITS + (sqrt(job.dead.tofloat()) * DEAD_PER_SQRT).tointeger(), MAX_UNITS)
     seed = (job.x * 7919 + job.y * 104729 + job.dead) & 0x7fffffff
-    let list = composition(n)
+    let list = R.mix(K.translate(f.name, composition(n)), job)   // the orcs and elves who fell here rise as well
     let exp = job.dead >= 1500 ? 3 : (job.dead >= 400 ? 2 : 1)
     // the general comes with the first unit; labelled, so evil_marches.nut can find the host and send it at the
     // nearest army or city (2026-11-14)
@@ -226,7 +238,7 @@ function raise(job) {
         error($"ss63 fielddead: could not register the host as a hunter: {e}\n")
     }
     let raised = 1 + Spawn.fill(army, list.slice(1), exp)
-    say($"the dead rise at {job.x},{job.y}: {raised} units for ~{job.dead} casualties")
+    say($"the dead rise at {job.x},{job.y}: {raised} units for ~{job.dead} casualties, {R.text(job)}")
 }
 
 function update() {

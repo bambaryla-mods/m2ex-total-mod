@@ -24,6 +24,24 @@ function say(msg) {
 
 local lastReport = -1
 
+// The pool entry that sells `unit`, by NAME: the idx in merc_pool_data goes stale whenever a tool adds or drops lines
+// (2026-12-14: all 3092 were off, so nothing was switched on), and a save keeps the pools it was started with. A unit
+// listed there is in its pool once. cache: pool name -> { unit name = entry }, good for one run.
+function entryOf(c, cache, poolName, unit) {
+    if (!(poolName in cache)) {
+        let byName = {}
+        let pool = c.mercPoolByName(poolName)
+        for (local i = 0; i < (pool?.unitCount ?? 0); ++i) {
+            let e = pool.unit(i)
+            let n = e?.unitType?.name
+            if (n != null && !(n in byName))
+                byName[n] <- e
+        }
+        cache[poolName] <- byName
+    }
+    return cache[poolName]?[unit]
+}
+
 // European mercenaries: on only while the escalation window is open (on counter reached, off counter not yet)
 function windowOpen(c, fired, r) {
     foreach (k in [r.on, r.off]) {
@@ -42,13 +60,13 @@ function windowOpen(c, fired, r) {
     return true
 }
 
-function applyEurope(c, fired) {
+function applyEurope(c, fired, cache) {
     local opened = 0
     local closed = 0
     local bad = 0
     foreach (r in EUROPE) {
-        let e = c.mercPoolByName(r.pool)?.unit(r.idx)
-        if (e == null || e.unitType?.name != r.unit) {
+        let e = entryOf(c, cache, r.pool, r.unit)
+        if (e == null) {
             bad++
             continue
         }
@@ -78,6 +96,7 @@ function apply() {
     if (c == null || !c.isOpen)
         return
     let on = {}              // event counter -> reached?
+    let cache = {}
     local switched = 0
     local bad = 0
     foreach (r in DATA) {
@@ -85,9 +104,8 @@ function apply() {
             on[r.esc] <- (c.getEventCounter(r.esc) ?? 0) >= 1
         if (!on[r.esc])
             continue
-        let pool = c.mercPoolByName(r.pool)
-        let e = pool?.unit(r.idx)
-        if (e == null || e.unitType?.name != r.unit) {
+        let e = entryOf(c, cache, r.pool, r.unit)
+        if (e == null) {
             bad++
             continue
         }
@@ -103,7 +121,7 @@ function apply() {
         say($"switched on {switched} ethnic mercenary entries" + (bad > 0 ? $" ({bad} did not match their pool entry)" : ""))
         lastReport = c.turnNumber
     }
-    applyEurope(c, on)
+    applyEurope(c, on, cache)
 }
 
 function safeApply() {

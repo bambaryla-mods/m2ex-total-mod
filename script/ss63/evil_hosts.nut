@@ -11,7 +11,7 @@
 let { max } = require("math")
 
 const POP_KEEP = 0.5
-let EVIL = { hell = true, undead = true, forest = true }
+let EVIL = require("ss63.evil_kin").darkSet()   // horde split 2026-12-11: all twelve and Hell
 
 function say(msg) {
     println($"ss63.evil_hosts: {msg}")

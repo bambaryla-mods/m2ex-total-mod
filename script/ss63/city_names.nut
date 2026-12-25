@@ -1,10 +1,10 @@
 // Settlement display names: "<city>, <region>" for every settlement (Gdańsk, Prussia), with the city in Polish
-// while the Commonwealth holds it (Thorn -> Toruń) and its original name for any other owner.
+// while the Commonwealth holds it (Thorn -> Olsztyn) and its original name for any other owner.
 // Data: ss63.realm_data - polishNames (internal settlement name -> Polish name), regions (realm region -> provinces)
 // polishProvinces (province id -> Polish name, only where one fits) and polishRegions (realm region -> Polish name).
 // Commonwealth-held: the city shows its Polish name, and its province gets its own Polish name (polishProvinces). When the
 // Commonwealth holds EVERY province of a realm region, the region part of the label turns Polish too
-// (Toruń, Prussia -> Toruń, Prusy). Internal names (what scripts and saves use) are never touched.
+// (Olsztyn, Prussia -> Olsztyn, Prusy). Internal names (what scripts and saves use) are never touched.
 // No saved state: the names follow from ownership. The original display name is remembered per session from first
 // sight (with any region suffix stripped, so a script_reload or a saved name does not stack suffixes).
 //
@@ -29,6 +29,7 @@ function say(msg) {
 
 // "Gdańsk, Prussia" -> "Gdańsk" when the suffix is this settlement's region
 local polishRegions = null // realm region name -> Polish name, set in refresh
+local wholeRegion = {}     // realm region name -> true when every province is Commonwealth, set in refresh
 
 function stripRegion(name, region) {
     if (region == null)
@@ -43,6 +44,11 @@ function stripRegion(name, region) {
             return name.slice(0, n - k)
     }
     return name
+}
+
+// a realm region as the labels name it: "Prusy" once all of it is ours, else "Prussia"
+function regionShown(name) {
+    return wholeRegion?[name] ? (polishRegions?[name] ?? name) : name
 }
 
 function ownerName(r) {
@@ -66,7 +72,7 @@ function refresh() {
         if (r != null)
             ownedBy[r.name] <- ownerName(r)
     }
-    let wholeRegion = {} // realm region name -> true when every province is Commonwealth
+    wholeRegion = {}
     foreach (rr in data.regions) {
         local all = true
         foreach (p in rr.provinces) {
@@ -99,8 +105,8 @@ function refresh() {
         let city = (polish != null && cw) ? polish : originals[internal]
         bases[internal] <- city
         local regionName = rr?.name
-        if (regionName != null && wholeRegion?[regionName] && polishRegions?[regionName] != null)
-            regionName = polishRegions[regionName]
+        if (regionName != null)
+            regionName = regionShown(regionName)
         local prefix = ""   // "Ruins of " for a razed town (scars.nut); bases stay unprefixed
         try { prefix = require("ss63.scars").namePrefix(internal) } catch (_e) {}
         let want = prefix + ((SHOW_REGION && regionName != null) ? $"{city}, {regionName}" : city)
@@ -112,9 +118,19 @@ function refresh() {
         // Kassa while the town is Koszyce), with the same region suffix
         for (local j = 1; j < (r.settlementCount ?? 1); ++j) {
             let c = r.settlementAt(j)
+            let given = c == null ? null : require("ss63.outposts").shownOf(c.name)   // the player named it (2026-12-18)
+            if (given != null) {
+                bases[c.name] <- given
+                if (c.displayName != given) {
+                    c.displayName = given
+                    changed++
+                }
+                continue
+            }
             if (c == null || !c.isMinorSettlement || c.name.len() <= 7 || c.name.slice(c.name.len() - 7) != "_Castle")
                 continue
-            let eng = $"Castle of {textData?[internal] ?? originals[internal]}"   // "Castle of Kassa, Hungary" (user 2026-11-26)
+            let C = require("ss63.castles")
+            let eng = $"{C.ordinal(C.noOfName(c.name))}Castle of {textData?[internal] ?? originals[internal]}"   // "Castle of Kassa, Hungary" (user 2026-11-26)
             bases[c.name] <- eng
             let cwant = (SHOW_REGION && regionName != null) ? $"{eng}, {regionName}" : eng
             if (c.displayName != cwant) {
@@ -171,4 +187,4 @@ foreach (ev in ["GeneralCaptureSettlement", "OccupySettlement", "SackSettlement"
         safeRefresh("FactionTurnStart")
 })
 
-return { refresh, baseOf }
+return { refresh, baseOf, regionShown }

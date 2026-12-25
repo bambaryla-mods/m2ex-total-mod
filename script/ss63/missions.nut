@@ -512,12 +512,12 @@ function letterSamples() {
     foreach (tn in [21, 150, 444]) {
         let dark = [
             doneLine($"The restless dead at {place}", $"the dark faith in {place} is cut by half and held down for 10 years; the Hunters' favour", lineSeed("dark", 1, tn)),
-            failLine("The Forest Hordes at Gdańsk", "Gdańsk loses order for 10 years, its fields are burnt, and the host goes hunting", lineSeed("dark", 2, tn)),
+            failLine("The beasts at Gdańsk", "Gdańsk loses order for 10 years, its fields are burnt, and the host goes hunting", lineSeed("dark", 2, tn)),
             $"The dead rise again on the cursed ground of {place}: 12 companies of them."
         ]
         let order = [
             offerLine($"Cut the root at {place}", lineSeed("order", 3, tn)),
-            doneLine("Burn the barrow near Toruń", "", lineSeed("order", 4, tn)),
+            doneLine("Burn the barrow near Olsztyn", "", lineSeed("order", 4, tn)),
             failLine("Stand against the herds near Kraków", "the Order's favour", lineSeed("order", 5, tn))
         ]
         let other = [offerLine("Hold the ford at Narva", lineSeed("caravans", 6, tn)), failLine("Escort the envoy", "", lineSeed("caravans", 7, tn))]

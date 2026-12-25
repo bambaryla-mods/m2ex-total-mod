@@ -91,6 +91,18 @@ function run() {
         }
         return [bad == "", bad]
     })
+    T("sejm_template", function() {   // the Sejm Muster (2026-12-18)
+        local bad = ""
+        for (local r = 0; r <= 37; ++r)
+            for (local s = 1; s <= 3; ++s) {
+                let t = M.sejmTemplate(r, s)
+                if (t.units != 19 * s || t.stacks != s || t.Militia + t.Professional + t.Elite != t.units || t.Militia < 0 || t.Professional < 0
+                        || (M.template(r).Elite == 0) != (t.Elite == 0))
+                    bad += $" r{r}s{s}"
+            }
+        let r0 = row(M.sejmTemplate(0, 1))
+        return [bad == "" && eq(r0, [19, 1, 14, 5, 0]), $"{bad} r0 {r0[2]}/{r0[3]}/{r0[4]}"]
+    })
     T("types_exist", function() {
         local missing = []
         foreach (line in ["Polonus", "Romanus", "Britonus", "Burgensis"])

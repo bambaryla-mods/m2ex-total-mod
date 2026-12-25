@@ -1,5 +1,6 @@
-// Espionage (UI module, 2026-11-21): a debug window with every faction's treasury and income right now.
-// An "Espionage" button in map_overlays' button stack opens it top-left. Columns:
+// Espionage (UI module, 2026-11-21). An "Espionage" button in map_overlays' button stack opens it top-left. Two tabs:
+// Provoke (2026-12-25): every living neighbour, its armies near us, and a button that makes it declare war and march
+// (provoke.nut holds every rule). Treasuries, a debug table of every faction's money right now. Its columns:
 //   Treasury      Faction.money
 //   Income        Faction.projectedIncome - what the treasury gains at the end of this turn (the HUD's bracket number)
 //   Net           Faction.netIncome - farms + trade + taxes + mining + king's purse - upkeep - wages
@@ -23,7 +24,9 @@ let open = Watched(false)
 let page = Watched(0)
 let sortBy = Watched("money")
 let rev = Watched(0)
+let tab = Watched("money")
 let visible = Watched(false)
+let note = Watched("")
 local frame = 0
 
 let txt = makeTxt(14)
@@ -46,6 +49,8 @@ function sync() {
         if (!show)
             open.set(false)
     }
+    if (open.get() && ::game.campaign()?.currentFaction?.name != FACTION)
+        open.set(false)   // the turn is over: out of the way of the battle scrolls
     if (open.get() && ++frame % 60 == 0)
         bump()
     return {}
@@ -120,16 +125,59 @@ function header() {
     }
 }
 
-function windowBody() {
-    local list = []
-    local err = ""
-    try {
-        list = rows()
+// --- Provoke ------------------------------------------------------------------------------------------------------------
+const P_PAGE = 15
+let REL = { peace = "at peace", war = "at war", ally = "our ally", vassal = "our protectorate", lord = "our protector" }
+let ACT = { peace = "Provoke", war = "Make them march", ally = "Turn traitor", vassal = "Break their oath", lord = "Provoke" }
+let P_COLS = [["Neighbour", 230], ["Relation", 140], ["Armies near", 110], ["Goes for", 170], ["", 210]]
+
+function provokeRow(r) {
+    let P = require("ss63.provoke")
+    let cell = @(i, str, color = INK) txt(str, { size = [px(P_COLS[i][1]), SIZE_TO_CONTENT], color })
+    let act = r.stage == "march" ? txt($"on the march, {r.left} {r.left == 1 ? "turn" : "turns"} left", { color = BAD })
+        : r.stage == "asked" ? btn(r.stuck ? "No room for a host yet. Call off" : "Next turn. Call off", function() { P.callOff(r.name); bump() })
+        : btn(ACT[r.rel], function() { note.set(P.ask(r.name) ?? ""); bump() })
+    return {
+        flow = FLOW_HORIZONTAL
+        valign = ALIGN_CENTER
+        children = [
+            cell(0, r.shown)
+            cell(1, REL[r.rel], r.rel == "war" ? BAD : r.rel == "ally" || r.rel == "vassal" ? GOOD : INK)
+            cell(2, r.armies > 0 ? $"{r.armies}" : r.stage == "march" ? "none" : "a new host", r.armies > 0 ? INK : DIM)
+            cell(3, r.town)
+            act
+        ]
     }
-    catch (e) {
-        err = $"{e}"
-        error($"ss63.espionage: draw failed: {e}\n")
-    }
+}
+
+// { kids, pages, pg, foot = [two lines] }
+function provokeBody() {
+    let list = require("ss63.provoke").rows()
+    let pages = (list.len() + P_PAGE - 1) / P_PAGE
+    let pg = (page.get() >= pages && pages > 0) ? pages - 1 : page.get()
+    let kids = [{
+        flow = FLOW_HORIZONTAL
+        children = P_COLS.map(@(c) txt(c[0], { size = [px(c[1]), SIZE_TO_CONTENT], color = GOLD }))
+    }]
+    for (local i = pg * P_PAGE; i < list.len() && i < (pg + 1) * P_PAGE; ++i)
+        kids.append(provokeRow(list[i]))
+    if (list.len() == 0)
+        kids.append(txt("Nobody we could provoke borders us.", { color = DIM }))
+    return { kids, pages, pg, foot = [note.get() != "" ? note.get() : $"{list.len()} {list.len() == 1 ? "neighbour" : "neighbours"}.",
+        "On their next turn they declare war and march on us with up to 3 armies, or raise a host if none is near."] }
+}
+
+function tabBtn(label, id) {
+    return btn(tab.get() == id ? $"[ {label} ]" : label, function() {
+        tab.set(id)
+        page.set(0)
+        note.set("")
+        bump()
+    })
+}
+
+function moneyBody() {
+    let list = rows()
     let pages = (list.len() + PAGE - 1) / PAGE
     let pg = (page.get() >= pages && pages > 0) ? pages - 1 : page.get()
     let start = pg * PAGE
@@ -149,12 +197,24 @@ function windowBody() {
             ]
         })
     }
-    if (err != "")
-        kids.append(txt($"Error: {err}", { color = BAD }))
     local total = 0
     foreach (r in list)
         if (!r.me)
             total += r.money
+    return { kids, pages, pg, foot = [$"{list.len()} factions. Everyone else holds {num(total)} gold.",
+        "Income: end-of-turn change. Since start: this round so far, script grants included."] }
+}
+
+function windowBody() {
+    local b = null
+    try {
+        b = tab.get() == "provoke" ? provokeBody() : moneyBody()
+    }
+    catch (e) {
+        error($"ss63.espionage: draw failed: {e}\n")
+        b = { kids = [txt($"Error: {e}", { color = BAD })], pages = 0, pg = 0, foot = ["", ""] }
+    }
+    let { pages, pg } = b
     return {
         size = flex()
         flow = FLOW_VERTICAL
@@ -167,7 +227,8 @@ function windowBody() {
                 gap = px(12)
                 children = [
                     txt("Espionage", { fontSize = px(22), color = 0xFFFFF4D0 })
-                    small("debug: every treasury, right now", { color = DIM })
+                    tabBtn("Treasuries", "money")
+                    tabBtn("Provoke", "provoke")
                     { size = [flex(), 0] }
                     btn("Close", @() open.set(false))
                 ]
@@ -177,7 +238,7 @@ function windowBody() {
                 flow = FLOW_VERTICAL
                 gap = px(4)
                 clipChildren = true
-                children = kids
+                children = b.kids
             }
             {
                 flow = FLOW_HORIZONTAL
@@ -186,16 +247,16 @@ function windowBody() {
                     pages > 1 ? btn("< Prev", function() { if (page.get() > 0) { page.set(page.get() - 1); bump() } }) : null
                     pages > 1 ? txt($"page {pg + 1} of {pages}", { color = DIM }) : null
                     pages > 1 ? btn("Next >", function() { if (page.get() + 1 < pages) { page.set(page.get() + 1); bump() } }) : null
-                    small($"{list.len()} factions. Everyone else holds {num(total)} gold.", { color = DIM })
+                    small(b.foot[0], { color = DIM })
                 ]
             }
-            small("Income: end-of-turn change. Since start: this round so far, script grants included.", { color = DIM })
+            small(b.foot[1], { color = DIM })
         ]
     }
 }
 
 let windowFrame = @() {
-    watch = [open, rev, page, sortBy]
+    watch = [open, rev, page, sortBy, tab]
     size = [px(W), px(H)]
     pos = [px(8), px(8)]
     rendObj = ROBJ_BOX
@@ -219,9 +280,10 @@ function launcher() {
         onClick = function(_evt) {
             open.set(!open.get())
             page.set(0)
+            note.set("")
             bump()
         }
-        onHover = @(on) ui.hud.tooltip(on ? "Espionage (debug): every faction's treasury and income" : "")
+        onHover = @(on) ui.hud.tooltip(on ? "Espionage: every treasury, and provoking a neighbour into war" : "")
         rendObj = ROBJ_BOX
         fillColor = open.get() ? 0xE0503C1C : (state.get() & S_HOVER) ? 0xE02C2014 : 0xC01C140E
         borderColor = open.get() ? GOLD : 0xFFB89A5A
@@ -245,4 +307,4 @@ let root = @() {
     ]
 }
 
-return { root, openPanel = function() { open.set(true); bump() }, closePanel = @() open.set(false) }
+return { root, openPanel = function(which = "money") { tab.set(which); page.set(0); open.set(true); bump() }, closePanel = @() open.set(false) }

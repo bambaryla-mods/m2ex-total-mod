@@ -7,7 +7,7 @@
 | x | `army-strip.png` | features | The honours strip on the unit info card | Right-click the card of a unit with an honour |
 | x | `army-window.png` | features | The Army window: honours and volunteer terms | Click [Army] in the map panel's button stack |
 | x | `bodyguards.png` | features | The bodyguard window: lines by tier | Open a general's character scroll, click the bodyguard button |
-| x | `castle-build.png` | features | The Raise a castle bar above the unit rack | Select a Commonwealth army in the field |
+| x | `castle-build.png` | features | The Build menu: seven kinds of settlement and a name | Select a Commonwealth army in the field and press Build here... |
 | x | `castle-map.png` | features | A raised castle beside its town on the campaign map | Campaign map, next to a town with a raised castle |
 | x | `chronicle.png` | features | The Chronicle book | Click [Chronicle] in the map panel's button stack |
 | x | `dark-attrition.png` | features | The dark-land plaque above the unit rack | Select an army on dark-held land |

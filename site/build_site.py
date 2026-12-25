@@ -145,11 +145,13 @@ FEATURES = [
          where="Opens by itself while a won Hunters' mission waits for an answer.",
          adapt="orders_data.nut comes from orders_build/script_data.py.",
          shots=[("orders", "Win a Hunters' mission (or use a dev hook)", "The order choice window")]),
-    dict(id="castle-build", title="Raising castles", modules=["castle_build_ui", "castle_build", "castles"],
-         what="Conquered provinces grow a secondary castle, and the player can raise one with an army in the field.",
-         where="Select an army standing in the field: a bar above the unit rack offers to raise a castle.",
-         adapt="Uses Faction.foundSettlement. castle_data.nut comes from gen_castle_data.py.",
-         shots=[("castle-build", "Select a Commonwealth army in the field", "The Raise a castle bar above the unit rack"),
+    dict(id="castle-build", title="Raising castles and outposts", modules=["build_menu", "castle_build", "castles", "outposts", "outpost_rules", "outpost_turn", "outpost_retrain"],
+         what="Conquered provinces grow a secondary castle, and the player can raise settlements with an army in the field: a "
+              "fortress, village, foundry, inn, noble manor, monastery or mustering grounds, each with a name of the player's own.",
+         where="Select an army standing in the field: a bar above the unit rack offers Build here...",
+         adapt="Uses Faction.foundSettlement. castle_data.nut comes from gen_castle_data.py; the outposts' buildings, pictures and "
+               "unit classes from the outposts package (python -m outposts --apply, run last after any tool that rewrites the building file).",
+         shots=[("castle-build", "Select a Commonwealth army in the field and press Build here...", "The Build menu: seven kinds of settlement and a name"),
                ("castle-map", "Campaign map, next to a town with a raised castle", "A raised castle beside its town on the campaign map")]),
     dict(id="dark-attrition", title="Attrition in the dark lands", modules=["dark_attrition_ui", "dark_attrition"],
          what="Armies of the living that end their turn on land held by the dark factions lose men; a plaque "

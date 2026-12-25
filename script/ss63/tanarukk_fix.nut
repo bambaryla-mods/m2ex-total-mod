@@ -1,6 +1,7 @@
 // Tanarukk port fix (CORE module, 2026-11-22). One-shot per campaign.
 //
-// Tanarukk started with no port and no ship it could build, so its Baltic towns (Kalmar, Visby, Curland) were cut off
+// Tanarukk started with no port and no ship it could build, so its Baltic towns (then Kalmar, Visby, Curland; Livonia
+// since the 2026-12-18 moves) were cut off
 // from each other and the heir's army sat on Gotland forever. The EDB now lets Tanarukk build tdp_ferry and a new
 // campaign starts with the ports (descr_strat); this plants a level-1 port in every coastal Tanarukk town of a running
 // campaign once, so existing saves get the same.

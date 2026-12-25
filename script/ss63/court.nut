@@ -15,9 +15,10 @@ let STANCE = {
     thorns = "friendly"                                                               // and respected: they hold the Ural gates
     norgebor = "friendly", laconum = "friendly", alpenluin = "friendly"                // the good Dwarves
     anduin = "friendly"                                                               // fond: "cute guys"
+    numeriil = "friendly", sudmerigo = "indifferent"                                  // Numeriil votes on things, as we do
     rhun = "respectful", dominion = "respectful", imperium = "respectful"              // Angmar = a respectful rivalry
     europa = "dismissive", harad = "dismissive", variags = "dismissive"                // failed revolutionaries, desert folk, nomads
-    adunaim = "annoyed", svart = "annoyed", duergar = "annoyed", rhudaur = "annoyed"   // Rhudaur: invading OUR Europe
+    adunaim = "annoyed", svart = "annoyed", duergar = "annoyed", rhudaur = "annoyed"   // Rhudaur: at war with everyone at once
     galadhrim = "unfriendly", eldar = "unfriendly", silvan = "unfriendly", lindon = "unfriendly", noldor = "unfriendly" // Elves
     yrch = "appalled", uruks = "appalled", goblins = "appalled", ondonti = "appalled", tanarukk = "appalled", scros = "appalled"
     undead = "appalled", hell = "appalled", forest = "appalled"
@@ -33,7 +34,7 @@ let BAND = {
 }
 
 function stance(name) {
-    return STANCE?[name] ?? "indifferent"
+    return STANCE?[name] ?? STANCE?[require("ss63.evil_kin").template(name)] ?? "indifferent"
 }
 
 // "self" | "liked" | "disliked" | "appalled" | "neutral"

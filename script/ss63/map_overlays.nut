@@ -8,6 +8,7 @@
 // [On map] (2026-12-03) paints the modes on the 3D campaign map itself instead (map_tint.nut draws it): while it is
 // on, the mode buttons pick what the map shows and the flat panel stays shut.
 // Region data: script/ss63/realm_data.nut (regions list); province tile rectangles: region_map_rects.nut.
+// The panel zooms with the wheel, by dragging and with the buttons in its corner (map_zoom.nut, 2026-12-24).
 // (The badges and labels on the 3D map, and the engine-texture tint, were dropped on 2026-11-10 and their code removed
 // on 2026-11-15: daRg cannot draw an engine texture handle.)
 
@@ -21,6 +22,7 @@ let RECTS = require("ss63.region_map_rects")
 // not shown in any map mode: the ice frame round the map is one huge region, its fill glitches
 let NO_TINT = { Wasteland_Province = true }
 let { px, bandLeft, makeTxt } = require("ss63.ui_kit")
+let MZ = require("ss63.map_zoom")
 let abs = @(v) v < 0 ? -v : v
 
 // Buttons: next to the campaign's bottom-left panel (art.nut campaign.left: h 240, 35 px overflow strip to its left,
@@ -47,7 +49,8 @@ let SIDE_MODE = STACK_X - px(BTN_W) - px(6) >= px(8)   // room for two columns
 // Ultrawide: two columns. Right (next to the panel) = map modes, left = windows. slot -> [col, row]
 let SIDE_GRID = {
     [0] = [1, 0], [1] = [1, 1], [2] = [1, 2], [3] = [1, 3], [-1] = [1, 4], [-2] = [1, 5], // Schools Diplomatic Regions Core Scars Taint
-    [-4] = [0, 0], [-3] = [0, 1], [4] = [0, 2], [5] = [0, 3], [6] = [0, 4], [-5] = [0, 5] // Chronicle Missions Sejm Army Research Espionage
+    [-4] = [0, 0], [-3] = [0, 1], [4] = [0, 2], [5] = [0, 3], [6] = [0, 4], [-5] = [0, 5], // Chronicle Missions Sejm Army Research Espionage
+    [7] = [0, -1] // Towns, left of On map
 }
 function btnPos(slot) {
     if (!SIDE_MODE)
@@ -65,14 +68,16 @@ const GREY = 0xFF9A9A9A
 let visible = Watched(false)   // campaign screen up
 let mapOn = Watched(false)     // the flat Map panel
 let mapMode = Watched("schools") // what the Map panel colours: schools | diplomatic | regions | core
-let mapTint = Watched([])      // ROBJ_VECTOR_CANVAS commands: owner-coloured province rectangles
+let mapTint = Watched(null)    // the mode's colours (map_zoom.nut tinter): owner-coloured province rectangles
 let mapBg = Picture("ui/ss63/region_map_bg.png") // data/-relative, through the mod overlay
 let mapLines = Picture("ui/ss63/region_map_lines.png") // sea + coast + borders, land transparent: drawn over the tint
 let mapNotice = Watched("")    // red one-liner when the texture could not be made
 let mapKeys = Watched([])      // legend swatches for the diplomatic / core modes: [{ color, label }]
 let schoolPct = Watched("")     // Schools mode: the share of the realm each school holds
 let schoolBoons = Watched([])   // Schools mode: [text] one line per active realm boon
-let mapLabels = Watched([])    // [{ fx, fy, text, c }] fractions of the image
+let mapNames = Picture("ui/ss63/region_map_names.png") // every region's name: one item, so it never falls to the draw limit
+let mapLabels = Watched([])    // [{ fx, fy, text, c }] fractions of the image: only the boon stars of the Schools mode
+let zoom = MZ.make({ tilesW = MAP_TILES_W, tilesH = MAP_TILES_H, sea = SEA_FILL, bg = mapBg, lines = mapLines, names = mapNames })
 let tintOn = Watched(false)    // the modes are painted on the 3D map (map_tint.nut follows this)
 let tintMode = Watched("diplomatic") // which mode the 3D map shows
 
@@ -164,12 +169,14 @@ function labelsNow() {
     }
     foreach (rd in gatherRegions()) {
         let ty = FLIP_Y ? (MAP_TILES_H - 1 - rd.ty) : rd.ty
-        let mark = (boon?[rd.id] ?? 0) == 2 ? " **" : (boon?[rd.id] ?? 0) == 1 ? " *" : ""
+        let mark = (boon?[rd.id] ?? 0) == 2 ? "**" : (boon?[rd.id] ?? 0) == 1 ? "*" : ""
+        if (mark == "")
+            continue // the names themselves are a picture (region_map_names.png, gen_region_map_bg.py)
         out.append({
             fx = (rd.tx + 0.5) / MAP_TILES_W
             fy = (ty + 0.5) / MAP_TILES_H
-            text = rd.name + mark
-            c = INK // neutral: the colours on this map are the schools
+            text = mark
+            c = GOLD
         })
     }
     return out
@@ -189,7 +196,7 @@ local focusRegion = null       // region id highlighted on the Schools map (set 
 // --- per-mode province colours ------------------------------------------------------------------------------
 // Each returns a function (provinceName, Region) -> null (parchment shows), an argb, or an array of argbs (stripes).
 const REBEL_FILL = 0xFF8A8A8A
-const STRIPE_ROWS = 2        // tile rows per stripe where a province is the core of several realms
+let STRIPE_ROWS = max(2, RECTS?.block ?? 4) // tile rows per stripe (a row of blocks: thinner ones cost 3x the rectangles) where a province is the core of several realms
 // alternating region colours (index from region_map_colours.nut; neighbouring regions never share one)
 let REGION_PALETTE = [0xFFC9A66B, 0xFF8FAE7A, 0xFF7F9BB8, 0xFFB98579, 0xFFA48FBE, 0xFF7FB3AA]
 let MODE_TITLES = {
@@ -307,12 +314,13 @@ function taintColourFn() {
     local Mk = null
     try { Hn = require("ss63.haunt") } catch (_e) {}
     try { Mk = require("ss63.herd_marks") } catch (_e) {}
+    let K = require("ss63.evil_kin")   // horde split 2026-12-11: every dead domain / herd
     return function(name, reg) {
         let o = reg?.faction?.name
         local fill = null
-        if (o == "undead" || o == "hell")
+        if (o == "hell" || K.isDead(o))
             fill = DEAD_LAND
-        else if (o == "forest")
+        else if (K.isBeast(o))
             fill = WILD_LAND
         else {
             let st = reg?.settlement
@@ -343,7 +351,7 @@ function colourFnFor(mode) {
 // The engine draws a limited number of items per frame for the panel (a canvas of ~5600 rectangles left room for
 // only ~20 of the 89 labels). So vertically stacked strips whose edges are within MERGE_TOL tiles are joined into one
 // taller rectangle; the lines image on top hides the small spill at coasts and borders.
-const MERGE_TOL = 4 // one 4-tile block of region_map_rects.nut (the tint is built on 4x4 blocks since the 1674x887 map)
+let MERGE_TOL = RECTS?.block ?? 4 // one block of region_map_rects.nut (the tint is built on blocks of 4x4 or 6x6 tiles)
 let TINT_SX = 100.0 / MAP_TILES_W
 let TINT_SY = 100.0 / MAP_TILES_H
 function mergeStrips(rs) {
@@ -379,8 +387,9 @@ function mergeStrips(rs) {
 // came out empty in game), so MapImage.makeTexture is not used.
 
 // the same for any colour function (name, Region) -> argb | [argb...] | null; the Chronicle's world portraits use it
-function tintWith(colourOf) {
-    let R = RECTS
+// set = "coarse", or "mid" / "fine" for the zoomed map (region_map_rects_mid.nut, _fine.nut): those come merged already
+function tintWith(colourOf, set = "coarse") {
+    let R = set == "coarse" ? RECTS : require($"ss63.region_map_rects_{set}")
     // Opaque colours: daRg colours are premultiplied, so translucent fills washed out and translucent row strips
     // left visible seams. Opaque strips can overlap freely, so each one is grown by OVERLAP tiles to close the
     // seams; region_map_lines.png on top restores the sea, the coast and the borders.
@@ -405,9 +414,9 @@ function tintWith(colourOf) {
                 continue
             }
             // stripes: one colour per STRIPE_ROWS band of map rows
-            for (local row = 0; row < rs[i + 3]; row++) {
+            for (local row = 0; row < rs[i + 3]; row += STRIPE_ROWS) {
                 let y = rs[i + 1] + row
-                add(col[(y / STRIPE_ROWS) % col.len()], rs[i], y, rs[i + 2], 1)
+                add(col[(y / STRIPE_ROWS) % col.len()], rs[i], y, rs[i + 2], min(STRIPE_ROWS, rs[i + 3] - row))
             }
         }
     }
@@ -415,13 +424,20 @@ function tintWith(colourOf) {
     foreach (argb, list in byColour) {
         cmds.append([VECTOR_COLOR, argb])
         cmds.append([VECTOR_FILL_COLOR, argb])
-        cmds.extend(mergeStrips(list))
+        if (set == "coarse")
+            cmds.extend(mergeStrips(list))
+        else
+            foreach (o in list)
+                cmds.append([VECTOR_RECTANGLE, o[0] * TINT_SX, o[1] * TINT_SY, (o[2] + 1.0) * TINT_SX, (o[3] + 1.0) * TINT_SY])   // their edges are up to a tile off
     }
     return cmds
 }
 
-function tintCommands(mode) {
-    return tintWith(colourFnFor(mode))
+// the colours of a mode as map_zoom.nut draws them; the coarse ones at once (an error then shows on the panel)
+function tintOf(colourOf) {
+    let t = MZ.tinter(@(set) tintWith(colourOf, set))
+    t.commands("coarse")
+    return t
 }
 
 // Legend swatches [{ color, label }] for the faction modes: who holds land now (most provinces first), or every
@@ -539,7 +555,7 @@ function buildMap(force) {
         }
         local problem = ""
         try {
-            mapTint.set(tintCommands(mapMode.get()))
+            mapTint.set(tintOf(colourFnFor(mapMode.get())))
             mapKeys.set(legendKeysFor(mapMode.get()))
             if (mapMode.get() == "schools") {
                 schoolPct.set(schoolShareText())
@@ -613,6 +629,8 @@ function modeBtn(label, mode, tip, slot) {
                 return
             }
             focusRegion = null
+            if (!mapOn.get())
+                zoom.reset()
             mapMode.set(mode)
             mapOn.set(true)
             buildMap(true)
@@ -672,22 +690,23 @@ let mapBtns = [
 
 // --- the Map panel ------------------------------------------------------------------------------------------
 let MAP_PAD = 10
-let mapW = min(px(1536), (sh(100) - px(120)) * MAP_TILES_W / MAP_TILES_H)
+// the title, the map and about five lines under it fit the screen's height (the 2355x1610 world is tall: with px(120)
+// only three did, and the faction key fell off the bottom); the colour key stands in a column right of the map
+const KEY_W = 230
+let mapW = min(px(1536), (sh(100) - px(150)) * MAP_TILES_W / MAP_TILES_H, sw(100) - px(KEY_W + 60))
 let mapH = mapW * MAP_TILES_H / MAP_TILES_W
-let panelW = mapW + px(MAP_PAD * 2)
+let panelW = @() mapW + px(MAP_PAD * 2) + (mapKeys.get().len() > 0 ? px(KEY_W + 8) : 0)
 
-// halo copies per label: whatever the per-frame item budget leaves after the tint (see mergeStrips)
-const ITEM_BUDGET = 5000
-function mapLabel(l, copies) {
+function mapLabel(l, w, h) {
     return {
-        pos = [l.fx * mapW, l.fy * mapH]
+        pos = [l.fx * w, l.fy * h]
         size = [0, 0]
         children = {
-            pos = [-px(60), -px(7)]
+            pos = [-px(60), px(5)]       // under the name
             size = [px(120), SIZE_TO_CONTENT]
             halign = ALIGN_CENTER
             // dark halo (4 offset copies) so the name reads on any tint, light or dark
-            children = [[-1, 0], [1, 0], [0, -1], [0, 1]].slice(0, copies).map(@(o) {
+            children = [[-1, 0], [1, 0], [0, -1], [0, 1]].map(@(o) {
                 size = [px(120), SIZE_TO_CONTENT]
                 halign = ALIGN_CENTER
                 pos = [o[0] * px(1), o[1] * px(1)]
@@ -722,60 +741,11 @@ function makeCloseBtn() {
 }
 let closeBtn = makeCloseBtn()
 
-// labels in their own element, so the heavy tint canvas below does not share a redraw with them
-let labelLayer = @() {
-    watch = [mapLabels, mapTint]
-    size = [mapW, mapH]
-    children = function() {
-        let labels = mapLabels.get()
-        let copies = max(0, min(4, (ITEM_BUDGET - mapTint.get().len()) / max(1, labels.len()) - 1))
-        return labels.map(@(l) mapLabel(l, copies))
-    }()
-}
-
-// The tint is cut into several canvases: one canvas with thousands of commands made the text drawn after it vanish
-// (only the first few labels showed). Each chunk repeats the current colour so it stands alone.
-const CANVAS_CHUNK = 100000
-function tintCanvases(cmds) {
-    let out = []
-    local cur = []
-    local col = null
-    local fill = null
-    let flush = function() {
-        if (cur.len() > 0)
-            out.append({ rendObj = ROBJ_VECTOR_CANVAS, size = [mapW, mapH], lineWidth = 0, commands = cur })
-        cur = []
-    }
-    foreach (c in cmds) {
-        if (cur.len() >= CANVAS_CHUNK) {
-            flush()
-            cur.append([VECTOR_WIDTH, 0])
-            if (col != null) {
-                cur.append(col)
-                cur.append(fill)
-            }
-        }
-        if (c[0] == VECTOR_COLOR)
-            col = c
-        else if (c[0] == VECTOR_FILL_COLOR)
-            fill = c
-        cur.append(c)
-    }
-    flush()
-    return out
-}
-
+// The map itself: map_zoom.nut draws it (wheel, drag, zoom buttons); the boon stars go on top of it.
 let mapArea = @() {
-    watch = mapTint
+    watch = [mapTint, mapLabels]
     size = [mapW, mapH]
-    rendObj = ROBJ_SOLID
-    color = SEA_FILL
-    children = [
-        { rendObj = ROBJ_IMAGE, image = mapBg, size = [mapW, mapH] }
-    ].extend(tintCanvases(mapTint.get())).extend([
-        { rendObj = ROBJ_IMAGE, image = mapLines, size = [mapW, mapH] }
-        labelLayer
-    ])
+    children = zoom.element([mapW, mapH], mapTint.get(), @(w, h) mapLabels.get().map(@(l) mapLabel(l, w, h)))
 }
 
 // one swatch per school colour, plus the parchment for "no school"
@@ -800,7 +770,6 @@ let schoolLegend = {
     children = legendItems
 }
 
-const KEYS_PER_ROW = 8
 let LAND_FILL = 0xFF000000 | (LAND_R << 16) | (LAND_G << 8) | LAND_B
 
 // the legend under the map for the current mode
@@ -817,14 +786,6 @@ function legendRows() {
         if (mode == "regions")
             return [txt("Each colour block is one realm region; neighbouring regions never share a colour.", { color = INK_DIM })]
         let rows = []
-        let keys = mapKeys.get()
-        for (local i = 0; i < keys.len(); i += KEYS_PER_ROW)
-            rows.append({
-                flow = FLOW_HORIZONTAL
-                valign = ALIGN_CENTER
-                gap = px(18)
-                children = keys.slice(i, min(i + KEYS_PER_ROW, keys.len())).map(@(k) swatch(k.color, k.label))
-            })
         if (mode == "taint") {
             local line = ""
             try {
@@ -872,10 +833,20 @@ function legendRows() {
 }
 
 let modeLegend = @() {
-    watch = [mapMode, mapKeys, schoolPct, schoolBoons]
+    watch = [mapMode, schoolPct, schoolBoons]
     flow = FLOW_VERTICAL
     gap = px(4)
     children = legendRows()
+}
+
+// the colour key of the faction, scar and taint modes, right of the map
+let keyColumn = @() {
+    watch = mapKeys
+    size = [mapKeys.get().len() > 0 ? px(KEY_W) : 0, mapH]
+    flow = FLOW_VERTICAL
+    gap = max(0, min(px(4), (mapH - mapKeys.get().len() * px(16)) / max(1, mapKeys.get().len())))
+    clipChildren = true
+    children = mapKeys.get().map(@(k) swatch(k.color, k.label))
 }
 
 let mapTitle = @() {
@@ -885,9 +856,9 @@ let mapTitle = @() {
 }
 
 let mapPanel = @() {
-    watch = [mapOn, mapNotice]
-    pos = [(sw(100) - panelW) / 2, max(px(8), (sh(100) - (mapH + px(110))) / 2)]
-    size = [panelW, SIZE_TO_CONTENT]
+    watch = [mapOn, mapNotice, mapKeys]
+    pos = [(sw(100) - panelW()) / 2, px(8)]
+    size = [panelW(), SIZE_TO_CONTENT]
     rendObj = ROBJ_BOX
     fillColor = 0xE81C140E
     borderColor = GOLD
@@ -908,7 +879,11 @@ let mapPanel = @() {
             ]
         }
         mapNotice.get() == "" ? null : txt(mapNotice.get(), { color = WARN })
-        mapArea
+        {
+            flow = FLOW_HORIZONTAL
+            gap = px(8)
+            children = [mapArea, keyColumn]
+        }
         modeLegend
     ]
 }
@@ -934,10 +909,11 @@ let root = @() {
 // drawn in gold on the Schools map.
 function openMap(mode = "schools", focus = null) {
     focusRegion = focus
+    zoom.reset()
     mapMode.set(mode)
     mapOn.set(true)
     buildMap(true)
 }
 
-return { root, mapOn, openMap, btnPos, visible, SIDE_MODE, tintWith, mapBg, mapLines, factionColour, SEA_FILL, MAP_TILES_W, MAP_TILES_H,
+return { root, mapPanel, mapOn, openMap, btnPos, visible, SIDE_MODE, tintWith, tintOf, zoom, mapBg, mapLines, factionColour, SEA_FILL, MAP_TILES_W, MAP_TILES_H,
     tintOn, tintMode, colourFnFor, NO_TINT }

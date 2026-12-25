@@ -14,6 +14,7 @@ const FACTION = "commonwealth"
 const SCROLL = "own_settlement_info_scroll"
 const DISBAND = "disband_unit_button"
 const CARD_W = 500
+const WINDOW_END = 616   // the Army and Towns windows (8 + 600) and a gap: the card goes under them, their links open this scroll
 
 let INK = 0xFFF2E6C4
 let DIM = 0xFFB0A488
@@ -54,7 +55,9 @@ function sync() {
             // right of the scroll if there is room, else left of it (the scroll sits on the right half of the screen)
             let right = el.screenX + el.screenWidth + px(8)
             let left = el.screenX - px(CARD_W) - px(8)
-            pos = right + px(CARD_W) <= sw(100) ? [right, el.screenY + px(60)] : [left > 0 ? left : 0, el.screenY + px(60)]
+            let under = require("ss63.army_panel").isOpen() || require("ss63.settlements_window").isOpen()
+            pos = right + px(CARD_W) <= sw(100) ? [right, el.screenY + px(60)]
+                : [left > 0 ? left : 0, under ? px(WINDOW_END) : el.screenY + px(60)]
         }
         if (!same(pos, cardPos.get()))
             cardPos.set(pos)
@@ -127,7 +130,7 @@ function cardBody() {
     if (c.ruin != null) {
         let who = U_displayOf(c.ruin.by)
         kids.append(txt($"Ruins of {name}", { color = WARN, fontSize = px(16) }))
-        kids.append(small($"Razed by {who} in {c.ruin.year}. {s.population} souls in the rubble:"))
+        kids.append(small($"Razed by {who} in CF {c.ruin.year.tointeger()}. {s.population} souls in the rubble:"))
         kids.append(small("no growth, no recruits, all the fields burnt. The walls stand."))
         kids.append(small("Buildings can be raised, but nobody lives here to use them.", { color = DIM }))
         if (c.lair != null) {
@@ -172,7 +175,7 @@ function cardBody() {
         foreach (x in c.into)
             kids.append(small($"+{x[1]} refugees from {x[0]} last year (restless for a while)."))
         foreach (v in c.vets)
-            kids.append(small($"Veterans: {v.name}, {v.men} men, settled {v.year}." + (c.vetUntil >= c.now ? $" Keeping the peace {c.vetUntil - c.now} more year(s)." : ""), { color = DIM }))
+            kids.append(small($"Veterans: {v.name}, {v.men} men, settled CF {v.year.tointeger()}." + (c.vetUntil >= c.now ? $" Keeping the peace {c.vetUntil - c.now} more year(s)." : ""), { color = DIM }))
         if (c.found == "pending") {
             kids.append(small("Resettled ruin: the first school established here", { color = GOLD }))
             kids.append(small("brings a founding charter.", { color = GOLD }))

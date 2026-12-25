@@ -92,13 +92,13 @@ function setup() {
     check(e3 == null && p.pool.hospitaller == 10 && O.view().freezing, "petition", $"err {e3}, pool {p.pool.hospitaller}")
     check(s0.recruitPoolFrozen && s0.recruitPoolCount == 0, "freeze", $"{s0.name} frozen {s0.recruitPoolFrozen} pools {s0.recruitPoolCount}")
     check(O.petition("templar") != null, "one freeze at a time")
-    // 6. land presence: a Montesa, a Santiago and a Hospitaller company in a garrison; a Livonian one in a field army
+    // 6. land presence: a Montesa, a Santiago and a Hospitaller company in a garrison; a Tau one in a field army
     let gs = garrison()
     T.snap.town <- gs.s.name
     foreach (t in ["ord_montesa_spear", "ord_santiago_spear", "ord_hospitaller_spear"])
         T.snap[t] <- gs.g.createUnit(t, 0, 0, 0, -1)
     if (fa != null)
-        T.snap.liv <- fa.createUnit("ord_livonian_spear", 0, 0, 0, -1)
+        T.snap.tau <- fa.createUnit("ord_tau_spear", 0, 0, 0, -1)
     T.snap.fa <- fa
 }
 
@@ -131,16 +131,16 @@ function strike() {
     O.landTick()
     let s = ::game.campaign().settlementByName(T.snap.town)
     check(s.buildingOfChain(D.MONTESA_CHAIN) == null, "montesa struck", s.name)
-    // Livonian march
+    // Tau march
     let fa = T.snap.fa
     if (fa != null && fa.valid && fa.leader != null) {
         let before = fa.leader.movementPoints ?? 0
-        O.livonianTick()
+        O.tauTick()
         let after = fa.leader.movementPoints ?? 0
-        check(after > before * 1.1 || before == 0, "livonian march", $"{before} -> {after}")
+        check(after > before * 1.1 || before == 0, "tau march", $"{before} -> {after}")
     }
     else
-        check(false, "livonian march", "no field army")
+        check(false, "tau march", "no field army")
     // a pending reward: the window opens by itself in choice mode (screenshot)
     let cap = cw().capital
     O.queue(null, "undead", "test", cap.tileX, cap.tileY)

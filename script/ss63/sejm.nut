@@ -153,88 +153,98 @@ function expireTimed() {
 }
 
 // --- the boons ---------------------------------------------------------------------------------------------------
+// the school's town nearest the capital, else any town nearest it; besieged towns are passed over (null: nothing is left)
 function levyTile(f, school) {
     let S = require("ss63.schools")
     let cap = f.capital
     local best = null
     local bestD = 1 << 30
+    local other = null
+    local otherD = 1 << 30
     for (local i = 0; i < f.settlementCount; ++i) {
         let s = f.settlement(i)
-        if (s == null)
+        if (s == null || (s.siegeCount ?? 0) > 0 || require("ss63.outposts").isOpen(s))
             continue
         let prov = ::stratMap.region(s.regionId)?.name
+        let dx = s.tileX - (cap?.tileX ?? s.tileX)
+        let dy = s.tileY - (cap?.tileY ?? s.tileY)
+        let d = dx * dx + dy * dy
+        if (d < otherD) {
+            otherD = d
+            other = s
+        }
         if (school != null && S.schoolOf(prov) != school)
             continue
-        let dx = s.tileX - cap.tileX
-        let dy = s.tileY - cap.tileY
-        let d = dx * dx + dy * dy
         if (d < bestD) {
             bestD = d
             best = s
         }
     }
-    return best ?? cap
+    return best ?? other
 }
 
-function raiseLevy(f, school, n) {
-    let spec = D.levy                                // one levy set for every school (TESTWUP phase 3, 2026-11-27)
-    let V = require("ss63.volunteers")
-    let Sp = require("ss63.spawn")
-    local made = 0
-    for (local i = 0; i < n; ++i) {
-        let town = levyTile(f, school)
-        let army = Sp.spawnNear(f, town.tileX, town.tileY, spec.captain, { radius = 4, exp = 0 })
-        if (army == null) {
-            say($"levy {i + 1}: no tile near {town.name}")
-            continue
+// Builders' grant (2026-11-20, rebuilt 2026-12-21): the first n items of every Commonwealth town's construction queue are
+// finished now, one at a time. Engine facts, probed 2026-12-21:
+//   - process_cq <settlement> without an amount finishes ONE item, whatever its help text says
+//   - an item with no turns left (percentBuilt set to 100) is never finished, by process_cq or by the end of the turn;
+//     one turn left (field 8 = 1) finishes. Never write 100%.
+//   - a frozen item is refused (the grant's own price can be Idle masons, charged just before this runs): thawed first
+// Returns how many of the first n were finished in town s.
+function finishItems(s, n) {
+    let want = min(n, s.constructionQueueCount ?? 0)
+    for (local got = 0; got < want; ++got) {
+        let before = s.constructionQueueCount
+        let it = s.queuedConstruction(0)
+        let frozen = it?.frozen == true
+        if (frozen)
+            s.setQueuedConstruction(0, 10, 0)
+        if ((it?.turnsRemaining ?? 1) < 1)
+            s.setQueuedConstruction(0, 8, 1)
+        let reply = ::game.runConsoleCommand("process_cq", $"{s.name} 1")
+        if ((s.constructionQueueCount ?? 0) >= before) {
+            if (frozen)
+                s.setQueuedConstruction(0, 10, 1)
+            say($"builders: {s.name} - {got} of {want} finished, {it?.levelName} (level {it?.level}) refused: '{reply}'")
+            return got
         }
-        let units = spec.units.filter(@(u) ::units.get(u) != null)
-        Sp.fill(army, units, 0)
-        local signed = 0
-        for (local k = 1; k < army.unitCount; ++k) {      // unit 0 = the captain's bodyguard (spawnArmy makes it first;
-            let u = army.unit(k)                             // the engine does not always flag it as a general's unit)
-            if (u != null && V.register(u, town.name, spec.term))
-                signed++
-        }
-        say($"levy {i + 1}: {signed} companies serve {spec.term} turns")
-        made++
-        say($"levy {i + 1} ({school}) raised near {town.name}: {army.unitCount} units")
     }
-    return made
+    return want
 }
 
-// Builders' grant (2026-11-20): the first n items of every Commonwealth town's construction queue are finished now.
-// The engine's process_cq finishes a whole queue, so the items past n are frozen around it and thawed after; if
-// process_cq ignores the freeze, the town simply gets its whole queue (logged). No process_cq at all: the first n
-// items are set to 100% and finish at the end of the turn.
 function finishQueues(f, n) {
-    local towns = 0, done = 0, extra = 0
+    local towns = 0, done = 0, owed = 0
     for (local i = 0; i < f.settlementCount; ++i) {
         let s = f.settlement(i)
         let q = s?.constructionQueueCount ?? 0
-        if (s == null || q == 0)
+        if (q == 0)
             continue
         towns++
-        for (local k = n; k < q; ++k)
-            try { s.setQueuedConstruction(k, 10, 1) } catch (_e) {}
-        local ok = true
-        try { ::game.runConsoleCommand("process_cq", s.name) } catch (e) { ok = false; say($"process_cq {s.name} threw: {e}") }
-        let left = s.constructionQueueCount ?? 0
-        for (local k = 0; k < left; ++k)
-            try { s.setQueuedConstruction(k, 10, 0) } catch (_e) {}
-        if (!ok || left == q) {   // nothing finished: fall back to completing the first n at the end of the turn
-            for (local k = 0; k < n && k < left; ++k)
-                try { s.setQueuedConstruction(k, 9, 100) } catch (_e) {}
-            done += min(n, q)
-            say($"builders: {s.name} - process_cq did nothing, first {min(n, q)} set to 100%")
-            continue
-        }
-        done += q - left
-        if (q - left > n)
-            extra += q - left - n
+        owed += min(n, q)
+        try { done += finishItems(s, n) } catch (e) { say($"builders: {s.name} failed: {e}") }
     }
-    say($"builders' grant x{n}: {done} buildings finished in {towns} towns" + (extra > 0 ? $" ({extra} past the grant: process_cq ignores frozen items)" : ""))
+    say($"builders' grant x{n}: {done} of {owed} buildings finished in {towns} towns with a queue")
     return done
+}
+
+// Before 2026-12-21 the grant set items the engine had refused to 100%, which jammed them for good. Only that leaves an
+// item with no turns left, so on load every such item at the head of a queue is finished, and one further back gets its
+// last turn back.
+function healJammed(f) {
+    local done = 0, eased = 0
+    for (local i = 0; i < (f?.settlementCount ?? 0); ++i) {
+        let s = f.settlement(i)
+        let q = s?.constructionQueueCount ?? 0
+        local head = 0
+        while (head < q && (s.queuedConstruction(head)?.turnsRemaining ?? 1) < 1)
+            head++
+        for (local k = head; k < q; ++k)
+            if ((s.queuedConstruction(k)?.turnsRemaining ?? 1) < 1 && s.setQueuedConstruction(k, 8, 1))
+                eased++
+        if (head > 0)
+            done += finishItems(s, head)
+    }
+    if (done + eased > 0)
+        say($"jammed buildings: {done} finished, {eased} given their last turn back")
 }
 
 // Full ranks (2026-11-20, user: "process_rq instead"): every Commonwealth town's recruitment queue is trained at once
@@ -312,16 +322,22 @@ function largestSchool() {
     return best
 }
 
-// one general per entry, alone with the engine's general unit, next to the school's town nearest the capital;
-// he is sworn to a random line of that school (allegiance.swear) and named. Returns [{name, school}] of those raised.
-function raiseOfficers(f, schools) {
+// one general per entry, alone with the engine's general unit, next to places[i] (a manor, officers.nut) or, without one,
+// next to the school's town nearest the capital; he is sworn to a random line of that school (allegiance.swear) and named.
+// Returns [{ name, school, ch, at = the manor he is to enter or null }] of those raised.
+function raiseOfficers(f, schools, places = null) {
     let Sp = require("ss63.spawn")
     let now = turnNow()
     let made = []
     foreach (i, s in schools) {
-        let town = levyTile(f, s)
-        let army = Sp.spawnNear(f, town.tileX, town.tileY, "Volunteer Infantry BG",
-            { type = ::Enum.CharacterType.namedCharacter, family = false, age = 25 + U.hash($"{now}:{i}:age") % 11, radius = 4 })
+        let manor = places?[i]
+        let town = manor ?? levyTile(f, s) ?? f.capital
+        if (town == null)
+            continue
+        let spec = { type = ::Enum.CharacterType.namedCharacter, family = false, age = 25 + U.hash($"{now}:{i}:age") % 11, radius = 4 }
+        if (manor != null)
+            spec.tileOk <- @(x, y) ::stratMap.tile(x, y)?.regionId == manor.regionId
+        let army = Sp.spawnNear(f, town.tileX, town.tileY, "Volunteer Infantry BG", spec)
         if (army == null) {
             say($"officer {i + 1} ({s}): no tile near {town.name}")
             continue
@@ -342,11 +358,21 @@ function raiseOfficers(f, schools) {
                 say($"officer {i + 1} ({s}): swear refused: {err}")
         }
         catch (e) { say($"officer {i + 1} ({s}): swear failed: {e}") }
-        made.append({ rec, school = s })
+        if (manor != null)
+            require("ss63.posting").keep(require("ss63.labels").ensureLabel(rec))    // else he is sent on to a town without a governor
+        made.append({ rec, school = s, ch = army.leader, at = manor })
     }
     try { require("ss63.cw_generals").scan() } catch (e) { say($"cw_generals scan failed: {e}") }
     say($"officers raised: {made.len()} of {schools.len()}")
-    return made.map(@(o) { name = o.rec.displayName ?? "", school = o.school })
+    return made.map(@(o) { name = o.rec.displayName ?? "", school = o.school, ch = o.ch, at = o.at })
+}
+
+// the letter about the officers raised
+function reportOfficers(made, priceLine) {
+    let lines = ", ".join(made.map(@(o) $"{o.name} ({D.schoolNames?[o.school] ?? o.school}{o.at == null ? "" : $", to {o.at.displayName}"})"))
+    let key = $"sejm:officers:{turnNow()}"
+    let txt = D.officersLetter(lines, priceLine, CO.seedOf(key, turnNow()))
+    letter(key, txt.title, txt.body)
 }
 
 function grant(boonId, size, school, by = null, priceLine = null) {
@@ -355,8 +381,11 @@ function grant(boonId, size, school, by = null, priceLine = null) {
         return
     let t = P().timed
     let now = turnNow()
-    if (boonId == "levy")
-        U.whenSafe("sejm", function() { raiseLevy(f, school, size) })
+    if (boonId == "levy") {
+        let err = require("ss63.legions").onSejmMuster(size, school)   // the Sejm Muster (2026-12-18): the player picks the companies
+        if (err != null)
+            say($"no muster: {err}")
+    }
     else if (boonId == "pools" || boonId == "warchest") {
         U.whenSafe("sejm", function() { trainQueues(f) })
         P().poolRefills <- (P()?.poolRefills ?? 0) + size - 1   // the rest at the next Commonwealth turn starts
@@ -368,16 +397,8 @@ function grant(boonId, size, school, by = null, priceLine = null) {
         t.order = (t.order > now ? t.order : now) + TIMED_TURNS * size
         setCounter(COUNTER_ORDER, true)
     }
-    else if (boonId == "generals") {
-        let who = officerSchools(school ?? largestSchool(), by ?? {}, size)
-        U.whenSafe("sejm", function() {
-            let made = raiseOfficers(f, who)
-            let lines = ", ".join(made.map(@(o) $"{o.name} ({D.schoolNames?[o.school] ?? o.school})"))
-            let key = $"sejm:officers:{turnNow()}"
-            let txt = D.officersLetter(lines, priceLine, CO.seedOf(key, turnNow()))
-            letter(key, txt.title, txt.body)
-        })
-    }
+    else if (boonId == "generals")
+        require("ss63.officers").begin(officerSchools(school ?? largestSchool(), by ?? {}, size), priceLine)     // the player picks their manors
     else if (boonId == "veterans")
         U.whenSafe("sejm", function() { say($"veterans' muster: {veterans(f, size)} units +{VETERAN_CHEVRONS} chevrons") })
     say($"granted {boonId} x{size} ({school ?? "crown"})")
@@ -578,8 +599,20 @@ function canRaise() {
     return null
 }
 
+// why this one motion is refused although the Sejm would hear one, or null
+function blocked(boonId) {
+    return boonId == "levy" ? require("ss63.legions").sejmBusy() : null
+}
+
+// why the player cannot raise this motion: also a Sejm Muster with no mustering ground to gather at (outposts, 2026-12-18).
+// A vote already under way, and its terms, only ask blocked(): the ground may fall and be retaken meanwhile.
+function refusal(boonId) {
+    let L = require("ss63.legions")
+    return blocked(boonId) ?? (boonId == "levy" && L.grounds().len() == 0 ? L.NO_GROUND : null)
+}
+
 function raise(boonId) {
-    let err = canRaise()
+    let err = canRaise() ?? refusal(boonId)
     if (err != null)
         return err
     let b = boonOf(boonId)
@@ -605,6 +638,9 @@ function accept(size) {
         return "No terms to answer"
     if (size < 1 || size > m.maxSize)
         return "That size is not on offer"
+    let busy = blocked(m.boon)
+    if (busy != null)
+        return busy
     grant(m.boon, size, m.decider, tally(m).by, m.decider == null ? null : priceText(m?.price ?? "pledge", m.decider, size))
     if (m.decider != null) {
         let p = priceOf(m?.price ?? "pledge") ?? priceOf("pledge")
@@ -652,6 +688,8 @@ U.onMapReady("sejm", function() {
     let t = P().timed
     if (t.build >= 0 || t.order >= 0)
         addLines()
+    if (::game.localFaction()?.name == CW)
+        U.whenSafe("sejm", function() { healJammed(cw()) })
 })
 
 // --- for the UI ------------------------------------------------------------------------------------------------------
@@ -705,5 +743,5 @@ function letterSamples() {
     return out
 }
 
-return { raise, accept, reject, canRaise, keepPledge, keepPledges, view, upcoming, boonOf, chance, moodOf, voters, countHalf, resolve,
-    grant, addLines, drawPrice, priceText, priceOf, officerSchools, raiseOfficers, EVERY, VOTE_TURNS, letterSamples }
+return { raise, blocked, refusal, levyTile, accept, reject, canRaise, keepPledge, keepPledges, view, upcoming, boonOf, chance, moodOf, voters, countHalf, resolve,
+    grant, addLines, drawPrice, priceText, priceOf, officerSchools, raiseOfficers, reportOfficers, EVERY, VOTE_TURNS, letterSamples }

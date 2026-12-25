@@ -6,8 +6,8 @@ return {
   order = ["Polonus", "Burgensis", "Romanus", "Britonus", "Apostate", "Hunter"]
   allegiances = {
     Polonus = { label = "Polonus", trait = "Polonus_Schooling", school = "polonus", lines = ["polonus", "black_laurel", "lazarus"] }
-    Burgensis = { label = "Burgensis", trait = "Burger_Schooling", school = "burgher", lines = ["burgensis", "teutonic", "livonian"] }
-    Romanus = { label = "Romanus", trait = "Roman_Schooling", school = "romanus", lines = ["romanus", "templar", "redcross"] }
+    Burgensis = { label = "Burgensis", trait = "Burger_Schooling", school = "burgher", lines = ["burgensis", "teutonic", "tau"] }
+    Romanus = { label = "Romanus", trait = "Roman_Schooling", school = "romanus", lines = ["romanus", "templar", "eaglewatch"] }
     Britonus = { label = "Britonus", trait = "British_Schooling", school = "britonus", lines = ["britonus", "hospitaller", "montesa"] }
     Apostate = { label = "Apostate", trait = "Apostate", school = null, lines = ["oathkeepers", "santiago"] }
     Hunter = { label = "Hunter of the Dark", trait = "Hunter_of_the_Dark", school = null, lines = ["dawnguard", "hunters"] }
@@ -43,11 +43,11 @@ return {
       ["ord_teutonic_sword", null, "ord_teutonic_spear", "ord_teutonic_bow", "ord_teutonic_gun", "ord_teutonic_lcav", null, null],
       ["ord_teutonic_dism", "ord_teutonic_twoh", null, "ord_teutonic_xbow", null, null, "ord_teutonic_knights", null],
     ] }
-    livonian = { label = "Livonians", allegiance = "Burgensis", epithet = null, cells = [
+    tau = { label = "Knights of the Tau", allegiance = "Burgensis", epithet = null, cells = [
       ["Volunteer Infantry BG", null, "bord spe", "LuchnikiC", null, "carlsson cav", null, "Wolosi"],
       [null, null, null, null, null, null, null, null],
-      ["ord_livonian_sword", null, "ord_livonian_spear", "ord_livonian_bow", "ord_livonian_gun", "ord_livonian_lcav", null, null],
-      ["ord_livonian_dism", "ord_livonian_halb", null, "ord_livonian_xbow", null, null, "ord_livonian_knights", null],
+      ["ord_tau_sword", null, "ord_tau_spear", "ord_tau_bow", "ord_tau_gun", "ord_tau_lcav", null, null],
+      ["ord_tau_dism", "ord_tau_halb", null, "ord_tau_xbow", null, null, "ord_tau_knights", null],
     ] }
     romanus = { label = "Romanus", allegiance = "Romanus", epithet = null, cells = [
       ["Volunteer Infantry BG", null, "bord spe", "LuchnikiC", null, "carlsson cav", null, "Wolosi"],
@@ -61,16 +61,16 @@ return {
       ["ord_templar_sword", null, "ord_templar_spear", "ord_templar_bow", "ord_templar_gun", "ord_templar_lcav", null, null],
       ["ord_templar_dism", "ord_templar_twoh", null, "ord_templar_xbow", null, null, "ord_templar_knights", null],
     ] }
-    redcross = { label = "Red Cross", allegiance = "Romanus", epithet = null, cells = [
+    eaglewatch = { label = "Eagle Watch", allegiance = "Romanus", epithet = null, cells = [
       ["Volunteer Infantry BG", null, "bord spe", "LuchnikiC", null, "carlsson cav", null, "Wolosi"],
       [null, null, null, null, null, null, null, null],
-      ["ord_redcross_sword", null, "ord_redcross_spear", "ord_redcross_bow", "ord_redcross_gun", "ord_redcross_lcav", null, null],
-      ["ord_redcross_dism", "ord_redcross_halb", null, "ord_redcross_xbow", null, null, "ord_redcross_knights", null],
+      ["ord_eaglewatch_sword", null, "ord_eaglewatch_spear", "ord_eaglewatch_bow", "ord_eaglewatch_gun", "ord_eaglewatch_lcav", null, null],
+      ["ord_eaglewatch_dism", "ord_eaglewatch_halb", null, "ord_eaglewatch_xbow", null, null, "ord_eaglewatch_knights", null],
     ] }
     britonus = { label = "Britonus", allegiance = "Britonus", epithet = null, cells = [
       ["Volunteer Infantry BG", null, "bord spe", "LuchnikiC", null, "carlsson cav", null, "Wolosi"],
       ["British Swordsmen of Empire", null, "British Halberdmen", "British Empire archers", "British Handgunners", "British Swordsmen of Empire mounted", null, null],
-      [null, null, null, null, null, "Privateer Hussars", "Cuirassiers", null],
+      [null, "Cuirassier Greatswords", "Uhlan Spearmen", "Uhlan Crossbowmen", "Cuirassier Handgunners", "Privateer Hussars", "Cuirassiers", null],
       ["Greystokes Cuirassers", null, "Noble Pikemen", "Scottish Crossbowmen", "Greystokes Rifles", null, "Britonus Mounted Knights", null],
     ] }
     hospitaller = { label = "Hospitallers", allegiance = "Britonus", epithet = null, cells = [

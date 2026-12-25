@@ -36,7 +36,7 @@ const EXP = 3
 const TOP_TYPES = 8
 const REVOLT_END = 5      // the revolt name holds until the faction has this many settlements (the first realm rung)
 let NEVER = { slave = true, commonwealth = true }
-let EVIL = { undead = true, forest = true, hell = true }
+let EVIL = require("ss63.evil_kin").darkSet()   // horde split 2026-12-11: all twelve and Hell
 let SAME = { years = 50, armies = 2, money = 100000 }
 let OTHER = { years = 25, armies = 4, money = 250000 }
 const REBEL_YEARS = 10
@@ -346,7 +346,7 @@ function revolts() {
         let f = U.factionNamed(name)
         if (f == null || f.status != 0)
             continue
-        if (f.settlementCount >= REVOLT_END)
+        if (U.towns(f) >= REVOLT_END)
             endRevolt(f)
         else
             showRevolt(f)

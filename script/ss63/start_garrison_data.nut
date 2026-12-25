@@ -3,18 +3,21 @@
 // _session_tools/start_garrison_overrides.json. Used by start_garrisons.nut.
 return {
   "Aberdeen" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
+  "Abipon" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Achinsk" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
-  "Acre" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob", "Wreck Deck Gunners"]
+  "Acre" : ["Lorien Archer", "Lorien Spear", "Lorien Infantry", "Lorien Archer", "Lorien Spear"]
   "Adana" : ["Centigors", "Ungor Raiders", "Centigor Raiders", "Gor Herd"]
   "Aden" : ["Desert Spearmen", "Southron Lancers", "Beastmaster"]
   "Adorn" : ["me_peasant_militia", "me_eored_swordsmen", "me_guard_of_the_golden_hall"]
-  "Adrianople" : "Amrothian Guardsmen"
-  "Ahvaz" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
+  "Adrianople" : ["Gondor Cavalry", "Gondor Spearmen", "Gondor Infantry", "Gondor Pikemen"]
+  "Ahvaz" : ["Rhunnic Pikemen", "Easterling Archers", "Mounted Clanguard", "Variag Lancers"]
+  "Ainil" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Ajaccio" : "Dunedain Foot Soldiers A"
   "Ajmer" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
-  "Akhsikath" : "Balchoth Horde"
-  "Akkerman" : "militia"
-  "Akmola" : "me_blackshield_archers"
+  "Akhsikath" : ["tw_garlythi_chosen", "tw_khulari_landsknechts", "tw_montalion_grave_company", "tw_garlythi_chosen"]
+  "Akkerman" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears"]
+  "Aklavik" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Akmola" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "tw_draugr"]
   "Aksu" : ["Dwarven Labourers", "Ered Luin Militia", "Ered Luin Pikemen"]
   "Al-Mahdiya" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob"]
   "Al-Mu'miniya" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob"]
@@ -23,115 +26,153 @@ return {
   "Aleppo" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
   "Alexandria" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob", "Wreck Deck Gunners"]
   "Algiers" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob"]
-  "Almaliq" : "Balchoth Horde"
+  "Almaliq" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "tw_draugr", "tw_draugr_spearmen"]
+  "Altamira" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Altay" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen"]
   "Amasya" : "Northmen Foot Soldiers"
   "Amon_Eithel" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls"]
   "Amrun" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
   "Anchorage" : ["Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen"]
-  "Ancona" : ["Gondor Infantry", "Gondor Spearmen"]
+  "Ancona" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves"]
   "Andrast" : ["me_clan_hunters", "me_clan_spearmen", "me_druedain_hunters"]
   "Andrast_Cape" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
-  "Anduin_Straits" : ["Azrazair Archers", "Azrazair Raiders", "Azrazair Warriors"]
-  "Anduin_Vale" : "me_beekeepers"
+  "Anduin_Straits" : ["Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers"]
+  "Anduin_Vale" : "me_vale_archers"
   "Anfalas" : ["Azrazair Archers", "Azrazair Raiders", "Azrazair Warriors"]
-  "Angers" : "Elf Archer2"
+  "Angers" : ["bt_clanrats", "bt_clanrat_spears", "bt_clanrats", "bt_clanrat_spears"]
   "Angle" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Angostura" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd"]
   "Angsul" : ["me_rhudaur_warriors", "me_hillmen", "me_rhudaur_savages"]
   "Anhilwara" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen", "Tomb Guard"]
-  "Ankara" : "Dwarven Militia Mix"
-  "Anorien" : ["Azrazair Archers", "Azrazair Raiders", "Azrazair Warriors"]
-  "Anorien_Fields" : ["Azrazair Archers", "Azrazair Raiders", "Azrazair Warriors"]
+  "Ankara" : "Dwarven Spear Militia Mix"
+  "Anorien" : ["Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers", "Wreck Zombie Firewater Mob", "Wreck Deck Gunners", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers", "Wreck Zombie Firewater Mob", "Wreck Deck Gunners"]
+  "Anorien_Fields" : ["Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers", "Wreck Zombie Firewater Mob"]
+  "Antillia" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Antioch" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob", "Wreck Deck Gunners", "Wreck Men o Bones"]
+  "Antioquia" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Antwerp" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
   "Anuradhapura" : ["Goblin Archers", "Goblin Orcs", "Goblin Wargs"]
+  "Aonikenk" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd", "Gor Shieldbearers", "Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd"]
+  "Apure" : ["Breeland Militia", "Greenway Guards", "me_gate_keepers"]
   "Aquileia" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
-  "Aracuai" : "me_khandish_raiders"
-  "Aral" : "Easterling Archers"
+  "Aquiri" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Aracuai" : ["Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers", "Wreck Zombie Firewater Mob"]
+  "Araguaia" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Aral" : ["tw_garlythi_chosen", "tw_khulari_landsknechts", "tw_montalion_grave_company", "tw_garlythi_chosen"]
+  "Arctic_Village" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Ardabil" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls"]
+  "Arequipa" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Argyll" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
-  "Arhus" : "Ungor Herd"
-  "Arta" : "Dwarven Militia Mix"
-  "Arthedain" : "me_feanturi_halberdiers"
-  "Arthedain_Rammas" : "me_feanturi_halberdiers"
+  "Arhus" : "bt_clanrat_spears"
+  "Arica" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Aripuana" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Arta" : "Dwarven Spear Militia Mix"
+  "Arthedain" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Arthedain_Rammas" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd"]
+  "Arviat" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Astrakhan" : ["Bestigor Herd", "Ungor Herd", "Ungor Herd", "Ungor Raiders"]
-  "Athabasca" : ["Angmarim Levies", "Angmarim Infantry", "Angmarim Levies"]
-  "Athens" : "Dwarven Militia Mix"
+  "Asuncion" : ["Clansmen Spearmen", "Tribal Axemen", "Enedwaith Stalkers", "Clansmen Spearmen"]
+  "Asyut" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Atacama" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Atbasar" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Athabasca" : ["Clansmen Spearmen", "Tribal Axemen", "Enedwaith Stalkers", "Clansmen Spearmen"]
+  "Athens" : "Dwarven Spear Militia Mix"
   "Athilin" : ["me_rhudaur_warriors", "me_hillmen", "me_rhudaur_savages"]
   "Attawapiskat" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
+  "Atures" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Augsburg" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd"]
+  "Awjila" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Aysen" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Azaq" : "Northmen Foot Soldiers"
   "Aztalan" : ["Ungor Herd", "Ungor Raiders"]
-  "Badajoz" : "Elven Archers"
+  "Bacata" : ["Clansmen Spearmen", "Tribal Axemen", "Enedwaith Stalkers", "Clansmen Spearmen"]
+  "Back_River" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Badajoz" : "Elven Light Infantry"
   "Baghdad" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen", "Tomb Guard", "Tomb Skeleton Archers"]
+  "Bahariya" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Baia" : ["Centigors", "Ungor Raiders", "Centigor Raiders", "Gor Herd"]
-  "Baku" : "Dwarven Militia Mix"
-  "Balasagun" : "Balchoth Horde"
+  "Baker_Lake" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Baku" : "Dwarven Spear Militia Mix"
+  "Balasagun" : ["tw_garlythi_chosen", "tw_khulari_landsknechts", "tw_montalion_grave_company", "tw_garlythi_chosen"]
   "Balasore" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
-  "Balkh" : "Easterling Archers"
+  "Balkh" : ["tw_garlythi_chosen", "tw_khulari_landsknechts", "tw_montalion_grave_company", "tw_garlythi_chosen", "tw_khulari_landsknechts"]
   "Bamyan" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen"]
   "Bangor" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
   "Barad_Harn" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob"]
   "Barcelona" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
   "Bari" : ["Centigors", "Ungor Raiders", "Centigor Raiders", "Gor Herd", "Centigors"]
   "Barnaul" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen"]
-  "Barra" : "me_khandish_raiders"
+  "Barra" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Barsuki" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Basra" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
   "Bastia" : "Dunedain Foot Soldiers A"
+  "Bathurst_Inlet" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Beleb_el_Anab" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners"]
-  "Belfalas" : "Azrazair Archers"
+  "Belfalas" : ["Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers", "Wreck Zombie Firewater Mob", "Wreck Deck Gunners", "Wreck Men o Bones", "Wreck Zombie Gunners"]
   "Belgrade" : "Dunedain Foot Soldiers A"
-  "Belo_Horizonte" : "me_khandish_raiders"
+  "Belo_Horizonte" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd"]
   "Benghazi" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners"]
+  "Berezov" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Bergen" : "Erebor Infantry"
   "Bern" : "Dunedain Foot Soldiers A"
   "Beshbalik" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
+  "Bethel" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Bettles" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Beyneu" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Bhuj" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
   "Billings" : ["Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen"]
+  "Bisha" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers"]
   "Bishnupur" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners"]
-  "Bitlis" : "Dwarven Militia Mix"
+  "Bitlis" : ["Dalesmen", "Rivermen", "Horseguards", "Dale Yeomen"]
   "Biysk" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls", "Undead Grave Guard Greatswords", "Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Crypt Ghouls", "Undead Grave Guard Greatswords"]
   "Bobovac" : "Dunedain Foot Soldiers A"
   "Boise" : ["Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen"]
-  "Bologna" : ["Gondor Infantry", "Gondor Spearmen"]
-  "Bom_Jesus_da_Lapa" : "me_khandish_raiders"
+  "Bologna" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves", "bt_skavenslave_slingers"]
+  "Bom_Jesus_da_Lapa" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Bordeaux" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
   "Border" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Borderlands" : ["me_rhudaur_warriors", "me_hillmen", "me_rhudaur_savages"]
-  "Braga" : ["Lorien Archer", "Lorien Infantry", "Lorien Spear"]
+  "Braga" : ["bt_clanrats", "bt_clanrat_spears", "bt_clanrats", "bt_clanrat_spears"]
   "Brasov" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
   "Bratislava" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
-  "Bratslav" : "militia"
-  "Bree" : "me_feanturi_halberdiers"
-  "Brethil" : ["Azrazair Archers", "Azrazair Raiders", "Azrazair Warriors"]
+  "Bratslav" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears"]
+  "Bree" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd", "Gor Shieldbearers", "Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd", "Gor Shieldbearers"]
+  "Brethil" : ["Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers"]
+  "Brochet" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Bruges" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
-  "Brumado" : "me_khandish_raiders"
-  "Bryansk" : "archers"
-  "Bukhara" : "Easterling Archers"
-  "Bulgar" : "Vineyard Levies"
+  "Brumado" : ["Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers"]
+  "Bryansk" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears"]
+  "Bukhara" : ["tw_garlythi_chosen", "tw_khulari_landsknechts", "tw_montalion_grave_company", "tw_garlythi_chosen", "tw_khulari_landsknechts", "tw_montalion_grave_company", "tw_garlythi_chosen"]
+  "Bulgar" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves"]
   "Burgos" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
+  "Cachimbo" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Caddo" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
-  "Cadiz" : "Elven Archers"
-  "Caen" : "Elf Archer2"
+  "Cadiz" : ["militia", "eorlingas", "archers"]
+  "Caen" : ["bt_clanrats", "bt_clanrat_spears", "bt_clanrats", "bt_clanrat_spears"]
   "Caernarvon" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
-  "Caesarea" : "Northmen Foot Soldiers"
+  "Caesarea" : "Dwarven Spear Militia Mix"
   "Caffa" : ["Centigors", "Ungor Raiders", "Centigor Raiders", "Gor Herd", "Centigors"]
   "Cagliari" : "Dunedain Foot Soldiers A"
-  "Cahokia" : ["me_orc_men_baneguard", "me_orc_men_baneguard", "Uruk Cleavers"]
-  "Cair_Andros" : ["Azrazair Archers", "Azrazair Raiders", "Azrazair Warriors"]
+  "Cahokia" : ["tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen"]
+  "Cair_Andros" : ["Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers", "Wreck Zombie Firewater Mob", "Wreck Deck Gunners", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers", "Wreck Zombie Firewater Mob"]
   "Cairo" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen", "Tomb Guard", "Tomb Skeleton Archers"]
-  "Calgary" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd"]
+  "Cajamarca" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Calais" : ["Clansmen Spearmen", "Tribal Axemen", "Enedwaith Stalkers", "Clansmen Spearmen"]
+  "Calgary" : ["Svartalf Axemen", "Svartalf Norse Warriors", "Svartalf Warriors", "Svartalf Axe Rangers", "Svartalf Axemen", "Svartalf Norse Warriors", "Svartalf Warriors"]
   "Calicut" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob"]
-  "Camaguey" : "Dwarven Militia Mix"
-  "Campinas" : "me_khandish_raiders"
-  "Canakkale" : "Amrothian Guardsmen"
+  "Campinas" : ["Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers"]
+  "Canakkale" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves"]
+  "Canelos" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Caniapiscau" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Caracas" : ["Breeland Militia", "Greenway Guards", "me_gate_keepers"]
   "Cardolan" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Carlisle" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
   "Carn_Dum" : ["me_rhudaur_warriors", "me_hillmen", "me_rhudaur_savages"]
   "Carnen" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob"]
   "Carrickfergus" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
-  "Caxias" : "me_khandish_raiders"
-  "Cedar_Rapids" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
+  "Caxias" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Cayenne" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Cedar_Rapids" : ["hs_skink_spears", "hs_skink_warriors", "bt_skink_cohort"]
   "Celduin" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen"]
   "Celduin_East" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls"]
   "Celduin_Far" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls"]
@@ -144,148 +185,204 @@ return {
   "Central_Mountains" : ["me_amanyar_pikes", "me_elderinwe_tirno", "me_noldorin_archers"]
   "Central_Vale" : "me_vale_archers"
   "Centre_Rhovanion" : ["Rhovanion Spearmen", "me_northmen_militia", "Rhovanion Hunters"]
+  "Champoton" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders"]
+  "Chan_Chan" : ["Clansmen Spearmen", "Tribal Axemen", "Enedwaith Stalkers", "Clansmen Spearmen", "Tribal Axemen", "Enedwaith Stalkers"]
   "Chanda" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen"]
   "Charleston" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd"]
   "Charlotte" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd"]
+  "Charrua" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Chelkar" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
+  "Chelyaba" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Chena" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Cherchen" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen", "Tomb Guard"]
-  "Chernigov" : "archers"
+  "Cherdyn" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Chernigov" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves"]
   "Chester" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
+  "Chetumal" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders"]
+  "Chiapan" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders"]
   "Chibougamau" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
   "Chicago" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd", "Gor Herd", "Centigors"]
-  "Chihuahua" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen", "Tomb Guard", "Tomb Skeleton Archers"]
+  "Chicomoztoc" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders"]
+  "Chihuahua" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders", "bt_saurus_spears", "bt_saurus", "bt_cold_one_riders", "bt_saurus_spears"]
+  "Chiquitos" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Chittor" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
+  "Choele_Choel" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Chonk" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd", "Gor Shieldbearers", "Ungor Raiders", "Ungor Herd"]
+  "Chubut" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Chuguchak" : ["me_rhunnic_spears", "me_rhunnic_warriors", "me_loke_rim_spearmen", "me_rhunnic_warriors"]
+  "Chuquisaca" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Cirith" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
   "Clermont" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
   "Cleveland" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd"]
-  "Codo" : "me_khandish_raiders"
+  "Coahuila" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders"]
+  "Codo" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd", "Gor Shieldbearers"]
   "Colatina" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
   "Cologne" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
   "Columbus" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
-  "Constantinople" : "Amrothian Guardsmen"
+  "Comayagua" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders"]
+  "Comechingon" : ["Mordor Orcs", "Mordor Halberd", "Morannon Guard"]
+  "Constantinople" : ["Gondor Cavalry", "Gondor Spearmen", "Gondor Infantry", "Gondor Pikemen", "Axemen of Lossarnach", "Gondor Cavalry", "Gondor Spearmen", "Gondor Infantry", "Gondor Pikemen"]
+  "Contwoyto" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Cooch_Behar" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
-  "Cordoba" : ["Arnor Militia", "Dismounted Arnor MAA", "Arnorian Archers"]
-  "Corinth" : "Dwarven Militia Mix"
+  "Copan" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders"]
+  "Copiapo" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Coquimbo" : ["Angmarim Levies", "Angmarim Infantry", "Angmarim Archers"]
+  "Cordoba" : ["militia", "eorlingas", "archers", "rohan rider", "militia", "eorlingas", "archers"]
+  "Corinth" : "Dwarven Spear Militia Mix"
+  "Coro" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Cosenza" : "Dunedain Foot Soldiers A"
-  "Crateus" : "Dwarven Militia Mix"
-  "Crato" : "Dwarven Militia Mix"
-  "Cubanacan" : "Dwarven Militia Mix"
-  "Cuivienen" : "Balchoth Horde"
-  "Culiacan" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners"]
+  "Crateus" : "Dwarven Spear Militia Mix"
+  "Crato" : "Dwarven Spear Militia Mix"
+  "Cuiaba" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Cuivienen" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "tw_draugr", "tw_draugr_spearmen"]
+  "Culiacan" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders"]
+  "Cumana" : ["Breeland Militia", "Greenway Guards", "me_gate_keepers"]
+  "Curitiba" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Curland" : "Dunedain Foot Soldiers A"
+  "Cuzco" : ["Clansmen Spearmen", "Tribal Axemen", "Enedwaith Stalkers", "Clansmen Spearmen", "Tribal Axemen", "Enedwaith Stalkers", "Clansmen Spearmen", "Tribal Axemen", "Enedwaith Stalkers"]
   "Dagorlad" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls"]
+  "Dakhla" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Dale" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls", "Undead Grave Guard Greatswords", "Undead Black Knights", "Undead Skeleton Warriors"]
   "Dallas" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd", "Gor Herd"]
   "Damascus" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen", "Tomb Guard"]
   "Damghan" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen", "Tomb Guard"]
   "Damietta" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob"]
+  "Dariya" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers"]
+  "Dawson" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Debal" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
   "Deep_Far_Desert" : ["me_muhad_beasttamers", "me_troll_men_hunters", "me_troll_men_warriors"]
   "Deep_Far_Harad" : ["me_muhad_beasttamers", "me_troll_men_hunters", "me_troll_men_warriors"]
   "Deep_Haradwaith" : ["me_muhad_beasttamers", "me_troll_men_hunters", "me_troll_men_warriors"]
   "Deep_Mirkwood" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
-  "Dehistan" : "Easterling Archers"
+  "Dehistan" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Horsemen", "Tomb Skeleton Archers"]
   "Delhi" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen", "Tomb Guard"]
-  "Derbent" : "Dwarven Militia Mix"
-  "Des_Moines" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
+  "Derbent" : "Dwarven Spear Militia Mix"
+  "Des_Moines" : ["hs_skink_spears", "hs_skink_warriors", "bt_skink_cohort", "bt_kroxigors", "hs_skink_spears"]
+  "Desterro" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Detroit" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd", "Gor Herd"]
   "Devagiri" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls", "Undead Grave Guard Greatswords"]
   "Dijon" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
-  "Divinopolis" : "me_khandish_raiders"
+  "Dillingham" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Divinopolis" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Diyarbakir" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
   "Dodge_City" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Dordholl" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Dorwinion" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob", "Wreck Deck Gunners"]
   "Druwaith_Iaur" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Dubawnt" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Dublin" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
-  "Duluth" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
-  "Duneard" : "me_frekkalingir_hill_riders"
-  "Dunland" : "me_frekkalingir_hill_riders"
-  "Dunland_Hills" : "me_frekkalingir_hill_riders"
-  "Durazzo" : "Hithaeglir Beast Hunters"
+  "Dudinka" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Duluth" : ["hs_skink_spears", "hs_skink_warriors", "bt_skink_cohort", "bt_kroxigors"]
+  "Dumat_al-Jandal" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers"]
+  "Duneard" : "me_dunlending_longspears"
+  "Dunland" : "me_dunlending_longspears"
+  "Dunland_Hills" : "me_dunlending_longspears"
+  "Durazzo" : "Legion Shieldguard"
+  "Dzhezkazgan" : ["Clansmen Spearmen", "Tribal Axemen"]
   "East_Cardolan" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "East_Deep_Mirkwood" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "East_Emnet" : ["me_peasant_militia", "me_eored_swordsmen", "me_guard_of_the_golden_hall"]
   "East_Gorgoroth" : "me_lindon_longspears"
   "East_Mirkwood" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "East_Moria" : ["Snaga Skirmishers", "me_black_pit_crossbows", "me_goblin_band"]
-  "East_Osgiliath" : ["Azrazair Archers", "Azrazair Raiders", "Azrazair Warriors"]
+  "East_Osgiliath" : ["Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers", "Wreck Zombie Firewater Mob", "Wreck Deck Gunners", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers", "Wreck Zombie Firewater Mob"]
   "Eastfold" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
-  "Eastrhun" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls"]
+  "Eastrhun" : ["me_nomad_warriors", "me_steppe_archers", "me_nomad_axemen", "me_marauders"]
   "Edessa" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen", "Tomb Guard"]
   "Edhellond" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Edinburgh" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
-  "Edmonton" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd"]
+  "Edmonton" : ["Svartalf Axemen", "Svartalf Norse Warriors", "Svartalf Warriors", "Svartalf Axe Rangers", "Svartalf Axemen", "Svartalf Norse Warriors", "Svartalf Warriors"]
   "Eikundarsund" : "Erebor Infantry"
+  "El_Golea" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Elven_Mirkwood" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
-  "Elverum" : "Dunedain Foot Soldiers A"
-  "Embi" : ["Bestigor Herd", "Ungor Herd", "Gor Herd", "Ungor Raiders"]
-  "Emerald_Mound" : ["Uruk-Hai Archers", "Uruk-Hai Crossbow", "Uruk-Hai Archers", "Wargs", "Wargs", "Wargs", "Dunlending Axemen", "Berserkers", "Uruk-Hai Infantry", "Uruk-Hai Pikemen", "Uruk-Hai Pikemen", "me_orc_men_baneguard", "Uruk-Hai Pikemen", "Snaga Band Mercs"]
+  "Elverum" : "Elven Light Infantry"
+  "Embi" : ["Thorn Guard", "Regent Spearguard", "Thorn Bladesmen"]
+  "Emerald_Mound" : ["tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen"]
   "Emyn_Beraid" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Enedwaith" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Erebor" : ["Rhovanion Spearmen", "me_northmen_militia", "Rhovanion Hunters"]
   "Erech" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls"]
-  "Ered_Luin" : "me_blue_crag_orc_javs"
-  "Eregion" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Ered_Luin" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd", "Gor Shieldbearers", "Ungor Raiders", "Ungor Herd"]
+  "Eregion" : ["me_gathring_shieldbearers", "me_daerbor_archers", "me_feanturi_halberdiers"]
   "Erelond" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen"]
+  "Ereymentau" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Esgaroth" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob", "Wreck Deck Gunners", "Wreck Men o Bones", "Wreck Zombie Gunners"]
+  "Essequibo" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Esztergom" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
-  "Ethring" : "Azrazair Archers"
+  "Ethring" : "Azrazair Raiders"
   "Etowah" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
-  "Ettenmoors" : ["me_feanturi_halberdiers", "me_gathring_shieldbearers", "me_sentinels_of_feanor"]
+  "Ettenmoors" : ["me_gathring_shieldbearers", "me_daerbor_archers", "me_feanturi_halberdiers", "me_maglor_knights", "me_ost_in_edhil_rangers", "me_gathring_shieldbearers", "me_daerbor_archers", "me_feanturi_halberdiers", "me_maglor_knights"]
   "Etzanoa" : ["Centigors", "Ungor Raiders", "Centigor Raiders", "Gor Herd"]
   "Eunapolis" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
-  "Evendim" : "me_feanturi_halberdiers"
+  "Evendim" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Exeter" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
   "Faerdor" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Faizabad" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen"]
-  "Fanuilond" : ["Azrazair Archers", "Azrazair Raiders", "Azrazair Warriors"]
-  "Far_Arthedain" : "me_feanturi_halberdiers"
+  "Famatina" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Fanuilond" : ["Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers", "Wreck Zombie Firewater Mob"]
+  "Far_Arthedain" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Far_Desert" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
   "Far_Harad" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners"]
   "Far_Khand" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
   "Far_Low_Anduin" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Far_Rhovanion" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls"]
+  "Faras" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Farest_Rhun" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
-  "Fargo" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
+  "Fargo" : ["hs_skink_spears", "hs_skink_warriors", "bt_skink_cohort", "bt_kroxigors"]
   "Feira_de_Santana" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
   "Fes" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen", "Tomb Guard"]
+  "Figuig" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Firozkoh" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen"]
-  "Florence" : "Gondor Infantry"
-  "Floriano" : "me_khandish_raiders"
+  "Florence" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves"]
+  "Florencia" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Floriano" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Foggia" : ["Centigors", "Ungor Raiders", "Centigor Raiders", "Gor Herd", "Centigors"]
+  "Fond_du_Lac" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Fords" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Forlindon" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
-  "Forochel" : "me_dourhand_axemen"
+  "Forochel" : "me_dourhand_spears"
   "Fort_Nelson" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Fort_Simpson" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Fortriu" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Frankfurt" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd"]
+  "Froson" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Galway" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
   "Gap_of_Rohan" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
-  "Garanhuns" : "Dwarven Militia Mix"
-  "Gaza" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob", "Wreck Deck Gunners"]
-  "Gdansk" : "Kievan Crossbows"
+  "Garanhuns" : "Dwarven Spear Militia Mix"
+  "Gaza" : ["Lorien Archer", "Lorien Spear", "Lorien Infantry", "Lorien Archer", "Lorien Spear"]
+  "Gdansk" : "ord_oathkeepers_spear"
   "Genoa" : "Dunedain Foot Soldiers A"
+  "Ghadames" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Ghazni" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls", "Undead Grave Guard Greatswords"]
   "Gilgit" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen"]
   "Girithlin" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Gladden_Fields" : "me_vale_archers"
-  "Gniezno" : "Ungor Herd"
+  "Gniezno" : "bt_skavenslave_slingers"
   "Goa" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob"]
   "Gobel_Ancalimon" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob", "Wreck Deck Gunners", "Wreck Men o Bones"]
+  "Goias" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Goitaca" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Good_Hope" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Gorgan" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
   "Gorgoroth" : "me_lindon_longspears"
   "Gorgoroth_South" : "me_lindon_longspears"
   "Gorkha" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
-  "Governador_Valadares" : "me_khandish_raiders"
-  "Granada" : "Elven Archers"
-  "Grande_Prairie" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
+  "Governador_Valadares" : ["Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers", "Wreck Zombie Firewater Mob"]
+  "Granada" : ["militia", "eorlingas", "archers", "rohan rider", "militia"]
+  "Grande_Prairie" : ["Svartalf Axemen", "Svartalf Norse Warriors", "Svartalf Warriors"]
   "Grey_Foothills" : ["me_iron_pikemen", "me_blacklock_engineers", "me_iron_crossbowmen"]
   "Grey_Mountains" : ["me_iron_pikemen", "me_blacklock_engineers", "me_iron_crossbowmen"]
   "Groningen" : ["Europa Levy Spearmen", "Europa Swordsmen", "Europa Two-Handed Swordsmen"]
+  "Guadiana" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders"]
+  "Guanabara" : ["Amrothian Archers", "Amrothian Guardsmen", "Amrothian Pikemen", "Sea-ward Footmen"]
+  "Guarco" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders"]
+  "Guaviare" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Guayra" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Gwalior" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls"]
-  "Halych" : "Ungor Herd"
+  "Gyda" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Hail" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers"]
+  "Hajr" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers"]
+  "Halych" : "bt_skavenslave_slingers"
   "Hamar" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
   "Hamburg" : ["Europa Levy Spearmen", "Europa Swordsmen", "Europa Two-Handed Swordsmen"]
   "Hampi" : ["Goblin Archers", "Goblin Orcs", "Goblin Wargs"]
@@ -294,207 +391,287 @@ return {
   "Haradwaith" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
   "Harlindon" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Harondor" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
-  "Havana" : "Dwarven Militia Mix"
+  "Hay_River" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Hazaribagh" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
   "Helms_Deep" : ["me_peasant_militia", "me_eored_swordsmen", "me_guard_of_the_golden_hall"]
   "Heorot" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Heraclea" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
   "Herat" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen", "Tomb Guard"]
   "High_Pass" : ["me_amanyar_pikes", "me_elderinwe_tirno", "me_noldorin_archers"]
-  "Hildorien" : "me_blackshield_archers"
-  "Hochelaga" : ["2handed Orcs", "Guldur Slayers", "Morannon Guard"]
-  "Hollin" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
-  "Hormuz" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners"]
+  "Hildorien" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears"]
+  "Hochelaga" : ["hs_skink_spears", "hs_skink_warriors", "bt_skink_cohort"]
+  "Hollin" : ["me_gathring_shieldbearers", "me_daerbor_archers", "me_feanturi_halberdiers", "me_maglor_knights"]
+  "Hormuz" : ["Rhunnic Pikemen", "Easterling Archers", "Mounted Clanguard"]
   "Houston" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd", "Gor Herd", "Centigors"]
-  "Hrodna" : "Ungor Herd"
+  "Hrodna" : "bt_skavenslave_slingers"
+  "Huamanga" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Huanuco" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Huecufu" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Huentota" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Hunza" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Hy_Brasil" : ["Clansmen Spearmen", "Tribal Axemen", "Enedwaith Stalkers", "Clansmen Spearmen"]
   "Iasi" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
   "Iconium" : ["Bestigor Herd", "Ungor Herd", "Ungor Herd", "Ungor Herd", "Ungor Raiders"]
-  "Ilam" : "Dwarven Militia Mix"
+  "Igarka" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Iglulik" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Ilam" : "Dwarven Spear Militia Mix"
+  "Ilheus" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Imladris" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
-  "Indianapolis" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd"]
+  "In_Salah" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Indianapolis" : ["num_mil_spearmen", "tw_sejm_levy_infantry", "tw_sejm_levy_archers", "num_mil_halberdiers", "num_mil_crossbowmen", "num_mil_spearmen", "tw_sejm_levy_infantry"]
   "Innsbruck" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
+  "Inukjuak" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Inverness" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
-  "Iraklion" : "Dwarven Militia Mix"
-  "Irece" : "me_khandish_raiders"
+  "Iraklion" : "Dwarven Spear Militia Mix"
+  "Irbit" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Irece" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Iron_Hills" : ["tw_thrall_archers", "tw_thrall_spears", "tw_thrall_javelins"]
   "Isenmouthe" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen"]
   "Isfahan" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen", "Tomb Guard"]
-  "Ishim" : "me_blackshield_archers"
-  "Isker" : "me_blackshield_archers"
+  "Ishim" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears"]
+  "Isker" : "me_mountain_orc_hunters"
   "Isparta" : ["Bestigor Herd", "Ungor Herd", "Ungor Herd", "Ungor Raiders"]
-  "Ithilien" : ["Azrazair Archers", "Azrazair Raiders", "Azrazair Warriors"]
-  "Izium" : "archers"
+  "Itapua" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Itatin" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Ithilien" : ["Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers", "Wreck Zombie Firewater Mob"]
+  "Iximche" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders", "bt_saurus_spears", "bt_saurus", "bt_cold_one_riders", "bt_saurus_spears"]
+  "Izhma" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears"]
+  "Izium" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears"]
   "Jackson" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
   "Jacobina" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
-  "Jaiksk" : ["Centigors", "Ungor Raiders", "Centigor Raiders", "Gor Herd", "Centigors"]
+  "Jaiksk" : ["Thorn Guard", "Regent Spearguard", "Thorn Bladesmen", "Vineyard Bowmen"]
   "Jaisalmer" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
-  "Januaria" : "me_khandish_raiders"
+  "Jamari" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Januaria" : ["Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers"]
+  "Jend" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Jequie" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
-  "Jerusalem" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen", "Tomb Guard", "Tomb Skeleton Archers", "Tomb Scorpion Legion"]
-  "Juazeiro" : "Dwarven Militia Mix"
+  "Jerusalem" : ["Lorien Archer", "Lorien Spear", "Lorien Infantry", "Lorien Archer", "Lorien Spear", "Lorien Infantry", "Lorien Archer", "Lorien Spear", "Lorien Infantry"]
+  "Juazeiro" : "Dwarven Spear Militia Mix"
+  "Jurua" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Juruena" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Kabul" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls"]
   "Kalat" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
   "Kalmar" : "Dunedain Foot Soldiers A"
   "Kalyani" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls"]
   "Kanchipuram" : ["Goblin Archers", "Goblin Orcs", "Goblin Wargs"]
   "Kandahar" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
+  "Kandalaksha" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears"]
+  "Kangirsuk" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Kannauj" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
-  "Kansas_City" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd"]
+  "Kansas_City" : ["tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen"]
+  "Kara" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Karabau" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Karamay" : ["me_rhunnic_spears", "me_rhunnic_warriors", "me_loke_rim_spearmen", "me_rhunnic_warriors"]
   "Karankawa" : ["Ungor Herd", "Ungor Raiders"]
   "Karashahr" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen", "Tomb Guard"]
-  "Karkaraly" : "me_blackshield_archers"
+  "Karasjok" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears"]
+  "Karasuk" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Karaul" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Karkaraly" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "tw_draugr"]
+  "Karsakpay" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Kashgar" : ["Dwarven Labourers", "Ered Luin Militia", "Ered Luin Pikemen"]
   "Kassa" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
   "Kastelholm" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
   "Kathmandu" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
   "Katon_Karagay" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen"]
-  "Kayalyk" : "Balchoth Horde"
-  "Kazan" : "Vineyard Bowmen"
+  "Kaweskar" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Kayalyk" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "tw_draugr", "tw_draugr_spearmen"]
+  "Kayapo" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Kazan" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves", "bt_skavenslave_slingers"]
   "Kech" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
   "Kelepar" : ["me_loke_rim_spearmen", "me_fang_guard", "me_khamuls_shadowguard"]
-  "Kenora" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
+  "Kem" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Kenora" : ["me_hillmen", "me_rhudaur_spearmen", "me_rhudaur_savages"]
   "Kerak" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
-  "Kerman" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
+  "Kerman" : ["Rhunnic Pikemen", "Easterling Archers", "Mounted Clanguard", "Variag Lancers"]
   "Kermanshah" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls", "Undead Grave Guard Greatswords"]
   "Ketsk" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
+  "Khabarovo" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Khalmer_Sede" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Khand" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
-  "Khiva" : "Easterling Archers"
-  "Khlynov" : "Thorn Crossbowmen"
-  "Kholmogory" : "Ungor Herd"
+  "Khantayka" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Kharga" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Khiva" : ["tw_garlythi_chosen", "tw_khulari_landsknechts", "tw_montalion_grave_company", "tw_garlythi_chosen", "tw_khulari_landsknechts"]
+  "Khlynov" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves"]
+  "Kholmogory" : "bt_skavenslave_slingers"
   "Khotan" : ["Dwarven Labourers", "Ered Luin Militia", "Ered Luin Pikemen"]
-  "Khujand" : "Balchoth Horde"
+  "Khujand" : ["tw_garlythi_chosen", "tw_khulari_landsknechts", "tw_montalion_grave_company", "tw_garlythi_chosen"]
   "Khulna" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
-  "Kiev" : "archers"
-  "Kimak" : "me_blackshield_archers"
+  "Kiev" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves", "bt_skavenslave_slingers"]
+  "Kimak" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "tw_draugr"]
   "Kings_Land" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
-  "Kitchi" : ["Ungor Herd", "Ungor Raiders"]
-  "Kjipuktuk" : ["2handed Orcs", "Guldur Slayers", "Morannon Guard"]
-  "Kodiak" : ["Ungor Herd", "Ungor Raiders"]
+  "Kirimure" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd"]
+  "Kitchi" : ["me_hillmen", "me_rhudaur_spearmen", "me_rhudaur_savages"]
+  "Kjipuktuk" : ["hs_skink_spears", "hs_skink_warriors", "bt_skink_cohort"]
+  "Kodiak" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Kokshetau" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Kola" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Kollam" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners"]
   "Kolyvan" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
-  "Konjikala" : "Easterling Archers"
+  "Konjikala" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Horsemen", "Tomb Skeleton Archers", "Tomb Guard"]
   "Konstanz" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
-  "Korela" : "Ungor Herd"
+  "Korela" : "bt_skavenslave_slingers"
+  "Koryakov" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Kosh_Agach" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen"]
-  "Krakow" : "Ungor Herd"
+  "Kostanay" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Kotzebue" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Krakow" : "bt_skavenslave_slingers"
   "Kucha" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen", "Tomb Guard"]
-  "Kurgan" : "me_blackshield_archers"
-  "Kursk" : "archers"
-  "Kutaisi" : "Breeland Militia"
+  "Kufa" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers"]
+  "Kufra" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Kugluktuk" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Kuhikugu" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd"]
+  "Kungrad" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Kureyka" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Kurgan" : "me_mountain_orc_hunters"
+  "Kursk" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears"]
+  "Kutaisi" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves"]
+  "Kuujjuaq" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Kuznetsk" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen"]
+  "La_Ronge" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Laghouat" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Lahore" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls", "Undead Grave Guard Greatswords"]
-  "Lake_Evendim" : "me_feanturi_halberdiers"
-  "Lamedon" : "Azrazair Archers"
+  "Lake_Evendim" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Lamedon" : "Azrazair Raiders"
   "Lansing" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
   "Las_Vegas" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen", "Tomb Guard"]
-  "Lebennin" : ["Azrazair Archers", "Azrazair Raiders", "Azrazair Warriors"]
+  "Lebennin" : ["Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers"]
   "Leifsbudir" : ["Ungor Herd", "Ungor Raiders"]
-  "Lencois" : "Dwarven Militia Mix"
+  "Lencois" : "Dwarven Spear Militia Mix"
   "Leon" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
-  "Linz" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
-  "Lisbon" : ["Lorien Archer", "Lorien Infantry", "Lorien Spear"]
+  "Leszno" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Lisbon" : ["bt_clanrats", "bt_clanrat_spears", "bt_clanrats", "bt_clanrat_spears", "bt_clanrats"]
   "Litash" : ["me_rhudaur_warriors", "me_hillmen", "me_rhudaur_savages"]
   "Little_Rock" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
-  "Lodz" : "Ungor Herd"
-  "Logathavuld" : "me_dourhand_axemen"
+  "Lodz" : "bt_skavenslave_slingers"
+  "Logathavuld" : "me_dourhand_spears"
   "Lond_Angren" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "London" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
   "Lone_lands" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Lonehills" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
-  "Loreto" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners"]
-  "Lossarnach" : ["Azrazair Archers", "Azrazair Raiders", "Azrazair Warriors"]
+  "Loreto" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders"]
+  "Lossarnach" : ["Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers", "Wreck Zombie Firewater Mob", "Wreck Deck Gunners"]
   "Lothlorien" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
-  "Louisville" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd"]
-  "Lovelock" : ["Svartalf Axemen", "Svartalf Norse Warriors", "Svartalf Warriors"]
+  "Louisville" : ["num_mil_spearmen", "tw_sejm_levy_infantry", "tw_sejm_levy_archers", "num_mil_halberdiers", "num_mil_crossbowmen", "num_mil_spearmen", "tw_sejm_levy_infantry"]
+  "Lovelock" : ["Snaga Skirmishers", "Uruk-Hai Raiders", "Uruk-Hai Pikemen"]
   "Lower_Anduin_Vale" : "me_vale_archers"
   "Lowest_Anduin_Vale" : "me_vale_archers"
-  "Lubbock" : ["Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen"]
+  "Lubbock" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "bt_dreadspears", "bt_bleakswords"]
   "Lubeck" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
-  "Lund" : "Ungor Herd"
-  "Lune" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
-  "Lune_North" : "me_blue_crag_warg_warriors"
-  "Lune_land" : "me_blue_crag_warg_warriors"
+  "Lund" : "bt_skavenslave_slingers"
+  "Lune" : ["me_teraig_halberds", "me_blue_crag_skirmishers", "me_blue_crag_blunt", "me_blue_crag_warg_warriors", "me_bows_of_rath", "me_teraig_halberds", "me_blue_crag_skirmishers"]
+  "Lune_North" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd"]
+  "Lune_land" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Lutselke" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Luxor" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
-  "Lviv" : "Ungor Herd"
+  "Lviv" : "bt_skavenslave_slingers"
   "Lyon" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
+  "Macapa" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Macon" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
   "Madrid" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
   "Madurai" : ["Goblin Archers", "Goblin Orcs", "Goblin Wargs"]
   "Magdeburg" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
-  "Maghas" : "Dwarven Militia Mix"
-  "Mainz" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
+  "Maghas" : "Dwarven Spear Militia Mix"
+  "Mairi" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd"]
   "Makovsky" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
   "Malatya" : ["Bestigor Herd", "Ungor Herd", "Ungor Herd", "Ungor Raiders"]
-  "Manahatta" : ["2handed Orcs", "Guldur Slayers", "Morannon Guard"]
+  "Mamore" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Manahatta" : ["tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen"]
+  "Manaos" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd", "Gor Shieldbearers"]
   "Manas" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
   "Mangalore" : ["Goblin Archers", "Goblin Orcs", "Goblin Wargs"]
   "Mangazeya" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
+  "Mangyshlak" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Mansura" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
+  "Manu" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Mapocho" : ["Angmarim Levies", "Angmarim Infantry", "Angmarim Archers", "Iron Crown Warriors"]
+  "Maraba" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Marabitanas" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Maracaibo" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Mariinsk" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
+  "Mariua" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Marrakesh" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen", "Tomb Guard"]
   "Marseille" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
   "Mashhad" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
   "Maymana" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
+  "Maynas" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd"]
   "Mayo" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
+  "McGrath" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Mecca" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob", "Wreck Deck Gunners"]
-  "Medford" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
+  "Medford" : ["Svartalf Axemen", "Svartalf Norse Warriors", "Svartalf Warriors"]
   "Medina" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
   "Melilla" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob"]
+  "Melipulli" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Memphis" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd"]
   "Mensk" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
   "Merv" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen", "Tomb Guard"]
   "Messina" : "Dunedain Foot Soldiers A"
-  "Methrast" : "Azrazair Archers"
+  "Methrast" : ["Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers", "Wreck Zombie Firewater Mob"]
   "Metraith" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
-  "Metz" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
-  "Miami" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd"]
+  "Metz" : ["Silvan Horsearchers", "Silvan Axemen", "Galadhrim Heavy Swordsmen", "Silvan Horsearchers", "Silvan Axemen"]
+  "Mezen" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Miami" : ["Arnor Sergeants", "Arnor Pikemen", "Dismounted Arnor MAA", "Arnor Militia", "Arnorian Archers", "Arnor Sergeants", "Arnor Pikemen"]
+  "Michikamau" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Michilimackinac" : ["Ungor Herd", "Ungor Raiders"]
   "Middle_Mirkwood" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Midnapore" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
   "Milan" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd"]
   "Milwaukee" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd"]
   "Minhiriath" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
-  "Minneapolis" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd", "Gor Herd"]
-  "Mistrand" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob", "Wreck Deck Gunners", "Wreck Men o Bones"]
+  "Minneapolis" : ["hs_skink_spears", "hs_skink_warriors", "bt_skink_cohort", "bt_kroxigors", "hs_skink_spears", "hs_skink_warriors", "bt_skink_cohort"]
+  "Mistrand" : ["me_nomad_warriors", "me_steppe_archers", "me_nomad_axemen", "me_marauders", "me_khandish_raiders", "me_nomad_warriors", "me_steppe_archers"]
   "Mitheithel" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Mithlond" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Mobile" : ["Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen"]
-  "Montes_Claros" : "me_khandish_raiders"
+  "Monterrey" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders"]
+  "Montes_Claros" : ["Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers"]
   "Montgomery" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
   "Moose_Factory" : ["Ungor Herd", "Ungor Raiders"]
-  "Morad" : ["me_loke_rim_spearmen", "me_fang_guard", "me_khamuls_shadowguard"]
+  "Morad" : ["me_nomad_warriors", "me_steppe_archers", "me_nomad_axemen", "me_marauders"]
   "Morgai" : "me_lindon_longspears"
   "Morgul_Vale" : "me_lindon_longspears"
-  "Moscow" : "Ungor Herd"
+  "Moscow" : "bt_skavenslave_slingers"
+  "Mosquitia" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders"]
   "Mosul" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
-  "Mound_Key" : ["Ungor Herd", "Ungor Raiders"]
-  "Moundville" : ["Wargs", "Uruk-Hai Raiders", "Dunlending Axemen", "Berserkers", "Uruk-Hai Infantry", "Uruk-Hai Pikemen", "Uruk-Hai Pikemen", "Uruk-Hai Infantry", "Uruk-Hai Pikemen", "Snaga Band Mercs", "Snaga Skirmishers", "Uruk-Hai Infantry", "Uruk-Hai Archers", "Uruk-Hai Crossbow"]
+  "Mound_Key" : ["Arnor Sergeants", "Arnor Pikemen", "Dismounted Arnor MAA"]
+  "Moundville" : ["tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen"]
+  "Moxos" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Moyobamba" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Mt_Gram" : ["me_rhudaur_warriors", "me_hillmen", "me_rhudaur_savages"]
-  "Mt_Gundabad" : ["me_snow_orc_spearmen", "me_snow_orc_spearmen", "me_blackshield_warriors"]
+  "Mt_Gundabad" : ["me_teraig_halberds", "me_blue_crag_skirmishers", "me_blue_crag_blunt", "me_blue_crag_warg_warriors", "me_bows_of_rath", "me_teraig_halberds", "me_blue_crag_skirmishers", "me_blue_crag_blunt", "me_blue_crag_warg_warriors", "me_bows_of_rath"]
+  "Mucuripe" : ["tw_cascadian_legion_phalanx", "tw_cascadian_legion_swordsmen", "tw_cascadian_legion_archers"]
   "Multan" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen", "Tomb Guard"]
+  "Munduruku" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Munich" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd"]
   "Munkacs" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
   "Munster" : ["Europa Levy Spearmen", "Europa Swordsmen", "Europa Two-Handed Swordsmen"]
-  "Murcia" : "Elven Archers"
-  "Murom" : "Ungor Herd"
+  "Murcia" : ["militia", "eorlingas", "archers", "rohan rider"]
+  "Murom" : "bt_skavenslave_slingers"
   "Mymensingh" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
+  "Nadym" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Nagarando" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders", "bt_saurus_spears"]
   "Nain" : ["Ungor Herd", "Ungor Raiders"]
   "Nan_Curunir" : ["Snaga Skirmishers", "me_uruk_hai_crossbow", "me_orc_men_baneguard"]
-  "Nan_i_Naugrim" : "me_blue_crag_warg_warriors"
-  "Napi" : ["Ungor Herd", "Ungor Raiders"]
+  "Nan_i_Naugrim" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd", "Gor Shieldbearers", "Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd", "Gor Shieldbearers"]
+  "Napi" : ["Svartalf Axemen", "Svartalf Norse Warriors", "Svartalf Warriors"]
   "Naples" : "Dunedain Foot Soldiers A"
   "Narym" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
-  "Nasaf" : "Easterling Archers"
+  "Nasaf" : ["tw_garlythi_chosen", "tw_khulari_landsknechts", "tw_montalion_grave_company", "tw_garlythi_chosen"]
   "Nashville" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd"]
-  "Nassau" : "Dwarven Militia Mix"
+  "Natividade" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Naujaat" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Nazca" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Near_Harad" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
-  "Near_Rhun" : "me_dourhand_axemen"
+  "Near_Rhun" : "me_dourhand_spears"
+  "Neuquen" : ["Clansmen Spearmen", "Tribal Axemen"]
   "New_Mirkwood" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "New_Orleans" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd", "Gor Herd"]
-  "Nicaea" : "Amrothian Guardsmen"
-  "Nicosia" : "Ungor Herd"
+  "Nicaea" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves", "bt_skavenslave_slingers"]
+  "Nichicun" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Nicosia" : "bt_skavenslave_slingers"
+  "Nidaros" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Nis" : "Dunedain Foot Soldiers A"
+  "Nome" : ["Clansmen Spearmen", "Tribal Axemen"]
   "North_Enedwaith" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "North_Khand" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "North_Platte" : ["Clansmen Spearmen", "Tribal Axemen"]
@@ -502,134 +679,188 @@ return {
   "North_Rhun" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob"]
   "Northern_Harondor" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls"]
   "Norwich" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
-  "Nottingham" : "Silvan Horsearchers"
-  "Novgorod" : "Dale Yeomen"
+  "Nottingham" : ["bt_clanrats", "bt_clanrat_spears", "bt_clanrats", "bt_clanrat_spears", "bt_clanrats"]
+  "Novgorod" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves"]
+  "Nueltin" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Nuklukayet" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Nuremburg" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
   "Nurunk" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls", "Undead Grave Guard Greatswords", "Undead Black Knights", "Undead Skeleton Warriors"]
-  "Nyalam" : "Dwarven Militia Mix"
+  "Nyalam" : "Dwarven Spear Militia Mix"
+  "Nyda" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Nykoeping" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
-  "Ocale" : ["Ungor Herd", "Ungor Raiders"]
-  "Oeiras" : "me_khandish_raiders"
-  "Ohlone" : ["Ungor Herd", "Ungor Raiders"]
+  "Obdorsk" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Ocale" : ["Arnor Sergeants", "Arnor Pikemen", "Dismounted Arnor MAA"]
+  "Oeiras" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd"]
+  "Ohlone" : ["Snaga Skirmishers", "Uruk-Hai Raiders", "Uruk-Hai Pikemen"]
   "Oiolad" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Oklahoma_City" : ["Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen"]
-  "Oleshe" : "archers"
-  "Omaha" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
+  "Old_Crow" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Oleshe" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves"]
+  "Olinda" : ["tw_cascadian_legion_phalanx", "tw_cascadian_legion_swordsmen", "tw_cascadian_legion_archers", "sud_cas_halberdiers"]
+  "Omaha" : ["hs_skink_spears", "hs_skink_warriors", "bt_skink_cohort", "bt_kroxigors", "hs_skink_spears"]
+  "Omsk" : ["Clansmen Spearmen", "Tribal Axemen"]
   "On_a_Slant" : ["Ungor Herd", "Ungor Raiders"]
   "Ondontian_Folly" : ["Minotaurs", "Minotaurs", "Bestigor Herd", "Bestigor Herd", "Bestigor Herd", "Gor Shieldbearers", "Gor Shieldbearers", "Gor Shieldbearers", "Gor Herd", "Gor Herd", "Gor Herd", "Ungor Spearmen", "Ungor Spearmen", "Ungor Raiders", "Centigors", "Centigors"]
-  "Onondaga" : ["2handed Orcs", "Guldur Slayers", "Morannon Guard"]
-  "Oporto" : ["Lorien Archer", "Lorien Infantry", "Lorien Spear"]
+  "Onondaga" : ["hs_skink_spears", "hs_skink_warriors", "bt_skink_cohort", "bt_kroxigors"]
+  "Opara" : ["tw_cascadian_legion_phalanx", "tw_cascadian_legion_swordsmen", "tw_cascadian_legion_archers"]
+  "Oporto" : ["bt_clanrats", "bt_clanrat_spears", "bt_clanrats", "bt_clanrat_spears"]
   "Oran" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob"]
   "Orc" : ["me_rhudaur_warriors", "me_hillmen", "me_rhudaur_savages"]
-  "Orleans" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
-  "Orocarni" : "me_blackshield_archers"
-  "Osh" : "Balchoth Horde"
+  "Orleans" : ["Silvan Horsearchers", "Silvan Axemen", "Galadhrim Heavy Swordsmen", "Silvan Horsearchers"]
+  "Orocarni" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears"]
+  "Oruro" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Osh" : ["tw_garlythi_chosen", "tw_khulari_landsknechts", "tw_montalion_grave_company", "tw_garlythi_chosen"]
   "Oslo" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
-  "Ossossane" : ["2handed Orcs", "Guldur Slayers", "Morannon Guard"]
-  "Otrar" : "Balchoth Horde"
+  "Ossossane" : ["hs_skink_spears", "hs_skink_warriors", "bt_skink_cohort"]
+  "Otrar" : ["tw_garlythi_chosen", "tw_khulari_landsknechts", "tw_montalion_grave_company", "tw_garlythi_chosen"]
   "Ottawa" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd", "Gor Herd"]
-  "Ouro_Preto" : "me_khandish_raiders"
-  "Ozette" : ["Ungor Herd", "Ungor Raiders"]
-  "Palanga" : "Ungor Herd"
+  "Ouargla" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Ouro_Preto" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd"]
+  "Ozette" : ["Svartalf Axemen", "Svartalf Norse Warriors", "Svartalf Warriors"]
+  "Pacaraima" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Pachacamac" : ["Clansmen Spearmen", "Tribal Axemen", "Enedwaith Stalkers", "Clansmen Spearmen"]
+  "Palanga" : "bt_skavenslave_slingers"
   "Palermo" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
-  "Palisor" : "me_blackshield_archers"
+  "Palisor" : "me_blackshield_halberds"
   "Palma" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
   "Pamplona" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
-  "Paquime" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
-  "Paris" : "Elf Archer2"
-  "Patuxet" : ["2handed Orcs", "Guldur Slayers", "Morannon Guard"]
-  "Pawnee" : ["Centigors", "Ungor Raiders", "Centigor Raiders", "Gor Herd"]
-  "Pereyaslav" : "archers"
-  "Perm" : "Ungor Herd"
+  "Panama" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders", "bt_saurus_spears"]
+  "Paquime" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders", "bt_saurus_spears"]
+  "Paracatu" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Pareci" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Paris" : ["Silvan Horsearchers", "Silvan Axemen", "Galadhrim Heavy Swordsmen", "Silvan Horsearchers", "Silvan Axemen"]
+  "Pastos_Bons" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Patuxet" : ["tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen"]
+  "Paulatuk" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Pawnee" : ["hs_skink_spears", "hs_skink_warriors", "bt_skink_cohort"]
+  "Payun" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Pelym" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Penco" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Pereyaslav" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves"]
+  "Perm" : ["Thorn Guard", "Regent Spearguard", "Thorn Bladesmen", "Vineyard Bowmen"]
+  "Perry_River" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Peshawar" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls"]
+  "Petropavl" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Pezarsan" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Philadelphia" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd", "Gor Herd", "Centigors"]
-  "Pickle_Lake" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
+  "Piaui" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Pickle_Lake" : ["me_hillmen", "me_rhudaur_spearmen", "me_rhudaur_savages"]
+  "Pilcomayo" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Pindorama" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Pinnath_Gelin" : ["Azrazair Archers", "Azrazair Raiders", "Azrazair Warriors"]
-  "Pisa" : ["Gondor Infantry", "Gondor Spearmen"]
+  "Piratininga" : ["Amrothian Archers", "Amrothian Guardsmen", "Amrothian Pikemen"]
+  "Pisa" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves"]
   "Pittsburgh" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd", "Gor Herd"]
-  "Plock" : "Ungor Herd"
+  "Plock" : "bt_skavenslave_slingers"
   "Poitiers" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
   "Polotsk" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
-  "Poltava" : "archers"
+  "Poltava" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears"]
+  "Ponoy" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears"]
+  "Popayan" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Porto_Seguro" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
+  "Potengi" : ["tw_cascadian_legion_phalanx", "tw_cascadian_legion_swordsmen", "tw_cascadian_legion_archers"]
+  "Potosi" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Povenets" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears"]
   "Prague" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
-  "Prince_Rupert" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
-  "Pskov" : "Dalesmen"
+  "Prince_Rupert" : ["Svartalf Axemen", "Svartalf Norse Warriors", "Svartalf Warriors"]
+  "Pskov" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves"]
   "Pueblo_Bonito" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls"]
   "Pukel" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Pukel_Gap" : ["me_clan_hunters", "me_clan_spearmen", "me_druedain_hunters"]
+  "Pustozersk" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Putumayo" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Qarisiya" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
   "Qishn" : ["Desert Spearmen", "Southron Lancers", "Beastmaster"]
-  "Quixada" : "Dwarven Militia Mix"
+  "Querandi" : ["Mordor Orcs", "Mordor Halberd", "Morannon Guard", "Guldur Slayers"]
+  "Quito" : ["Clansmen Spearmen", "Tribal Axemen", "Enedwaith Stalkers", "Clansmen Spearmen"]
+  "Quixada" : "Dwarven Spear Militia Mix"
   "Radisson" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
   "Ragusa" : "Dunedain Foot Soldiers A"
   "Rajgir" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
   "Rajshahi" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
   "Raleigh" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
-  "Ranchi" : "Dwarven Militia Mix"
+  "Ranchi" : "Dwarven Spear Militia Mix"
+  "Rankin_Inlet" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Rankul" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Rapid_City" : ["Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen"]
   "Ray" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen", "Tomb Guard"]
-  "Red_River" : ["Ungor Herd", "Ungor Raiders"]
+  "Red_River" : ["hs_skink_spears", "hs_skink_warriors", "bt_skink_cohort"]
   "Regensburg" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
-  "Regina" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
-  "Remanso" : "me_khandish_raiders"
-  "Rennes" : "Elf Archer2"
-  "Reval" : "Dalesmen"
+  "Regina" : ["hs_skink_spears", "hs_skink_warriors", "bt_skink_cohort", "bt_kroxigors"]
+  "Remanso" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd"]
+  "Rennes" : ["bt_clanrats", "bt_clanrat_spears", "bt_clanrats", "bt_clanrat_spears"]
+  "Reval" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves"]
   "Rhaglaw" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Rhawburg" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen"]
-  "Rheims" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
+  "Rheims" : ["Silvan Horsearchers", "Silvan Axemen", "Galadhrim Heavy Swordsmen", "Silvan Horsearchers", "Silvan Axemen"]
   "Rhodes" : ["Bestigor Herd", "Ungor Herd", "Ungor Herd", "Ungor Raiders"]
   "Rhovanion" : ["Rhovanion Spearmen", "me_northmen_militia", "Rhovanion Hunters"]
   "Rhudaur" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
-  "Rhun" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob", "Wreck Deck Gunners"]
-  "Riga" : "Ungor Herd"
+  "Rhun" : ["me_nomad_warriors", "me_steppe_archers", "me_nomad_axemen", "me_marauders", "me_khandish_raiders"]
+  "Riga" : "bt_skavenslave_slingers"
   "Rimini" : "Dunedain Foot Soldiers A"
-  "Rodosto" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
-  "Rome" : ["Gondor Infantry", "Gondor Spearmen"]
-  "Roskilde" : "Ungor Herd"
+  "Rio_Branco" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Rodosto" : ["Gondor Cavalry", "Gondor Spearmen", "Gondor Infantry", "Gondor Pikemen"]
+  "Rome" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves"]
+  "Roskilde" : "bt_skavenslave_slingers"
+  "Ross_River" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Rostock" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
-  "Ryazan" : "Ungor Herd"
-  "Salamanca" : ["Arnor Militia", "Dismounted Arnor MAA", "Arnorian Archers"]
+  "Rovaniemi" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears"]
+  "Rutba" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers"]
+  "Ryazan" : "bt_skavenslave_slingers"
+  "Sabha" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Saint_Brendan" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Saint_Johns" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Salamanca" : ["bt_clanrats", "bt_clanrat_spears", "bt_clanrats", "bt_clanrat_spears"]
+  "Salluit" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Salt_Lake_City" : ["Clansmen Spearmen", "Tribal Axemen", "Enedwaith Stalkers", "Clansmen Spearmen", "Tribal Axemen", "Enedwaith Stalkers", "Clansmen Spearmen", "Tribal Axemen", "Enedwaith Stalkers", "Clansmen Spearmen", "Tribal Axemen", "Enedwaith Stalkers", "Clansmen Spearmen", "Tribal Axemen"]
+  "Salta" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Salzburg" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
-  "Samarkand" : "Easterling Archers"
+  "Samaipata" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Samarkand" : ["tw_garlythi_chosen", "tw_khulari_landsknechts", "tw_montalion_grave_company", "tw_garlythi_chosen", "tw_khulari_landsknechts", "tw_montalion_grave_company", "tw_garlythi_chosen", "tw_khulari_landsknechts", "tw_montalion_grave_company"]
   "Samsun" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
-  "San_Antonio" : ["Clansmen Spearmen", "Tribal Axemen", "Enedwaith Stalkers", "Clansmen Spearmen", "Tribal Axemen", "Enedwaith Stalkers", "Clansmen Spearmen", "Tribal Axemen", "Enedwaith Stalkers", "Clansmen Spearmen", "Tribal Axemen", "Enedwaith Stalkers", "Clansmen Spearmen", "Tribal Axemen"]
+  "San_Antonio" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "bt_dreadspears", "bt_bleakswords", "Undead Skeleton Spearmen", "Undead Skeleton Warriors", "bt_dreadspears", "bt_bleakswords", "Undead Skeleton Spearmen"]
   "San_Diego" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob", "Wreck Deck Gunners", "Wreck Men o Bones"]
-  "San_Juan" : ["Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen"]
   "Sanaa" : ["Desert Spearmen", "Southron Lancers", "Beastmaster"]
-  "Santiago_de_Cuba" : "Dwarven Militia Mix"
-  "Saraychik" : ["Bestigor Herd", "Ungor Herd", "Ungor Herd", "Ungor Raiders"]
+  "Santa_Fe" : ["Mordor Orcs", "Mordor Halberd", "Morannon Guard"]
+  "Saranpaul" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Saraychik" : ["Thorn Guard", "Regent Spearguard", "Thorn Bladesmen", "Vineyard Bowmen"]
   "Sarkel" : ["Bestigor Herd", "Ungor Herd", "Ungor Herd", "Ungor Raiders"]
   "Sassari" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
   "Scatha" : ["me_lumbermen", "me_nandor_gladeguard", "me_elvellyn_infantry"]
   "Schefferville" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
   "Scopia" : "Khazad Volunteers"
   "Scorched" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen"]
-  "Semey" : "me_blackshield_archers"
-  "Senhor_do_Bonfim" : "Dwarven Militia Mix"
+  "Selima" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Selknam" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Semey" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "tw_draugr"]
+  "Senhor_do_Bonfim" : "Dwarven Spear Militia Mix"
   "Sept_Iles" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
   "Serdobinskaya" : ["Centigors", "Ungor Raiders", "Centigor Raiders", "Gor Herd", "Centigors"]
-  "Seville" : ["Arnor Militia", "Dismounted Arnor MAA", "Arnorian Archers"]
+  "Severn" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Seville" : ["militia", "eorlingas", "archers", "rohan rider"]
+  "Seyakha" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Shafra" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
   "Shal" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
   "Sharjah" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob"]
   "Shibam" : ["Desert Spearmen", "Southron Lancers", "Beastmaster"]
   "Shihr" : ["Desert Spearmen", "Southron Lancers", "Beastmaster"]
-  "Shiraz" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen", "Tomb Guard"]
+  "Shiraz" : ["Rhunnic Pikemen", "Easterling Archers", "Mounted Clanguard", "Variag Lancers", "Rhunnic Swordsmen"]
   "Shire_North" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Shire_South" : ["me_ruffians", "me_watchmen_bowguard", "me_farmhand_pikemen"]
   "Shire_West" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
-  "Silves" : ["Lorien Archer", "Lorien Infantry", "Lorien Spear"]
+  "Sidorovsk" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Sijilmasa" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Silves" : ["bt_clanrats", "bt_clanrat_spears", "bt_clanrats", "bt_clanrat_spears"]
   "Sinop" : "Northmen Foot Soldiers"
   "Sirte" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners"]
-  "Sitka" : ["Ungor Herd", "Ungor Raiders"]
+  "Sitka" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Siwa" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Skara" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
-  "Skye" : "Elven Archers"
+  "Skye" : "Elven Light Infantry"
   "Sligo" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
   "Smolensk" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
-  "Smyrna" : "Ungor Herd"
+  "Smyrna" : "bt_skavenslave_slingers"
   "Snaketown" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
   "Sofia" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
   "Somnath" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob"]
@@ -638,112 +869,163 @@ return {
   "South_Dorwinion" : ["me_lumbermen", "me_nandor_gladeguard", "me_elvellyn_infantry"]
   "South_Elven_Mirkwood" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "South_Enedwaith" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
-  "South_Ered_Luin" : "me_blue_crag_warg_warriors"
-  "South_Ithilien" : ["Azrazair Archers", "Azrazair Raiders", "Azrazair Warriors"]
+  "South_Ered_Luin" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "South_Ithilien" : ["Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers", "Wreck Zombie Firewater Mob"]
   "South_Logathavuld" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen"]
   "South_Mithlond" : ["me_muhad_beasttamers", "me_troll_men_hunters", "me_troll_men_warriors"]
   "South_Umbar" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
-  "Southern_Rhun" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
+  "Southern_Rhun" : ["me_nomad_warriors", "me_steppe_archers", "me_nomad_axemen", "me_marauders"]
   "Southharondor" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners"]
-  "Spiro" : ["me_orc_men_baneguard", "me_orc_men_baneguard", "Uruk Cleavers"]
+  "Spiro" : ["tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen"]
   "Spokane" : ["Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen"]
-  "Springfield_MO" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
+  "Springfield_MO" : ["tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen"]
   "Srinagar" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls"]
-  "Stadacona" : ["2handed Orcs", "Guldur Slayers", "Morannon Guard"]
+  "Stadacona" : ["hs_skink_spears", "hs_skink_warriors", "bt_skink_cohort"]
   "Staddle" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls"]
   "Staufen" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
-  "Stettin" : "Ungor Herd"
+  "Stettin" : "bt_skavenslave_slingers"
   "Sudbury" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
   "Suduri" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
-  "SunWatch" : ["Ungor Herd", "Ungor Raiders"]
+  "SunWatch" : ["num_mil_spearmen", "tw_sejm_levy_infantry", "tw_sejm_levy_archers"]
   "Sur" : ["Desert Spearmen", "Southron Lancers", "Beastmaster"]
   "Surat" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob"]
-  "Sygnak" : "Easterling Archers"
+  "Surgut" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Surinen" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Sygnak" : ["tw_garlythi_chosen", "tw_khulari_landsknechts", "tw_montalion_grave_company", "tw_garlythi_chosen"]
   "Syracuse" : "Dunedain Foot Soldiers A"
-  "Syuxtun" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners"]
+  "Syuxtun" : ["Snaga Skirmishers", "Uruk-Hai Raiders", "Uruk-Hai Pikemen"]
   "Szeged" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
   "Tabriz" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls", "Undead Grave Guard Greatswords"]
+  "Tairona" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Taloyoak" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Talsir" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Tamdy" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Tamralipta" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
-  "Tara" : "me_blackshield_archers"
-  "Taraz" : "Balchoth Horde"
+  "Tamuin" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders", "bt_saurus_spears"]
+  "Tandil" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Tapajos" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd", "Gor Shieldbearers"]
+  "Tapaua" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Tape" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Tara" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears"]
+  "Taraz" : ["tw_garlythi_chosen", "tw_khulari_landsknechts", "tw_montalion_grave_company", "tw_garlythi_chosen"]
   "Targoviste" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
-  "Tarnost" : "Azrazair Archers"
-  "Tashkent" : "Balchoth Horde"
+  "Tarko_Sale" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Tarnost" : ["Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers"]
+  "Tashkent" : ["tw_garlythi_chosen", "tw_khulari_landsknechts", "tw_montalion_grave_company", "tw_garlythi_chosen", "tw_khulari_landsknechts"]
   "Tayma" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
-  "Tbilisi" : "Breeland Militia"
+  "Tbilisi" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves"]
+  "Tefe" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Tejuco" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Tembenchi" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Tenochtitlan" : ["rivendell spearmen", "Elf Archer2", "Eldar Cavalry", "Imladris Riders", "rivendell spearmen", "Elf Archer2", "Eldar Cavalry", "Imladris Riders", "rivendell spearmen"]
   "Thanesar" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
   "Thanjavur" : ["Goblin Archers", "Goblin Orcs", "Goblin Wargs"]
   "Tharbad" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
-  "The_Pas" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
+  "The_Pas" : ["hs_skink_spears", "hs_skink_warriors", "bt_skink_cohort"]
   "Thessalonica" : "Khazad Sentries"
-  "Thompson" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
+  "Tho" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders", "bt_saurus_spears", "bt_saurus"]
+  "Thompson" : ["hs_skink_spears", "hs_skink_warriors", "bt_skink_cohort"]
   "Thorn" : "Polish Halberdmen"
   "Thunder_Bay" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
-  "Tinde" : ["Angmarim Levies", "Angmarim Infantry", "Angmarim Levies"]
+  "Tiete" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Tikal" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders", "bt_saurus_spears"]
+  "Timimoun" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Timotes" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Tinde" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Tirith_Thoron" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls"]
+  "Tiwanaku" : ["Clansmen Spearmen", "Tribal Axemen", "Enedwaith Stalkers", "Clansmen Spearmen"]
   "Tmutarakan" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
+  "Toba" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Tobruk" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners"]
-  "Toledo" : ["Arnor Militia", "Dismounted Arnor MAA", "Arnorian Archers"]
-  "Tolfalas" : ["Azrazair Archers", "Azrazair Raiders", "Azrazair Warriors"]
+  "Toledo" : ["bt_clanrats", "bt_clanrat_spears", "bt_clanrats", "bt_clanrat_spears", "bt_clanrats"]
+  "Tolfalas" : ["Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers", "Wreck Zombie Firewater Mob", "Wreck Deck Gunners"]
+  "Tolka" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Tomebamba" : ["Clansmen Spearmen", "Tribal Axemen", "Enedwaith Stalkers", "Clansmen Spearmen"]
   "Tomsk" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
+  "Tonallan" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders", "bt_saurus_spears"]
+  "Tornea" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Toronto" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd", "Gor Herd", "Centigors"]
   "Tortosa" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob"]
   "Toulouse" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
-  "Trebizond" : "Breeland Militia"
+  "Tozeur" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Trebizond" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves"]
   "Tripoli" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob"]
+  "Troitsk" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Trombetas" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Tromso" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Troyes" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
+  "Tucuman" : ["Clansmen Spearmen", "Tribal Axemen", "Enedwaith Stalkers", "Clansmen Spearmen"]
+  "Tulita" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Tumbes" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Tumshuq" : ["Dwarven Labourers", "Ered Luin Militia", "Ered Luin Pikemen"]
   "Tunis" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob"]
-  "Turgay" : "me_blackshield_archers"
-  "Turku" : "Dalesmen"
+  "Turgay" : ["tw_garlythi_chosen", "tw_khulari_landsknechts", "tw_montalion_grave_company"]
+  "Turku" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves"]
   "Turpan" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
   "Turukhansk" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
-  "Tyumen" : "me_blackshield_archers"
+  "Tyumen" : "me_mountain_orc_hunters"
+  "Tzintzuntzan" : ["rivendell spearmen", "Elf Archer2", "Eldar Cavalry", "Imladris Riders"]
+  "Ucayali" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Uch" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
   "Udun" : "me_lindon_longspears"
-  "Ufa" : "Ungor Herd"
+  "Ufa" : ["Thorn Guard", "Regent Spearguard", "Thorn Bladesmen", "Vineyard Bowmen"]
   "Ujjain" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
   "Ulala" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen"]
   "Uldonavan" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls", "Undead Grave Guard Greatswords"]
-  "Ulytau" : "me_blackshield_archers"
+  "Uleaborg" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Ulytau" : ["tw_garlythi_chosen", "tw_khulari_landsknechts", "tw_montalion_grave_company"]
   "Umbar" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob", "Wreck Deck Gunners", "Wreck Men o Bones", "Wreck Zombie Gunners"]
+  "Umea" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Umiat" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Unalakleet" : ["Ungor Herd", "Ungor Raiders"]
+  "Upaon" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd"]
   "Uppsala" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
-  "Ures" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
-  "Urgench" : "Easterling Archers"
+  "Ures" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders"]
+  "Urgench" : ["tw_garlythi_chosen", "tw_khulari_landsknechts", "tw_montalion_grave_company", "tw_garlythi_chosen", "tw_khulari_landsknechts", "tw_montalion_grave_company", "tw_garlythi_chosen"]
   "Ust_Kamenogorsk" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen"]
-  "Ustyug" : "Ungor Herd"
+  "Ust_Sysolsk" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Ust_Tsilma" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Ustyug" : "bt_skavenslave_slingers"
+  "Utqiagvik" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Uzen" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Vaishali" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
   "Vakh" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
-  "Valencia" : "Elven Archers"
-  "Vancouver" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd"]
+  "Valencia" : "Elven Light Infantry"
+  "Vancouver" : ["Svartalf Axemen", "Svartalf Norse Warriors", "Svartalf Warriors", "Svartalf Axe Rangers", "Svartalf Axemen", "Svartalf Norse Warriors", "Svartalf Warriors"]
   "Varad" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
+  "Vaupes" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Vazir" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Vengi" : ["Wreck Men o Bones", "Wreck Zombie Pistoleers", "Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Firewater Mob"]
   "Venice" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd"]
-  "Veracruz" : ["Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen"]
+  "Veracruz" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders", "bt_saurus_spears", "bt_saurus", "bt_cold_one_riders", "bt_saurus_spears"]
+  "Veragua" : ["bt_saurus_spears", "bt_saurus", "bt_cold_one_riders"]
   "Verkhneimbatsk" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
+  "Viamao" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Viborg" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Vidin" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
   "Vienna" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
-  "Vilnius" : "Ungor Herd"
-  "Vilnius2" : "Ungor Herd"
+  "Vila_Rica" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen", "Gor Herd"]
+  "Vilnius" : "bt_skavenslave_slingers"
+  "Vilnius2" : "bt_skavenslave_slingers"
   "Visby" : "Dunedain Foot Soldiers A"
   "Vitebsk" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
   "Vitoria" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
-  "Wanuskewin" : ["Ungor Herd", "Ungor Raiders"]
+  "Waddan" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Wanuskewin" : ["hs_skink_spears", "hs_skink_warriors", "bt_skink_cohort"]
   "Warangal" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen", "Undead Crypt Ghouls"]
   "Washington" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd", "Bestigor Herd", "Gor Herd"]
   "Weather_Hills" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
-  "Werowocomoco" : ["2handed Orcs", "Guldur Slayers", "Morannon Guard"]
+  "Werowocomoco" : ["tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen", "tw_argonian_lumbermen"]
   "West_Anduin" : "me_vale_archers"
   "West_Emnet" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "West_Khand" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen", "Tomb Guard"]
-  "West_Lebennin" : ["Azrazair Archers", "Azrazair Raiders", "Azrazair Warriors"]
+  "West_Lebennin" : ["Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers", "Wreck Zombie Firewater Mob", "Wreck Deck Gunners"]
   "West_Mirkwood" : "me_vale_archers"
   "West_Moria" : ["Snaga Skirmishers", "me_black_pit_crossbows", "me_goblin_band"]
-  "West_Osgiliath" : ["Azrazair Archers", "Azrazair Raiders", "Azrazair Warriors"]
+  "West_Osgiliath" : ["Wreck Men o Bones", "Wreck Zombie Gunners", "Wreck Zombie Pistoleers", "Wreck Zombie Firewater Mob", "Wreck Deck Gunners", "Wreck Men o Bones", "Wreck Zombie Gunners"]
   "West_Wold" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Westfold" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
+  "Whapmagoostui" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Whitehorse" : ["Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen", "Tribal Axemen", "Clansmen Spearmen"]
   "Wicklow" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
   "Wilderland" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen"]
@@ -757,25 +1039,35 @@ return {
   "Woodsmen" : "me_vale_archers"
   "Wrakyaburg" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Wroclaw" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers", "Ungor Herd"]
-  "Yangikent" : "Easterling Archers"
+  "Xarayes" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Yabrin" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers"]
+  "Yangikent" : ["tw_garlythi_chosen", "tw_khulari_landsknechts", "tw_montalion_grave_company", "tw_garlythi_chosen"]
+  "Yapeyu" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Yar_Sale" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Yarkand" : ["Dwarven Labourers", "Ered Luin Militia", "Ered Luin Pikemen"]
-  "Yaroslavl" : "Ungor Herd"
+  "Yaroslavl" : "bt_skavenslave_slingers"
   "Yartsevo" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders"]
   "Yazd" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
-  "Yelabuga" : "Vineyard Bowmen"
+  "Yelabuga" : ["bt_skavenslaves", "bt_skavenslave_slingers", "bt_skavenslave_spears", "bt_skavenslaves"]
   "Yelets" : ["Centigors", "Ungor Raiders", "Centigor Raiders", "Gor Herd"]
   "Yeniseysk" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
-  "Yerevan" : "Breeland Militia"
-  "York" : "Silvan Horsearchers"
+  "Yerevan" : ["Dalesmen", "Rivermen", "Horseguards", "Dale Yeomen"]
+  "York" : ["bt_clanrats", "bt_clanrat_spears", "bt_clanrats", "bt_clanrat_spears"]
+  "York_Factory" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Yukon" : ["Ungor Herd", "Ungor Raiders"]
+  "Yurimaguas" : ["Ungor Raiders", "Ungor Herd", "Ungor Spearmen"]
   "Yuta" : ["Svartalf Axemen", "Svartalf Norse Warriors", "Svartalf Warriors"]
+  "Zaachila" : ["rivendell spearmen", "Elf Archer2", "Eldar Cavalry", "Imladris Riders", "rivendell spearmen", "Elf Archer2", "Eldar Cavalry"]
   "Zabid" : ["Desert Spearmen", "Southron Lancers", "Beastmaster"]
   "Zafar" : ["Desert Spearmen", "Southron Lancers", "Beastmaster"]
   "Zagreb" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
   "Zara" : ["Gor Herd", "Ungor Spearmen", "Ungor Raiders", "Gor Shieldbearers"]
-  "Zaragoza" : "Elven Archers"
+  "Zaragoza" : "Elven Light Infantry"
   "Zaranj" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen", "Tomb Skeleton Spearmen"]
+  "Zawila" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Zaysan" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen"]
+  "Zella" : ["Clansmen Spearmen", "Tribal Axemen"]
+  "Zenu" : ["Clansmen Spearmen", "Tribal Axemen"]
   "Zhongba" : ["Tomb Skeleton Spearmen", "Tomb Skeleton Warriors", "Tomb Skeleton Archers", "Tomb Skeleton Horsemen"]
   "Zhytomyr" : ["Centigors", "Ungor Raiders", "Centigor Raiders", "Gor Herd", "Centigors"]
   "Zmeinogorsk" : ["Undead Skeleton Spearmen", "Undead Skeleton Warriors", "Undead Zombies", "Undead Skeleton Spearmen"]

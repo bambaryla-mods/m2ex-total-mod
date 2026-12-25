@@ -216,6 +216,7 @@ function task4() {
     let k = schoolKing()
     resetAll()
     LG().onCrowned(k, "heir", { rank = 4 })
+    LG().pending().turn = 999      // the window opens once per plan, and this king's was shown when the map opened
     LG().setCount(0, "Militia", "Spearmen", 1)
     LG().setCount(0, "Professional", "Heavy Cavalry", 1)
     LG().setCount(1, "Elite", "Archers", 1)
@@ -624,7 +625,159 @@ function review() {
     }])
 }
 
-let PHASES = [task2, task3, task5, task6, task7, review, task4]   // task4 last: its window check runs after the other phases
+// ---- the Sejm Muster (2026-12-18) -----------------------------------------------------------------------------------
+// a Sejm legion gathers at a mustering ground (outposts, 2026-12-18): raise one in the capital's province when there is none
+function ensureGround() {
+    let O = require("ss63.outposts")
+    let cap = cwF().capital
+    for (local r = 4; r < 20 && O.held("muster").len() == 0; ++r)
+        for (local x = cap.tileX - r; x <= cap.tileX + r; ++x) {
+            let t = ::stratMap.tile(x, cap.tileY + r)
+            if (t == null || t.regionId != cap.regionId || t.characterCount > 0 || require("ss63.castle_build").badGround(t.x, t.y))
+                continue
+            let s = cwF().foundSettlement(t.x, t.y, "Test_99_muster", 0, false, true)
+            if (s != null) {
+                O.register(s, "muster", "Test Ground", ::stratMap.region(cap.regionId).name)
+                break
+            }
+        }
+}
+
+function resetSejm() {
+    resetAll()
+    LG().state().queue = []
+    LG().setKingAliveHook(null)
+    ensureGround()
+}
+
+function sejmLegion(size) {
+    resetSejm()
+    let err = LG().onSejmMuster(size, "romanus", { rank = 4 })
+    if (err != null)
+        say($"sejmLegion: {err}")
+    for (local i = 0; i < size; ++i) {
+        LG().setCount(i, "Militia", "Spearmen", 1)
+        LG().setCount(i, "Professional", "Infantry", 1)
+    }
+    let m = LG().muster()
+    if (m != null)
+        say($"sejmLegion muster: {m}")
+    return LG().state().active.len() > 0 ? LG().state().active.top() : null
+}
+
+function sejmTask() {
+    let SJ = require("ss63.sejm")
+    let k = schoolKing()
+    T("sejm_pending", function() {
+        resetSejm()
+        let err = LG().onSejmMuster(2, "romanus", { rank = 4 })
+        let p = LG().pending()
+        return [err == null && p.sejm && p.stacks.len() == 2 && LG().roomOf(0) == 19 && p.line == require("ss63.cw_generals").schoolOf(k)
+            && LG().canMuster() == "Choose at least one maniple", $"{err} {p?.line} {LG().canMuster()}"]
+    })
+    T("sejm_one_at_a_time", function() {
+        let why = LG().onSejmMuster(1, null)
+        return [why != null && SJ.blocked("levy") == why && SJ.blocked("pools") == null, $"{why}"]
+    })
+    T("sejm_queue", function() {
+        // a crowning while the Sejm's plan is open: the king's goes first, the Sejm's comes back with a full year
+        let ka = king().character.army ?? king().character.bodyguard.army      // the earlier cases filled it: make room
+        foreach (u in unitsNamed(ka, "Legio"))
+            u.kill()
+        LG().onCrowned(k, "heir", { rank = 0 })
+        let first = LG().pending()
+        LG().setCount(0, "Militia", "Spearmen", 1)
+        let err = LG().muster()
+        let p = LG().pending()
+        return [!(first?.sejm ?? false) && err == null && p?.sejm && p.starts == 0 && LG().sejmBusy() != null, $"{err} {p?.king}"]
+    })
+    T("sejm_muster", function() {
+        let L = sejmLegion(2)
+        local ok = L != null && L.stacks.len() == 2
+        foreach (s in L.stacks) {
+            let r = ::game.campaign().findCharacterByLabel(s.cmd)
+            let a = r?.character?.army ?? r?.character?.bodyguard?.army
+            if (r == null || !LG().isLegatus(s.cmd) || a == null || a.isNavy || unitsNamed(a, "Legio Sejmu Maniple ").len() != 2
+                    || require("ss63.cw_generals").schoolOf(r) != L.line)
+                ok = false
+        }
+        let karmy = king().character.army ?? king().character.bodyguard.army
+        return [ok && unitsNamed(karmy, "Legio Sejmu").len() == 0 && SJ.blocked("levy") != null && LG().pending() == null,
+            $"{L?.stacks.len()} '{SJ.blocked("levy")}'"]
+    })
+    T("sejm_outlives_king", function() {
+        LG().setKingAliveHook(@(_l) false)
+        LG().turnTick()
+        LG().setKingAliveHook(null)
+        return [LG().state().active.len() == 1 && LG().state().active[0]?.sejm, $"{LG().state().active.len()}"]
+    })
+    T("sejm_general_dead_companies_stay", function() {
+        let L = LG().state().active[0]
+        let names = L.stacks[0].units.map(@(u) u.name)
+        L.stacks[0].cmd = "no_such_man"
+        for (local i = 0; i < 6; ++i)
+            LG().turnTick()
+        return [LG().state().active.len() == 1 && L.stacks.len() == 2 && L.stacks[0].units.len() == 2 && names.filter(@(n) findUnit(n) != null).len() == 2,
+            $"{L.stacks.len()} {L.stacks[0].units.len()}"]
+    })
+    T("sejm_twenty_years", function() {
+        let L = LG().state().active[0]
+        L.raised = ::game.campaign().turnNumber - 19
+        LG().turnTick()
+        let at19 = LG().state().active.len()
+        L.raised = ::game.campaign().turnNumber - 20
+        LG().turnTick()
+        let s = LG().settling()
+        return [at19 == 1 && LG().state().active.len() == 0 && SJ.blocked("levy") == null && (s == null || s.sejm) && !(L.king in LG().state().fates),
+            $"{at19} {LG().state().active.len()} settling {s?.men}"]
+    })
+    T("sejm_crowned_legatus_stays", function() {
+        // a Legatus of the Sejm who wears the crown by now keeps his life and his company when the years are up
+        let L = sejmLegion(1)
+        let mine = L.stacks[0].cmd
+        let kl = king().label
+        let bg = king().character.bodyguard.soldiers
+        L.stacks[0].cmd = kl
+        LG().goHome(L, "served")
+        let r = king()
+        let dism = kl in LG().state().dismissed
+        let left = ::game.campaign().findCharacterByLabel(mine)
+        if (left?.isAlive)
+            left.character?.kill()
+        return [r.label == kl && r.isAlive && r.character.bodyguard.soldiers == bg && !dism, $"{r.label} {r.isAlive} {dism}"]
+    })
+    T("sejm_levy_town", function() {
+        // besieged towns are passed over; no capital is no error
+        let f = cwF()
+        let real = []
+        for (local i = 0; i < f.settlementCount; ++i)
+            real.append(f.settlement(i))
+        let fake = @(s, siege) { regionId = s.regionId, tileX = s.tileX, tileY = s.tileY, siegeCount = siege, name = s.name }
+        let towns = [fake(real[0], 1), fake(real[1], 0)]
+        let fk = { capital = null, settlementCount = 2, settlement = @(i) towns[i] }
+        let a = SJ.levyTile(fk, null)
+        towns[1] = fake(real[1], 2)
+        return [a?.name == real[1].name && SJ.levyTile(fk, null) == null && SJ.levyTile(f, null) != null, $"{a?.name}"]
+    })
+    T("sejm_lost", function() {
+        let L = sejmLegion(1)
+        foreach (s in L.stacks)
+            s.units = [{ name = "gone", unitType = "", sep = 0 }]
+        LG().turnTick()
+        return [LG().state().active.len() == 0 && LG().sejmBusy() == null, ""]
+    })
+    T("sejm_expiry", function() {
+        resetSejm()
+        LG().onSejmMuster(1, null, { rank = 0 })
+        LG().pending().ownTurn = true
+        LG().pending().tick = -1
+        LG().turnTick()
+        return [LG().pending() == null && LG().sejmBusy() == null, ""]
+    })
+    resetSejm()
+}
+
+let PHASES = [task2, task3, task5, task6, task7, review, sejmTask, task4]   // task4 last: its window check runs after the other phases
 
 function run() {
     if (cwF() == null) {

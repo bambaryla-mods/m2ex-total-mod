@@ -68,7 +68,8 @@ function act(fn) {
     bump()
 }
 
-function enemyWord(e) {
+function enemyWord(e0) {
+    let e = require("ss63.evil_kin").template(e0)   // horde split: a herd / dead domain by its kind
     return e == "undead" ? "the walking dead" : e == "hell" ? "the Hell Host" : e == "forest" ? "the herds" : "the dark"
 }
 

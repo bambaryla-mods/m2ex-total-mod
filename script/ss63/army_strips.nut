@@ -26,7 +26,7 @@ local frame = 0
 
 function yearOf(turn) {
     let c = ::game.campaign()
-    return c == null ? turn : c.year + (turn - c.turnNumber)
+    return c == null ? turn : $"CF {(c.year + (turn - c.turnNumber)).tointeger()}"
 }
 
 function build() {

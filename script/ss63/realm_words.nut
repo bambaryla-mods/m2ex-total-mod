@@ -109,6 +109,88 @@ let WORDS = {
     "Sibir" : "Khan"
     "Irtysh" : "Khan"
     "Baraba" : "Taishi"
+    "Halogaland" : "Jarl"  // towns-2026-12-18
+    "Norrland" : "Jarl"  // towns-2026-12-18
+    "Lapland" : "Jarl"  // towns-2026-12-18
+    "Bjarmia" : "Knyaz"  // towns-2026-12-18
+    "Komi" : "Knyaz"  // towns-2026-12-18
+    "Yugra" : "Knyaz"  // towns-2026-12-18
+    "Yamal" : "Khan"  // towns-2026-12-18
+    "Hy-Brasil" : "High King"  // towns-2026-12-18
+    "Najd" : "Sheikh"  // split-3-2026-12-24
+    "Belomorie" : "Prince"  // split-3-2026-12-24
+    "Inupiat Land" : "Chief"  // split-na-2026-12-24
+    "Yupik Land" : "Chief"  // split-na-2026-12-24
+    "Tanana" : "Chief"  // split-na-2026-12-24
+    "Klondike" : "Commissioner"  // split-na-2026-12-24
+    "Mackenzie" : "Factor"  // split-na-2026-12-24
+    "Kitikmeot" : "Chief"  // split-na-2026-12-24
+    "Netsilik" : "Chief"  // split-na-2026-12-24
+    "Keewatin" : "Factor"  // split-na-2026-12-24
+    "Missinipi" : "Factor"  // split-na-2026-12-24
+    "Nunavik" : "Chief"  // split-na-2026-12-24
+    "Nenets Land" : "Khan"  // split-2026-12-24
+    "Yugorsky" : "Khan"  // split-2026-12-24
+    "Taz" : "Khan"  // split-2026-12-24
+    "Pur" : "Khan"  // split-2026-12-24
+    "Taymyr" : "Khan"  // split-2026-12-24
+    "Putorana" : "Khan"  // split-2026-12-24
+    "Iset" : "Khan"  // split-2026-12-24
+    "Torgai" : "Khan"  // split-2026-12-24
+    "Sary-Arka" : "Khan"  // split-2026-12-24
+    "Betpak-Dala" : "Khan"  // split-2026-12-24
+    "Kulunda" : "Khan"  // split-2026-12-24
+    "Ustyurt" : "Khan"  // split-2026-12-24
+    "Kyzylkum" : "Khan"  // split-2026-12-24
+    "Tafilalt" : "Emir"  // split-2026-12-24
+    "Mzab" : "Imam"  // split-2026-12-24
+    "Djerid" : "Sheikh"  // split-2026-12-24
+    "Fezzan" : "Emir"  // split-2026-12-24
+    "Libyan Desert" : "Sheikh"  // split-2026-12-24
+    "Thebaid" : "Emir"  // split-2026-12-24
+    "Nubia" : "King"  // split-2026-12-24
+    "Jalisco" : "Cazonci"  // world-2026-12-17
+    "Yucatan" : "Halach Uinik"  // world-2026-12-17
+    "Peten" : "Ahau"  // world-2026-12-17
+    "Honduras" : "Ahau"  // world-2026-12-17
+    "Nicaragua" : "Cacique"  // world-2026-12-17
+    "Darien" : "Cacique"  // world-2026-12-17
+    "Tairona" : "Cacique"  // world-2026-12-17
+    "Muisca" : "Zipa"  // world-2026-12-17
+    "Coquivacoa" : "Cacique"  // world-2026-12-17
+    "Quitu" : "Shyri"  // world-2026-12-17
+    "Orinoco" : "Cacique"  // world-2026-12-17
+    "Guiana" : "Cacique"  // world-2026-12-17
+    "Caqueta" : "Cacique"  // world-2026-12-17
+    "Maynas" : "Curaca"  // world-2026-12-17
+    "Solimoes" : "Tuxaua"  // world-2026-12-17
+    "Madeira" : "Tuxaua"  // world-2026-12-17
+    "Xingu" : "Cacique"  // world-2026-12-17
+    "Grao-Para" : "Tuxaua"  // world-2026-12-17
+    "Mato Grosso" : "Cacique"  // world-2026-12-17
+    "Moxos" : "Curaca"  // world-2026-12-17
+    "Chinchaysuyu" : "Apu"  // world-2026-12-17
+    "Cuzco" : "Sapa Inca"  // world-2026-12-17
+    "Collasuyu" : "Mallku"  // world-2026-12-17
+    "Chiquitania" : "Cacique"  // world-2026-12-17
+    "Atacama" : "Mallku"  // world-2026-12-17
+    "Tucuman" : "Curaca"  // world-2026-12-17
+    "Bahia" : "Morubixaba"  // world-2026-12-17
+    "Minas" : "Morubixaba"  // world-2026-12-17
+    "Guanabara" : "Morubixaba"  // world-2026-12-17
+    "Goias" : "Cacique"  // world-2026-12-17
+    "Guayra" : "Cacique"  // world-2026-12-17
+    "Rio Grande" : "Cacique"  // world-2026-12-17
+    "Paraguay" : "Mburuvicha"  // world-2026-12-17
+    "Gran Chaco" : "Cacique"  // world-2026-12-17
+    "Rio de la Plata" : "Cacique"  // world-2026-12-17
+    "Banda Oriental" : "Cacique"  // world-2026-12-17
+    "Cuyo" : "Toqui"  // world-2026-12-17
+    "Chile" : "Toqui"  // world-2026-12-17
+    "Araucania" : "Toqui"  // world-2026-12-17
+    "Pampas" : "Toqui"  // world-2026-12-17
+    "Patagonia" : "Lord"  // world-2026-12-17
+    "Tierra del Fuego" : "Cacique"  // world-2026-12-17
     "Mangazeya" : "Prince"  // sib-2026-12-04
     "Narym" : "Prince"  // sib-2026-12-04
     "Yenisei" : "Prince"  // sib-2026-12-04

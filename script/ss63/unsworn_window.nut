@@ -15,6 +15,7 @@ const W = 720
 const PAGE = 10
 
 let open = Watched(false)
+let covered = Watched(false)   // a letter is open: the window waits behind it
 let rev = Watched(0)
 let page = Watched(0)
 let message = Watched("")
@@ -43,6 +44,7 @@ function openWindow() {
 local bgWasOpen = false   // the bodyguard window (Choose): redraw our rows when it closes, a pick may have cleared one
 
 function sync() {
+    try { covered.set(::ui.events.anyOpen() == true) } catch (_e) {}
     try {
         let bgOpen = require("ss63.bodyguards").isOpen()
         if (bgWasOpen && !bgOpen && open.get())
@@ -147,11 +149,11 @@ let frame = @() {
 }
 
 let root = @() {
-    watch = open
+    watch = [open, covered]
     size = [sw(100), sh(100)]
     children = [
         { behavior = Behaviors.RtPropUpdate, update = sync }
-        open.get() ? frame : null
+        open.get() && !covered.get() ? frame : null
     ]
 }
 

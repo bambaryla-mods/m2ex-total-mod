@@ -17,9 +17,15 @@
 
 let T = require("ss63.letters_data")
 let C = require("ss63.court")
+let K = require("ss63.evil_kin")
 
 // The faction voices live in court_voice_near/far/dark.nut (2026-11-25): every slot is a pool, drawn by voice().
 let V = {}.__merge(require("ss63.court_voice_near")).__merge(require("ss63.court_voice_far")).__merge(require("ss63.court_voice_dark"))
+// horde split 2026-12-11: the ten new herds and dead domains speak in their own name (court_voice_kin.nut)
+let KV = require("ss63.court_voice_kin")
+foreach (f in K.members("beast").extend(K.members("dead")))
+    if (!(f in V))
+        V[f] <- (K.isBeast(f) ? KV.beast : KV.dead)($"the {K.shownName(f)}", $"The {K.shownName(f)}")
 
 // a voice for a faction with no entry (a faction added later): plain lines
 let PLAIN = {
@@ -44,7 +50,7 @@ let PLAIN = {
 // One people's voice with ONE line drawn from every pool, so callers keep the old shape: voice(n, seed).take(city),
 // voice(n, seed).warOn. Pass a per-occurrence seed (court.seedOf); the same seed gives the same lines.
 function voice(name, seed = "") {
-    let src = V?[name] ?? PLAIN
+    let src = V?[name] ?? V?[K.template(name)] ?? PLAIN   // every evil faction has its own entry (court_voice_kin)
     let out = {}
     foreach (slot, pool in src)
         out[slot] <- slot == "revolt" ? pool : C.draw(pool, [name, slot, seed])
@@ -225,7 +231,7 @@ function shadowLine(now, city, region, old, name, seed = "") {
     local who = name ?? ""
     if (now == "hell" && who == "")
         pool = T.SHADOW.hell_anon
-    else if (now == "forest" && who == "") {
+    else if (K.isBeast(now) && who == "") {
         pool = T.SHADOW.beasts
         who = "its warlord"
     }
@@ -527,9 +533,9 @@ let FIELD_GUARDED = [
 // a dark power won and nothing rises, a pool per dark power. (faith of the losers, place)
 let FIELD_FEAST = {
     forest = [
-        @(f, p) $"The Beastmen won the day near {p} and ate well, and nothing rises from a feast."
-        @(f, p) $"The Beastmen overran {f} near {p} and feasted for three days, and bones picked that clean do not rise."
-        @(f, p) $"Near {p} the Beastmen tore {f} apart and ate what they killed, so there is not enough left of the dead to rise."
+        @(f, p) $"The beasts won the day near {p} and ate well, and nothing rises from a feast."
+        @(f, p) $"The beasts overran {f} near {p} and feasted for three days, and bones picked that clean do not rise."
+        @(f, p) $"Near {p} the beasts tore {f} apart and ate what they killed, so there is not enough left of the dead to rise."
         @(f, p) $"The herds triumphed over {f} near {p}, and by dawn the field was picked too clean for anything to rise."
     ]
     undead = [
@@ -563,7 +569,7 @@ let FIELD_DARK_LEFT = [
 function field(win, lose, place, o, seed = "") {
     let sd = seedOr(seed, [win, lose, place, o?.salt ?? ""])
     let d = @(pool, slot) C.draw(pool, [sd, slot])
-    let dk = o?.dark ?? ""
+    let dk = K.template(o?.dark ?? "")   // horde split 2026-12-11: the kind's host name and feast lines
     let dark = (dk in T.DARK_HOST) ? T.DARK_HOST[dk] : "the dark ones"
     let faith = o?.faith ?? "the living"
     local main = ""

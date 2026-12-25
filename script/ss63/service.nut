@@ -20,7 +20,7 @@ const HEIR_BONUS = 10
 const LEADER_MIN = 20
 const STEP = 5
 const LEVELS = 6
-const UPKEEP = 1000
+const UPKEEP = 100      // was 1000; the user cut it to a tenth 2026-12-24
 
 // people key (cw_generals.schoolOf) -> career trait
 let SCHOOL_CAREER = { Polonus = "Military_Career_Polonus", Romanus = "Military_Career_Romanus",

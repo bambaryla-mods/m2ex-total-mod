@@ -297,6 +297,7 @@ local countdown = -1 // ticks until the next sweep; -1 = none due
 
 // the starting armies (and anything a save carries unnamed): one sweep per campaign once its map is up
 U.onMapReady("unit_names", function() {
+    try { require("ss63.unit_name_repair").run() } catch (err) { error($"ss63 unit_names: repair failed: {err}\n") }
     countdown = 0
 })
 

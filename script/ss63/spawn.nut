@@ -7,12 +7,14 @@
 //   spawnNear(f, x, y, unit, o)  a general whose first unit is `unit` (type name) on the nearest land tile that takes
 //                                him: findValidTileNear first, then rings around (x, y) out to o.radius (default 3);
 //                                o.tileOk(x, y), when given, must accept the tile (invasions.nut: never player land)
+//   (before turn 85 both put an ordinary unit in a monster's place: monster_gate.nut)
 //   fill(army, units, exp)       adds units (type names) while the stack has room; returns how many were made
 //
 // spawnArmy's subFaction is undocumented: "none" is -1 or 31, so both are tried. It throws on an occupied or bad tile.
 // NEVER spawn for the rebel faction: it has no family tree and the engine crashes (see evil_marches.placeAmbushes).
 
 let { abs, max } = require("math")
+let GATE = require("ss63.monster_gate")
 
 const MAX_STACK = 20
 
@@ -32,7 +34,7 @@ function spawnAt(f, x, y, o) {
 }
 
 function spawnNear(f, x, y, unit, o) {
-    let unitIndex = ::units.indexOf(unit)
+    let unitIndex = ::units.indexOf(GATE.swap(unit))
     if (unitIndex < 0) {
         error($"ss63 spawn: no unit type '{unit}'\n")
         return null
@@ -72,7 +74,7 @@ function fill(army, units, exp) {
     foreach (u in units) {
         if (army.unitCount >= MAX_STACK)
             break
-        if (army.createUnit(u, exp, 0, 0, -1) != null)
+        if (army.createUnit(GATE.swap(u), exp, 0, 0, -1) != null)
             made++
     }
     return made

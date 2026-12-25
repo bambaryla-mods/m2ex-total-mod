@@ -1,0 +1,8708 @@
+[
+{
+"r": "Inverness_Province",
+"s": "legion: Caledonia",
+"o": "forest",
+"x": 488,
+"y": 842,
+"n": 1487,
+"clim": [
+[
+"conif",
+1348
+],
+[
+"?",
+139
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Oslo_Province",
+"s": "legion: Scandinavia",
+"o": "forest",
+"x": 706,
+"y": 884,
+"n": 1287,
+"clim": [
+[
+"conif",
+542
+],
+[
+"decid",
+264
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Nykoeping_Province",
+"s": "legion: Scandinavia",
+"o": "forest",
+"x": 788,
+"y": 874,
+"n": 1647,
+"clim": [
+[
+"conif",
+939
+],
+[
+"decid",
+643
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Moscow_Province",
+"s": "legion: Moscovia",
+"o": "forest",
+"x": 1098,
+"y": 831,
+"n": 2787,
+"clim": [
+[
+"conif",
+2786
+],
+[
+"?",
+1
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Riga_Province",
+"s": "legion: Livonia",
+"o": "forest",
+"x": 917,
+"y": 838,
+"n": 1431,
+"clim": [
+[
+"conif",
+879
+],
+[
+"decid",
+543
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Arhus_Province",
+"s": "legion: Scandinavia",
+"o": "forest",
+"x": 692,
+"y": 819,
+"n": 1259,
+"clim": [
+[
+"decid",
+958
+],
+[
+"conif",
+211
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Edinburgh_Province",
+"s": "legion: Caledonia",
+"o": "forest",
+"x": 517,
+"y": 814,
+"n": 537,
+"clim": [
+[
+"conif",
+459
+],
+[
+"decid",
+72
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Smolensk_Province",
+"s": "legion: Moscovia",
+"o": "forest",
+"x": 1035,
+"y": 824,
+"n": 3411,
+"clim": [
+[
+"conif",
+3363
+],
+[
+"decid",
+48
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Dublin_Province",
+"s": "legion: Hibernia",
+"o": "forest",
+"x": 456,
+"y": 789,
+"n": 380,
+"clim": [
+[
+"decid",
+360
+],
+[
+"?",
+11
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Vilnius_Province",
+"s": "legion: Lituania",
+"o": "forest",
+"x": 921,
+"y": 806,
+"n": 2143,
+"clim": [
+[
+"decid",
+1436
+],
+[
+"conif",
+707
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Ryazan_Province",
+"s": "legion: Moscovia",
+"o": "forest",
+"x": 1128,
+"y": 790,
+"n": 2458,
+"clim": [
+[
+"decid",
+1166
+],
+[
+"conif",
+945
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Caernarvon_Province",
+"s": "legion: Britannia",
+"o": "forest",
+"x": 499,
+"y": 770,
+"n": 423,
+"clim": [
+[
+"conif",
+242
+],
+[
+"decid",
+158
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Stettin_Province",
+"s": "legion: Germania",
+"o": "forest",
+"x": 769,
+"y": 786,
+"n": 593,
+"clim": [
+[
+"decid",
+523
+],
+[
+"conif",
+61
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Antwerp_Province",
+"s": "legion: Belgica",
+"o": "forest",
+"x": 623,
+"y": 749,
+"n": 983,
+"clim": [
+[
+"decid",
+867
+],
+[
+"conif",
+106
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Magdeburg_Province",
+"s": "legion: Germania",
+"o": "forest",
+"x": 731,
+"y": 762,
+"n": 1326,
+"clim": [
+[
+"decid",
+1188
+],
+[
+"conif",
+138
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Halych_Province",
+"s": "legion: Ruthenia",
+"o": "forest",
+"x": 909,
+"y": 738,
+"n": 1502,
+"clim": [
+[
+"decid",
+1026
+],
+[
+"steppe",
+357
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Krakow_Province",
+"s": "legion: Polonia",
+"o": "forest",
+"x": 833,
+"y": 740,
+"n": 1323,
+"clim": [
+[
+"decid",
+1045
+],
+[
+"alpine",
+204
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "London_Province",
+"s": "legion: Britannia",
+"o": "forest",
+"x": 558,
+"y": 757,
+"n": 429,
+"clim": [
+[
+"decid",
+415
+],
+[
+"?",
+14
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Wroclaw_Province",
+"s": "legion: Polonia",
+"o": "forest",
+"x": 774,
+"y": 762,
+"n": 1193,
+"clim": [
+[
+"decid",
+1099
+],
+[
+"conif",
+93
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Bruges_Province",
+"s": "legion: Belgica",
+"o": "forest",
+"x": 591,
+"y": 741,
+"n": 540,
+"clim": [
+[
+"decid",
+507
+],
+[
+"conif",
+33
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Frankfurt_Province",
+"s": "legion: Germania",
+"o": "forest",
+"x": 684,
+"y": 738,
+"n": 647,
+"clim": [
+[
+"decid",
+587
+],
+[
+"conif",
+59
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Metz_Province",
+"s": "legion: Belgica",
+"o": "forest",
+"x": 646,
+"y": 720,
+"n": 633,
+"clim": [
+[
+"decid",
+480
+],
+[
+"conif",
+56
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Prague_Province",
+"s": "legion: Bohemia",
+"o": "forest",
+"x": 758,
+"y": 737,
+"n": 919,
+"clim": [
+[
+"decid",
+846
+],
+[
+"conif",
+73
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Rheims_Province",
+"s": "legion: Gallia",
+"o": "forest",
+"x": 623,
+"y": 722,
+"n": 826,
+"clim": [
+[
+"decid",
+724
+],
+[
+"conif",
+102
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Nuremburg_Province",
+"s": "legion: Germania",
+"o": "forest",
+"x": 712,
+"y": 733,
+"n": 536,
+"clim": [
+[
+"decid",
+488
+],
+[
+"conif",
+44
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Staufen_Province",
+"s": "legion: Germania",
+"o": "forest",
+"x": 664,
+"y": 709,
+"n": 363,
+"clim": [
+[
+"alpine",
+218
+],
+[
+"decid",
+137
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Baia_Province",
+"s": "legion: Dacia",
+"o": "forest",
+"x": 928,
+"y": 709,
+"n": 1269,
+"clim": [
+[
+"steppe",
+1013
+],
+[
+"alpine",
+253
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Esztergom_Province",
+"s": "legion: Pannonia",
+"o": "forest",
+"x": 814,
+"y": 705,
+"n": 459,
+"clim": [
+[
+"decid",
+454
+],
+[
+"conif",
+5
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Brasov_Province",
+"s": "legion: Dacia",
+"o": "forest",
+"x": 906,
+"y": 689,
+"n": 1586,
+"clim": [
+[
+"alpine",
+728
+],
+[
+"decid",
+589
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Caffa_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 1052,
+"y": 682,
+"n": 1687,
+"clim": [
+[
+"steppe",
+1124
+],
+[
+"medit",
+371
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Vienna_Province",
+"s": "legion: Noricum",
+"o": "forest",
+"x": 779,
+"y": 712,
+"n": 1055,
+"clim": [
+[
+"decid",
+829
+],
+[
+"alpine",
+181
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Dijon_Province",
+"s": "legion: Gallia",
+"o": "forest",
+"x": 633,
+"y": 690,
+"n": 660,
+"clim": [
+[
+"decid",
+496
+],
+[
+"alpine",
+140
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Innsbruck_Province",
+"s": "legion: Noricum",
+"o": "forest",
+"x": 713,
+"y": 695,
+"n": 607,
+"clim": [
+[
+"alpine",
+368
+],
+[
+"unused1",
+166
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Bordeaux_Province",
+"s": "legion: Aquitania",
+"o": "forest",
+"x": 549,
+"y": 661,
+"n": 907,
+"clim": [
+[
+"decid",
+863
+],
+[
+"steppe",
+28
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Targoviste_Province",
+"s": "legion: Dacia",
+"o": "forest",
+"x": 943,
+"y": 663,
+"n": 1567,
+"clim": [
+[
+"decid",
+901
+],
+[
+"steppe",
+377
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Milan_Province",
+"s": "legion: Cisalpina",
+"o": "forest",
+"x": 679,
+"y": 673,
+"n": 872,
+"clim": [
+[
+"alpine",
+389
+],
+[
+"medit",
+245
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Venice_Province",
+"s": "legion: Cisalpina",
+"o": "forest",
+"x": 722,
+"y": 675,
+"n": 903,
+"clim": [
+[
+"alpine",
+388
+],
+[
+"medit",
+290
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Toulouse_Province",
+"s": "legion: Aquitania",
+"o": "forest",
+"x": 591,
+"y": 645,
+"n": 1410,
+"clim": [
+[
+"decid",
+897
+],
+[
+"medit",
+269
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Leon_Province",
+"s": "legion: Hispania",
+"o": "forest",
+"x": 473,
+"y": 627,
+"n": 1363,
+"clim": [
+[
+"decid",
+684
+],
+[
+"medit",
+431
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Zagreb_Province",
+"s": "legion: Pannonia",
+"o": "forest",
+"x": 791,
+"y": 675,
+"n": 751,
+"clim": [
+[
+"decid",
+739
+],
+[
+"alpine",
+12
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Sofia_Province",
+"s": "legion: Moesia",
+"o": "forest",
+"x": 905,
+"y": 637,
+"n": 1333,
+"clim": [
+[
+"medit",
+714
+],
+[
+"decid",
+619
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Pamplona_Province",
+"s": "legion: Tarraconensis",
+"o": "forest",
+"x": 539,
+"y": 631,
+"n": 638,
+"clim": [
+[
+"medit",
+269
+],
+[
+"decid",
+159
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Marseille_Province",
+"s": "legion: Narbonensis",
+"o": "forest",
+"x": 646,
+"y": 649,
+"n": 709,
+"clim": [
+[
+"alpine",
+398
+],
+[
+"medit",
+254
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Baghdad_Province",
+"s": "legion: Mesopotamia",
+"o": "undead",
+"x": 1169,
+"y": 464,
+"n": 10707,
+"clim": [
+[
+"sand",
+3667
+],
+[
+"rock",
+3602
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Adana_Province",
+"s": "legion: Cilicia",
+"o": "forest",
+"x": 1068,
+"y": 559,
+"n": 881,
+"clim": [
+[
+"semiarid",
+699
+],
+[
+"medit",
+131
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Mosul_Province",
+"s": "legion: Mesopotamia",
+"o": "undead",
+"x": 1185,
+"y": 555,
+"n": 1792,
+"clim": [
+[
+"semiarid",
+1635
+],
+[
+"medit",
+83
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Edessa_Province",
+"s": "legion: Mesopotamia",
+"o": "undead",
+"x": 1137,
+"y": 543,
+"n": 1987,
+"clim": [
+[
+"semiarid",
+1556
+],
+[
+"rock",
+421
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Smyrna_Province",
+"s": "legion: Anatolia",
+"o": "forest",
+"x": 957,
+"y": 559,
+"n": 812,
+"clim": [
+[
+"medit",
+637
+],
+[
+"semiarid",
+87
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Antioch_Province",
+"s": "legion: Syria",
+"o": "undead",
+"x": 1082,
+"y": 538,
+"n": 535,
+"clim": [
+[
+"semiarid",
+526
+],
+[
+"rock",
+7
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Aleppo_Province",
+"s": "legion: Syria",
+"o": "undead",
+"x": 1098,
+"y": 546,
+"n": 597,
+"clim": [
+[
+"semiarid",
+597
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Medina_Province",
+"s": "legion: Arabia",
+"o": "undead",
+"x": 1136,
+"y": 378,
+"n": 2442,
+"clim": [
+[
+"sand",
+1347
+],
+[
+"rock",
+557
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Palermo_Province",
+"s": "legion: Sicilia",
+"o": "forest",
+"x": 751,
+"y": 559,
+"n": 311,
+"clim": [
+[
+"medit",
+247
+],
+[
+"semiarid",
+42
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Marrakesh_Province",
+"s": "legion: Mauretania",
+"o": "undead",
+"x": 447,
+"y": 482,
+"n": 1788,
+"clim": [
+[
+"medit",
+1307
+],
+[
+"semiarid",
+454
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Nicosia_Province",
+"s": "legion: Cyprus",
+"o": "forest",
+"x": 1032,
+"y": 521,
+"n": 203,
+"clim": [
+[
+"medit",
+186
+],
+[
+"?",
+17
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Damascus_Province",
+"s": "legion: Syria",
+"o": "undead",
+"x": 1108,
+"y": 505,
+"n": 2607,
+"clim": [
+[
+"rock",
+1956
+],
+[
+"semiarid",
+651
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Algiers_Province",
+"s": "legion: Africa",
+"o": "undead",
+"x": 609,
+"y": 508,
+"n": 3286,
+"clim": [
+[
+"semiarid",
+2703
+],
+[
+"medit",
+239
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Tunis_Province",
+"s": "legion: Africa",
+"o": "undead",
+"x": 692,
+"y": 538,
+"n": 911,
+"clim": [
+[
+"medit",
+870
+],
+[
+"?",
+21
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Acre_Province",
+"s": "legion: Palaestina",
+"o": "undead",
+"x": 1068,
+"y": 496,
+"n": 328,
+"clim": [
+[
+"semiarid",
+296
+],
+[
+"rock",
+25
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Jerusalem_Province",
+"s": "legion: Palaestina",
+"o": "undead",
+"x": 1075,
+"y": 476,
+"n": 891,
+"clim": [
+[
+"semiarid",
+459
+],
+[
+"rock",
+424
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Gaza_Province",
+"s": "legion: Palaestina",
+"o": "undead",
+"x": 1044,
+"y": 455,
+"n": 539,
+"clim": [
+[
+"semiarid",
+294
+],
+[
+"rock",
+245
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Tripoli_Province",
+"s": "legion: Cyrenaica",
+"o": "undead",
+"x": 759,
+"y": 465,
+"n": 1864,
+"clim": [
+[
+"semiarid",
+1500
+],
+[
+"medit",
+234
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Alexandria_Province",
+"s": "legion: Aegyptus",
+"o": "undead",
+"x": 992,
+"y": 459,
+"n": 486,
+"clim": [
+[
+"tropical",
+283
+],
+[
+"semiarid",
+105
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Damietta_Province",
+"s": "legion: Aegyptus",
+"o": "undead",
+"x": 1016,
+"y": 459,
+"n": 427,
+"clim": [
+[
+"tropical",
+181
+],
+[
+"rock",
+168
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Cairo_Province",
+"s": "legion: Aegyptus",
+"o": "undead",
+"x": 980,
+"y": 419,
+"n": 6560,
+"clim": [
+[
+"semiarid",
+2985
+],
+[
+"tropical",
+1832
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Qarisiya_Province",
+"s": "legion: Aegyptus",
+"o": "undead",
+"x": 1149,
+"y": 506,
+"n": 1047,
+"clim": [
+[
+"rock",
+758
+],
+[
+"semiarid",
+267
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Basra_Province",
+"s": "legion: Mesopotamia",
+"o": "undead",
+"x": 1225,
+"y": 432,
+"n": 2654,
+"clim": [
+[
+"sand",
+1269
+],
+[
+"rock",
+834
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Benghazi_Province",
+"s": "legion: Cyrenaica",
+"o": "undead",
+"x": 873,
+"y": 469,
+"n": 1962,
+"clim": [
+[
+"semiarid",
+1023
+],
+[
+"rock",
+321
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Lyon_Province",
+"s": "legion: Gallia",
+"o": "forest",
+"x": 626,
+"y": 668,
+"n": 1071,
+"clim": [
+[
+"decid",
+668
+],
+[
+"alpine",
+401
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Barcelona_Province",
+"s": "legion: Tarraconensis",
+"o": "forest",
+"x": 588,
+"y": 621,
+"n": 486,
+"clim": [
+[
+"medit",
+333
+],
+[
+"alpine",
+125
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Palma_Province",
+"s": "legion: Tarraconensis",
+"o": "forest",
+"x": 599,
+"y": 586,
+"n": 131,
+"clim": [
+[
+"medit",
+99
+],
+[
+"?",
+32
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Bari_Province",
+"s": "legion: Campania",
+"o": "forest",
+"x": 799,
+"y": 602,
+"n": 381,
+"clim": [
+[
+"semiarid",
+251
+],
+[
+"medit",
+110
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Skara_Province",
+"s": "legion: Scandinavia",
+"o": "forest",
+"x": 748,
+"y": 855,
+"n": 1112,
+"clim": [
+[
+"decid",
+608
+],
+[
+"conif",
+465
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Exeter_Province",
+"s": "legion: Britannia",
+"o": "forest",
+"x": 505,
+"y": 747,
+"n": 486,
+"clim": [
+[
+"decid",
+448
+],
+[
+"?",
+38
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Mecca_Province",
+"s": "legion: Arabia",
+"o": "undead",
+"x": 1155,
+"y": 350,
+"n": 2900,
+"clim": [
+[
+"sand",
+1685
+],
+[
+"tropical",
+397
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Beleb_el_Anab_Province",
+"s": "legion: Arabia",
+"o": "undead",
+"x": 651,
+"y": 523,
+"n": 2288,
+"clim": [
+[
+"semiarid",
+1495
+],
+[
+"medit",
+398
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Tortosa_Province",
+"s": "legion: Tarraconensis",
+"o": "undead",
+"x": 1076,
+"y": 518,
+"n": 130,
+"clim": [
+[
+"semiarid",
+116
+],
+[
+"rock",
+14
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Luxor_Province",
+"s": "legion: Aegyptus",
+"o": "undead",
+"x": 1040,
+"y": 382,
+"n": 1612,
+"clim": [
+[
+"semiarid",
+850
+],
+[
+"rock",
+313
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Clermont_Province",
+"s": "legion: Gallia",
+"o": "forest",
+"x": 589,
+"y": 675,
+"n": 899,
+"clim": [
+[
+"decid",
+874
+],
+[
+"steppe",
+25
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Melilla_Province",
+"s": "legion: Mauretania",
+"o": "undead",
+"x": 513,
+"y": 501,
+"n": 1801,
+"clim": [
+[
+"semiarid",
+1284
+],
+[
+"medit",
+500
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Salzburg_Province",
+"s": "legion: Noricum",
+"o": "forest",
+"x": 741,
+"y": 703,
+"n": 799,
+"clim": [
+[
+"alpine",
+386
+],
+[
+"decid",
+308
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Diyarbakir_Province",
+"s": "legion: Mesopotamia",
+"o": "undead",
+"x": 1138,
+"y": 572,
+"n": 858,
+"clim": [
+[
+"semiarid",
+858
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Plock_Province",
+"s": "legion: Polonia",
+"o": "forest",
+"x": 857,
+"y": 768,
+"n": 1007,
+"clim": [
+[
+"decid",
+946
+],
+[
+"conif",
+41
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Tmutarakan_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 1125,
+"y": 664,
+"n": 1876,
+"clim": [
+[
+"highland",
+1065
+],
+[
+"medit",
+357
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Uppsala_Province",
+"s": "legion: Scandinavia",
+"o": "forest",
+"x": 805,
+"y": 893,
+"n": 768,
+"clim": [
+[
+"decid",
+249
+],
+[
+"unused1",
+163
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Kassa_Province",
+"s": "legion: Pannonia",
+"o": "forest",
+"x": 870,
+"y": 713,
+"n": 929,
+"clim": [
+[
+"decid",
+498
+],
+[
+"alpine",
+262
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Winchester_Province",
+"s": "legion: Britannia",
+"o": "forest",
+"x": 537,
+"y": 752,
+"n": 411,
+"clim": [
+[
+"decid",
+387
+],
+[
+"?",
+24
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Al-Mu'miniya_Province",
+"s": "legion: Aegyptus",
+"o": "undead",
+"x": 1243,
+"y": 380,
+"n": 5106,
+"clim": [
+[
+"sand",
+3689
+],
+[
+"rock",
+1250
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Burgos_Province",
+"s": "legion: Hispania",
+"o": "forest",
+"x": 507,
+"y": 621,
+"n": 1126,
+"clim": [
+[
+"medit",
+808
+],
+[
+"decid",
+190
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Mensk_Province",
+"s": "legion: Lituania",
+"o": "forest",
+"x": 905,
+"y": 766,
+"n": 1081,
+"clim": [
+[
+"decid",
+1020
+],
+[
+"conif",
+61
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Cologne_Province",
+"s": "legion: Germania",
+"o": "forest",
+"x": 666,
+"y": 755,
+"n": 915,
+"clim": [
+[
+"decid",
+745
+],
+[
+"conif",
+108
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Al_Aqaba_Province",
+"s": "legion: Palaestina",
+"o": "undead",
+"x": 1065,
+"y": 430,
+"n": 2067,
+"clim": [
+[
+"rock",
+1330
+],
+[
+"semiarid",
+525
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Yaroslavl_Province",
+"s": "legion: Moscovia",
+"o": "forest",
+"x": 1147,
+"y": 838,
+"n": 3067,
+"clim": [
+[
+"conif",
+2938
+],
+[
+"decid",
+128
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Kerak_Province",
+"s": "legion: Palaestina",
+"o": "undead",
+"x": 1082,
+"y": 458,
+"n": 719,
+"clim": [
+[
+"rock",
+597
+],
+[
+"semiarid",
+121
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Galway_Province",
+"s": "legion: Hibernia",
+"o": "forest",
+"x": 426,
+"y": 786,
+"n": 454,
+"clim": [
+[
+"conif",
+290
+],
+[
+"decid",
+155
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Palanga_Province",
+"s": "legion: Lituania",
+"o": "forest",
+"x": 860,
+"y": 802,
+"n": 847,
+"clim": [
+[
+"decid",
+718
+],
+[
+"conif",
+86
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Roskilde_Province",
+"s": "legion: Scandinavia",
+"o": "forest",
+"x": 726,
+"y": 813,
+"n": 327,
+"clim": [
+[
+"decid",
+261
+],
+[
+"?",
+39
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Lund_Province",
+"s": "legion: Scandinavia",
+"o": "forest",
+"x": 754,
+"y": 830,
+"n": 1051,
+"clim": [
+[
+"decid",
+735
+],
+[
+"conif",
+275
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Mashhad_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1399,
+"y": 534,
+"n": 2145,
+"clim": [
+[
+"semiarid",
+1020
+],
+[
+"highland",
+883
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Kerman_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1392,
+"y": 460,
+"n": 2703,
+"clim": [
+[
+"rock",
+1508
+],
+[
+"semiarid",
+1192
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Ray_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1311,
+"y": 527,
+"n": 1668,
+"clim": [
+[
+"highland",
+787
+],
+[
+"semiarid",
+694
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Isfahan_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1301,
+"y": 486,
+"n": 2377,
+"clim": [
+[
+"semiarid",
+2028
+],
+[
+"rock",
+338
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Shiraz_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1325,
+"y": 436,
+"n": 4431,
+"clim": [
+[
+"semiarid",
+4296
+],
+[
+"?",
+75
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Sharjah_Province",
+"s": "legion: Arabia",
+"o": "undead",
+"x": 1364,
+"y": 359,
+"n": 2092,
+"clim": [
+[
+"semiarid",
+1310
+],
+[
+"rock",
+371
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Gorgan_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1347,
+"y": 567,
+"n": 1906,
+"clim": [
+[
+"rock",
+760
+],
+[
+"highland",
+411
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Tayma_Province",
+"s": "legion: Arabia",
+"o": "undead",
+"x": 1119,
+"y": 408,
+"n": 2717,
+"clim": [
+[
+"sand",
+2043
+],
+[
+"rock",
+335
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Jaiksk_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 1330,
+"y": 732,
+"n": 4695,
+"clim": [
+[
+"steppe",
+3374
+],
+[
+"highland",
+947
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Yazd_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1365,
+"y": 496,
+"n": 3554,
+"clim": [
+[
+"rock",
+1883
+],
+[
+"semiarid",
+1186
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Al-Mahdiya_Province",
+"s": "legion: Africa",
+"o": "undead",
+"x": 683,
+"y": 477,
+"n": 6650,
+"clim": [
+[
+"semiarid",
+5417
+],
+[
+"medit",
+574
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Zhytomyr_Province",
+"s": "legion: Ruthenia",
+"o": "forest",
+"x": 955,
+"y": 744,
+"n": 1555,
+"clim": [
+[
+"steppe",
+830
+],
+[
+"decid",
+704
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Polotsk_Province",
+"s": "legion: Lituania",
+"o": "forest",
+"x": 991,
+"y": 830,
+"n": 1843,
+"clim": [
+[
+"conif",
+1801
+],
+[
+"decid",
+29
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Damghan_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1354,
+"y": 532,
+"n": 925,
+"clim": [
+[
+"semiarid",
+616
+],
+[
+"sand",
+191
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Fes_Province",
+"s": "legion: Mauretania",
+"o": "undead",
+"x": 480,
+"y": 513,
+"n": 983,
+"clim": [
+[
+"medit",
+879
+],
+[
+"semiarid",
+98
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Kermanshah_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1240,
+"y": 509,
+"n": 2574,
+"clim": [
+[
+"semiarid",
+2521
+],
+[
+"medit",
+29
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Tabriz_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1236,
+"y": 561,
+"n": 1913,
+"clim": [
+[
+"highland",
+899
+],
+[
+"semiarid",
+850
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Aberdeen_Province",
+"s": "legion: Caledonia",
+"o": "forest",
+"x": 516,
+"y": 835,
+"n": 372,
+"clim": [
+[
+"conif",
+353
+],
+[
+"?",
+19
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Oran_Province",
+"s": "legion: Africa",
+"o": "undead",
+"x": 563,
+"y": 508,
+"n": 2802,
+"clim": [
+[
+"semiarid",
+2463
+],
+[
+"medit",
+321
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Hrodna_Province",
+"s": "legion: Lituania",
+"o": "forest",
+"x": 890,
+"y": 784,
+"n": 656,
+"clim": [
+[
+"decid",
+625
+],
+[
+"conif",
+31
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Varad_Province",
+"s": "legion: Pannonia",
+"o": "forest",
+"x": 864,
+"y": 686,
+"n": 1442,
+"clim": [
+[
+"decid",
+1231
+],
+[
+"alpine",
+141
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Alamut_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1271,
+"y": 529,
+"n": 1473,
+"clim": [
+[
+"semiarid",
+970
+],
+[
+"highland",
+469
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Murom_Province",
+"s": "legion: Moscovia",
+"o": "forest",
+"x": 1207,
+"y": 814,
+"n": 4167,
+"clim": [
+[
+"conif",
+2776
+],
+[
+"decid",
+1324
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Ahvaz_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1260,
+"y": 468,
+"n": 1332,
+"clim": [
+[
+"semiarid",
+1270
+],
+[
+"tropical",
+31
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Serdobinskaya_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 1204,
+"y": 746,
+"n": 2920,
+"clim": [
+[
+"steppe",
+2748
+],
+[
+"decid",
+143
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Gniezno_Province",
+"s": "legion: Polonia",
+"o": "forest",
+"x": 798,
+"y": 774,
+"n": 467,
+"clim": [
+[
+"decid",
+409
+],
+[
+"conif",
+42
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Bratislava_Province",
+"s": "legion: Pannonia",
+"o": "forest",
+"x": 790,
+"y": 737,
+"n": 681,
+"clim": [
+[
+"decid",
+638
+],
+[
+"conif",
+43
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Lviv_Province",
+"s": "legion: Polonia",
+"o": "forest",
+"x": 870,
+"y": 740,
+"n": 984,
+"clim": [
+[
+"decid",
+811
+],
+[
+"alpine",
+77
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Vilnius2_Province",
+"s": "legion: Lituania",
+"o": "forest",
+"x": 869,
+"y": 790,
+"n": 443,
+"clim": [
+[
+"decid",
+418
+],
+[
+"conif",
+25
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Munich_Province",
+"s": "legion: Germania",
+"o": "forest",
+"x": 714,
+"y": 713,
+"n": 341,
+"clim": [
+[
+"decid",
+325
+],
+[
+"conif",
+16
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Hannover_Province",
+"s": "legion: Germania",
+"o": "forest",
+"x": 703,
+"y": 750,
+"n": 303,
+"clim": [
+[
+"decid",
+250
+],
+[
+"conif",
+27
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Orleans_Province",
+"s": "legion: Gallia",
+"o": "forest",
+"x": 590,
+"y": 702,
+"n": 464,
+"clim": [
+[
+"decid",
+418
+],
+[
+"steppe",
+26
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Madrid_Province",
+"s": "legion: Hispania",
+"o": "forest",
+"x": 519,
+"y": 601,
+"n": 545,
+"clim": [
+[
+"medit",
+393
+],
+[
+"semiarid",
+152
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Aquileia_Province",
+"s": "legion: Cisalpina",
+"o": "forest",
+"x": 758,
+"y": 677,
+"n": 534,
+"clim": [
+[
+"decid",
+202
+],
+[
+"alpine",
+159
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Ardabil_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1237,
+"y": 588,
+"n": 557,
+"clim": [
+[
+"highland",
+350
+],
+[
+"tropical",
+205
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Argyll_Province",
+"s": "legion: Caledonia",
+"o": "forest",
+"x": 499,
+"y": 809,
+"n": 539,
+"clim": [
+[
+"conif",
+366
+],
+[
+"decid",
+146
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Augsburg_Province",
+"s": "legion: Germania",
+"o": "forest",
+"x": 689,
+"y": 708,
+"n": 300,
+"clim": [
+[
+"alpine",
+202
+],
+[
+"decid",
+90
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Carlisle_Province",
+"s": "legion: Britannia",
+"o": "forest",
+"x": 520,
+"y": 788,
+"n": 305,
+"clim": [
+[
+"decid",
+193
+],
+[
+"conif",
+102
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Chester_Province",
+"s": "legion: Britannia",
+"o": "forest",
+"x": 518,
+"y": 768,
+"n": 488,
+"clim": [
+[
+"decid",
+378
+],
+[
+"conif",
+100
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Foggia_Province",
+"s": "legion: Campania",
+"o": "forest",
+"x": 778,
+"y": 616,
+"n": 175,
+"clim": [
+[
+"medit",
+94
+],
+[
+"semiarid",
+74
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Kholmogory_Province",
+"s": "legion: Moscovia",
+"o": "forest",
+"x": 1127,
+"y": 891,
+"n": 2077,
+"clim": [
+[
+"conif",
+1988
+],
+[
+"permafrost",
+59
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Korela_Province",
+"s": "legion: Fennia",
+"o": "forest",
+"x": 1068,
+"y": 888,
+"n": 3209,
+"clim": [
+[
+"conif",
+3129
+],
+[
+"permafrost",
+68
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Linz_Province",
+"s": "legion: Noricum",
+"o": "forest",
+"x": 768,
+"y": 695,
+"n": 506,
+"clim": [
+[
+"alpine",
+424
+],
+[
+"decid",
+82
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Lodz_Province",
+"s": "legion: Polonia",
+"o": "forest",
+"x": 817,
+"y": 759,
+"n": 627,
+"clim": [
+[
+"decid",
+573
+],
+[
+"conif",
+31
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Mainz_Province",
+"s": "legion: Germania",
+"o": "forest",
+"x": 662,
+"y": 730,
+"n": 487,
+"clim": [
+[
+"decid",
+420
+],
+[
+"conif",
+50
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Mayo_Province",
+"s": "legion: Hibernia",
+"o": "forest",
+"x": 421,
+"y": 766,
+"n": 612,
+"clim": [
+[
+"decid",
+564
+],
+[
+"?",
+22
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Munkacs_Province",
+"s": "legion: Pannonia",
+"o": "forest",
+"x": 826,
+"y": 717,
+"n": 801,
+"clim": [
+[
+"decid",
+548
+],
+[
+"alpine",
+196
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Perm_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 1365,
+"y": 882,
+"n": 6513,
+"clim": [
+[
+"conif",
+5022
+],
+[
+"unused1",
+1304
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Rodosto_Province",
+"s": "legion: Thracia",
+"o": "forest",
+"x": 947,
+"y": 641,
+"n": 447,
+"clim": [
+[
+"medit",
+387
+],
+[
+"decid",
+47
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Sassari_Province",
+"s": "legion: Sardinia",
+"o": "forest",
+"x": 685,
+"y": 598,
+"n": 316,
+"clim": [
+[
+"medit",
+240
+],
+[
+"semiarid",
+62
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Sopron_Province",
+"s": "legion: Pannonia",
+"o": "forest",
+"x": 810,
+"y": 689,
+"n": 727,
+"clim": [
+[
+"decid",
+713
+],
+[
+"?",
+9
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Szeged_Province",
+"s": "legion: Pannonia",
+"o": "forest",
+"x": 838,
+"y": 677,
+"n": 899,
+"clim": [
+[
+"decid",
+735
+],
+[
+"steppe",
+164
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Ufa_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 1393,
+"y": 803,
+"n": 2130,
+"clim": [
+[
+"conif",
+954
+],
+[
+"unused1",
+613
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Ustyug_Province",
+"s": "legion: Moscovia",
+"o": "forest",
+"x": 1193,
+"y": 882,
+"n": 5250,
+"clim": [
+[
+"conif",
+5177
+],
+[
+"permafrost",
+69
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Vidin_Province",
+"s": "legion: Moesia",
+"o": "forest",
+"x": 895,
+"y": 659,
+"n": 702,
+"clim": [
+[
+"decid",
+500
+],
+[
+"alpine",
+132
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Wicklow_Province",
+"s": "legion: Hibernia",
+"o": "forest",
+"x": 454,
+"y": 772,
+"n": 412,
+"clim": [
+[
+"decid",
+388
+],
+[
+"?",
+24
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Zara_Province",
+"s": "legion: Dalmatia",
+"o": "forest",
+"x": 783,
+"y": 655,
+"n": 598,
+"clim": [
+[
+"decid",
+310
+],
+[
+"medit",
+267
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Aland_Province",
+"s": "legion: Fennia",
+"o": "forest",
+"x": 838,
+"y": 893,
+"n": 1050,
+"clim": [
+[
+"alpine",
+246
+],
+[
+"conif",
+225
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Sligo_Province",
+"s": "legion: Hibernia",
+"o": "forest",
+"x": 440,
+"y": 795,
+"n": 411,
+"clim": [
+[
+"conif",
+304
+],
+[
+"decid",
+100
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Carrickfergus_Province",
+"s": "legion: Hibernia",
+"o": "forest",
+"x": 463,
+"y": 804,
+"n": 369,
+"clim": [
+[
+"decid",
+216
+],
+[
+"conif",
+127
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Norwich_Province",
+"s": "legion: Britannia",
+"o": "forest",
+"x": 569,
+"y": 769,
+"n": 344,
+"clim": [
+[
+"decid",
+328
+],
+[
+"?",
+16
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Heraclea_Province",
+"s": "legion: Pontus",
+"o": "forest",
+"x": 1011,
+"y": 605,
+"n": 823,
+"clim": [
+[
+"medit",
+682
+],
+[
+"highland",
+87
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Samsun_Province",
+"s": "legion: Pontus",
+"o": "forest",
+"x": 1101,
+"y": 602,
+"n": 502,
+"clim": [
+[
+"medit",
+352
+],
+[
+"semiarid",
+145
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Troyes_Province",
+"s": "legion: Gallia",
+"o": "forest",
+"x": 614,
+"y": 699,
+"n": 645,
+"clim": [
+[
+"decid",
+604
+],
+[
+"conif",
+41
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Poitiers_Province",
+"s": "legion: Aquitania",
+"o": "forest",
+"x": 564,
+"y": 676,
+"n": 903,
+"clim": [
+[
+"decid",
+870
+],
+[
+"steppe",
+33
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Lubeck_Province",
+"s": "legion: Germania",
+"o": "forest",
+"x": 707,
+"y": 787,
+"n": 536,
+"clim": [
+[
+"decid",
+461
+],
+[
+"conif",
+67
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Konstanz_Province",
+"s": "legion: Germania",
+"o": "forest",
+"x": 687,
+"y": 719,
+"n": 352,
+"clim": [
+[
+"decid",
+214
+],
+[
+"alpine",
+109
+]
+],
+"fam": "Clanrats"
+},
+{
+"r": "Regensburg_Province",
+"s": "legion: Germania",
+"o": "forest",
+"x": 735,
+"y": 727,
+"n": 541,
+"clim": [
+[
+"decid",
+507
+],
+[
+"conif",
+34
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Vitebsk_Province",
+"s": "legion: Lituania",
+"o": "forest",
+"x": 959,
+"y": 784,
+"n": 2459,
+"clim": [
+[
+"decid",
+1844
+],
+[
+"conif",
+615
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Sirte_Province",
+"s": "legion: Cyrenaica",
+"o": "undead",
+"x": 825,
+"y": 435,
+"n": 4180,
+"clim": [
+[
+"semiarid",
+3383
+],
+[
+"sand",
+384
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Tobruk_Province",
+"s": "legion: Cyrenaica",
+"o": "undead",
+"x": 917,
+"y": 444,
+"n": 2815,
+"clim": [
+[
+"semiarid",
+2040
+],
+[
+"sand",
+488
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Yelets_Province",
+"s": "legion: Moscovia",
+"o": "forest",
+"x": 1138,
+"y": 758,
+"n": 2820,
+"clim": [
+[
+"steppe",
+2475
+],
+[
+"decid",
+342
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Hormuz_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1399,
+"y": 415,
+"n": 3462,
+"clim": [
+[
+"semiarid",
+2596
+],
+[
+"rock",
+476
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Hamar_Province",
+"s": "legion: Scandinavia",
+"o": "forest",
+"x": 731,
+"y": 892,
+"n": 1200,
+"clim": [
+[
+"conif",
+789
+],
+[
+"unused1",
+168
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Merv_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1432,
+"y": 569,
+"n": 1115,
+"clim": [
+[
+"sand",
+810
+],
+[
+"rock",
+235
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Herat_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1432,
+"y": 505,
+"n": 1107,
+"clim": [
+[
+"highland",
+772
+],
+[
+"rock",
+124
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Kabul_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1504,
+"y": 521,
+"n": 561,
+"clim": [
+[
+"alpine",
+283
+],
+[
+"highland",
+184
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Ghazni_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1494,
+"y": 498,
+"n": 865,
+"clim": [
+[
+"alpine",
+522
+],
+[
+"highland",
+328
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Kandahar_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1468,
+"y": 484,
+"n": 1821,
+"clim": [
+[
+"highland",
+957
+],
+[
+"sand",
+447
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Zaranj_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1435,
+"y": 465,
+"n": 1012,
+"clim": [
+[
+"sand",
+696
+],
+[
+"rock",
+207
+]
+],
+"fam": "Tomb kings"
+},
+{
+"r": "Peshawar_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1528,
+"y": 521,
+"n": 1671,
+"clim": [
+[
+"unused1",
+432
+],
+[
+"semiarid",
+391
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Srinagar_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1565,
+"y": 510,
+"n": 1403,
+"clim": [
+[
+"unused1",
+751
+],
+[
+"alpine",
+274
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Lahore_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1559,
+"y": 479,
+"n": 1857,
+"clim": [
+[
+"semiarid",
+1267
+],
+[
+"unused1",
+270
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Multan_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1523,
+"y": 465,
+"n": 1501,
+"clim": [
+[
+"semiarid",
+1200
+],
+[
+"highland",
+244
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Delhi_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1586,
+"y": 433,
+"n": 1328,
+"clim": [
+[
+"tropical",
+1033
+],
+[
+"steppe",
+76
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Mansura_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1497,
+"y": 392,
+"n": 809,
+"clim": [
+[
+"semiarid",
+575
+],
+[
+"sand",
+216
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Debal_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1483,
+"y": 382,
+"n": 682,
+"clim": [
+[
+"semiarid",
+449
+],
+[
+"rock",
+224
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Kalat_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1467,
+"y": 427,
+"n": 1789,
+"clim": [
+[
+"rock",
+825
+],
+[
+"highland",
+425
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Ajmer_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1558,
+"y": 407,
+"n": 1206,
+"clim": [
+[
+"sand",
+706
+],
+[
+"tropical",
+206
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Kannauj_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1609,
+"y": 415,
+"n": 926,
+"clim": [
+[
+"tropical",
+749
+],
+[
+"rock",
+122
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Bamyan_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1485,
+"y": 529,
+"n": 679,
+"clim": [
+[
+"alpine",
+461
+],
+[
+"highland",
+144
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Maymana_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 1447,
+"y": 539,
+"n": 1422,
+"clim": [
+[
+"highland",
+890
+],
+[
+"alpine",
+280
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Faizabad_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 1515,
+"y": 564,
+"n": 1830,
+"clim": [
+[
+"unused1",
+653
+],
+[
+"alpine",
+451
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Firozkoh_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1451,
+"y": 516,
+"n": 391,
+"clim": [
+[
+"alpine",
+309
+],
+[
+"highland",
+82
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Shal_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1475,
+"y": 453,
+"n": 1258,
+"clim": [
+[
+"highland",
+502
+],
+[
+"sand",
+388
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Kech_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1447,
+"y": 400,
+"n": 1483,
+"clim": [
+[
+"rock",
+1303
+],
+[
+"semiarid",
+102
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Uch_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1520,
+"y": 437,
+"n": 1246,
+"clim": [
+[
+"sand",
+611
+],
+[
+"semiarid",
+425
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Gilgit_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1556,
+"y": 540,
+"n": 959,
+"clim": [
+[
+"unused1",
+728
+],
+[
+"alpine",
+200
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Thanesar_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1581,
+"y": 458,
+"n": 1445,
+"clim": [
+[
+"semiarid",
+510
+],
+[
+"unused1",
+284
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Gwalior_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1597,
+"y": 383,
+"n": 1572,
+"clim": [
+[
+"tropical",
+1214
+],
+[
+"semiarid",
+179
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Ujjain_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1587,
+"y": 347,
+"n": 2769,
+"clim": [
+[
+"steppe",
+1468
+],
+[
+"semiarid",
+480
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Anhilwara_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1530,
+"y": 351,
+"n": 1774,
+"clim": [
+[
+"sand",
+1732
+],
+[
+"steppe",
+24
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Jaisalmer_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1521,
+"y": 408,
+"n": 1563,
+"clim": [
+[
+"sand",
+1391
+],
+[
+"semiarid",
+172
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Chittor_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1554,
+"y": 379,
+"n": 1016,
+"clim": [
+[
+"sand",
+440
+],
+[
+"steppe",
+312
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Bhuj_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1507,
+"y": 357,
+"n": 572,
+"clim": [
+[
+"sand",
+450
+],
+[
+"semiarid",
+109
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Culiacan_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 358,
+"y": 355,
+"n": 653,
+"clim": [
+[
+"alpine",
+280
+],
+[
+"highland",
+213
+]
+],
+"fam": "Undead elves"
+},
+{
+"r": "Ures_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 323,
+"y": 336,
+"n": 712,
+"clim": [
+[
+"highland",
+278
+],
+[
+"sand",
+252
+]
+],
+"fam": "Undead elves"
+},
+{
+"r": "Paquime_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 315,
+"y": 361,
+"n": 875,
+"clim": [
+[
+"highland",
+329
+],
+[
+"steppe",
+263
+]
+],
+"fam": "Undead elves"
+},
+{
+"r": "Loreto_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 342,
+"y": 320,
+"n": 601,
+"clim": [
+[
+"sand",
+296
+],
+[
+"semiarid",
+197
+]
+],
+"fam": "Undead elves"
+},
+{
+"r": "Pueblo_Bonito_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 285,
+"y": 363,
+"n": 1064,
+"clim": [
+[
+"highland",
+690
+],
+[
+"alpine",
+350
+]
+],
+"fam": "Undead elves"
+},
+{
+"r": "Snaketown_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 294,
+"y": 334,
+"n": 882,
+"clim": [
+[
+"sand",
+461
+],
+[
+"highland",
+301
+]
+],
+"fam": "Undead elves"
+},
+{
+"r": "Caddo_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 317,
+"y": 481,
+"n": 975,
+"clim": [
+[
+"decid",
+466
+],
+[
+"steppe",
+256
+]
+],
+"fam": "Argonians"
+},
+{
+"r": "Karankawa_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 358,
+"y": 439,
+"n": 567,
+"clim": [
+[
+"medit",
+248
+],
+[
+"decid",
+228
+]
+],
+"fam": "Argonians"
+},
+{
+"r": "Etzanoa_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 295,
+"y": 447,
+"n": 827,
+"clim": [
+[
+"steppe",
+435
+],
+[
+"decid",
+392
+]
+],
+"fam": "Argonians"
+},
+{
+"r": "Pawnee_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 266,
+"y": 433,
+"n": 946,
+"clim": [
+[
+"steppe",
+552
+],
+[
+"decid",
+236
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Etowah_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 298,
+"y": 668,
+"n": 1070,
+"clim": [
+[
+"decid",
+827
+],
+[
+"steppe",
+132
+]
+],
+"fam": "Argonians"
+},
+{
+"r": "Ocale_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 350,
+"y": 718,
+"n": 959,
+"clim": [
+[
+"decid",
+342
+],
+[
+"medit",
+333
+]
+],
+"fam": "Argonians"
+},
+{
+"r": "Mound_Key_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 374,
+"y": 737,
+"n": 556,
+"clim": [
+[
+"tropical",
+433
+],
+[
+"medit",
+106
+]
+],
+"fam": "Argonians"
+},
+{
+"r": "Leifsbudir_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 164,
+"y": 851,
+"n": 733,
+"clim": [
+[
+"conif",
+610
+],
+[
+"decid",
+88
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Nain_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 156,
+"y": 816,
+"n": 1079,
+"clim": [
+[
+"permafrost",
+420
+],
+[
+"alpine",
+347
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "SunWatch_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 258,
+"y": 660,
+"n": 762,
+"clim": [
+[
+"decid",
+544
+],
+[
+"steppe",
+126
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Aztalan_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 212,
+"y": 561,
+"n": 1318,
+"clim": [
+[
+"decid",
+1174
+],
+[
+"conif",
+89
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Michilimackinac_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 191,
+"y": 637,
+"n": 932,
+"clim": [
+[
+"decid",
+580
+],
+[
+"steppe",
+317
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Moose_Factory_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 179,
+"y": 673,
+"n": 1057,
+"clim": [
+[
+"conif",
+761
+],
+[
+"decid",
+240
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Kitchi_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 101,
+"y": 466,
+"n": 4582,
+"clim": [
+[
+"permafrost",
+3166
+],
+[
+"conif",
+1237
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Red_River_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 198,
+"y": 446,
+"n": 1007,
+"clim": [
+[
+"conif",
+528
+],
+[
+"decid",
+303
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Wanuskewin_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 163,
+"y": 387,
+"n": 1261,
+"clim": [
+[
+"conif",
+1100
+],
+[
+"decid",
+65
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Napi_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 185,
+"y": 354,
+"n": 984,
+"clim": [
+[
+"conif",
+359
+],
+[
+"alpine",
+236
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Syuxtun_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 273,
+"y": 291,
+"n": 509,
+"clim": [
+[
+"medit",
+396
+],
+[
+"highland",
+61
+]
+],
+"fam": "Undead elves"
+},
+{
+"r": "Ozette_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 170,
+"y": 290,
+"n": 544,
+"clim": [
+[
+"conif",
+350
+],
+[
+"alpine",
+145
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Sitka_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 102,
+"y": 275,
+"n": 749,
+"clim": [
+[
+"conif",
+464
+],
+[
+"alpine",
+171
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Kodiak_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 93,
+"y": 195,
+"n": 1174,
+"clim": [
+[
+"conif",
+818
+],
+[
+"alpine",
+186
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Somnath_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1518,
+"y": 322,
+"n": 195,
+"clim": [
+[
+"sand",
+135
+],
+[
+"semiarid",
+56
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Surat_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1542,
+"y": 325,
+"n": 267,
+"clim": [
+[
+"sand",
+219
+],
+[
+"semiarid",
+39
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Sopara_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1549,
+"y": 298,
+"n": 1155,
+"clim": [
+[
+"semiarid",
+674
+],
+[
+"tropical",
+328
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Devagiri_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1567,
+"y": 301,
+"n": 636,
+"clim": [
+[
+"semiarid",
+634
+],
+[
+"sand",
+1
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Chanda_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1618,
+"y": 305,
+"n": 3427,
+"clim": [
+[
+"semiarid",
+1887
+],
+[
+"tropical",
+1242
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Kalyani_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1574,
+"y": 270,
+"n": 1122,
+"clim": [
+[
+"semiarid",
+1005
+],
+[
+"tropical",
+117
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Warangal_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1606,
+"y": 272,
+"n": 980,
+"clim": [
+[
+"tropical",
+525
+],
+[
+"semiarid",
+455
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Vengi_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1614,
+"y": 252,
+"n": 979,
+"clim": [
+[
+"tropical",
+804
+],
+[
+"semiarid",
+175
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Goa_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1553,
+"y": 244,
+"n": 824,
+"clim": [
+[
+"semiarid",
+462
+],
+[
+"tropical",
+354
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "Calicut_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1575,
+"y": 176,
+"n": 584,
+"clim": [
+[
+"semiarid",
+302
+],
+[
+"tropical",
+264
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "Kollam_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1582,
+"y": 142,
+"n": 327,
+"clim": [
+[
+"tropical",
+265
+],
+[
+"semiarid",
+50
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "Rostock_Province",
+"s": "legion: Germania",
+"o": "forest",
+"x": 737,
+"y": 789,
+"n": 593,
+"clim": [
+[
+"decid",
+536
+],
+[
+"conif",
+49
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Iasi_Province",
+"s": "legion: Dacia",
+"o": "forest",
+"x": 962,
+"y": 692,
+"n": 1266,
+"clim": [
+[
+"steppe",
+1203
+],
+[
+"decid",
+56
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Philadelphia_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 288,
+"y": 783,
+"n": 533,
+"clim": [
+[
+"decid",
+408
+],
+[
+"steppe",
+114
+]
+],
+"fam": "Argonians"
+},
+{
+"r": "Washington_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 295,
+"y": 760,
+"n": 589,
+"clim": [
+[
+"decid",
+499
+],
+[
+"conif",
+46
+]
+],
+"fam": "Argonians"
+},
+{
+"r": "New_Orleans_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 310,
+"y": 560,
+"n": 515,
+"clim": [
+[
+"medit",
+467
+],
+[
+"decid",
+42
+]
+],
+"fam": "Argonians"
+},
+{
+"r": "Chicago_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 228,
+"y": 594,
+"n": 1216,
+"clim": [
+[
+"decid",
+978
+],
+[
+"conif",
+162
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Detroit_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 234,
+"y": 681,
+"n": 691,
+"clim": [
+[
+"decid",
+502
+],
+[
+"steppe",
+166
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Minneapolis_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 210,
+"y": 488,
+"n": 919,
+"clim": [
+[
+"decid",
+805
+],
+[
+"conif",
+89
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Houston_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 338,
+"y": 461,
+"n": 570,
+"clim": [
+[
+"decid",
+178
+],
+[
+"medit",
+171
+]
+],
+"fam": "Argonians"
+},
+{
+"r": "Dallas_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 331,
+"y": 442,
+"n": 696,
+"clim": [
+[
+"steppe",
+352
+],
+[
+"decid",
+335
+]
+],
+"fam": "Argonians"
+},
+{
+"r": "Toronto_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 255,
+"y": 729,
+"n": 766,
+"clim": [
+[
+"decid",
+634
+],
+[
+"steppe",
+71
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Pittsburgh_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 285,
+"y": 723,
+"n": 1373,
+"clim": [
+[
+"decid",
+974
+],
+[
+"steppe",
+248
+]
+],
+"fam": "Argonians"
+},
+{
+"r": "Charlotte_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 320,
+"y": 727,
+"n": 1091,
+"clim": [
+[
+"decid",
+781
+],
+[
+"conif",
+200
+]
+],
+"fam": "Argonians"
+},
+{
+"r": "Charleston_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 338,
+"y": 748,
+"n": 501,
+"clim": [
+[
+"decid",
+328
+],
+[
+"steppe",
+85
+]
+],
+"fam": "Argonians"
+},
+{
+"r": "Miami_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 388,
+"y": 754,
+"n": 443,
+"clim": [
+[
+"tropical",
+415
+],
+[
+"?",
+28
+]
+],
+"fam": "Argonians"
+},
+{
+"r": "Nashville_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 268,
+"y": 613,
+"n": 855,
+"clim": [
+[
+"decid",
+592
+],
+[
+"steppe",
+145
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Memphis_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 269,
+"y": 564,
+"n": 1158,
+"clim": [
+[
+"decid",
+742
+],
+[
+"steppe",
+344
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Louisville_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 261,
+"y": 640,
+"n": 790,
+"clim": [
+[
+"decid",
+704
+],
+[
+"conif",
+53
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Cleveland_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 256,
+"y": 701,
+"n": 820,
+"clim": [
+[
+"decid",
+595
+],
+[
+"conif",
+121
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Indianapolis_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 242,
+"y": 615,
+"n": 947,
+"clim": [
+[
+"decid",
+691
+],
+[
+"steppe",
+205
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Milwaukee_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 192,
+"y": 590,
+"n": 1216,
+"clim": [
+[
+"decid",
+1024
+],
+[
+"conif",
+95
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Kansas_City_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 263,
+"y": 475,
+"n": 754,
+"clim": [
+[
+"decid",
+387
+],
+[
+"conif",
+311
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "San_Diego_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 294,
+"y": 307,
+"n": 620,
+"clim": [
+[
+"sand",
+483
+],
+[
+"medit",
+76
+]
+],
+"fam": "Undead elves"
+},
+{
+"r": "Ottawa_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 244,
+"y": 755,
+"n": 883,
+"clim": [
+[
+"decid",
+407
+],
+[
+"steppe",
+348
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Vancouver_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 154,
+"y": 304,
+"n": 970,
+"clim": [
+[
+"conif",
+583
+],
+[
+"alpine",
+221
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Raleigh_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 320,
+"y": 758,
+"n": 768,
+"clim": [
+[
+"decid",
+396
+],
+[
+"conif",
+365
+]
+],
+"fam": "Argonians"
+},
+{
+"r": "Jackson_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 290,
+"y": 561,
+"n": 932,
+"clim": [
+[
+"decid",
+645
+],
+[
+"medit",
+201
+]
+],
+"fam": "Argonians"
+},
+{
+"r": "Little_Rock_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 284,
+"y": 516,
+"n": 1243,
+"clim": [
+[
+"decid",
+1033
+],
+[
+"conif",
+142
+]
+],
+"fam": "Argonians"
+},
+{
+"r": "Columbus_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 266,
+"y": 683,
+"n": 852,
+"clim": [
+[
+"decid",
+662
+],
+[
+"steppe",
+186
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Des_Moines_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 237,
+"y": 490,
+"n": 1069,
+"clim": [
+[
+"decid",
+818
+],
+[
+"conif",
+163
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Omaha_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 257,
+"y": 454,
+"n": 855,
+"clim": [
+[
+"decid",
+695
+],
+[
+"conif",
+139
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Las_Vegas_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 267,
+"y": 320,
+"n": 897,
+"clim": [
+[
+"highland",
+412
+],
+[
+"sand",
+389
+]
+],
+"fam": "Undead elves"
+},
+{
+"r": "Calgary_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 162,
+"y": 349,
+"n": 784,
+"clim": [
+[
+"conif",
+439
+],
+[
+"highland",
+167
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Edmonton_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 144,
+"y": 356,
+"n": 912,
+"clim": [
+[
+"conif",
+501
+],
+[
+"alpine",
+407
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Chihuahua_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 341,
+"y": 370,
+"n": 871,
+"clim": [
+[
+"steppe",
+272
+],
+[
+"sand",
+246
+]
+],
+"fam": "Undead elves"
+},
+{
+"r": "Bangor_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 222,
+"y": 820,
+"n": 762,
+"clim": [
+[
+"decid",
+615
+],
+[
+"steppe",
+69
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Macon_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 315,
+"y": 692,
+"n": 1420,
+"clim": [
+[
+"decid",
+1084
+],
+[
+"medit",
+187
+]
+],
+"fam": "Argonians"
+},
+{
+"r": "Montgomery_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 301,
+"y": 643,
+"n": 973,
+"clim": [
+[
+"decid",
+447
+],
+[
+"medit",
+308
+]
+],
+"fam": "Argonians"
+},
+{
+"r": "Duluth_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 187,
+"y": 509,
+"n": 1255,
+"clim": [
+[
+"decid",
+861
+],
+[
+"steppe",
+258
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Springfield_MO_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 265,
+"y": 501,
+"n": 824,
+"clim": [
+[
+"decid",
+546
+],
+[
+"steppe",
+213
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Fargo_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 225,
+"y": 451,
+"n": 1148,
+"clim": [
+[
+"decid",
+651
+],
+[
+"steppe",
+405
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Sudbury_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 200,
+"y": 700,
+"n": 1488,
+"clim": [
+[
+"decid",
+901
+],
+[
+"conif",
+525
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Thunder_Bay_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 181,
+"y": 559,
+"n": 1322,
+"clim": [
+[
+"decid",
+744
+],
+[
+"conif",
+294
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Regina_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 200,
+"y": 396,
+"n": 1030,
+"clim": [
+[
+"conif",
+625
+],
+[
+"steppe",
+254
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Lansing_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 223,
+"y": 647,
+"n": 929,
+"clim": [
+[
+"decid",
+661
+],
+[
+"steppe",
+231
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Cedar_Rapids_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 225,
+"y": 523,
+"n": 1148,
+"clim": [
+[
+"decid",
+994
+],
+[
+"conif",
+97
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Medford_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 223,
+"y": 283,
+"n": 612,
+"clim": [
+[
+"conif",
+314
+],
+[
+"medit",
+112
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Kenora_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 172,
+"y": 476,
+"n": 1587,
+"clim": [
+[
+"conif",
+1027
+],
+[
+"decid",
+351
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Sept_Iles_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 189,
+"y": 816,
+"n": 1002,
+"clim": [
+[
+"conif",
+469
+],
+[
+"decid",
+351
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Schefferville_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 172,
+"y": 783,
+"n": 2023,
+"clim": [
+[
+"conif",
+1179
+],
+[
+"permafrost",
+457
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Chibougamau_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 205,
+"y": 754,
+"n": 1696,
+"clim": [
+[
+"conif",
+1390
+],
+[
+"alpine",
+173
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Thompson_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 147,
+"y": 438,
+"n": 1933,
+"clim": [
+[
+"conif",
+1407
+],
+[
+"decid",
+322
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "The_Pas_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 173,
+"y": 416,
+"n": 1371,
+"clim": [
+[
+"conif",
+947
+],
+[
+"alpine",
+209
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Grande_Prairie_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 124,
+"y": 331,
+"n": 1409,
+"clim": [
+[
+"conif",
+762
+],
+[
+"alpine",
+256
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Prince_Rupert_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 125,
+"y": 292,
+"n": 958,
+"clim": [
+[
+"conif",
+599
+],
+[
+"alpine",
+218
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Attawapiskat_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 154,
+"y": 621,
+"n": 2424,
+"clim": [
+[
+"conif",
+1548
+],
+[
+"decid",
+555
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Pickle_Lake_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 145,
+"y": 516,
+"n": 1628,
+"clim": [
+[
+"conif",
+1254
+],
+[
+"decid",
+352
+]
+],
+"fam": "Raptors"
+},
+{
+"r": "Radisson_Province",
+"s": "legion: Sarmatia",
+"o": "forest",
+"x": 158,
+"y": 715,
+"n": 2330,
+"clim": [
+[
+"conif",
+1492
+],
+[
+"permafrost",
+728
+]
+],
+"fam": "Skinks"
+},
+{
+"r": "Amon_Eithel_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 687,
+"y": 133,
+"n": 991,
+"clim": [
+[
+"medit",
+985
+],
+[
+"?",
+6
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "Amrun_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 760,
+"y": 133,
+"n": 1163,
+"clim": [
+[
+"medit",
+1027
+],
+[
+"rock",
+135
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "Andrast_Cape_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 522,
+"y": 189,
+"n": 323,
+"clim": [
+[
+"medit",
+297
+],
+[
+"?",
+21
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Angle_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 592,
+"y": 364,
+"n": 630,
+"clim": [
+[
+"decid",
+372
+],
+[
+"conif",
+258
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Barad_Harn_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 664,
+"y": 151,
+"n": 226,
+"clim": [
+[
+"medit",
+217
+],
+[
+"?",
+9
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "Border_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 656,
+"y": 308,
+"n": 282,
+"clim": [
+[
+"conif",
+249
+],
+[
+"decid",
+30
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Cardolan_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 494,
+"y": 315,
+"n": 598,
+"clim": [
+[
+"decid",
+377
+],
+[
+"medit",
+199
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Carnen_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 770,
+"y": 182,
+"n": 3938,
+"clim": [
+[
+"rock",
+3123
+],
+[
+"decid",
+799
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "Celduin_East_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 760,
+"y": 382,
+"n": 933,
+"clim": [
+[
+"conif",
+931
+],
+[
+"?",
+2
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Celduin_Far_East_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 798,
+"y": 362,
+"n": 587,
+"clim": [
+[
+"conif",
+498
+],
+[
+"highland",
+86
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Celduin_Far_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 793,
+"y": 392,
+"n": 888,
+"clim": [
+[
+"conif",
+671
+],
+[
+"highland",
+128
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Celduin_North_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 765,
+"y": 403,
+"n": 850,
+"clim": [
+[
+"highland",
+440
+],
+[
+"conif",
+394
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Celduin_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 733,
+"y": 404,
+"n": 701,
+"clim": [
+[
+"conif",
+571
+],
+[
+"highland",
+124
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Celebrant_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 644,
+"y": 325,
+"n": 221,
+"clim": [
+[
+"decid",
+186
+],
+[
+"conif",
+35
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Central_Minhiriath_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 511,
+"y": 300,
+"n": 1055,
+"clim": [
+[
+"decid",
+601
+],
+[
+"medit",
+226
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Central_Mirkwood_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 698,
+"y": 391,
+"n": 644,
+"clim": [
+[
+"decid",
+565
+],
+[
+"highland",
+61
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Chelkar_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 809,
+"y": 137,
+"n": 1447,
+"clim": [
+[
+"rock",
+999
+],
+[
+"medit",
+232
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "Cirith_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 821,
+"y": 210,
+"n": 2441,
+"clim": [
+[
+"rock",
+2078
+],
+[
+"decid",
+363
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "Dagorlad_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 704,
+"y": 255,
+"n": 949,
+"clim": [
+[
+"steppe",
+860
+],
+[
+"decid",
+63
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Dale_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 711,
+"y": 418,
+"n": 136,
+"clim": [
+[
+"conif",
+107
+],
+[
+"highland",
+29
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Deep_Mirkwood_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 684,
+"y": 328,
+"n": 592,
+"clim": [
+[
+"decid",
+494
+],
+[
+"steppe",
+61
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Dordholl_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 582,
+"y": 433,
+"n": 420,
+"clim": [
+[
+"highland",
+418
+],
+[
+"conif",
+2
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Dorwinion_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 810,
+"y": 336,
+"n": 485,
+"clim": [
+[
+"conif",
+437
+],
+[
+"decid",
+41
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Druwaith_Iaur_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 531,
+"y": 292,
+"n": 222,
+"clim": [
+[
+"decid",
+176
+],
+[
+"medit",
+28
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "East_Cardolan_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 542,
+"y": 330,
+"n": 379,
+"clim": [
+[
+"decid",
+379
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "East_Deep_Mirkwood_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 707,
+"y": 333,
+"n": 634,
+"clim": [
+[
+"decid",
+603
+],
+[
+"conif",
+31
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "East_Mirkwood_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 711,
+"y": 371,
+"n": 376,
+"clim": [
+[
+"decid",
+373
+],
+[
+"conif",
+3
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Eastfold_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 656,
+"y": 236,
+"n": 396,
+"clim": [
+[
+"medit",
+396
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Eastrhun_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 796,
+"y": 280,
+"n": 576,
+"clim": [
+[
+"conif",
+427
+],
+[
+"decid",
+149
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Edhellond_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 530,
+"y": 316,
+"n": 370,
+"clim": [
+[
+"decid",
+338
+],
+[
+"conif",
+32
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Elven_Mirkwood_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 700,
+"y": 414,
+"n": 580,
+"clim": [
+[
+"decid",
+533
+],
+[
+"conif",
+24
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Emyn_Beraid_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 485,
+"y": 368,
+"n": 476,
+"clim": [
+[
+"decid",
+473
+],
+[
+"highland",
+3
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Enedwaith_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 478,
+"y": 325,
+"n": 392,
+"clim": [
+[
+"decid",
+267
+],
+[
+"medit",
+118
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Erech_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 766,
+"y": 308,
+"n": 738,
+"clim": [
+[
+"conif",
+738
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Eregion_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 591,
+"y": 340,
+"n": 658,
+"clim": [
+[
+"decid",
+635
+],
+[
+"conif",
+23
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Erelond_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 661,
+"y": 105,
+"n": 609,
+"clim": [
+[
+"medit",
+578
+],
+[
+"?",
+28
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "Esgaroth_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 717,
+"y": 402,
+"n": 40,
+"clim": [
+[
+"conif",
+40
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Faerdor_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 569,
+"y": 353,
+"n": 327,
+"clim": [
+[
+"decid",
+326
+],
+[
+"conif",
+1
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Far_Desert_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 819,
+"y": 99,
+"n": 3185,
+"clim": [
+[
+"rock",
+1476
+],
+[
+"permafrost",
+1391
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "Far_Harad_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 733,
+"y": 79,
+"n": 2840,
+"clim": [
+[
+"permafrost",
+1584
+],
+[
+"rock",
+1070
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "Far_Khand_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 867,
+"y": 206,
+"n": 1193,
+"clim": [
+[
+"semiarid",
+737
+],
+[
+"rock",
+450
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "Far_Low_Anduin_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 666,
+"y": 318,
+"n": 409,
+"clim": [
+[
+"conif",
+395
+],
+[
+"?",
+8
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Far_Rhovanion_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 729,
+"y": 370,
+"n": 593,
+"clim": [
+[
+"conif",
+590
+],
+[
+"?",
+3
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Farest_Rhun_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 759,
+"y": 255,
+"n": 1060,
+"clim": [
+[
+"decid",
+534
+],
+[
+"medit",
+473
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Fords_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 593,
+"y": 268,
+"n": 168,
+"clim": [
+[
+"decid",
+165
+],
+[
+"medit",
+3
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Forlindon_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 417,
+"y": 406,
+"n": 2431,
+"clim": [
+[
+"decid",
+1570
+],
+[
+"medit",
+624
+]
+],
+"fam": "Argonians"
+},
+{
+"r": "Fortriu_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 574,
+"y": 266,
+"n": 299,
+"clim": [
+[
+"decid",
+299
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Gap_of_Rohan_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 607,
+"y": 266,
+"n": 92,
+"clim": [
+[
+"medit",
+75
+],
+[
+"decid",
+17
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Girithlin_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 521,
+"y": 338,
+"n": 511,
+"clim": [
+[
+"decid",
+475
+],
+[
+"conif",
+36
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Gobel_Ancalimon_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 717,
+"y": 108,
+"n": 733,
+"clim": [
+[
+"medit",
+357
+],
+[
+"rock",
+245
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "Harad_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 849,
+"y": 148,
+"n": 1317,
+"clim": [
+[
+"rock",
+949
+],
+[
+"semiarid",
+290
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "Haradwaith_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 772,
+"y": 101,
+"n": 1882,
+"clim": [
+[
+"rock",
+1207
+],
+[
+"permafrost",
+502
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "Harlindon_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 437,
+"y": 354,
+"n": 855,
+"clim": [
+[
+"decid",
+681
+],
+[
+"medit",
+145
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Harondor_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 724,
+"y": 155,
+"n": 1123,
+"clim": [
+[
+"medit",
+1083
+],
+[
+"rock",
+40
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "Heorot_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 566,
+"y": 287,
+"n": 499,
+"clim": [
+[
+"decid",
+499
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Hollin_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 611,
+"y": 348,
+"n": 243,
+"clim": [
+[
+"conif",
+175
+],
+[
+"decid",
+68
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Imladris_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 625,
+"y": 378,
+"n": 274,
+"clim": [
+[
+"conif",
+265
+],
+[
+"decid",
+9
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Isenmouthe_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 705,
+"y": 280,
+"n": 1282,
+"clim": [
+[
+"steppe",
+750
+],
+[
+"decid",
+522
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Khand_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 868,
+"y": 171,
+"n": 1669,
+"clim": [
+[
+"rock",
+1252
+],
+[
+"semiarid",
+401
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "Kings_Land_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 634,
+"y": 251,
+"n": 416,
+"clim": [
+[
+"medit",
+407
+],
+[
+"decid",
+9
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Lond_Angren_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 529,
+"y": 262,
+"n": 369,
+"clim": [
+[
+"decid",
+231
+],
+[
+"medit",
+122
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Lone_lands_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 487,
+"y": 445,
+"n": 453,
+"clim": [
+[
+"highland",
+237
+],
+[
+"alpine",
+164
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Lonehills_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 448,
+"y": 331,
+"n": 364,
+"clim": [
+[
+"decid",
+259
+],
+[
+"medit",
+100
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Lothlorien_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 633,
+"y": 312,
+"n": 445,
+"clim": [
+[
+"conif",
+395
+],
+[
+"decid",
+50
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Lune_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 639,
+"y": 449,
+"n": 235,
+"clim": [
+[
+"tropical",
+82
+],
+[
+"alpine",
+78
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Metraith_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 543,
+"y": 356,
+"n": 738,
+"clim": [
+[
+"decid",
+738
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Middle_Mirkwood_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 696,
+"y": 372,
+"n": 308,
+"clim": [
+[
+"decid",
+308
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Minhiriath_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 536,
+"y": 233,
+"n": 909,
+"clim": [
+[
+"medit",
+485
+],
+[
+"decid",
+401
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Mistrand_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 839,
+"y": 295,
+"n": 712,
+"clim": [
+[
+"conif",
+382
+],
+[
+"decid",
+312
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Mitheithel_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 618,
+"y": 395,
+"n": 434,
+"clim": [
+[
+"conif",
+433
+],
+[
+"highland",
+1
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Mithlond_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 466,
+"y": 381,
+"n": 675,
+"clim": [
+[
+"decid",
+645
+],
+[
+"?",
+16
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Near_Harad_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 771,
+"y": 153,
+"n": 448,
+"clim": [
+[
+"medit",
+366
+],
+[
+"rock",
+82
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "New_Mirkwood_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 694,
+"y": 352,
+"n": 460,
+"clim": [
+[
+"decid",
+445
+],
+[
+"conif",
+15
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "North_Enedwaith_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 553,
+"y": 309,
+"n": 595,
+"clim": [
+[
+"decid",
+573
+],
+[
+"?",
+22
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "North_Khand_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 623,
+"y": 288,
+"n": 287,
+"clim": [
+[
+"decid",
+274
+],
+[
+"conif",
+13
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "North_Rhovanion_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 770,
+"y": 352,
+"n": 745,
+"clim": [
+[
+"conif",
+743
+],
+[
+"?",
+2
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "North_Rhun_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 872,
+"y": 344,
+"n": 1043,
+"clim": [
+[
+"conif",
+963
+],
+[
+"decid",
+51
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Northern_Harondor_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 693,
+"y": 157,
+"n": 808,
+"clim": [
+[
+"medit",
+808
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "Nurunk_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 790,
+"y": 306,
+"n": 431,
+"clim": [
+[
+"conif",
+418
+],
+[
+"highland",
+8
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Oiolad_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 516,
+"y": 451,
+"n": 1110,
+"clim": [
+[
+"highland",
+620
+],
+[
+"alpine",
+429
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Pezarsan_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 649,
+"y": 342,
+"n": 370,
+"clim": [
+[
+"conif",
+369
+],
+[
+"?",
+1
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Pukel_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 574,
+"y": 248,
+"n": 517,
+"clim": [
+[
+"decid",
+394
+],
+[
+"medit",
+123
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Rhaglaw_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 585,
+"y": 409,
+"n": 851,
+"clim": [
+[
+"conif",
+769
+],
+[
+"highland",
+82
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Rhawburg_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 747,
+"y": 351,
+"n": 774,
+"clim": [
+[
+"conif",
+769
+],
+[
+"?",
+5
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Rhudaur_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 611,
+"y": 360,
+"n": 325,
+"clim": [
+[
+"conif",
+320
+],
+[
+"decid",
+5
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Rhun_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 824,
+"y": 291,
+"n": 284,
+"clim": [
+[
+"conif",
+253
+],
+[
+"decid",
+26
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Scorched_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 738,
+"y": 285,
+"n": 699,
+"clim": [
+[
+"decid",
+580
+],
+[
+"conif",
+119
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Shafra_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 687,
+"y": 100,
+"n": 862,
+"clim": [
+[
+"medit",
+584
+],
+[
+"permafrost",
+181
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "Shire_North_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 497,
+"y": 344,
+"n": 706,
+"clim": [
+[
+"decid",
+574
+],
+[
+"highland",
+88
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Shire_West_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 509,
+"y": 383,
+"n": 720,
+"clim": [
+[
+"decid",
+699
+],
+[
+"conif",
+21
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "South_Elven_Mirkwood_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 679,
+"y": 411,
+"n": 737,
+"clim": [
+[
+"decid",
+682
+],
+[
+"conif",
+34
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "South_Enedwaith_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 554,
+"y": 262,
+"n": 408,
+"clim": [
+[
+"decid",
+408
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "South_Logathavuld_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 852,
+"y": 377,
+"n": 1110,
+"clim": [
+[
+"highland",
+588
+],
+[
+"conif",
+522
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "South_Umbar_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 672,
+"y": 73,
+"n": 1241,
+"clim": [
+[
+"permafrost",
+915
+],
+[
+"medit",
+270
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "Southern_Rhun_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 818,
+"y": 264,
+"n": 1433,
+"clim": [
+[
+"decid",
+889
+],
+[
+"medit",
+254
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Southharondor_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 664,
+"y": 131,
+"n": 205,
+"clim": [
+[
+"medit",
+199
+],
+[
+"?",
+6
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "Staddle_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 740,
+"y": 313,
+"n": 692,
+"clim": [
+[
+"conif",
+569
+],
+[
+"decid",
+122
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Suduri_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 603,
+"y": 385,
+"n": 387,
+"clim": [
+[
+"conif",
+387
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Talsir_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 544,
+"y": 282,
+"n": 711,
+"clim": [
+[
+"decid",
+651
+],
+[
+"medit",
+57
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Tharbad_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 558,
+"y": 338,
+"n": 230,
+"clim": [
+[
+"decid",
+230
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Tirith_Thoron_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 765,
+"y": 278,
+"n": 1322,
+"clim": [
+[
+"decid",
+724
+],
+[
+"conif",
+598
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Uldonavan_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 794,
+"y": 331,
+"n": 509,
+"clim": [
+[
+"conif",
+504
+],
+[
+"?",
+5
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Umbar_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 622,
+"y": 70,
+"n": 2207,
+"clim": [
+[
+"permafrost",
+1551
+],
+[
+"medit",
+568
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "Weather_Hills_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 575,
+"y": 385,
+"n": 1032,
+"clim": [
+[
+"conif",
+720
+],
+[
+"decid",
+312
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "West_Emnet_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 634,
+"y": 270,
+"n": 506,
+"clim": [
+[
+"medit",
+422
+],
+[
+"decid",
+84
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "West_Khand_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 821,
+"y": 164,
+"n": 478,
+"clim": [
+[
+"semiarid",
+293
+],
+[
+"rock",
+123
+]
+],
+"fam": "Wreck"
+},
+{
+"r": "West_Wold_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 646,
+"y": 290,
+"n": 711,
+"clim": [
+[
+"decid",
+490
+],
+[
+"medit",
+143
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Westfold_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 619,
+"y": 266,
+"n": 210,
+"clim": [
+[
+"medit",
+171
+],
+[
+"decid",
+39
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Wilderland_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 694,
+"y": 303,
+"n": 1068,
+"clim": [
+[
+"steppe",
+793
+],
+[
+"conif",
+177
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Wildlands_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 722,
+"y": 350,
+"n": 423,
+"clim": [
+[
+"conif",
+423
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Wilishar_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 512,
+"y": 362,
+"n": 680,
+"clim": [
+[
+"decid",
+680
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Wintirion_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 841,
+"y": 353,
+"n": 961,
+"clim": [
+[
+"conif",
+689
+],
+[
+"highland",
+206
+]
+],
+"fam": "Black knights"
+},
+{
+"r": "Wrakyaburg_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 660,
+"y": 422,
+"n": 236,
+"clim": [
+[
+"highland",
+160
+],
+[
+"conif",
+70
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Jequie_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 949,
+"y": 233,
+"n": 1031,
+"clim": [
+[
+"tropical",
+986
+],
+[
+"steppe",
+38
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Eunapolis_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 943,
+"y": 191,
+"n": 796,
+"clim": [
+[
+"tropical",
+648
+],
+[
+"steppe",
+148
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Jacobina_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 944,
+"y": 275,
+"n": 787,
+"clim": [
+[
+"tropical",
+457
+],
+[
+"semiarid",
+288
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Colatina_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 937,
+"y": 160,
+"n": 989,
+"clim": [
+[
+"tropical",
+798
+],
+[
+"steppe",
+153
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Feira_de_Santana_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 965,
+"y": 263,
+"n": 577,
+"clim": [
+[
+"tropical",
+468
+],
+[
+"semiarid",
+109
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Vitoria_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 921,
+"y": 132,
+"n": 679,
+"clim": [
+[
+"tropical",
+420
+],
+[
+"steppe",
+202
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Porto_Seguro_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 955,
+"y": 208,
+"n": 284,
+"clim": [
+[
+"tropical",
+284
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Midnapore_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 1679,
+"y": 339,
+"n": 956,
+"clim": [
+[
+"tropical",
+860
+],
+[
+"semiarid",
+93
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Gorkha_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1638,
+"y": 427,
+"n": 959,
+"clim": [
+[
+"tropical",
+233
+],
+[
+"alpine",
+193
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Khulna_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 1707,
+"y": 349,
+"n": 380,
+"clim": [
+[
+"tropical",
+323
+],
+[
+"unused1",
+54
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Rajgir_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1631,
+"y": 374,
+"n": 810,
+"clim": [
+[
+"tropical",
+463
+],
+[
+"rock",
+150
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Hazaribagh_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 1668,
+"y": 364,
+"n": 596,
+"clim": [
+[
+"tropical",
+468
+],
+[
+"semiarid",
+128
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Mymensingh_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 1714,
+"y": 382,
+"n": 564,
+"clim": [
+[
+"tropical",
+311
+],
+[
+"unused1",
+159
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Cooch_Behar_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 1708,
+"y": 407,
+"n": 969,
+"clim": [
+[
+"tropical",
+347
+],
+[
+"unused1",
+297
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Balasore_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1654,
+"y": 330,
+"n": 619,
+"clim": [
+[
+"tropical",
+252
+],
+[
+"semiarid",
+187
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Vaishali_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 1655,
+"y": 389,
+"n": 785,
+"clim": [
+[
+"tropical",
+785
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Rajshahi_Province",
+"s": "legion: Persia",
+"o": "forest",
+"x": 1694,
+"y": 370,
+"n": 1000,
+"clim": [
+[
+"tropical",
+934
+],
+[
+"unused1",
+64
+]
+],
+"fam": "Beastmen"
+},
+{
+"r": "Tamralipta_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1640,
+"y": 320,
+"n": 284,
+"clim": [
+[
+"sand",
+164
+],
+[
+"tropical",
+69
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Zhongba_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1622,
+"y": 451,
+"n": 707,
+"clim": [
+[
+"rock",
+312
+],
+[
+"alpine",
+160
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Bishnupur_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1669,
+"y": 311,
+"n": 158,
+"clim": [
+[
+"permafrost",
+59
+],
+[
+"tropical",
+42
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Kathmandu_Province",
+"s": "legion: Persia",
+"o": "undead",
+"x": 1629,
+"y": 400,
+"n": 700,
+"clim": [
+[
+"tropical",
+498
+],
+[
+"rock",
+145
+]
+],
+"fam": "Vampires"
+},
+{
+"r": "Mangazeya_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 1626,
+"y": 964,
+"n": 3083,
+"clim": [
+[
+"permafrost",
+3069
+],
+[
+"conif",
+14
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Turukhansk_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 1702,
+"y": 968,
+"n": 1898,
+"clim": [
+[
+"permafrost",
+1443
+],
+[
+"unused1",
+369
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Verkhneimbatsk_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 1684,
+"y": 941,
+"n": 2058,
+"clim": [
+[
+"permafrost",
+1271
+],
+[
+"conif",
+759
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Vakh_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 1638,
+"y": 923,
+"n": 2607,
+"clim": [
+[
+"conif",
+1903
+],
+[
+"permafrost",
+696
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Narym_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 1621,
+"y": 873,
+"n": 1416,
+"clim": [
+[
+"conif",
+901
+],
+[
+"sand",
+285
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Ketsk_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 1653,
+"y": 879,
+"n": 1385,
+"clim": [
+[
+"conif",
+1336
+],
+[
+"decid",
+41
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Yartsevo_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 1708,
+"y": 908,
+"n": 1611,
+"clim": [
+[
+"conif",
+1042
+],
+[
+"unused1",
+339
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Makovsky_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 1684,
+"y": 882,
+"n": 1256,
+"clim": [
+[
+"conif",
+1222
+],
+[
+"decid",
+34
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Yeniseysk_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 1714,
+"y": 870,
+"n": 874,
+"clim": [
+[
+"conif",
+364
+],
+[
+"unused1",
+254
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Tomsk_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 1653,
+"y": 842,
+"n": 1062,
+"clim": [
+[
+"conif",
+742
+],
+[
+"decid",
+320
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Mariinsk_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 1681,
+"y": 841,
+"n": 1037,
+"clim": [
+[
+"conif",
+738
+],
+[
+"decid",
+299
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Achinsk_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 1711,
+"y": 829,
+"n": 1674,
+"clim": [
+[
+"conif",
+682
+],
+[
+"unused1",
+372
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Kolyvan_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 1632,
+"y": 821,
+"n": 1410,
+"clim": [
+[
+"conif",
+547
+],
+[
+"rock",
+340
+]
+],
+"fam": "Skaven slaves"
+},
+{
+"r": "Barnaul_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 1638,
+"y": 797,
+"n": 772,
+"clim": [
+[
+"conif",
+403
+],
+[
+"decid",
+153
+]
+],
+"fam": "Draugr"
+},
+{
+"r": "Kuznetsk_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 1689,
+"y": 799,
+"n": 1807,
+"clim": [
+[
+"conif",
+903
+],
+[
+"decid",
+424
+]
+],
+"fam": "Draugr"
+},
+{
+"r": "Biysk_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 1660,
+"y": 782,
+"n": 829,
+"clim": [
+[
+"steppe",
+411
+],
+[
+"conif",
+297
+]
+],
+"fam": "Draugr"
+},
+{
+"r": "Ulala_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 1668,
+"y": 760,
+"n": 868,
+"clim": [
+[
+"highland",
+588
+],
+[
+"steppe",
+184
+]
+],
+"fam": "Draugr"
+},
+{
+"r": "Katon_Karagay_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 1664,
+"y": 734,
+"n": 938,
+"clim": [
+[
+"steppe",
+459
+],
+[
+"highland",
+324
+]
+],
+"fam": "Draugr"
+},
+{
+"r": "Kosh_Agach_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 1707,
+"y": 755,
+"n": 2185,
+"clim": [
+[
+"alpine",
+700
+],
+[
+"highland",
+693
+]
+],
+"fam": "Draugr"
+},
+{
+"r": "Zmeinogorsk_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 1631,
+"y": 769,
+"n": 760,
+"clim": [
+[
+"sand",
+272
+],
+[
+"conif",
+217
+]
+],
+"fam": "Draugr"
+},
+{
+"r": "Ust_Kamenogorsk_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 1631,
+"y": 738,
+"n": 1104,
+"clim": [
+[
+"steppe",
+738
+],
+[
+"sand",
+286
+]
+],
+"fam": "Draugr"
+},
+{
+"r": "Zaysan_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 1658,
+"y": 707,
+"n": 799,
+"clim": [
+[
+"steppe",
+434
+],
+[
+"highland",
+192
+]
+],
+"fam": "Draugr"
+},
+{
+"r": "Altay_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 1700,
+"y": 706,
+"n": 2376,
+"clim": [
+[
+"steppe",
+804
+],
+[
+"alpine",
+425
+]
+],
+"fam": "Draugr"
+},
+{
+"r": "Manas_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 1678,
+"y": 669,
+"n": 1278,
+"clim": [
+[
+"sand",
+811
+],
+[
+"alpine",
+151
+]
+],
+"fam": "Draugr"
+},
+{
+"r": "Beshbalik_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 1708,
+"y": 662,
+"n": 1093,
+"clim": [
+[
+"sand",
+383
+],
+[
+"unused1",
+229
+]
+],
+"fam": "Draugr"
+},
+{
+"r": "Turpan_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 1709,
+"y": 624,
+"n": 1980,
+"clim": [
+[
+"sand",
+885
+],
+[
+"unused1",
+427
+]
+],
+"fam": "Draugr"
+},
+{
+"r": "Kucha_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 1635,
+"y": 613,
+"n": 1960,
+"clim": [
+[
+"sand",
+965
+],
+[
+"semiarid",
+347
+]
+],
+"fam": "Draugr"
+},
+{
+"r": "Karashahr_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 1674,
+"y": 620,
+"n": 1689,
+"clim": [
+[
+"sand",
+1190
+],
+[
+"alpine",
+219
+]
+],
+"fam": "Draugr"
+},
+{
+"r": "Cherchen_Province",
+"s": "legion: Transoxiana",
+"o": "undead",
+"x": 1664,
+"y": 569,
+"n": 4875,
+"clim": [
+[
+"sand",
+1436
+],
+[
+"alpine",
+1254
+]
+],
+"fam": "Draugr"
+},
+{
+"r": "Ondontian_Folly_Province",
+"s": "legion: Transoxiana",
+"o": "forest",
+"x": 1566,
+"y": 954,
+"n": 3329,
+"clim": [
+[
+"conif",
+1842
+],
+[
+"permafrost",
+1487
+]
+],
+"fam": "Skaven slaves"
+}
+]

@@ -1,0 +1,711 @@
+{
+ "_doc": "Horde split 2026-12-11: 'Forest Hordes' text. The forest faction itself is now the Forest Herds; lines that meant every beast (other factions' descriptions, the beast traits and trophies) say 'the Beast Hordes'. {file: {key: [[old, new], ...]}} applied to the pre-split line. Review M1 (2026-12-12): the forest's own titles say Beastfolk, the beast traits/species/faith the Beast Hordes; the undead faction shows as the Dead Kings.",
+ "campaign_descriptions.txt": {
+  "IMPERIAL_CAMPAIGN_ROHAN_DESCR": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "IMPERIAL_CAMPAIGN_COMMONWEALTH_DESCR": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "IMPERIAL_CAMPAIGN_FOREST_TITLE": [
+   [
+    "The Forest Hordes",
+    "The Forest Herds"
+   ]
+  ],
+  "IMPERIAL_CAMPAIGN_FOREST_DESCR": [
+   [
+    "The Forest Hordes",
+    "The Forest Herds"
+   ]
+  ],
+  "IMPERIAL_CAMPAIGN_UNDEAD_TITLE": [
+   [
+    "The Undead",
+    "The Dead Kings of the Sands"
+   ]
+  ]
+ },
+ "expanded.txt": {
+  "EMT_VICTORY_FOREST": [
+   [
+    "The Forest Hordes",
+    "The Forest Herds"
+   ]
+  ],
+  "EMT_YOUR_FORCES_AMBUSH_ARMY_FOREST": [
+   [
+    "the Forest Hordes",
+    "the Forest Herds"
+   ]
+  ],
+  "EMT_YOUR_FORCES_AMBUSHED_ARMY_FOREST": [
+   [
+    "the Forest Hordes",
+    "the Forest Herds"
+   ]
+  ],
+  "EMT_YOUR_FORCES_ATTACK_ARMY_FOREST": [
+   [
+    "the Forest Hordes",
+    "the Forest Herds"
+   ]
+  ],
+  "EMT_YOUR_FORCES_ATTACK_NAVY_FOREST": [
+   [
+    "the Forest Hordes",
+    "the Forest Herds"
+   ]
+  ],
+  "EMT_YOUR_FORCES_ATTACKED_ARMY_FOREST": [
+   [
+    "the Forest Hordes",
+    "the Forest Herds"
+   ]
+  ],
+  "EMT_YOUR_FORCES_ATTACKED_NAVY_FOREST": [
+   [
+    "the Forest Hordes",
+    "the Forest Herds"
+   ]
+  ],
+  "EMT_FOREST_ADMIRAL": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_ASSASSIN": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_CAPITAL": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_CASTLE": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_CITY": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_DIPLOMAT": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_DOCK": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_FACTION_HEIR": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_FACTION_LEADER": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_FISHING_VILLAGE": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_FORT": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_FORTRESS": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_GENERAL": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_HUGE_CITY": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_LARGE_CASTLE": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_LARGE_CITY": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_LARGE_TOWN": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_MERCHANT": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_NAMED_CHARACTER": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_NAMED_GENERAL": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_PORT": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_PRIEST_1": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_PRIEST_3": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_PRIEST": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_PRINCESS": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_SPY": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_STAR_FORT": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_STONE_KEEP": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_TOWN": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_VILLAGE": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_WATCHTOWER": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_WOODEN_CASTLE": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_PRIEST_2": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_NAMED_CHARACTER_1": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_NAMED_CHARACTER_2": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_NAMED_CHARACTER_5": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_NAMED_CHARACTER_6": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_NAMED_CHARACTER_7": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_NAMED_CHARACTER_8": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_NAMED_CHARACTER_9": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_NAMED_CHARACTER_10": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_NAMED_GENERAL_1": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_NAMED_GENERAL_2": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_NAMED_GENERAL_5": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_NAMED_GENERAL_6": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_NAMED_GENERAL_7": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_NAMED_GENERAL_8": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_NAMED_GENERAL_9": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "EMT_FOREST_NAMED_GENERAL_10": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ]
+ },
+ "export_ancillaries.txt": {
+  "horde_blade": [
+   [
+    "Forest Horde",
+    "Beast Horde"
+   ]
+  ],
+  "horde_blade_desc": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "horde_shield": [
+   [
+    "Forest Horde",
+    "Beast Horde"
+   ]
+  ],
+  "horde_shield_desc": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "horde_armour": [
+   [
+    "Forest Horde",
+    "Beast Horde"
+   ]
+  ],
+  "horde_armour_desc": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "horde_banner": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "horde_banner_desc": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ]
+ },
+ "export_vnvs.txt": {
+  "Despises_Kievan_Rus_desc": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "Despises_Kievan_Rus_effects_desc": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "Despises_Kievan_Rus": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "Fears_Kievan_Rus_desc": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "Fears_Kievan_Rus_effects_desc": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "Fears_Kievan_Rus": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "Hates_Kievan_Rus_desc": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "Hates_Kievan_Rus_effects_desc": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "Hates_Kievan_Rus": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "Loathes_Kievan_Rus_desc": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "Loathes_Kievan_Rus_effects_desc": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "Loathes_Kievan_Rus": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "Terrified_of_Kievan_Rus_desc": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "Terrified_of_Kievan_Rus_effects_desc": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "Terrified_of_Kievan_Rus": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "VendettaKievan_Rus_desc": [
+   [
+    "The Forest Hordes",
+    "The Beast Hordes"
+   ]
+  ],
+  "VendettaKievan_Rus_effects_desc": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "VendettaKievan_Rus": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "Nervous_Near_Kievan_Rus_desc": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "Nervous_Near_Kievan_Rus_effects_desc": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "Nervous_Near_Kievan_Rus": [
+   [
+    "the Forest Hordes",
+    "the Beast Hordes"
+   ]
+  ],
+  "Blood_ForestHordes": [
+   [
+    "Forest Horde",
+    "Forest Herd"
+   ]
+  ],
+  "Blood_ForestHordes_desc": [
+   [
+    "the Forest Hordes",
+    "the Forest Herds"
+   ]
+  ],
+  "Despises_Beastmen": [
+   [
+    "Beastmen",
+    "the Beast Hordes"
+   ]
+  ],
+  "Despises_Beastmen_desc": [
+   [
+    "Beastmen",
+    "the Beast Hordes"
+   ]
+  ],
+  "Despises_Beastmen_effects_desc": [
+   [
+    "Beastmen",
+    "the Beast Hordes"
+   ]
+  ],
+  "Hates_Beastmen": [
+   [
+    "Beastmen",
+    "the Beast Hordes"
+   ]
+  ],
+  "Hates_Beastmen_desc": [
+   [
+    "Beastmen",
+    "the Beast Hordes"
+   ]
+  ],
+  "Hates_Beastmen_effects_desc": [
+   [
+    "Beastmen",
+    "the Beast Hordes"
+   ]
+  ],
+  "Loathes_Beastmen": [
+   [
+    "Beastmen",
+    "the Beast Hordes"
+   ]
+  ],
+  "Loathes_Beastmen_desc": [
+   [
+    "Beastmen",
+    "the Beast Hordes"
+   ]
+  ],
+  "Loathes_Beastmen_effects_desc": [
+   [
+    "Beastmen",
+    "the Beast Hordes"
+   ]
+  ],
+  "Nervous_Near_Beastmen": [
+   [
+    "Beastmen",
+    "the Beast Hordes"
+   ]
+  ],
+  "Nervous_Near_Beastmen_desc": [
+   [
+    "Beastmen",
+    "the Beast Hordes"
+   ]
+  ],
+  "Nervous_Near_Beastmen_effects_desc": [
+   [
+    "Beastmen",
+    "the Beast Hordes"
+   ]
+  ],
+  "Fears_Beastmen": [
+   [
+    "Beastmen",
+    "the Beast Hordes"
+   ]
+  ],
+  "Fears_Beastmen_desc": [
+   [
+    "Beastmen",
+    "the Beast Hordes"
+   ]
+  ],
+  "Fears_Beastmen_effects_desc": [
+   [
+    "Beastmen",
+    "the Beast Hordes"
+   ]
+  ],
+  "Terrified_of_Beastmen": [
+   [
+    "Beastmen",
+    "the Beast Hordes"
+   ]
+  ],
+  "Terrified_of_Beastmen_desc": [
+   [
+    "Beastmen",
+    "the Beast Hordes"
+   ]
+  ],
+  "Terrified_of_Beastmen_effects_desc": [
+   [
+    "Beastmen",
+    "the Beast Hordes"
+   ]
+  ],
+  "Species_Beastman": [
+   [
+    "Beastman",
+    "Beast"
+   ]
+  ],
+  "Species_Beastman_desc": [
+   [
+    "of the deep forests",
+    "of the wild places"
+   ]
+  ]
+ },
+ "menu_english.txt": {
+  "UI_FACTION_FOREST": [
+   [
+    "FOREST HORDES",
+    "FOREST HERDS"
+   ]
+  ],
+  "UI_FACTION_FOREST_DESCRIPTION": [
+   [
+    "Beastmen",
+    "Beastfolk"
+   ]
+  ],
+  "UI_FACTION_UNDEAD": [
+   [
+    "UNDEAD",
+    "DEAD KINGS"
+   ]
+  ]
+ },
+ "religions.txt": {
+  "beastmen": [
+   [
+    "Beastmen",
+    "Beasts"
+   ]
+  ]
+ }
+}

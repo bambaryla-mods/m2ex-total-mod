@@ -501,7 +501,7 @@ return {
             "The Dourhands are broken. Nobody they ever worked for is coming to help."
         ]
         end = [
-            "The Dourhands are gone. Their halls north of the Sea of Rhun are dark."
+            "The Dourhands are gone. Their halls are dark."
             "The Dourhands will not come back. Their debts, the court supposes, are forgiven."
             "The Dourhands are finished for good, and their last account is closed."
         ]
@@ -529,6 +529,84 @@ return {
             "The Dourhands stand with us, for exactly as long as the money lasts."
         ]
         revolt = ["Dourhand Clans", "Clan Lord %S"]
+    }
+    sudmerigo = {
+        take = [
+            @(c) $"Sudmerigo took {c} with elves, orcs and dwarves in one battle line. The court is trying to picture it."
+            @(c) $"The Crown of Sudmerigo has taken {c} and offered land there to whoever needs it."
+            @(c) $"{c} has gone to Sudmerigo. Nobody who lived there has been asked to leave."
+        ]
+        lose = [
+            @(c) $"Sudmerigo lost {c}. Its people packed quickly, having done it before."
+            @(c) $"The Crown of Sudmerigo has lost {c}, and its refugees are refugees again."
+            @(c) $"{c} is lost to Sudmerigo. The orcs held the rear, by all accounts, and held it well."
+        ]
+        last = [
+            @(c) $"The Crown of Sudmerigo holds only {c}. There is nowhere further along the coast to go."
+            @(c) $"Only {c} is left to Sudmerigo, and four peoples are standing on one wall."
+            @(c) $"Sudmerigo is down to {c}. The court wonders which of its peoples will be the last to leave."
+        ]
+        war = [
+            "Sudmerigo has gone to war, and its king gave the order in four languages."
+            "The Crown of Sudmerigo has declared war. It does not do so often."
+            "Sudmerigo is at war. Its orcs have asked for their wages in advance."
+        ]
+        warOn = [
+            "Sudmerigo is under attack, and its people have nowhere else to run to."
+            "War has come to the coast of Sudmerigo. The dwarves there have started on the walls."
+            "Somebody has made war on Sudmerigo. Its peoples quarrel among themselves, but not this week."
+        ]
+        ally = [
+            "Sudmerigo has sworn an alliance. The envoys were an elf and an orc, and they arrived in the same boat."
+            "The Crown of Sudmerigo has found an ally, and gave a feast with four kinds of cooking."
+            "Sudmerigo has put its seal to an alliance, and it has a name for keeping its word to strangers."
+        ]
+        up = [
+            "Sudmerigo has risen in rank. More boats are already on their way to it."
+            "The Crown of Sudmerigo stands higher this year than anyone expected of it."
+            "Sudmerigo has grown in standing, with its orcs paying taxes and its elves complaining about them."
+        ]
+        down = [
+            "Sudmerigo has lost rank. Its king has sold the silver, and kept the bread going out."
+            "The Crown of Sudmerigo has come down a step. The court takes no view on it."
+            "Sudmerigo has slipped in standing, though its gates are still open."
+        ]
+        slay = [
+            "Sudmerigo has ended a whole people. The court wonders if any of them were offered land first."
+            "The Crown of Sudmerigo has destroyed a realm, and taken in what was left of it."
+            "Sudmerigo has wiped a people from the map. Those who know what that is like did not celebrate."
+        ]
+        fall = [
+            "Sudmerigo has fallen, and its peoples are on the roads again."
+            "The Crown of Sudmerigo has lost its last town. The household troops did not leave it."
+            "Sudmerigo is gone from its coast. Elves, orcs and dwarves went down to the boats together."
+        ]
+        end = [
+            "The Crown of Sudmerigo is ended. There is one door fewer to knock on."
+            "Sudmerigo is no more. The court had only just got used to it."
+            "Sudmerigo is finished for good, and four peoples have lost the same home."
+        ]
+        rise = [
+            @(c) $"The scattered peoples of Sudmerigo have gathered at {c} and raised the old banner."
+            @(c) $"Sudmerigo is rising at {c}. An elf, an orc and a dwarf are said to be leading it, and arguing."
+            @(c) $"Men of Sudmerigo have come ashore at {c} with everyone they could find."
+        ]
+        restored = [
+            "The Crown of Sudmerigo is restored, and its gates are open again."
+            "Sudmerigo has its coast back, and its peoples have come back to it."
+            "Sudmerigo stands again. The court admits that it had not expected to write that."
+        ]
+        atWar = [
+            "We are at war with Sudmerigo, which is a long way to go for a quarrel."
+            "The war with Sudmerigo goes on. Our soldiers report being shot at by elves and charged by orcs in one afternoon."
+            "We are fighting the Crown of Sudmerigo. The court would settle for a sensible peace."
+        ]
+        allied = [
+            "Sudmerigo is our ally, and the court is learning to seat orcs at dinner."
+            "We are sworn to the Crown of Sudmerigo. It has asked us for little, and sent what it promised."
+            "Our alliance with Sudmerigo holds. Its envoys disagree about everything except that."
+        ]
+        revolt = ["Loose Companies of Sudmerigo", "Captain %S"]
     }
     rhudaur = {
         take = [
@@ -715,7 +793,7 @@ return {
             @(c) $"The Eldar withdrew from {c} in silence, still haunted by the war they fled in Numerica."
             @(c) $"The Eldar have lost {c}. They will mourn it at length, as they mourn everything."
             @(c) $"The Eldar were driven from {c}. The court notes it without tears."
-            @(c) $"The Eldar gave up {c} and drew back into France, singing something sad."
+            @(c) $"The Eldar gave up {c} and drew back into their own woods, singing something sad."
         ]
         last = [
             @(c) $"The Eldar have only {c}. They have been the last of something before."
@@ -757,14 +835,14 @@ return {
             "A whole people has been wiped out by the Eldar, with great sorrow, the court is told, and great thoroughness."
         ]
         fall = [
-            "The last of the Eldar boarded their white ships and left the shores of Europe."
-            "The Eldar have fallen, and their noble houses have scattered into the woods of France. The court expects them back, mourning."
+            "The last of the Eldar boarded their white ships and left these shores."
+            "The Eldar have fallen, and their noble houses have scattered into the woods of their homeland. The court expects them back, mourning."
             "The Eldar are broken. The court notes it, and finds it has nothing to add."
         ]
         end = [
             "The Eldar are gone. Their songs will be sung by no one."
             "The Eldar will not return. They came from another world, and this one is done with them."
-            "The Eldar are finished for good. France is quiet, and the court is not sure it minds."
+            "The Eldar are finished for good. Their woods are quiet, and the court is not sure it minds."
         ]
         rise = [
             @(c) $"A host of the Eldar has come out of the woods around {c}, singing the war-songs of their exile."
@@ -775,7 +853,7 @@ return {
         restored = [
             "The Remnant Host is a remnant no longer. The Eldar have a realm again, and a great deal to sing about."
             "The Eldar are a realm once more, and already mourning the years they lost."
-            "The Eldar have won France back. The court suspects there will be songs."
+            "The Eldar have won their homeland back. The court suspects there will be songs."
         ]
         atWar = [
             "We are at war with the Eldar, and the court thinks it overdue: they have never once tried to understand this world, or us."
@@ -786,7 +864,7 @@ return {
         allied = [
             "The Eldar are our allies, for need and not for love. They are as strange to us as we are to them."
             "We are allied with the Eldar. The chancery signs their treaties and does not pretend to read their songs."
-            "Our allies of France remain distant, sorrowful and useful. The court will take useful."
+            "Our allies among the Eldar remain distant, sorrowful and useful. The court will take useful."
             "The Eldar stand with us. The court keeps the alliance, and keeps its distance."
         ]
         revolt = ["Remnant Host of the Eldar", "Host-Captain %S"]
@@ -813,11 +891,11 @@ return {
         war = [
             "The Sindar have gone to war out of the mist, which is the only warning anyone ever gets."
             "The Sindar have declared war. The court will believe it when it sees them out of the fog."
-            "The Sindar have declared war, bravely, from behind the sea."
+            "The Sindar have declared war, bravely, from behind their woods."
             "The Sindar have gone to war, which for them means waiting very quietly for someone else to come to them."
         ]
         warOn = [
-            "The mist has thickened over the isles of the Sindar, and their archers are in it."
+            "The mist has thickened over the lands of the Sindar, and their archers are in it."
             "The Sindar are under attack and have done what they do best: hidden."
             "War has come to the Sindar, who have pulled the fog in over their heads."
             "The Sindar have been attacked and are waiting in the mist for it to go away."
@@ -849,9 +927,9 @@ return {
             "The Sindar are broken. The court expects they are still out there somewhere, hiding."
         ]
         end = [
-            "The Sindar are gone. The isles are only isles now."
+            "The Sindar are gone. Their woods are only woods now."
             "The Sindar will not come back out of the mist. The court did not expect them to."
-            "The Sindar are finished for good. The fog over the isles is only fog."
+            "The Sindar are finished for good. The fog over their lands is only fog."
         ]
         rise = [
             @(c) $"The mist around {c} is full of Sindar archers again, and their hidden kings have shown themselves."
@@ -861,7 +939,7 @@ return {
         ]
         restored = [
             "The Hidden Realm has stepped out of the mist for good. The Sindar are a realm again."
-            "The Sindar have their isles back, and their fog with them."
+            "The Sindar have their lands back, and their fog with them."
             "The Sindar are a realm once more. The court expects them to hide it."
         ]
         atWar = [
@@ -873,7 +951,7 @@ return {
         allied = [
             "The Sindar are our allies, in name. The court has yet to see them out of the mist."
             "We are allied with the Sindar out of need. The court does not expect them to turn up."
-            "Our allies of the isles remain hidden, cautious and of little use. The court keeps the treaty anyway."
+            "Our Sindar allies remain hidden, cautious and of little use. The court keeps the treaty anyway."
             "The Sindar stand with us, at a safe distance."
         ]
         revolt = ["Hidden Realm of the Sindar", "Warden %S"]
@@ -898,19 +976,19 @@ return {
             @(c) $"Lindon has one city left, {c}, and a grim silence to go with it."
         ]
         war = [
-            "Lindon has declared war. Its sentinels march out of Mordor for the first time in an age."
+            "Lindon has declared war. Its sentinels march out of their watch for the first time in an age."
             "Lindon has declared war, which it almost never does. Someone has annoyed the Elves badly."
             "Lindon has gone to war, coldly and without explanation."
-            "The Elves of Lindon have declared war and left their towers. The court wonders who is watching Mordor."
+            "The Elves of Lindon have declared war and left their towers. The court wonders who is keeping their watch."
         ]
         warOn = [
             "Lindon has manned every tower of the Black Land and is waiting for whoever comes."
             "Lindon is under attack and has pulled back behind walls nobody has ever taken."
-            "War has come to Lindon. The Elves have closed the gates of Mordor and gone quiet."
+            "War has come to Lindon. The Elves have closed their gates and gone quiet."
             "The Elves of Lindon have been attacked and are, the court gathers, not much troubled."
         ]
         ally = [
-            "Lindon swore its oath on the walls of Mordor, where its people have kept watch for longer than our histories."
+            "Lindon swore its oath on the walls of its watch, where its people have kept watch for longer than our histories."
             "Lindon has sworn an alliance, in very few words."
             "Lindon has made a pact. Its allies should not expect the Elves to leave their towers for them."
             "The Elves of Lindon have found an ally, and will keep it at a cold distance."
@@ -926,18 +1004,18 @@ return {
             "Lindon has lost its grander title. The court did not hear the Elves complain, or say anything at all."
         ]
         slay = [
-            "Lindon has destroyed a whole people, and closed the gates of Mordor behind it."
+            "Lindon has destroyed a whole people, and closed its gates behind it."
             "The Elves of Lindon have wiped out a whole people, coldly and thoroughly."
             "A whole people has been destroyed by Lindon, which rarely marches out. When it does, it seems, it finishes the job."
         ]
         fall = [
-            "The last Elves of Lindon walked out of Mordor and did not look back."
+            "The last Elves of Lindon walked out of their watch and did not look back."
             "Lindon has fallen and its towers stand empty. The court will not miss its sentinels, though it may miss what they kept out."
             "Lindon has been broken. Its Elves are scattered across the ash, and not finished, the court suspects."
         ]
         end = [
             "Lindon is gone, and the towers of the Black Land stand empty again."
-            "Lindon will not return. Whatever watches Mordor now, it will not be Elves."
+            "Lindon will not return. Whatever keeps that watch now, it will not be Elves."
             "Lindon is finished for good. The court finds it has very little to say."
         ]
         rise = [

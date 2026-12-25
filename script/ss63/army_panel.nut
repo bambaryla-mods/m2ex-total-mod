@@ -3,6 +3,7 @@
 //   Honours     every honoured regiment, its roll (place, year, odds, losses, heroic) and its chevron floor
 //   Volunteers  every volunteer company, its home town, the end of its term, and - while it asks to go home -
 //               the three answers (pay / hold by force / let go)
+// Underlined names open the game's own scrolls (scroll_links.nut): a general, the town he is in, a volunteer company's home.
 // Data: ss63.honours, ss63.volunteers (CORE). Rebuilt on open, on every click and every 60 frames while open.
 
 let { sw, sh, flex } = require("daRg")
@@ -10,6 +11,7 @@ let Behaviors = require("daRg.behaviors")
 let { Watched } = require("frp")
 let ui = require("game.ui")
 let { px, makeTxt, makeBtn } = require("ss63.ui_kit")
+let K = require("ss63.scroll_links")
 
 const FACTION = "commonwealth"
 const SLOT = 5
@@ -30,8 +32,14 @@ function bump() {
     rev.set(rev.get() + 1)
 }
 
+let aside = K.stepAside(function() {
+    open.set(true)
+    bump()
+})
+
 function sync() {
     let show = ui.hud.screen() == "campaign" && ::game.localFaction()?.name == FACTION
+    aside.tick(show && !open.get())
     if (show != visible.get()) {
         visible.set(show)
         if (!show)
@@ -52,6 +60,18 @@ function sync() {
 let txt = makeTxt(14)
 let small = makeTxt(12)
 let btn = makeBtn(txt)
+let link = K.makeLink(txt)
+
+// open a scroll (fn returns an error string or null); on a narrow screen the window makes room and comes back after it
+function toScroll(fn, id) {
+    let err = fn(id)
+    message.set(err ?? "")
+    if (err == null && K.covers(px(8 + W))) {
+        open.set(false)
+        aside.start()
+    }
+    bump()
+}
 let ROMAN = ["", "I", "II", "III"]
 let INK = 0xFFF2E6C4
 let DIM = 0xFFB0A488
@@ -62,7 +82,7 @@ function yearOf(turn) {
     let c = ::game.campaign()
     if (c == null)
         return turn
-    return c.year + (turn - c.turnNumber)
+    return $"CF {(c.year + (turn - c.turnNumber)).tointeger()}"
 }
 
 function pct(v) {
@@ -168,7 +188,7 @@ function volunteerBody() {
         let home = ::game.campaign()?.settlementByName(r.ct.home)
         let homeName = home != null ? (require("ss63.city_names").baseOf(home) ?? r.ct.home) : r.ct.home
         let asking = r.ct.state == "asking"
-        let term = !(started || r.ct?.term != null) ? "starts with the first school" : asking ? "WANTS TO GO HOME" : $"to {yearOf(r.ct.ends)} ({r.ct.ends - ::game.campaign().turnNumber} turns)"
+        let term = !started ? "starts with the first school" : asking ? "WANTS TO GO HOME" : $"to {yearOf(r.ct.ends)} ({r.ct.ends - ::game.campaign().turnNumber} turns)"
         let cost = V.costOf(r.u)
         let key = r.key
         kids.append({
@@ -179,7 +199,9 @@ function volunteerBody() {
                     children = [
                         txt(r.u.name ?? key, { size = [px(300), SIZE_TO_CONTENT] })
                         txt(V.typeLabel(r.ct), { size = [px(220), SIZE_TO_CONTENT] })
-                        txt(homeName, { size = [px(150), SIZE_TO_CONTENT] })
+                        K.townNamed(r.ct.home) != null
+                            ? link(homeName, @() toScroll(K.openTown, r.ct.home), { size = [px(150), SIZE_TO_CONTENT] })
+                            : txt(homeName, { size = [px(150), SIZE_TO_CONTENT] })
                         txt(term, { color = asking ? WARN : INK })
                     ]
                 }
@@ -199,7 +221,7 @@ function volunteerBody() {
     if (rows.len() == 0)
         kids.append(txt("No volunteer companies in service. Volunteers are raised in the barracks and named after their town.", { color = DIM }))
     let foot = started
-        ? $"Volunteers serve {V.TERM} years, the Sejm Levy {require("ss63.sejm_data").levy.term}, then ask to go home. Treasury: {money}."
+        ? $"Volunteers serve {V.TERM} years, then ask to go home. Treasury: {money}."
         : "Terms start once the realm has its first established school."
     return { kids, footer = foot, count = rows.len() }
 }
@@ -248,6 +270,7 @@ function generalRows() {
         rows.append({
             name = rec.displayName ?? rec.fullName ?? "General"
             place = placeOf(ch)
+            town = ch.settlement?.name ?? ""
             rank = $"{rank} ({years} years)"
             honours = HONOURS[h < HONOURS.len() ? h : HONOURS.len() - 1]
             army = n > 0 ? $"{n} units, {men} men" : "-"
@@ -314,8 +337,12 @@ function generalsBody() {
             flow = FLOW_HORIZONTAL
             valign = ALIGN_CENTER
             children = [
-                txt(r.name, { size = [W_[0], SIZE_TO_CONTENT], color = r.order < 2 ? GOLD : INK })
-                txt(r.place, { size = [W_[1], SIZE_TO_CONTENT] })
+                label != ""
+                    ? link(r.name, @() toScroll(K.openGeneral, label), { size = [W_[0], SIZE_TO_CONTENT], color = r.order < 2 ? GOLD : INK })
+                    : txt(r.name, { size = [W_[0], SIZE_TO_CONTENT], color = r.order < 2 ? GOLD : INK })
+                r.town != ""
+                    ? link(r.place, @() toScroll(K.openTown, r.town), { size = [W_[1], SIZE_TO_CONTENT] })
+                    : txt(r.place, { size = [W_[1], SIZE_TO_CONTENT] })
                 txt(r.rank, { size = [W_[2], SIZE_TO_CONTENT] })
                 txt(r.honours, { size = [W_[3], SIZE_TO_CONTENT], color = r.honours == "-" ? DIM : INK })
                 txt(r.army, { size = [W_[4], SIZE_TO_CONTENT] })
@@ -330,23 +357,24 @@ function generalsBody() {
     local total = 0
     foreach (r in rows)
         total += r.upkeep
-    return { kids, footer = $"{rows.len()} generals. Service upkeep {total} gold a turn: 1000 per rank above the first (the King and the Kanclerz pay none).", count = rows.len() }
+    return { kids, footer = $"{rows.len()} generals. Service upkeep {total} gold a turn: {require("ss63.service").UPKEEP} per rank above the first (the King and the Kanclerz pay none).", count = rows.len() }
 }
 
-// --- castles being built (castle_build.nut, 2026-11-27) ------------------------------------------------------------------
-function castlesBody() {
+// --- outposts being built (castle_build.nut, 2026-11-27; seven kinds since 2026-12-18) ------------------------------------------------------------------
+function worksBody() {
     let B = require("ss63.castle_build")
-    let C = require("ss63.castles")
     let rows = B.buildsList()
     let start = page.get() * PAGE
-    let W_ = [px(330), px(260), px(260)]
+    let R = require("ss63.outpost_rules")
+    let W_ = [px(330), px(200), px(220), px(260)]
     let kids = [
         {
             flow = FLOW_HORIZONTAL
             children = [
-                txt("Castle", { size = [W_[0], SIZE_TO_CONTENT], color = GOLD })
-                txt("Province", { size = [W_[1], SIZE_TO_CONTENT], color = GOLD })
-                txt("Works", { size = [W_[2], SIZE_TO_CONTENT], color = GOLD })
+                txt("Outpost", { size = [W_[0], SIZE_TO_CONTENT], color = GOLD })
+                txt("Kind", { size = [W_[1], SIZE_TO_CONTENT], color = GOLD })
+                txt("Province", { size = [W_[2], SIZE_TO_CONTENT], color = GOLD })
+                txt("Works", { size = [W_[3], SIZE_TO_CONTENT], color = GOLD })
             ]
         }
     ]
@@ -360,23 +388,30 @@ function castlesBody() {
             flow = FLOW_HORIZONTAL
             valign = ALIGN_CENTER
             children = [
-                txt(C.castleTitle(r.prov), { size = [W_[0], SIZE_TO_CONTENT], color = INK })
-                txt(" ".join(r.prov.split("_").filter(@(w) w != "Province")), { size = [W_[1], SIZE_TO_CONTENT] })
+                txt(r.title, { size = [W_[0], SIZE_TO_CONTENT], color = INK })
+                txt(R.kindOf(r.kind).label, { size = [W_[1], SIZE_TO_CONTENT] })
+                txt(" ".join(r.prov.split("_").filter(@(w) w != "Province")), { size = [W_[2], SIZE_TO_CONTENT] })
                 txt(r.paused ? "paused: the town is not ours" : $"{r.left} turn{r.left == 1 ? "" : "s"} left",
-                    { size = [W_[2], SIZE_TO_CONTENT], color = r.paused ? WARN : INK })
+                    { size = [W_[3], SIZE_TO_CONTENT], color = r.paused ? WARN : INK })
                 btn("Show", @() showOnMap(x, y))
             ]
         })
     }
     if (rows.len() == 0)
-        kids.append(txt("No castles are being built. Select an army in the field of a province we hold to raise one.", { color = DIM }))
-    return { kids, footer = $"{rows.len()} castle works. A castle takes {B.BUILD_TURNS} turns; the army stays to build it. {B.COST_MOTTE} florins, {B.COST_CASTLE} in a realm's capital province.", count = rows.len() }
+        kids.append(txt("Nothing is being built. Select an army in the field of a province we hold and press Build here.", { color = DIM }))
+    let last = require("ss63.outposts").S()?.last
+    let back = last == null ? "" : $" This turn the outposts brought {last.gold} florins and refilled {last.men} men."
+        + ((last?.raided ?? 0) > 0 ? $" {last.raided} earned nothing: enemy or rebel armies are in their provinces." : "")
+    return { kids, footer = $"{rows.len()} works. An army of 10 points builds in 5 turns, 15 in 4, 30 in 1, and cannot move meanwhile.{back}", count = rows.len() }
 }
 
 // --- the window ---------------------------------------------------------------------------------------------------------
 // the King's Legion (2026-12-03): a muster or a settling waiting for the player
+// and the Sejm's officers waiting for a manor (2026-12-24)
 function legionButton() {
     try {
+        if (require("ss63.officers").pending() != null)
+            return btn("Post the officers", function() { require("ss63.officers_window").openWindow() })
         let L = require("ss63.legions")
         if (L.pending() != null)
             return btn("Muster the Legion", function() { require("ss63.legion_window").openMuster() })
@@ -402,7 +437,7 @@ function windowBody() {
     local body = null
     try {
         let t = tab.get()
-        body = t == "honours" ? honoursBody() : t == "generals" ? generalsBody() : t == "castles" ? castlesBody() : volunteerBody()
+        body = t == "honours" ? honoursBody() : t == "generals" ? generalsBody() : t == "works" ? worksBody() : volunteerBody()
     }
     catch (e) {
         error($"ss63.army_panel: draw failed: {e}\n")
@@ -424,9 +459,13 @@ function windowBody() {
                     tabBtn("Honours", "honours")
                     tabBtn("Volunteers", "volunteers")
                     tabBtn("Generals", "generals")
-                    tabBtn("Castles", "castles")
+                    tabBtn("Works", "works")
                     btn("Unsworn & upgrades", function() {
                         try { require("ss63.unsworn_window").openWindow() } catch (e) { message.set($"{e}") }
+                    })
+                    btn("Train an army", function() {
+                        open.set(false)     // both stand in the same corner
+                        try { require("ss63.training_window").openWindow() } catch (e) { message.set($"{e}") }
                     })
                     legionButton()
                     { size = [flex(), 0] }
@@ -513,4 +552,4 @@ function openPanel(which = "honours") {
     bump()
 }
 
-return { root, openPanel, closePanel = @() open.set(false) }
+return { root, openPanel, closePanel = @() open.set(false), isOpen = @() open.get() }

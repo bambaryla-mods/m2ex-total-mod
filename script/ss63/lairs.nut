@@ -15,6 +15,7 @@
 // State: the building itself is the state (saved with the settlement); ::persistent.scars.prov[p].lairHeld counts turns.
 
 let Spawn = require("ss63.spawn")
+let K = require("ss63.evil_kin")
 let C = require("ss63.court")
 
 const CHAIN = "dark_lair"
@@ -43,8 +44,9 @@ function say(msg) {
     error($"ss63.lairs: {msg}\n")
 }
 
+// every herd and dead domain (horde split 2026-12-11) and Hell; their lair kind follows K.template
 function isEvil(f) {
-    return f != null && (f.name in KIND)
+    return f != null && K.isDark(f)
 }
 
 // the lair level standing in a settlement ("ossuary"...), or null
@@ -69,7 +71,7 @@ function aName(level) {
 function claim(s, f) {
     if (!isEvil(f))
         return false
-    let want = KIND[f.name]
+    let want = KIND[K.template(f)]
     let cur = lairOf(s)
     if (cur == want)
         return false
@@ -122,12 +124,13 @@ function weighted(list) {
 // a band of the lair's faction next to the town; returns the army or null
 function rise(s, level) {
     let fname = OWNER[level]
-    let f = ::game.campaign().factionByName(fname)
-    if (f == null || (f.status ?? 0) != 0)
+    // the land decides: a beast lair wakes the nearest living herd, an ossuary the nearest dead domain
+    let f = fname == "hell" ? K.aliveNamed("hell") : K.holderAt(s.tileX, s.tileY, fname == "forest" ? "beast" : "dead")
+    if (f == null)
         return null
     let turn = ::game.campaign().turnNumber
     let label = $"ss63_lair_{s.name}_{turn}"
-    let army = Spawn.spawnNear(f, s.tileX, s.tileY, LEADER[fname], { label, exp = 1, radius = 4 })
+    let army = Spawn.spawnNear(f, s.tileX, s.tileY, K.translate(f.name, [LEADER[fname]])[0], { label, exp = 1, radius = 4 })
     if (army == null) {
         say($"no tile for the rising at {s.name}")
         return null
@@ -136,9 +139,9 @@ function rise(s, level) {
     let units = []
     for (local i = 1; i < n; ++i)
         units.append(weighted(BAND[fname]))
-    Spawn.fill(army, units, 1)
+    Spawn.fill(army, K.translate(f.name, units), 1)
     try { require("ss63.evil_marches").addHunter(label, "city") } catch (e) { say($"hunter failed: {e}") }
-    say($"rising at {s.name}: {fname}, {army.unitCount} units")
+    say($"rising at {s.name}: {f.name}, {army.unitCount} units")
     return army
 }
 

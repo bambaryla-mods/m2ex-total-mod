@@ -19,7 +19,7 @@ return {
     FILTERS = [["all", "All"], ["war", "War"], ["land", "Land"], ["deaths", "Deaths"], ["crown", "Crown"], ["world", "World"]]
 
     PROLOGUE_T = "Here Begins the Chronicle"
-    PROLOGUE = "Here begins the Chronicle of the Rzeczpospolita. The Commonwealth was pulled into this world from an Earth that was dying, and came to rest on the Baltic coast around Thorn and Gdańsk. Its three nations, the Polonus, the Romanus and the Britonus, found strange peoples on every border, and the Tanarukk at their door. What follows is what they made of it."
+    PROLOGUE = "Here begins the Chronicle of the Rzeczpospolita. The Commonwealth was pulled into this world from an Earth that was dying, and came to rest on the Baltic coast around Olsztyn and Gdańsk. Its three nations, the Polonus, the Romanus and the Britonus, found strange peoples on every border, and the Tanarukk at their door. What follows is what they made of it."
 
     // --- battles ------------------------------------------------------------------------------------------------------
     BATTLE_T = [@(p) $"The Battle of {p}", @(p) $"The Field of {p}", @(p) $"Battle Near {p}"]
@@ -47,7 +47,7 @@ return {
         Polonus = {
             field = "The hussars rode the survivors into the river."
             obit = "The hussars rode past his grave with their lances lowered."
-            wish = @(cl) $"Sire, if this reaches you, the hussars have carried me home on my shield. One thing I ask: {cl}."
+            wish = @(cl) $"Sire, if this reaches you, I have ridden my last. One thing I ask: {cl}."
             crown = "The szlachta threw their caps in the air."
         }
         Romanus = {
@@ -58,8 +58,8 @@ return {
         }
         Britonus = {
             field = "The guns were still firing at the last of them when the bugles sounded."
-            obit = "The regiment fired three volleys over him and drank his health in the mess."
-            wish = @(cl) $"Your Majesty, I write this in case the doctors are wrong in my favour. One request, if I may: {cl}."
+            obit = "The regiment fired three volleys over him and drank to his memory in the mess."
+            wish = @(cl) $"Your Majesty, if this letter reaches you, I shall have been unavoidably detained. One request, if I may: {cl}."
             crown = "The regiments of the Britonus drank the King's health in every mess from Gdańsk to the frontier."
         }
         Burgensis = {
@@ -162,8 +162,8 @@ return {
         company = @(t) $"keep my company, {t}, alive"
     }
     WISH_LINE = {
-        avenge = "He was the last man I saw. I would sleep easier knowing he followed me."
-        take = "I saw its towers from my tent every night, and I would like to know they fly the white eagle."
+        avenge = "We meet him tomorrow. If he has the better of me, I would sleep easier knowing he followed me."
+        take = "I have looked at its walls for long enough, and I would like to know they fly the white eagle."
         hold = "I held it for you. Do not let it be said that it fell the day I did."
         son = "He has my name and none of my luck yet. Give him a company and the chance I had."
         company = "They carried me for twenty years. See that they are still standing in twenty more."
