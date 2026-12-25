@@ -2,11 +2,14 @@
 whose look is generic (area-pool texture, the rebels' texture, or no texture of their own) get their cloth recoloured
 to their nation's flag colours."""
 import os, sys, json, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [os.path.join(HERE, ".."), os.path.join(HERE, "..", "unit_models"), os.path.join(HERE, "..", "me_build")]
 
 
+@need("CRPFR")
 class TestRepaint(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

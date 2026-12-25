@@ -33,8 +33,11 @@ def _source(rows, fac):
     """The row a missing faction copies: a new faction takes its template faction's (its banner bearer then carries
     that faction's flag, not a random one), else 'merc', else the first."""
     import new_factions as nf
+    sys.path.insert(0, os.path.join(HERE, ".."))
+    from horde_split.common import FACTIONS as HS          # horde split 2026-12-11: ratswarm -> forest, ...
+    tmpl = nf.TEMPLATE.get(fac) or HS.get(fac, {}).get("template", "")
     by = {r[0].lower(): r for r in rows}
-    return by.get(nf.TEMPLATE.get(fac, "").lower()) or by.get("merc") or rows[0]
+    return by.get(tmpl.lower()) or by.get("merc") or rows[0]
 
 
 def character_models():

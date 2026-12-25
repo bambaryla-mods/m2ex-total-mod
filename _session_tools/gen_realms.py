@@ -11,7 +11,7 @@ polishNames, rulesets, purseTiers.
 
 usage: python gen_realms.py [--apply]     (dry run by default)
 """
-import os, re, sys, collections
+import os, re, sys, json, collections
 import numpy as np
 from PIL import Image
 
@@ -37,7 +37,7 @@ PINNED = [
 # ---- region names: any member settlement -> name. Filled after reviewing the first draft. ----
 NAMES = {
     # Middle-earth plan 4 strips (2026-11-24): the Hell tip, the Brazil / Variags' steppe strip, Bengal-Tibet
-    "Veracruz": "Veracruz", "San_Juan": "Puerto Rico",
+    "Veracruz": "Veracruz",
     "Deep_Far_Harad": "The Abyss", "Garanhuns": "Bahia Sertao", "Belo_Horizonte": "Minas Gerais",
     "Ouro_Preto": "Espirito Santo", "Codo": "Ceara", "Oeiras": "Piaui", "Remanso": "Sao Francisco",
     "Juazeiro": "Cariri", "Jequie": "Chapada", "Governador_Valadares": "Rio Doce", "Aracuai": "Jequitinhonha",
@@ -68,9 +68,9 @@ NAMES = {
 }
 
 POLISH = {
-    "Thorn": "Toruń", "Hrodna": "Grodno", "Mensk": "Brześć", "Krakow": "Kraków", "Lodz": "Sieradz",
+    "Thorn": "Olsztyn", "Hrodna": "Grodno", "Mensk": "Brześć", "Krakow": "Kraków", "Lodz": "Sieradz",
     "Plock": "Warszawa", "Wroclaw": "Wrocław", "Lviv": "Sandomierz", "Halych": "Lwów", "Zhytomyr": "Żytomierz",
-    "Kiev": "Kijów", "Vilnius2": "Suwałki", "Vilnius": "Wilno", "Palanga": "Królewiec", "Polotsk": "Połock",
+    "Kiev": "Kijów", "Vilnius2": "Kowno", "Vilnius": "Wilno", "Palanga": "Królewiec", "Polotsk": "Połock",
     "Riga": "Ryga", "Smolensk": "Smoleńsk", "Kassa": "Koszyce", "Munkacs": "Nitra",
     "Esztergom": "Ostrzyhom", "Prague": "Praga", "Gdansk": "Gdańsk",
     "Vitebsk": "Mińsk", "Bratslav": "Bracław", "Akkerman": "Białogród",
@@ -110,6 +110,307 @@ POLISH = {
     "Karashahr": "Karaszahr",  # sib-2026-12-04
     "Cherchen": "Czerczen",  # sib-2026-12-04
     "Ondontian_Folly": "Ondontyjskie Szaleństwo",  # sib-2026-12-04
+    "Tenochtitlan": "Tenochtitlan",  # world-2026-12-17
+    "Tzintzuntzan": "Tzintzuntzan",  # world-2026-12-17
+    "Zaachila": "Zaachila",  # world-2026-12-17
+    "Tonallan": "Tonallan",  # world-2026-12-17
+    "Chicomoztoc": "Chicomoztoc",  # world-2026-12-17
+    "Guadiana": "Guadiana",  # world-2026-12-17
+    "Monterrey": "Monterrey",  # world-2026-12-17
+    "Coahuila": "Coahuila",  # world-2026-12-17
+    "Tamuin": "Tamuin",  # world-2026-12-17
+    "Tho": "T'ho",  # world-2026-12-17
+    "Chetumal": "Chetumal",  # world-2026-12-17
+    "Champoton": "Champoton",  # world-2026-12-17
+    "Tikal": "Tikal",  # world-2026-12-17
+    "Iximche": "Iximche",  # world-2026-12-17
+    "Chiapan": "Chiapan",  # world-2026-12-17
+    "Copan": "Copan",  # world-2026-12-17
+    "Comayagua": "Comayagua",  # world-2026-12-17
+    "Mosquitia": "Moskitia",  # world-2026-12-17
+    "Nagarando": "Nagarando",  # world-2026-12-17
+    "Guarco": "Guarco",  # world-2026-12-17
+    "Veragua": "Veragua",  # world-2026-12-17
+    "Panama": "Panama",  # world-2026-12-17
+    "Tairona": "Tairona",  # world-2026-12-17
+    "Zenu": "Zenu",  # world-2026-12-17
+    "Antioquia": "Antioquia",  # world-2026-12-17
+    "Bacata": "Bacata",  # world-2026-12-17
+    "Hunza": "Hunza",  # world-2026-12-17
+    "Popayan": "Popayan",  # world-2026-12-17
+    "Maracaibo": "Maracaibo",  # world-2026-12-17
+    "Coro": "Coro",  # world-2026-12-17
+    "Timotes": "Timotes",  # world-2026-12-17
+    "Caracas": "Caracas",  # world-2026-12-17
+    "Cumana": "Cumana",  # world-2026-12-17
+    "Apure": "Apure",  # world-2026-12-17
+    "Quito": "Quito",  # world-2026-12-17
+    "Tomebamba": "Tomebamba",  # world-2026-12-17
+    "Tumbes": "Tumbes",  # world-2026-12-17
+    "Angostura": "Angostura",  # world-2026-12-17
+    "Atures": "Atures",  # world-2026-12-17
+    "Guaviare": "Guaviare",  # world-2026-12-17
+    "Essequibo": "Essequibo",  # world-2026-12-17
+    "Surinen": "Surinen",  # world-2026-12-17
+    "Cayenne": "Cayenne",  # world-2026-12-17
+    "Pacaraima": "Pacaraima",  # world-2026-12-17
+    "Manaos": "Manaos",  # world-2026-12-17
+    "Mariua": "Mariua",  # world-2026-12-17
+    "Rio_Branco": "Uraricoera",  # world-2026-12-17
+    "Marabitanas": "Marabitanas",  # world-2026-12-17
+    "Florencia": "Andaqui",  # world-2026-12-17
+    "Vaupes": "Vaupes",  # world-2026-12-17
+    "Putumayo": "Putumayo",  # world-2026-12-17
+    "Maynas": "Maynas",  # world-2026-12-17
+    "Canelos": "Canelos",  # world-2026-12-17
+    "Moyobamba": "Moyobamba",  # world-2026-12-17
+    "Ucayali": "Ucayali",  # world-2026-12-17
+    "Jurua": "Jurua",  # world-2026-12-17
+    "Manu": "Manu",  # world-2026-12-17
+    "Tefe": "Tefe",  # world-2026-12-17
+    "Yurimaguas": "Yurimaguas",  # world-2026-12-17
+    "Tapaua": "Tapaua",  # world-2026-12-17
+    "Aripuana": "Aripuana",  # world-2026-12-17
+    "Jamari": "Jamari",  # world-2026-12-17
+    "Aquiri": "Aquiri",  # world-2026-12-17
+    "Tapajos": "Tapajos",  # world-2026-12-17
+    "Munduruku": "Munduruku",  # world-2026-12-17
+    "Trombetas": "Trombetas",  # world-2026-12-17
+    "Altamira": "Altamira",  # world-2026-12-17
+    "Kayapo": "Kayapo",  # world-2026-12-17
+    "Cachimbo": "Cachimbo",  # world-2026-12-17
+    "Mairi": "Mairi",  # world-2026-12-17
+    "Macapa": "Macapa",  # world-2026-12-17
+    "Maraba": "Maraba",  # world-2026-12-17
+    "Upaon": "Upaon",  # world-2026-12-17
+    "Pastos_Bons": "Pastos Bons",  # world-2026-12-17
+    "Piaui": "Piaui",  # world-2026-12-17
+    "Cuiaba": "Cuiaba",  # world-2026-12-17
+    "Kuhikugu": "Kuhikugu",  # world-2026-12-17
+    "Juruena": "Juruena",  # world-2026-12-17
+    "Pareci": "Pareci",  # world-2026-12-17
+    "Moxos": "Moxos",  # world-2026-12-17
+    "Mamore": "Mamore",  # world-2026-12-17
+    "Chan_Chan": "Chan Chan",  # world-2026-12-17
+    "Cajamarca": "Cajamarca",  # world-2026-12-17
+    "Huanuco": "Huanuco",  # world-2026-12-17
+    "Pachacamac": "Pachacamac",  # world-2026-12-17
+    "Huamanga": "Huamanga",  # world-2026-12-17
+    "Nazca": "Nazca",  # world-2026-12-17
+    "Cuzco": "Cuzco",  # world-2026-12-17
+    "Arequipa": "Arequipa",  # world-2026-12-17
+    "Tiwanaku": "Tiwanaku",  # world-2026-12-17
+    "Oruro": "Oruro",  # world-2026-12-17
+    "Chuquisaca": "Chuquisaca",  # world-2026-12-17
+    "Potosi": "Potosi",  # world-2026-12-17
+    "Samaipata": "Samaipata",  # world-2026-12-17
+    "Chiquitos": "Chiquitos",  # world-2026-12-17
+    "Xarayes": "Xarayes",  # world-2026-12-17
+    "Arica": "Arica",  # world-2026-12-17
+    "Atacama": "Atakama",  # world-2026-12-17
+    "Copiapo": "Copiapo",  # world-2026-12-17
+    "Tucuman": "Tucuman",  # world-2026-12-17
+    "Salta": "Salta",  # world-2026-12-17
+    "Famatina": "Famatina",  # world-2026-12-17
+    "Kirimure": "Kirimure",  # world-2026-12-17
+    "Ilheus": "Ilheus",  # world-2026-12-17
+    "Pindorama": "Pindorama",  # world-2026-12-17
+    "Vila_Rica": "Vila Rica",  # world-2026-12-17
+    "Tejuco": "Tejuco",  # world-2026-12-17
+    "Goitaca": "Goitaca",  # world-2026-12-17
+    "Guanabara": "Guanabara",  # world-2026-12-17
+    "Piratininga": "Piratininga",  # world-2026-12-17
+    "Olinda": "Olinda",  # world-2026-12-17
+    "Potengi": "Potengi",  # world-2026-12-17
+    "Mucuripe": "Mucuripe",  # world-2026-12-17
+    "Opara": "Opara",  # world-2026-12-17
+    "Goias": "Goias",  # world-2026-12-17
+    "Natividade": "Natividade",  # world-2026-12-17
+    "Araguaia": "Araguaia",  # world-2026-12-17
+    "Paracatu": "Paracatu",  # world-2026-12-17
+    "Guayra": "Guayra",  # world-2026-12-17
+    "Tiete": "Tiete",  # world-2026-12-17
+    "Curitiba": "Kurytyba",  # world-2026-12-17
+    "Desterro": "Desterro",  # world-2026-12-17
+    "Viamao": "Viamao",  # world-2026-12-17
+    "Tape": "Tape",  # world-2026-12-17
+    "Asuncion": "Asuncion",  # world-2026-12-17
+    "Itatin": "Itatin",  # world-2026-12-17
+    "Itapua": "Itapua",  # world-2026-12-17
+    "Pilcomayo": "Pilcomayo",  # world-2026-12-17
+    "Toba": "Toba",  # world-2026-12-17
+    "Abipon": "Abipon",  # world-2026-12-17
+    "Querandi": "Querandi",  # world-2026-12-17
+    "Santa_Fe": "Santa Fe",  # world-2026-12-17
+    "Comechingon": "Comechingon",  # world-2026-12-17
+    "Charrua": "Charrua",  # world-2026-12-17
+    "Yapeyu": "Yapeyu",  # world-2026-12-17
+    "Huentota": "Huentota",  # world-2026-12-17
+    "Payun": "Payun",  # world-2026-12-17
+    "Rankul": "Rankul",  # world-2026-12-17
+    "Mapocho": "Mapocho",  # world-2026-12-17
+    "Coquimbo": "Coquimbo",  # world-2026-12-17
+    "Penco": "Penco",  # world-2026-12-17
+    "Ainil": "Ainil",  # world-2026-12-17
+    "Melipulli": "Melipulli",  # world-2026-12-17
+    "Huecufu": "Huecufu",  # world-2026-12-17
+    "Tandil": "Tandil",  # world-2026-12-17
+    "Neuquen": "Neuquen",  # world-2026-12-17
+    "Aonikenk": "Aonikenk",  # world-2026-12-17
+    "Chonk": "Chonk",  # world-2026-12-17
+    "Chubut": "Teushen",  # world-2026-12-17
+    "Aysen": "Aysen",  # world-2026-12-17
+    "Kaweskar": "Kaweskar",  # world-2026-12-17
+    "Selknam": "Selk'nam",  # world-2026-12-17
+    "Curland": "Lipawa",  # towns-2026-12-18
+    "Nidaros": "Nidaros",  # towns-2026-12-18
+    "Tromso": "Tromsø",  # towns-2026-12-18
+    "Umea": "Umeå",  # towns-2026-12-18
+    "Froson": "Frösön",  # towns-2026-12-18
+    "Tornea": "Torneå",  # towns-2026-12-18
+    "Kola": "Kola",  # towns-2026-12-18
+    "Kem": "Kem",  # towns-2026-12-18
+    "Pustozersk": "Pustoziersk",  # towns-2026-12-18
+    "Mezen": "Mezeń",  # towns-2026-12-18
+    "Ust_Tsilma": "Ust-Cylma",  # towns-2026-12-18
+    "Cherdyn": "Czerdyń",  # towns-2026-12-18
+    "Ust_Sysolsk": "Ust-Sysolsk",  # towns-2026-12-18
+    "Berezov": "Bieriozów",  # towns-2026-12-18
+    "Pelym": "Pełym",  # towns-2026-12-18
+    "Surgut": "Surgut",  # towns-2026-12-18
+    "Obdorsk": "Obdorsk",  # towns-2026-12-18
+    "Nadym": "Nadym",  # towns-2026-12-18
+    "Hy_Brasil": "Hy-Brasil",  # towns-2026-12-18
+    "Saint_Brendan": "Święty Brendan",  # towns-2026-12-18
+    "Antillia": "Antyla",  # towns-2026-12-18
+    "Saint_Johns": "Święty Jan",  # towns-2026-12-18
+    "Uleaborg": "Uleåborg",  # towns-2026-12-18
+    "Viborg": "Wyborg",  # towns-2026-12-18
+    "Leszno": "Leszno",  # towns-2026-12-18
+    "Calais": "Calais",  # towns-2026-12-18
+    "Yar_Sale": "Jar-Sale",  # split-2026-12-24
+    "Seyakha": "Sejacha",  # split-2026-12-24
+    "Kara": "Kara",  # split-2026-12-24
+    "Khabarovo": "Chabarowo",  # split-2026-12-24
+    "Khalmer_Sede": "Chalmer-Sede",  # split-2026-12-24
+    "Sidorovsk": "Sidorowsk",  # split-2026-12-24
+    "Tolka": "Tolka",  # split-2026-12-24
+    "Gyda": "Gyda",  # split-2026-12-24
+    "Nyda": "Nyda",  # split-2026-12-24
+    "Tarko_Sale": "Tarko-Sale",  # split-2026-12-24
+    "Dudinka": "Dudinka",  # split-2026-12-24
+    "Karaul": "Karauł",  # split-2026-12-24
+    "Khantayka": "Chantajka",  # split-2026-12-24
+    "Igarka": "Igarka",  # split-2026-12-24
+    "Kureyka": "Kurejka",  # split-2026-12-24
+    "Tembenchi": "Tembenczi",  # split-2026-12-24
+    "Chelyaba": "Czelaba",  # split-2026-12-24
+    "Troitsk": "Troick",  # split-2026-12-24
+    "Irbit": "Irbit",  # split-2026-12-24
+    "Kostanay": "Kustanaj",  # split-2026-12-24
+    "Atbasar": "Atbasar",  # split-2026-12-24
+    "Kokshetau": "Kokczetaw",  # split-2026-12-24
+    "Ereymentau": "Jerejmentau",  # split-2026-12-24
+    "Petropavl": "Kyzyłżar",  # split-2026-12-24
+    "Dzhezkazgan": "Dżezkazgan",  # split-2026-12-24
+    "Omsk": "Omsk",  # split-2026-12-24
+    "Karasuk": "Karasuk",  # split-2026-12-24
+    "Mangyshlak": "Mangyszłak",  # split-2026-12-24
+    "Beyneu": "Bejneu",  # split-2026-12-24
+    "Barsuki": "Barsuki",  # split-2026-12-24
+    "Karabau": "Karabau",  # split-2026-12-24
+    "Tamdy": "Tamdy",  # split-2026-12-24
+    "Jend": "Dżend",  # split-2026-12-24
+    "Sijilmasa": "Sidżilmasa",  # split-2026-12-24
+    "Figuig": "Figig",  # split-2026-12-24
+    "Timimoun": "Timimun",  # split-2026-12-24
+    "Laghouat": "Laghuat",  # split-2026-12-24
+    "El_Golea": "Al-Kulaja",  # split-2026-12-24
+    "Ouargla": "Wargla",  # split-2026-12-24
+    "In_Salah": "In Salah",  # split-2026-12-24
+    "Tozeur": "Tauzar",  # split-2026-12-24
+    "Ghadames": "Ghadamis",  # split-2026-12-24
+    "Sabha": "Sabha",  # split-2026-12-24
+    "Waddan": "Waddan",  # split-2026-12-24
+    "Zawila": "Zawila",  # split-2026-12-24
+    "Zella": "Zella",  # split-2026-12-24
+    "Awjila": "Audżila",  # split-2026-12-24
+    "Kufra": "Kufra",  # split-2026-12-24
+    "Siwa": "Siwa",  # split-2026-12-24
+    "Asyut": "Siut",  # split-2026-12-24
+    "Bahariya": "Baharija",  # split-2026-12-24
+    "Dakhla": "Dachla",  # split-2026-12-24
+    "Kharga": "Charga",  # split-2026-12-24
+    "Faras": "Faras",  # split-2026-12-24
+    "Selima": "Selima",  # split-2026-12-24
+    "Saranpaul": "Saranpaul",  # split-2026-12-24
+    "Karsakpay": "Karsakpaj",  # split-2026-12-24
+    "Koryakov": "Koriakow",  # split-2026-12-24
+    "Vazir": "Wazir",  # split-2026-12-24
+    "Kungrad": "Kungrad",  # split-2026-12-24
+    "Uzen": "Uzeń",  # split-2026-12-24
+    "Utqiagvik": "Utkiagwik",  # split-na-2026-12-24
+    "Kotzebue": "Kotzebue",  # split-na-2026-12-24
+    "Umiat": "Umiat",  # split-na-2026-12-24
+    "Nome": "Nome",  # split-na-2026-12-24
+    "Bethel": "Bethel",  # split-na-2026-12-24
+    "Dillingham": "Dillingham",  # split-na-2026-12-24
+    "McGrath": "McGrath",  # split-na-2026-12-24
+    "Nuklukayet": "Nuklukajet",  # split-na-2026-12-24
+    "Chena": "Czena",  # split-na-2026-12-24
+    "Bettles": "Bettles",  # split-na-2026-12-24
+    "Arctic_Village": "Wioska Arktyczna",  # split-na-2026-12-24
+    "Dawson": "Dawson",  # split-na-2026-12-24
+    "Old_Crow": "Old Crow",  # split-na-2026-12-24
+    "Good_Hope": "Fort Dobrej Nadziei",  # split-na-2026-12-24
+    "Aklavik": "Aklawik",  # split-na-2026-12-24
+    "Paulatuk": "Paulatuk",  # split-na-2026-12-24
+    "Tulita": "Tulita",  # split-na-2026-12-24
+    "Kugluktuk": "Kugluktuk",  # split-na-2026-12-24
+    "Bathurst_Inlet": "Kingaok",  # split-na-2026-12-24
+    "Contwoyto": "Contwoyto",  # split-na-2026-12-24
+    "Perry_River": "Perry River",  # split-na-2026-12-24
+    "Naujaat": "Naujaat",  # split-na-2026-12-24
+    "Back_River": "Back River",  # split-na-2026-12-24
+    "Taloyoak": "Talojoak",  # split-na-2026-12-24
+    "Iglulik": "Iglulik",  # split-na-2026-12-24
+    "Baker_Lake": "Qamanittuaq",  # split-na-2026-12-24
+    "Arviat": "Arwiat",  # split-na-2026-12-24
+    "Rankin_Inlet": "Kangiqliniq",  # split-na-2026-12-24
+    "Dubawnt": "Dubawnt",  # split-na-2026-12-24
+    "Brochet": "Brochet",  # split-na-2026-12-24
+    "Nueltin": "Nueltin",  # split-na-2026-12-24
+    "La_Ronge": "La Ronge",  # split-na-2026-12-24
+    "Kuujjuaq": "Kuujjuaq",  # split-na-2026-12-24
+    "Salluit": "Salluit",  # split-na-2026-12-24
+    "Inukjuak": "Inukjuak",  # split-na-2026-12-24
+    "Kangirsuk": "Kangirsuk",  # split-na-2026-12-24
+    "Ross_River": "Ross River",  # split-na-2026-12-24
+    "Fort_Simpson": "Fort Simpson",  # split-na-2026-12-24
+    "Hay_River": "Hay River",  # split-na-2026-12-24
+    "Lutselke": "Lutselke",  # split-na-2026-12-24
+    "Fond_du_Lac": "Fond du Lac",  # split-na-2026-12-24
+    "York_Factory": "York Factory",  # split-na-2026-12-24
+    "Severn": "Severn",  # split-na-2026-12-24
+    "Whapmagoostui": "Whapmagoostui",  # split-na-2026-12-24
+    "Caniapiscau": "Caniapiscau",  # split-na-2026-12-24
+    "Michikamau": "Michikamau",  # split-na-2026-12-24
+    "Nichicun": "Nichicun",  # split-na-2026-12-24
+    "Hail": "Hail",  # split-3-2026-12-24
+    "Dumat_al-Jandal": "Dumat al-Dżandal",  # split-3-2026-12-24
+    "Hajr": "Al-Jamama",  # split-3-2026-12-24
+    "Dariya": "Darija",  # split-3-2026-12-24
+    "Kandalaksha": "Kandałaksza",  # split-3-2026-12-24
+    "Povenets": "Powieniec",  # split-3-2026-12-24
+    "Kufa": "Kufa",  # split-3-2026-12-24
+    "Rutba": "Rutba",  # split-3-2026-12-24
+    "Yabrin": "Jabrin",  # split-3-2026-12-24
+    "Bisha": "Bisza",  # split-3-2026-12-24
+    "Karasjok": "Karasjok",  # split-3-2026-12-24
+    "Rovaniemi": "Rovaniemi",  # split-3-2026-12-24
+    "Ponoy": "Ponoj",  # split-3-2026-12-24
+    "Izhma": "Iżma",  # split-3-2026-12-24
+    "Choele_Choel": "Choele Choel",  # split-3-2026-12-24
 }
 
 POLISH_REGIONS = {
@@ -283,9 +584,6 @@ POLISH_REGIONS = {
     "Loreto": "Loreto",
     "Ceara": "Ceará",
     "Cauca": "Cauca",
-    "Bahamas": "Bahamy",
-    "Cuba": "Kuba",
-    "Borinquen": "Borinquen",
     "Lower Amazon": "Dolna Amazonka",
     "Suriname": "Surinam",
     "Cibao": "Cibao",
@@ -316,6 +614,97 @@ POLISH_REGIONS = {
     "Dzungaria": "Dżungaria",  # sib-2026-12-04
     "Uyghuria": "Ujguria",  # sib-2026-12-04
     "Tarim Basin": "Kotlina Tarymu",  # sib-2026-12-04
+    "Anahuac": "Anahuac",  # world-2026-12-17
+    "Jalisco": "Jalisco",  # world-2026-12-17
+    "Nuevo Leon": "Nowe Leon",  # world-2026-12-17
+    "Yucatan": "Jukatan",  # world-2026-12-17
+    "Peten": "Peten",  # world-2026-12-17
+    "Honduras": "Honduras",  # world-2026-12-17
+    "Nicaragua": "Nikaragua",  # world-2026-12-17
+    "Darien": "Darien",  # world-2026-12-17
+    "Tairona": "Tairona",  # world-2026-12-17
+    "Muisca": "Muiska",  # world-2026-12-17
+    "Coquivacoa": "Coquivacoa",  # world-2026-12-17
+    "Paria": "Paria",  # world-2026-12-17
+    "Quitu": "Quitu",  # world-2026-12-17
+    "Orinoco": "Orinoko",  # world-2026-12-17
+    "Guiana": "Gujana",  # world-2026-12-17
+    "Rio Negro": "Rio Negro",  # world-2026-12-17
+    "Caqueta": "Caqueta",  # world-2026-12-17
+    "Maynas": "Maynas",  # world-2026-12-17
+    "Ucayali": "Ucayali",  # world-2026-12-17
+    "Solimoes": "Solimoes",  # world-2026-12-17
+    "Madeira": "Madeira",  # world-2026-12-17
+    "Tapajos": "Tapajos",  # world-2026-12-17
+    "Xingu": "Xingu",  # world-2026-12-17
+    "Grao-Para": "Grao-Para",  # world-2026-12-17
+    "Maranhao": "Maranhao",  # world-2026-12-17
+    "Mato Grosso": "Mato Grosso",  # world-2026-12-17
+    "Moxos": "Moxos",  # world-2026-12-17
+    "Chimor": "Chimor",  # world-2026-12-17
+    "Chinchaysuyu": "Chinchaysuyu",  # world-2026-12-17
+    "Cuzco": "Cuzco",  # world-2026-12-17
+    "Collasuyu": "Collasuyu",  # world-2026-12-17
+    "Chiquitania": "Chiquitania",  # world-2026-12-17
+    "Atacama": "Atakama",  # world-2026-12-17
+    "Tucuman": "Tucuman",  # world-2026-12-17
+    "Bahia": "Bahia",  # world-2026-12-17
+    "Minas": "Minas",  # world-2026-12-17
+    "Guanabara": "Guanabara",  # world-2026-12-17
+    "Pernambuco": "Pernambuco",  # world-2026-12-17
+    "Goias": "Goias",  # world-2026-12-17
+    "Guayra": "Guayra",  # world-2026-12-17
+    "Rio Grande": "Rio Grande",  # world-2026-12-17
+    "Paraguay": "Paragwaj",  # world-2026-12-17
+    "Gran Chaco": "Gran Chaco",  # world-2026-12-17
+    "Rio de la Plata": "La Plata",  # world-2026-12-17
+    "Banda Oriental": "Banda Oriental",  # world-2026-12-17
+    "Cuyo": "Cuyo",  # world-2026-12-17
+    "Chile": "Chile",  # world-2026-12-17
+    "Araucania": "Araukania",  # world-2026-12-17
+    "Pampas": "Pampa",  # world-2026-12-17
+    "Patagonia": "Patagonia",  # world-2026-12-17
+    "Tierra del Fuego": "Ziemia Ognista",  # world-2026-12-17
+    "Halogaland": "Halogaland",  # towns-2026-12-18
+    "Norrland": "Norrland",  # towns-2026-12-18
+    "Lapland": "Laponia",  # towns-2026-12-18
+    "Bjarmia": "Biarmia",  # towns-2026-12-18
+    "Komi": "Komi",  # towns-2026-12-18
+    "Yugra": "Jugra",  # towns-2026-12-18
+    "Yamal": "Jamał",  # towns-2026-12-18
+    "Hy-Brasil": "Hy-Brasil",  # towns-2026-12-18
+    "Nenets Land": "Ziemia Nieńców",  # split-2026-12-24
+    "Yugorsky": "Półwysep Jugorski",  # split-2026-12-24
+    "Taz": "Taz",  # split-2026-12-24
+    "Pur": "Pur",  # split-2026-12-24
+    "Taymyr": "Tajmyr",  # split-2026-12-24
+    "Putorana": "Putorana",  # split-2026-12-24
+    "Iset": "Iset",  # split-2026-12-24
+    "Torgai": "Torgaj",  # split-2026-12-24
+    "Sary-Arka": "Sary-Arka",  # split-2026-12-24
+    "Betpak-Dala": "Betpak-Dala",  # split-2026-12-24
+    "Kulunda": "Kulunda",  # split-2026-12-24
+    "Ustyurt": "Ustiurt",  # split-2026-12-24
+    "Kyzylkum": "Kyzył-Kum",  # split-2026-12-24
+    "Tafilalt": "Tafilalt",  # split-2026-12-24
+    "Mzab": "Mzab",  # split-2026-12-24
+    "Djerid": "Dżerid",  # split-2026-12-24
+    "Fezzan": "Fezzan",  # split-2026-12-24
+    "Libyan Desert": "Pustynia Libijska",  # split-2026-12-24
+    "Thebaid": "Tebaida",  # split-2026-12-24
+    "Nubia": "Nubia",  # split-2026-12-24
+    "Inupiat Land": "Ziemia Inupiatów",  # split-na-2026-12-24
+    "Yupik Land": "Ziemia Jupików",  # split-na-2026-12-24
+    "Tanana": "Tanana",  # split-na-2026-12-24
+    "Klondike": "Klondike",  # split-na-2026-12-24
+    "Mackenzie": "Mackenzie",  # split-na-2026-12-24
+    "Kitikmeot": "Kitikmeot",  # split-na-2026-12-24
+    "Netsilik": "Netsilik",  # split-na-2026-12-24
+    "Keewatin": "Keewatin",  # split-na-2026-12-24
+    "Missinipi": "Missinipi",  # split-na-2026-12-24
+    "Nunavik": "Nunavik",  # split-na-2026-12-24
+    "Najd": "Nadżd",  # split-3-2026-12-24
+    "Belomorie": "Białomorze",  # split-3-2026-12-24
 }
 
 # province id (without _Province) -> Polish name of the province itself (Region.displayName), Commonwealth-held only
@@ -326,10 +715,10 @@ POLISH_PROVINCES = {
     "Plock": "Mazowsze",
     "Lodz": "Ziemia Sieradzka",
     "Gdansk": "Pomorze Gdanskie",
-    "Thorn": "Kujawy Pomorskie",
+    "Thorn": "Warmia",
     "Palanga": "Prusy",
     "Hrodna": "Ziemia Grodzienska",
-    "Vilnius2": "Sudawia",
+    "Vilnius2": "Zmudz",
     "Vilnius": "Litwa",
     "Mensk": "Polesie Brzeskie",
     "Polotsk": "Polocczyzna",
@@ -360,6 +749,7 @@ POLISH_PROVINCES = {
     "Novgorod": "Nowogrod",
     "Vitebsk": "Ziemia Minska",
     "Poltava": "Slobodzka Ukraina",
+    "Leszno": "Wschowa",  # towns-2026-12-18
 }
 
 RULESETS = {
@@ -380,12 +770,13 @@ RULESETS = {
     "lindon": ("elves", "Lindon"), "noldor": ("noldor", "Noldor"), "scros": ("orcs", "Scros"),
     "duergar": ("dwarves", "Duergar"), "dunland": ("tribes", "Dunland"), "variags": ("horde", "Khand"),
     "anduin": ("northmen", "Anduin Vale"), "rhudaur": ("norse", "Rhudaur"),
+    "numeriil": ("republic", "Numeriil"), "sudmerigo": ("crown", "Sudmerigo"),          # new_realms, 2026-12-18
 }
 # region name -> capital region id (overrides the "largest starting settlement" rule)
 CAPITALS = {
     "Lithuania": "Vilnius2_Province", "Greater Poland": "Gniezno_Province", "Moldova": "Baia_Province",
     "Peloponnese": "Corinth_Province", "Valencia": "Valencia_Province", "Yemen": "Sanaa_Province",
-    "Pernambuco": "Olinda_Province", "Pomerania": "Stettin_Province",
+    "Pomerania": "Stettin_Province",
     "Ceara": "Crateus_Province",   # ME plan 5: keep the realm id (Codo became a large town after the last regeneration)
     "Milano": "Milan_Province",  # rb-2026-11-28
     "Emilia-Romagna": "Venice_Province",  # rb-2026-11-28
@@ -405,14 +796,105 @@ CAPITALS = {
     "Dzungaria": "Chuguchak_Province",  # sib-2026-12-04
     "Uyghuria": "Beshbalik_Province",  # sib-2026-12-04
     "Tarim Basin": "Kucha_Province",  # sib-2026-12-04
+    "Anahuac": "Tenochtitlan_Province",  # world-2026-12-17
+    "Jalisco": "Tonallan_Province",  # world-2026-12-17
+    "Nuevo Leon": "Monterrey_Province",  # world-2026-12-17
+    "Yucatan": "Tho_Province",  # world-2026-12-17
+    "Peten": "Tikal_Province",  # world-2026-12-17
+    "Honduras": "Copan_Province",  # world-2026-12-17
+    "Nicaragua": "Nagarando_Province",  # world-2026-12-17
+    "Darien": "Veragua_Province",  # world-2026-12-17
+    "Tairona": "Tairona_Province",  # world-2026-12-17
+    "Muisca": "Bacata_Province",  # world-2026-12-17
+    "Coquivacoa": "Maracaibo_Province",  # world-2026-12-17
+    "Paria": "Caracas_Province",  # world-2026-12-17
+    "Quitu": "Quito_Province",  # world-2026-12-17
+    "Orinoco": "Angostura_Province",  # world-2026-12-17
+    "Guiana": "Essequibo_Province",  # world-2026-12-17
+    "Rio Negro": "Manaos_Province",  # world-2026-12-17
+    "Caqueta": "Florencia_Province",  # world-2026-12-17
+    "Maynas": "Maynas_Province",  # world-2026-12-17
+    "Ucayali": "Ucayali_Province",  # world-2026-12-17
+    "Solimoes": "Tefe_Province",  # world-2026-12-17
+    "Madeira": "Aripuana_Province",  # world-2026-12-17
+    "Tapajos": "Tapajos_Province",  # world-2026-12-17
+    "Xingu": "Altamira_Province",  # world-2026-12-17
+    "Grao-Para": "Mairi_Province",  # world-2026-12-17
+    "Maranhao": "Upaon_Province",  # world-2026-12-17
+    "Mato Grosso": "Cuiaba_Province",  # world-2026-12-17
+    "Moxos": "Moxos_Province",  # world-2026-12-17
+    "Chimor": "Chan_Chan_Province",  # world-2026-12-17
+    "Chinchaysuyu": "Pachacamac_Province",  # world-2026-12-17
+    "Cuzco": "Cuzco_Province",  # world-2026-12-17
+    "Collasuyu": "Tiwanaku_Province",  # world-2026-12-17
+    "Chiquitania": "Samaipata_Province",  # world-2026-12-17
+    "Atacama": "Arica_Province",  # world-2026-12-17
+    "Tucuman": "Tucuman_Province",  # world-2026-12-17
+    "Bahia": "Kirimure_Province",  # world-2026-12-17
+    "Minas": "Vila_Rica_Province",  # world-2026-12-17
+    "Guanabara": "Guanabara_Province",  # world-2026-12-17
+    "Pernambuco": "Olinda_Province",  # world-2026-12-17
+    "Goias": "Goias_Province",  # world-2026-12-17
+    "Guayra": "Guayra_Province",  # world-2026-12-17
+    "Rio Grande": "Desterro_Province",  # world-2026-12-17
+    "Paraguay": "Asuncion_Province",  # world-2026-12-17
+    "Gran Chaco": "Pilcomayo_Province",  # world-2026-12-17
+    "Rio de la Plata": "Querandi_Province",  # world-2026-12-17
+    "Banda Oriental": "Charrua_Province",  # world-2026-12-17
+    "Cuyo": "Huentota_Province",  # world-2026-12-17
+    "Chile": "Mapocho_Province",  # world-2026-12-17
+    "Araucania": "Penco_Province",  # world-2026-12-17
+    "Pampas": "Huecufu_Province",  # world-2026-12-17
+    "Patagonia": "Aonikenk_Province",  # world-2026-12-17
+    "Tierra del Fuego": "Kaweskar_Province",  # world-2026-12-17
+    "Halogaland": "Nidaros_Province",  # towns-2026-12-18
+    "Norrland": "Umea_Province",  # towns-2026-12-18
+    "Lapland": "Tornea_Province",  # towns-2026-12-18
+    "Bjarmia": "Pustozersk_Province",  # towns-2026-12-18
+    "Komi": "Cherdyn_Province",  # towns-2026-12-18
+    "Yugra": "Berezov_Province",  # towns-2026-12-18
+    "Yamal": "Obdorsk_Province",  # towns-2026-12-18
+    "Hy-Brasil": "Hy_Brasil_Province",  # towns-2026-12-18
+    "Nenets Land": "Yar_Sale_Province",  # split-2026-12-24
+    "Yugorsky": "Kara_Province",  # split-2026-12-24
+    "Taz": "Khalmer_Sede_Province",  # split-2026-12-24
+    "Pur": "Nyda_Province",  # split-2026-12-24
+    "Taymyr": "Dudinka_Province",  # split-2026-12-24
+    "Putorana": "Igarka_Province",  # split-2026-12-24
+    "Iset": "Chelyaba_Province",  # split-2026-12-24
+    "Torgai": "Kostanay_Province",  # split-2026-12-24
+    "Sary-Arka": "Kokshetau_Province",  # split-2026-12-24
+    "Betpak-Dala": "Dzhezkazgan_Province",  # split-2026-12-24
+    "Kulunda": "Omsk_Province",  # split-2026-12-24
+    "Ustyurt": "Mangyshlak_Province",  # split-2026-12-24
+    "Kyzylkum": "Tamdy_Province",  # split-2026-12-24
+    "Tafilalt": "Sijilmasa_Province",  # split-2026-12-24
+    "Mzab": "Laghouat_Province",  # split-2026-12-24
+    "Djerid": "Tozeur_Province",  # split-2026-12-24
+    "Fezzan": "Sabha_Province",  # split-2026-12-24
+    "Libyan Desert": "Awjila_Province",  # split-2026-12-24
+    "Thebaid": "Luxor_Province",  # split-2026-12-24
+    "Nubia": "Faras_Province",  # split-2026-12-24
+    "Inupiat Land": "Utqiagvik_Province",  # split-na-2026-12-24
+    "Yupik Land": "Bethel_Province",  # split-na-2026-12-24
+    "Tanana": "Yukon_Province",  # split-na-2026-12-24
+    "Klondike": "Dawson_Province",  # split-na-2026-12-24
+    "Mackenzie": "Good_Hope_Province",  # split-na-2026-12-24
+    "Kitikmeot": "Kugluktuk_Province",  # split-na-2026-12-24
+    "Netsilik": "Naujaat_Province",  # split-na-2026-12-24
+    "Keewatin": "Baker_Lake_Province",  # split-na-2026-12-24
+    "Missinipi": "Brochet_Province",  # split-na-2026-12-24
+    "Nunavik": "Kuujjuaq_Province",  # split-na-2026-12-24
+    "Najd": "Hail_Province",  # split-3-2026-12-24
+    "Belomorie": "Kem_Province",  # split-3-2026-12-24
 }
 # (settlement, settlement whose cluster it joins): applied after clustering
-MOVES = [("Linz", "Vienna"), ("Sopron", "Prague"), ("Nicosia", "Malatya"), ("Zagreb", "Zara"), ("Oleshe", "Kiev")]
+MOVES = [("Sopron", "Prague"), ("Nicosia", "Malatya"), ("Zagreb", "Zara"), ("Oleshe", "Kiev")]
 # one-province realms (2026-11-14, renaissance school: nations with units of their own)
 SINGLE_OK = {"Bobovac_Province", "Durazzo_Province", "Bern_Province",
              # ME plan 4 review (2026-11-24): leftover Americas provinces whose realm-mates went with the cut; joined to
              # Morocco / Tripolitania by sea distance they changed Morocco's realm id (the Almohad protectorate key)
-             "Veracruz_Province", "San_Juan_Province"}
+             "Veracruz_Province"}
 CHECK_CONNECTED = {x + "_Province" for x in ("Sopron", "Regensburg", "Nis", "Sofia", "Florence", "Zagreb", "Prague")}
 PURSE_TIERS = [0, 10, 25, 50, 75, 100, 125]
 
@@ -450,13 +932,18 @@ DOMINIONS = [
     ("dunland", "Dunland", "Dunlandu", "srodziemie", ["dunland"]),
     ("anduin", "Anduin", "Anduinu", "srodziemie", ["anduin"]),
     ("adunaim", "Adunaim", "Adunaimu", "srodziemie", ["adunaim"]),
-    ("rhudaur", "Rhudaur", "Rhudauru", "srodziemie", ["rhudaur"]),
+    ("rhudaur", "Rhudaur", "Rhudauru", "nowy_swiat", ["rhudaur"]),     # Hudson Bay since the faction moves (2026-12-18)
     ("svart", "Svart", "Svartu", "nowy_swiat", ["svart"]),
     ("uruks", "Uruks", "Uruków", "nowy_swiat", ["uruks"]),
     ("yrch", "Yrch", "Yrchów", "nowy_swiat", ["yrch"]),
     ("dominion", "Dominion", "Dominium", "nowy_swiat", ["dominion"]),
-    ("variags", "Variags", "Wariagów", "nowy_swiat", ["variags"]),
+    ("variags", "Variags", "Wariagów", "srodziemie", ["variags"]),     # Rhûn (Middle-earth) since the faction moves
 ]
+# faction moves (2026-12-18): a dominion named after a land (Francja, Italia, Ruś...) keeps that land, built from the
+# faction cores as they were before the moves (the named lands); a dominion named after a people follows the faction
+# to its new home. A shuffled start (start_shuffle.nut) moves no dominion: Yrch on Goblin land would double Indie
+FOLLOW = {"lindon", "noldor", "duergar", "dunland", "anduin", "adunaim", "rhudaur", "svart", "uruks", "yrch", "dominion",
+          "variags"}
 # dark peoples are slaughtered, not ruled (user 2026-12-03): orc (orcish in this mod), demon/undead (evil), beast and
 # Angmar faiths, plus the evil Noldor and the bad dwarves; their dominion names the people slain
 PURGE_FAITHS = {"orcish", "evil", "beastmen", "angmari"}
@@ -484,8 +971,8 @@ def prot_regions():
         r'(?m)^    (\w+) = \{ label = "[^"]*", title = "[^"]*", res = "[^"]*", regions = \[([^\]]*)\] \}', t)}
 
 
-def build_dominions(cores, rows):
-    """id -> {name, gen, continent, kind, people, provinces}"""
+def build_dominions(cores, rows, land_cores):
+    """id -> {name, gen, continent, kind, people, provinces}; land_cores: the cores before the faction moves"""
     region_provs = {r["capital"].replace("_Province", ""): r["provinces"] for r in rows}
     prot = prot_regions()
     faith = faction_faiths()
@@ -496,7 +983,7 @@ def build_dominions(cores, rows):
             if isinstance(s, tuple):
                 provs += [p for reg in prot[s[1]] for p in region_provs[reg]]
             else:
-                provs += cores[s]
+                provs += (cores if did in FOLLOW else land_cores)[s]
                 facs.append(s)
         purge = any(faith.get(f) in PURGE_FAITHS or f in PURGE_FACTIONS for f in facs)
         out[did] = dict(name=name, gen=gen, continent=cont, kind="purge" if purge else "rule",
@@ -655,7 +1142,12 @@ def main(argv=None):
                    "Zabid", "Sanaa", "Aden", "Shibam", "Shihr", "Qishn", "Zafar", "Sur",
                    # denser Americas (2026-11-15)
                    "Philadelphia", "Washington", "New_Orleans", "Chicago", "Detroit", "Minneapolis", "Houston", "Dallas", "Toronto", "Guadalajara", "Monterrey", "Cali", "Pittsburgh", "Charlotte", "Charleston", "Miami", "Nashville", "Memphis", "Louisville", "Cleveland", "Indianapolis", "Milwaukee", "Kansas_City", "San_Antonio", "Salt_Lake_City", "San_Diego", "Ottawa", "Vancouver", "Veracruz", "Barranquilla", "Maceio", "Raleigh", "Mobile", "Jackson", "Little_Rock", "Columbus", "Des_Moines", "Omaha", "Oklahoma_City", "Las_Vegas", "Spokane", "Boise", "Billings", "Calgary", "Edmonton", "Anchorage", "Acapulco", "Morelia", "San_Luis_Potosi", "Durango", "Chihuahua", "Bucaramanga", "Barquisimeto", "Piura", "Chiclayo", "Rio_Branco", "Imperatriz", "Juazeiro_do_Norte", "Campina_Grande", "Petrolina", "Bangor", "Macon", "Montgomery", "Duluth", "Springfield_MO", "Fargo", "Rapid_City", "Lubbock", "Sudbury", "Thunder_Bay", "Regina", "Whitehorse", "Matamoros", "Pasto", "Puerto_Ayacucho", "Esmeraldas", "Manta", "Tarapoto", "Huanuco", "Cruzeiro_do_Sul", "Parintins", "Itaituba", "Araguaina", "Palmas", "Balsas", "Parnaiba", "Sobral", "Mossoro", "Lansing", "Cedar_Rapids", "North_Platte", "Dodge_City", "Medford", "Kenora", "Sept_Iles", "Schefferville", "Chibougamau", "Thompson", "The_Pas", "Grande_Prairie", "Prince_Rupert", "Fort_Nelson", "Attawapiskat", "Pickle_Lake", "Radisson", "Yopal", "San_Jose_Guaviare", "Puerto_Inirida", "Leticia", "Tumeremo", "San_Carlos_RN", "La_Esmeralda", "Apoera", "Atalaya", "Eirunepe", "Barcelos", "Manicore", "Jacareacanga", "Breves", "Paragominas", "Redencao", "Sao_Felix", "Novo_Progresso", "Guajara_Mirim", "Bacabal", "Picos", "Paulo_Afonso", "Sao_Raimundo", "Havana", "Santo_Domingo", "Port_au_Prince", "Santiago_de_Cuba", "San_Juan", "Kingston", "Cap_Haitien", "Camaguey", "Port_of_Spain", "Santiago_Caballeros", "Ponce", "Nassau", 
-                   "Mangazeya", "Turukhansk", "Verkhneimbatsk", "Vakh", "Narym", "Ketsk", "Yartsevo", "Makovsky", "Yeniseysk", "Tomsk", "Mariinsk", "Achinsk", "Kolyvan", "Barnaul", "Kuznetsk", "Biysk", "Ulala", "Katon_Karagay", "Kosh_Agach", "Zmeinogorsk", "Ust_Kamenogorsk", "Zaysan", "Altay", "Chuguchak", "Karamay", "Manas", "Beshbalik", "Turpan", "Kucha", "Karashahr", "Cherchen", "Ondontian_Folly")   # added 2026-11-13: never in faction cores; + Siberia sib-2026-12-04
+                   "Mangazeya", "Turukhansk", "Verkhneimbatsk", "Vakh", "Narym", "Ketsk", "Yartsevo", "Makovsky", "Yeniseysk", "Tomsk", "Mariinsk", "Achinsk", "Kolyvan", "Barnaul", "Kuznetsk", "Biysk", "Ulala", "Katon_Karagay", "Kosh_Agach", "Zmeinogorsk", "Ust_Kamenogorsk", "Zaysan", "Altay", "Chuguchak", "Karamay", "Manas", "Beshbalik", "Turpan", "Kucha", "Karashahr", "Cherchen", "Ondontian_Folly",
+                   "Tenochtitlan", "Tzintzuntzan", "Zaachila", "Tonallan", "Chicomoztoc", "Guadiana", "Monterrey", "Coahuila", "Tamuin", "Tho", "Chetumal", "Champoton", "Tikal", "Iximche", "Chiapan", "Copan", "Comayagua", "Mosquitia", "Nagarando", "Guarco", "Veragua", "Panama", "Tairona", "Zenu", "Antioquia", "Bacata", "Hunza", "Popayan", "Maracaibo", "Coro", "Timotes", "Caracas", "Cumana", "Apure", "Quito", "Tomebamba", "Tumbes", "Angostura", "Atures", "Guaviare", "Essequibo", "Surinen", "Cayenne", "Pacaraima", "Manaos", "Mariua", "Rio_Branco", "Marabitanas", "Florencia", "Vaupes", "Putumayo", "Maynas", "Canelos", "Moyobamba", "Ucayali", "Jurua", "Manu", "Tefe", "Yurimaguas", "Tapaua", "Aripuana", "Jamari", "Aquiri", "Tapajos", "Munduruku", "Trombetas", "Altamira", "Kayapo", "Cachimbo", "Mairi", "Macapa", "Maraba", "Upaon", "Pastos_Bons", "Piaui", "Cuiaba", "Kuhikugu", "Juruena", "Pareci", "Moxos", "Mamore", "Chan_Chan", "Cajamarca", "Huanuco", "Pachacamac", "Huamanga", "Nazca", "Cuzco", "Arequipa", "Tiwanaku", "Oruro", "Chuquisaca", "Potosi", "Samaipata", "Chiquitos", "Xarayes", "Arica", "Atacama", "Copiapo", "Tucuman", "Salta", "Famatina", "Kirimure", "Ilheus", "Pindorama", "Vila_Rica", "Tejuco", "Goitaca", "Guanabara", "Piratininga", "Olinda", "Potengi", "Mucuripe", "Opara", "Goias", "Natividade", "Araguaia", "Paracatu", "Guayra", "Tiete", "Curitiba", "Desterro", "Viamao", "Tape", "Asuncion", "Itatin", "Itapua", "Pilcomayo", "Toba", "Abipon", "Querandi", "Santa_Fe", "Comechingon", "Charrua", "Yapeyu", "Huentota", "Payun", "Rankul", "Mapocho", "Coquimbo", "Penco", "Ainil", "Melipulli", "Huecufu", "Tandil", "Neuquen", "Aonikenk", "Chonk", "Chubut", "Aysen", "Kaweskar", "Selknam",
+                   "Nidaros", "Tromso", "Umea", "Froson", "Tornea", "Kola", "Kem", "Pustozersk", "Mezen", "Ust_Tsilma", "Cherdyn", "Ust_Sysolsk", "Berezov", "Pelym", "Surgut", "Obdorsk", "Nadym", "Hy_Brasil", "Saint_Brendan", "Antillia", "Saint_Johns", "Uleaborg", "Viborg", "Leszno", "Calais",
+                   "Yar_Sale", "Seyakha", "Kara", "Khabarovo", "Khalmer_Sede", "Sidorovsk", "Tolka", "Gyda", "Nyda", "Tarko_Sale", "Dudinka", "Karaul", "Khantayka", "Igarka", "Kureyka", "Tembenchi", "Chelyaba", "Troitsk", "Irbit", "Kostanay", "Atbasar", "Kokshetau", "Ereymentau", "Petropavl", "Dzhezkazgan", "Omsk", "Karasuk", "Mangyshlak", "Beyneu", "Barsuki", "Karabau", "Tamdy", "Jend", "Sijilmasa", "Figuig", "Timimoun", "Laghouat", "El_Golea", "Ouargla", "In_Salah", "Tozeur", "Ghadames", "Sabha", "Waddan", "Zawila", "Zella", "Awjila", "Kufra", "Siwa", "Asyut", "Bahariya", "Dakhla", "Kharga", "Faras", "Selima", "Saranpaul", "Karsakpay", "Koryakov", "Vazir", "Kungrad", "Uzen",
+                   "Utqiagvik", "Kotzebue", "Umiat", "Nome", "Bethel", "Dillingham", "McGrath", "Nuklukayet", "Chena", "Bettles", "Arctic_Village", "Dawson", "Old_Crow", "Good_Hope", "Aklavik", "Paulatuk", "Tulita", "Kugluktuk", "Bathurst_Inlet", "Contwoyto", "Perry_River", "Naujaat", "Back_River", "Taloyoak", "Iglulik", "Baker_Lake", "Arviat", "Rankin_Inlet", "Dubawnt", "Brochet", "Nueltin", "La_Ronge", "Kuujjuaq", "Salluit", "Inukjuak", "Kangirsuk", "Ross_River", "Fort_Simpson", "Hay_River", "Lutselke", "Fond_du_Lac", "York_Factory", "Severn", "Whapmagoostui", "Caniapiscau", "Michikamau", "Nichicun",
+                   "Hail", "Dumat_al-Jandal", "Hajr", "Dariya", "Kandalaksha", "Povenets", "Kufa", "Rutba", "Yabrin", "Bisha", "Karasjok", "Rovaniemi", "Ponoy", "Izhma", "Choele_Choel")   # added 2026-11-13: never in faction cores; + Siberia sib-2026-12-04; + the Americas world-2026-12-17; + towns-2026-12-18; + split-2026-12-24; + split-na-2026-12-24; + split-3-2026-12-24
     mosc = set(leg("Moscovia")) - {s + "_Province" for s in ADDED_SETTS}
     reval, novg, pskov = rid("Reval"), rid("Novgorod"), rid("Pskov")
     thorn_mosc = [novg, pskov]
@@ -680,10 +1172,10 @@ def main(argv=None):
         # svart to the Rockies, yrch to the north-east of the New World, adunaim in the Amazon (wants the North African coast)
         "goblins": sett("Hampi", "Mangalore", "Thanjavur", "Kanchipuram", "Madurai", "Anuradhapura"),
         "harad": sett("Sanaa", "Zabid", "Aden", "Shibam", "Shihr", "Qishn", "Zafar", "Sur"),
-        "svart": sett("Paquime", "Culiacan", "Ures", "Loreto", "Wind_River", "Yuta", "Lovelock", "Celilo", "Ozette"),
-        "uruks": sett("Onondaga", "Ossossane", "Hochelaga", "Stadacona", "Patuxet", "Kjipuktuk", "Werowocomoco", "Manahatta"),
-        "yrch": sett("Cahokia", "Spiro", "Moundville", "Emerald_Mound"),
-        "dominion": sett("Athabasca", "Tinde", "Moose_Factory", "Kitchi"),
+        "svart": sett("Calgary", "Napi", "Edmonton", "Vancouver", "Medford", "Wind_River", "Yuta", "Lovelock", "Celilo", "Ozette"),
+        "uruks": sett("Kirimure", "Ilheus", "Pindorama", "Vila_Rica", "Tejuco", "Goitaca", "Guanabara", "Piratininga"),
+        "yrch": sett("Cahokia", "Spiro", "Moundville", "Emerald_Mound", "Onondaga", "Ossossane", "Hochelaga", "Stadacona", "Patuxet", "Kjipuktuk", "Werowocomoco", "Manahatta"),
+        "dominion": sett("Aonikenk", "Chonk", "Kaweskar", "Chubut", "Aysen", "Selknam"),
         "adunaim": sett("Melilla", "Oran", "Algiers", "Beleb_el_Anab", "Tunis", "Al-Mahdiya", "Tripoli", "Sirte", "Benghazi", "Tobruk", "Alexandria", "Damietta"),
         "ondonti": sett("Kurgan", "Isker", "Tyumen", "Palisor", "Ulytau", "Turgay", "Akmola", "Karkaraly", "Kimak", "Semey", "Tara", "Ishim"),
         "eldar": leg("Gallia", "Armorica", "Aquitania", "Narbonensis"),
@@ -927,7 +1419,34 @@ def main(argv=None):
     cores["adunaim"] = list(by_name["Dol Amroth"]["provinces"]) + list(by_name["Lamedon & Anfalas"]["provinces"])
     cores["variags"] = [pid(s) for s in place_factions.PLACEMENT["variags"]][:12]
     cores["rhudaur"] = list(realm_of["Hamar_Province"]["provinces"])
-    for f in ("lindon", "noldor", "duergar", "dunland", "anduin", "adunaim", "variags", "rhudaur"):
+    land_cores = {f: list(v) for f, v in cores.items()}          # the named lands, for the dominions (FOLLOW)
+    # faction moves (2026-12-18, map/world_sat/faction_moves.py): a moved faction's core = its home region and the
+    # realm regions around it (whole regions, by land, nearest capital first, at least 8 provinces when there are, at most 12)
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "map", "world_sat"))
+    import faction_moves
+    radj = collections.defaultdict(set)
+    for r in rows:
+        for p in r["provinces"]:
+            for n in adj[p]:
+                if n in realm_of and realm_of[n] is not r:
+                    radj[r["capital"]].add(realm_of[n]["capital"])
+    by_cap = {r["capital"]: r for r in rows}
+    _pj = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "map", "world_sat", "ws_stage", "places.json")))
+    _tw = _pj["towns"]
+    _at = lambda cap: _tw.get(by_id[cap]["settlement"]) or _tw.get(cap[:-len("_Province")])
+    _d2 = lambda a, b: (_at(a)["x"] - _at(b)["x"]) ** 2 + (_at(a)["y"] - _at(b)["y"]) ** 2
+    for f in faction_moves.HOMES:
+        rs = [realm_of[pid(h)] for h in faction_moves.rids(f)]; r0 = rs[0]; frontier = [r["capital"] for r in rs]
+        core, seen = [p for r in rs for p in r["provinces"]], set(frontier)
+        while frontier and len(core) < 8:
+            nxt = []
+            for c in frontier:
+                for n in sorted(radj[c], key=lambda n: (_d2(r0["capital"], n), n)):
+                    if n not in seen and len(core) + len(by_cap[n]["provinces"]) <= 12:
+                        seen.add(n); core += by_cap[n]["provinces"]; nxt.append(n)
+            frontier = nxt
+        cores[f] = core
+    for f in ("lindon", "noldor", "duergar", "dunland", "anduin", "adunaim", "variags", "rhudaur", *faction_moves.HOMES):
         assert 1 <= len(cores[f]) <= 12 and len(set(cores[f])) == len(cores[f]), (f, len(cores[f]))
 
     # ---------- write .nut ----------
@@ -949,7 +1468,7 @@ def main(argv=None):
         for k, lst in sets.items():
             o.append(f"      {k} = [{', '.join(q(i) for i in lst)}]")
         o.append("    }")
-    dominions = build_dominions(cores, rows)
+    dominions = build_dominions(cores, rows, land_cores)
     o += ["  }", "  dominions = {"]
     for did, d in dominions.items():
         o.append(f"    {did} = {{ name = {q(d['name'])}, gen = {q(d['gen'])}, continent = {q(d['continent'])}, "

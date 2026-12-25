@@ -35,7 +35,7 @@ class TestStats(unittest.TestCase):
     def test_cw_average_militia_sword_in_range(self):
         a = cw_average("sword", "militia")
         self.assertEqual(set(a), {"atk", "chg", "arm", "dfn", "mor"})
-        self.assertTrue(30 <= score(a) <= 84, score(a))
+        self.assertTrue(20 <= score(a) <= 60, score(a))      # the stat generator's scale (2026-12-09)
 
     def test_cw_average_elite_above_militia(self):
         self.assertGreater(score(cw_average("sword", "elite")), score(cw_average("sword", "militia")))

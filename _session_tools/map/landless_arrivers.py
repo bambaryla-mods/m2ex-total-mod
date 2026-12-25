@@ -103,8 +103,8 @@ def fix_script(t):
 
 
 OVERRIDES = os.path.join(MOD, "_session_tools", "start_garrison_overrides.json")
-HOMES = {"tanarukk": ["Kalmar", "Visby", "Curland"], "europa": ["Groningen", "Munster", "Hamburg"],
-         "imperium": ["Havana", "Cubanacan", "Santiago_de_Cuba", "Camaguey", "Nassau"]}
+HOMES = {"tanarukk": ["Riga", "Reval", "Curland"], "europa": ["Groningen", "Bruges", "Antwerp", "Calais"],   # faction moves 2026-12-18
+         "imperium": ["Baghdad", "Basra", "Mosul"]}
 
 
 def fix_overrides(o):

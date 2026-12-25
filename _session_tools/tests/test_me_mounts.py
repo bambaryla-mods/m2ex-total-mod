@@ -1,11 +1,14 @@
 """ME plan 1, Task 1.2b: import the DaC mount types the planned units need (me_build/mount_import.py)."""
 import os, re, sys, json, shutil, tempfile, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 for p in ("..", os.path.join("..", "unit_models"), os.path.join("..", "me_build")):
     sys.path.insert(0, os.path.join(HERE, p))
 SD = os.path.join(HERE, "..", "..", "data")
 
 
+@need("DAC")
 class TestMounts(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

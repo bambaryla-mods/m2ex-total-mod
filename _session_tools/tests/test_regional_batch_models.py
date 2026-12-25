@@ -1,11 +1,14 @@
 """Regional batch Task 2: every source model imports cleanly (names, files, skeletons)."""
 import os, sys, json, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, ".."))
 sys.path.insert(0, os.path.join(HERE, "..", "unit_models"))
 SD = os.path.abspath(os.path.join(HERE, "..", "..", "data"))
 
 
+@need("CRPFR")
 class TestModels(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

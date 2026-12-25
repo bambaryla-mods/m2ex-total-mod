@@ -15,9 +15,9 @@ import unit_templates as ut
 SD = bm.SD
 EDU, EDB, TXT = bm.EDU, bm.EDB, bm.TXT
 BACKUP = os.path.join(SD, "_backup_me_undead_split_2026-11-24")
-UNDEAD = ["Warrior of chaos of Nurgl", "Vampire skeleton mount", "Vampire skeleton khorne warrior", "Vampire skeleton archer",
-          "Vampire skeleton spears", "Vampire skeleton", "Grail knights"]
-REMODELLED = {"Vampire skeleton": "Black Uruks", "Grail knights": "Temple Knights"}
+UNDEAD = ["Warrior of chaos of Nurgl", "Vampire skeleton mount", "Vampire skeleton archer",
+          "Vampire skeleton spears", "Vampire skeleton", "Grail knights"]   # the seventh, "Vampire skeleton khorne warrior", was deleted by rulings6.py (2026-12-08)
+REMODELLED = {"Vampire skeleton": "Black Uruks", "Grail knights": "Uruk Shrine Knights"}   # Temple Knights until terminology/step6f_units.py (2026-12-04)
 DROPPED = {"Vampire skeleton spears": "Farrhun Mercenaries"}   # its Uruk copy dropped (user 2026-11-25, drop_units.py); the undead original keeps its own look
 rd = bm.rd
 

@@ -52,7 +52,7 @@ class TestEuropaRefs(unittest.TestCase):
     def test_non_europa_spawns_untouched(self):
         strip = lambda t: re.sub(r"(?ms)^\s*spawn_army\s*$.*?^\s*end\s*$", "", t)
         self.assertEqual(strip(self.s), strip(self.s0))
-        self.assertTrue(self.s != self.s0)
+        self.assertEqual(self.s != self.s0, os.path.exists(BK))       # without the backup the live script is the input
 
     def test_strat_only_europa_section_changes(self):
         cut = lambda t: re.sub(r"(?ms)^faction\s+europa\b.*?(?=^faction\s|\Z)", "", t)

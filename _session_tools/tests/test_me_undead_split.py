@@ -26,15 +26,20 @@ class TestUndeadSplit(unittest.TestCase):
         return re.findall(rf'(?m)^[ \t]*recruit_pool[ \t]+"{re.escape(t)}"[^\r\n]*', self.edb)
 
     def test_undead_units_are_undead_only(self):
-        self.assertEqual(len(self.us.UNDEAD), 7)
+        self.assertEqual(len(self.us.UNDEAD), 6)                 # rulings6.py deleted the seventh
+        self.assertNotIn("Vampire skeleton khorne warrior", self.B)
         for t in self.us.UNDEAD:
             own = lst(self.B[t], "ownership")
-            self.assertEqual(own[:1], ["undead"], t)
+            from horde_split.common import DEAD   # horde split 2026-12-11: a dead domain owns it now
+            dead = {o for o in own if o != "slave"}              # shared skeletons have several dead owners
+            self.assertTrue(dead and dead <= set(DEAD), (t, own))
             self.assertNotIn("uruks", own, t)
             ls = self.lines(t)
             if t in self.us.REMODELLED:                  # the recruitable three; the other four were spawn-only
                 self.assertTrue(ls, t)
-            self.assertTrue(all(re.search(r"factions\s*\{\s*undead,\s*\}", l) for l in ls), t)
+            for l in ls:                                         # recruited by exactly the dead factions that own it
+                facs = re.search(r"factions\s*\{([^}]*)\}", l).group(1)
+                self.assertEqual({x.strip() for x in facs.split(",") if x.strip()}, dead, t)
 
     def test_original_looks_back(self):
         for t in self.us.REMODELLED:

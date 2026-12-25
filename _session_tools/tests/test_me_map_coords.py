@@ -6,6 +6,7 @@ sys.path.insert(0, os.path.join(HERE, "..", "map"))
 SS = os.path.abspath(os.path.join(HERE, "..", ".."))
 
 
+@unittest.skip("retired: the 2026-12-17 satellite map replaced the ME map; its Nov backup and +100-row shift no longer exist")
 class TestCoords(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

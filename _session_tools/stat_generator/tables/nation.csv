@@ -90,6 +90,7 @@ Enedwaith,0,0,0,2,0,0,,normal,,,the Dunland professionals: they know how to figh
 Cardolan,1,0,0,0,2,0,,,,,nobles
 Rohan,0,2,0,0,1,0,,,,,very horse-y; cavalry attack in speciality.csv
 Draugr,2,0,0,0,0,0,,,,,great weapons (armour is in the tags)
+Drowned Lords,,,,,,,Draugr,,,,"the Barrow Dead's former Cairn Lords, moved to the Drowned Fleet 2026-12-13 with their great weapons"
 Tomb,1,0,0,0,0,0,,,,,good weapons
 Undead,-1,0,0,0,0,0,,,,,bad weapons
 Wreck,-1,0,0,0,0,0,,,,,bad weapons; slow as today

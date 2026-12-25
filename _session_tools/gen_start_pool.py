@@ -22,8 +22,10 @@ STRAT = os.path.join(MOD, "data", "world", "maps", "campaign", "imperial_campaig
 SS = os.path.join(MOD, "script", "ss63")
 OUT = os.path.join(SS, "start_pool_data.nut")
 CUT = 30
-EMPTY = {"slave", "forest", "undead"}
-LAND = {"slave": "rebel", "forest": "beastmen", "undead": "undead"}
+from horde_split.common import BEASTS as _HS_BEASTS, DEAD as _HS_DEAD  # noqa: E402  (horde split 2026-12-11)
+# the twelve evil factions (horde split 2026-12-11) hold land the Commonwealth may start on, like the old two
+LAND = {"slave": "rebel", **{f: "beastmen" for f in _HS_BEASTS}, **{f: "undead" for f in _HS_DEAD}}
+EMPTY = set(LAND)
 TILES = 8          # free tiles listed per home town
 RADIUS = 4         # within this many tiles (Chebyshev) of the town
 LEVELS = ["village", "town", "large_town", "city", "large_city", "huge_city"]
@@ -32,19 +34,50 @@ PARTS = {          # realm region name -> part of the world (hand-checked, 2026-
     "Europe": {"Ireland", "Munster", "Scotland", "Argyll", "Aragon", "Valencia", "Burgundy", "Occitania", "Milano",
                "Sardinia", "Franconia", "Bavaria", "Bohemia", "Austria", "Denmark", "Dalmatia", "Bosnia", "Hungary",
                "Peloponnese", "Bulgaria", "Transylvania", "Moldova", "Ruthenia", "Belarus", "Lithuania", "Pomorie",
-               "Perm", "Astrakhan", "Kazakh Steppe", "Sicily"},          # the two steppe realms ride with Europe (spec)
-    "Numerica": {"Alaska", "Great Slave", "Yukon", "Cascadia", "Alberta", "Assiniboia", "Hudson Bay", "James Bay",
+               "Perm", "Astrakhan", "Kazakh Steppe", "Sicily",
+               "Halogaland", "Norrland", "Lapland", "Bjarmia", "Komi", "Hy-Brasil", "Greater Poland",  # towns-2026-12-18
+               "Belomorie",  # split-3-2026-12-24
+              
+               # left by the moved factions (2026-12-18)
+               "Dumnonia", "Emilia-Romagna", "Finland", "Lazio", "Liguria", "Lower Saxony", "Muscovy", "New Castile",
+               "Northumbria", "Novgorod", "Pomerania", "Skane", "Southern Italy", "Sweden", "Tatarstan", "Tuscany",
+               "Ukraine", "Uplands", "Vyatka", "Wessex", "Wild Fields", "Ciscaucasia", "Crimea"},          # the two steppe realms ride with Europe (spec)
+    "Numerica": {
+               "Inupiat Land", "Yupik Land", "Tanana", "Klondike", "Mackenzie", "Kitikmeot", "Netsilik", "Keewatin", "Missinipi", "Nunavik",  # split-na-2026-12-24
+              "Alaska", "Great Slave", "Yukon", "Cascadia", "Alberta", "Assiniboia", "Hudson Bay", "James Bay",
                  "Labrador", "Dakota", "Upper Mississippi", "Great Lakes", "Ohio Country", "Kentucky", "Appalachia",
-                 "Coosa", "Great Plains", "Sonora", "Chihuahua", "Llano Estacado", "Tejas", "Gulf Coast", "Florida",
-                 "Cuba", "Bahamas", "Bahia Sertao"},
-    "Africa & the Middle East": {"Morocco", "Maghreb", "Ifriqiya", "Tripolitania", "Egypt", "Lycaonia", "Jazira",
-                                 "Mesopotamia", "Azarbaijan", "Al-Hasa", "Media", "Fars", "Khorasan", "Sistan"},
+                 "Coosa", "Great Plains", "Northern Plains", "Sonora", "Chihuahua", "Llano Estacado", "Tejas", "Gulf Coast", "Florida",
+                 "Bahia Sertao", "Acadia", "Carolinas", "Deep South", "Illinois Country", "Iroquoia", "Laurentia",
+                 "Mississippi", "Missouri", "New England", "Ozarks", "Upper Canada"},
+    "Central & South America": {  # world-2026-12-17
+        "Anahuac", "Jalisco", "Nuevo Leon", "Yucatan", "Peten", "Honduras", "Nicaragua",
+        "Darien", "Tairona", "Muisca", "Coquivacoa", "Paria", "Quitu", "Orinoco",
+        "Guiana", "Rio Negro", "Caqueta", "Maynas", "Ucayali", "Solimoes", "Madeira",
+        "Tapajos", "Xingu", "Grao-Para", "Maranhao", "Mato Grosso", "Moxos", "Chimor",
+        "Chinchaysuyu", "Cuzco", "Collasuyu", "Chiquitania", "Atacama", "Tucuman", "Bahia",
+        "Minas", "Guanabara", "Pernambuco", "Goias", "Guayra", "Rio Grande", "Paraguay",
+        "Gran Chaco", "Rio de la Plata", "Banda Oriental", "Cuyo", "Chile", "Araucania", "Pampas",
+        "Patagonia", "Tierra del Fuego",
+    },
+    "Africa & the Middle East": {
+               "Najd",  # split-3-2026-12-24
+              
+               "Tafilalt", "Mzab", "Djerid", "Fezzan", "Libyan Desert", "Thebaid", "Nubia",  # split-2026-12-24
+              "Morocco", "Maghreb", "Ifriqiya", "Tripolitania", "Egypt", "Hejaz", "Lycaonia", "Cappadocia", "Jazira",
+                                 "Mesopotamia", "Azarbaijan", "Al-Hasa", "Media", "Fars", "Khorasan", "Sistan",
+                                 "Paphlagonia"},
     "India": {"Sindh", "Saurashtra", "Punjab", "Kashmir", "Rajputana", "Malwa", "Hindustan", "Deccan", "Telingana",
               "Videha", "Gorkha", "Kalinga", "Jharkhand", "Sikkim", "Bengal"},
-    "Middle-earth": {"Andrast", "Khazad-dum", "Umbar", "Near Harad", "Dale & Erebor", "Rhovanion", "Dorwinion", "Rhun"},
+    "Middle-earth": {"Andrast", "Khazad-dum", "Umbar", "Near Harad", "Dale & Erebor", "Rhovanion", "Dorwinion", "Rhun",
+                     "Arthedain", "Cariri", "Chapada", "Espirito Santo", "Far Harad", "Harondor", "Jequitinhonha", "Khand",
+                     "Lindon", "Minas Gerais", "Rio Doce", "Sao Francisco", "Ered Luin", "The Shire"},
     # far-east Siberia (2026-12-04): its own part, LAST so the older parts keep their 1-based start_index
-    "Siberia & Central Asia": {"Mangazeya", "Narym", "Yenisei", "Chulym", "Kuznetsk", "Altai", "Upper Irtysh",
-                               "Dzungaria", "Uyghuria", "Tarim Basin"},
+    "Siberia & Central Asia": {
+               "Nenets Land", "Yugorsky", "Taz", "Pur", "Taymyr", "Putorana", "Iset", "Torgai", "Sary-Arka", "Betpak-Dala", "Kulunda", "Ustyurt", "Kyzylkum",  # split-2026-12-24
+              "Yugra", "Yamal",  # towns-2026-12-18
+                               "Mangazeya", "Narym", "Yenisei", "Chulym", "Kuznetsk", "Altai", "Upper Irtysh",
+                               "Dzungaria", "Uyghuria", "Tarim Basin", "Baraba", "Ferghana", "Irtysh", "Khorezm", "Kipchak Steppe",
+                               "Semirechye", "Sogdiana", "Tokharistan", "Transoxiana", "Turkestan", "Zabulistan"},
 }
 
 owners = refill_plan.owners

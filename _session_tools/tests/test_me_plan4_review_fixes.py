@@ -68,17 +68,24 @@ class TestReviewFixes(unittest.TestCase):
         self.assertGreater(n, 100)
 
     def test_variag_capitals_built(self):
+        """the Variags' capital is a built-up large town or better, every other town of theirs a built town; since the
+        faction moves (2026-12-18) they hold Rhun with the capital Mistrand (ws_stage/faction_moves.json)"""
+        sys.path.insert(0, os.path.join(HERE, "..", "map", "world_sat"))
+        import faction_moves as fm
+        moves = fm.load()
         s = strat()["variags"]
-
-        def level(prov):
-            m = re.search(r"(?ms)^settlement[^\n]*\n\{\s*level (\w+)\s*region %s_Province\s(.*?)^\}" % prov, s)
-            return m.group(1), len(re.findall(r"(?m)^\s*type ", m.group(2)))
-        self.assertEqual(level("Codo")[0], "large_town")
-        self.assertGreaterEqual(level("Codo")[1], 3)
-        for p in ("Oeiras", "Remanso", "Aracuai", "Belo_Horizonte", "Governador_Valadares", "Ouro_Preto"):
-            self.assertEqual(level(p)[0], "town", p)
-            self.assertGreaterEqual(level(p)[1], 1, p)
-
+        LV = fm.LV
+        got = {m.group(2): (m.group(1), len(re.findall(r"(?m)^\s*type ", m.group(3)))) for m in re.finditer(
+            r"(?ms)^settlement[^\n]*\n\{\s*level (\w+)\s*region (\S+)_Province\s(.*?)^\}", s)}
+        cap = moves["capital"]["variags"]
+        self.assertEqual(cap, "Mistrand")
+        self.assertEqual(sorted(got), sorted(moves["home"]["variags"]))
+        self.assertEqual(next(iter(got)), cap)                          # capital first
+        self.assertGreaterEqual(LV[got[cap][0]], LV["large_town"])
+        self.assertGreaterEqual(got[cap][1], 3)
+        for p, (lev, n) in got.items():
+            self.assertGreaterEqual(LV[lev], LV["town"], p)
+            self.assertGreaterEqual(n, 1, p)
 
 if __name__ == "__main__":
     unittest.main()

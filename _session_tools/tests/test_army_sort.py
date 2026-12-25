@@ -19,14 +19,15 @@ class TestArmySort(unittest.TestCase):
                                       "twohand", "archer", "crossbow", "gun", "artillery"])
 
     def test_spearwall(self):
-        for t in ["Albanian Heavy Spears", "Noble Pikemen", "Polish Knight Halberdiers", "European Pikemen"]:
+        for t in ["Noble Pikemen", "Polish Knight Halberdiers", "European Pikemen"]:
             self.assertEqual(self.cat(t), "spearwall", t)
 
     def test_melee(self):
         self.assertEqual(self.cat("Gondor Spearmen"), "spear")
+        self.assertEqual(self.cat("Albanian Heavy Spears"), "spear")       # long pike taken away (brace-assert sweeps)
         self.assertEqual(self.cat("European Halberdiers"), "halberd")
         self.assertEqual(self.cat("Dale Swordmasters"), "twohand")
-        self.assertEqual(self.cat("ord_redcross_twoh"), "twohand")
+        self.assertEqual(self.cat("ord_eaglewatch_twoh"), "twohand")
         self.assertEqual(self.cat("Polish Swordsmen of Empire"), "sword1h")
 
     def test_cavalry(self):
@@ -36,7 +37,7 @@ class TestArmySort(unittest.TestCase):
 
     def test_missile(self):
         self.assertEqual(self.cat("Polish Empire archers"), "archer")
-        self.assertEqual(self.cat("Handgunners"), "crossbow")
+        self.assertEqual(self.cat("European Crossbowmen"), "crossbow")
         self.assertEqual(self.cat("Piechota"), "gun")
 
     def test_artillery(self):

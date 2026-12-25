@@ -180,6 +180,7 @@ LADDER = (("Hell", ("hell",)), ("Commonwealth", ("commonwealth",)), ("Tanarukk",
           ("Europa", ("europa", "imperium")),
           ("Northmen", ("eriador", "rohan", "dale", "thorns", "anduin", "dunland", "dominion", "harad", "variags",
                         "northmen")),
+          ("Numeriil", ("numeriil",)), ("Sudmerigo", ("sudmerigo",)),
           ("Ondonti", ("ondonti",)), ("Goblins", ("goblins",)), ("Forest", ("forest",)), ("Undead", ("undead",)))
 GROUP_OF = {h: g for g, homes in LADDER for h in homes}
 

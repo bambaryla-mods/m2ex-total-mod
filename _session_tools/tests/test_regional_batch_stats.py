@@ -2,6 +2,8 @@
 all regional units). Every Rg_ and Prot_ unit: each stat x (Gondor median / Commonwealth median) for its role; shield 0
 when the source unit has none."""
 import os, re, sys, json, shutil, tempfile, unittest, statistics as S
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [os.path.join(HERE, ".."), os.path.join(HERE, "..", "unit_models")]
 SS = os.path.abspath(os.path.join(HERE, "..", ".."))
@@ -9,6 +11,7 @@ SD = os.path.join(SS, "data")
 rd = lambda p, e="latin-1": open(p, encoding=e, newline="").read()
 
 
+@need("CRPFR")
 class TestStats(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

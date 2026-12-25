@@ -28,7 +28,7 @@ GROUPS = [  # id, button label - in button order
     # 2026-11-18: "european" (lore-less native lines) and "renaissance" are empty since the Native/Renaissance merge
 ]
 # 2026-11-24: the Renaissance nations are retired (retire_renaissance.py); "native" = the protectorate lines (prot_<id>)
-GROUPS += [("native", "Protectorate"), ("other", "Other")]
+GROUPS += [("native", "Foreign Legion"), ("other", "Other")]
 SCHOOL = {"polish_nation": "polonus", "polish_nation_city": "polonus", "roman_nation": "romanus",
           "roman_nation_city": "romanus", "burgher_nation": "burgher", "burgher_nation_castle": "burgher",
           "british_nation": "british", "british_nation_castle": "british"}

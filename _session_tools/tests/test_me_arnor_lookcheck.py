@@ -1,5 +1,7 @@
 """Arnor look-check decisions (user, 2026-11-24; me_build/arnor_lookcheck.py), checked on the LIVE files."""
 import os, re, sys, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 for p in ("..", os.path.join("..", "unit_models"), os.path.join("..", "me_build")):
     sys.path.insert(0, os.path.join(HERE, p))
@@ -133,7 +135,8 @@ class TestLookcheckMovesAndOfficers(unittest.TestCase):
         strongest dwarves' per-man stats, but a normal dwarf head count."""
         for t, b in self.B.items():
             if t.startswith("me_dourhand") and not lst(b, "mount"):
-                self.assertGreaterEqual(int(lst(b, "soldier")[1]), 30, t)
+                # 30 until the stat generator (2026-12-09): elite dwarves are few by the user's own ranking, 22 to 29 men
+                self.assertGreaterEqual(int(lst(b, "soldier")[1]), 22, t)
 
 
 class TestFactionFlags(unittest.TestCase):
@@ -151,6 +154,7 @@ class TestFactionFlags(unittest.TestCase):
 
 
 class TestSkeletonSpelling(unittest.TestCase):
+    @need("DAC")
     def test_exact_spelling_kept(self):
         """Dourhand / Teraig Halberds were invisible: SS6.3 has BOTH MTW2_Dwarf_Halberd_Primary (the soldier skeleton)
         and MTW2_Dwarf_Halberd_primary (an attachment one), and the case respelling turned DaC's _Primary into

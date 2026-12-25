@@ -28,22 +28,27 @@ kinds (standing a->b at turn 0, then AI behaviour):
 
 FACTIONS = ("rhun gondor rohan galadhrim eldar dale undead hell silvan eriador yrch goblins uruks ondonti commonwealth "
             "arnor norgebor thorns harad alpenluin amroth europa forest dominion adunaim laconum svart imperium tanarukk "
-            "lindon noldor scros duergar dunland variags anduin rhudaur").split()       # Middle-earth factions 2026-11-24
+            "lindon noldor scros duergar dunland variags anduin rhudaur "
+            "ratswarm ratclans marshkin lizards saurians ironbound marshknights drowned cairndead deadelves "
+            "numeriil sudmerigo").split()   # horde split 2026-12-11
 ORCS = ["yrch", "goblins", "uruks", "ondonti", "tanarukk", "scros"]
 ELVES = ["galadhrim", "eldar", "silvan", "lindon"]     # noldor (the evil Noldor) is not in the friendly elf group
 DWARVES = ["norgebor", "alpenluin", "laconum", "svart", "duergar"]
 NORTHMEN = ["rohan", "dale", "eriador", "thorns"]
 DUNEDAIN = ["gondor", "arnor", "amroth"]          # + adunaim, who betrays them
-HORDES = ["undead", "forest", "hell"]
+BEASTS = ["forest", "ratswarm", "ratclans", "marshkin", "lizards", "saurians"]            # horde split 2026-12-11
+DEAD = ["undead", "ironbound", "marshknights", "drowned", "cairndead", "deadelves"]
+HORDES = DEAD + BEASTS + ["hell"]
 MEN = ["rhun", "gondor", "rohan", "dale", "eriador", "commonwealth", "arnor", "thorns", "harad", "amroth", "europa", "dominion",
-       "adunaim", "imperium", "dunland", "variags", "anduin", "rhudaur"]
+       "adunaim", "imperium", "dunland", "variags", "anduin", "rhudaur", "numeriil", "sudmerigo"]
 
 STANDING = {"ally": 0.8, "like": 0.5, "appease": 0.4, "dawi": 0.5, "backstab": 0.4, "aloof": 0.1, "opportune": 0.2, "kin": 0.2, "neutral": 0.0,
             "cool": -0.1, "wary": -0.2, "rival": -0.4, "dislike": -0.5, "prey": -0.4, "hate": -0.8, "fury": -1.0, "horde": -1.0}
 NO_ALLY_KINDS = {"aloof", "wary", "rival", "dislike", "prey", "hate", "fury", "horde"}
 
 # AI style per faction (gen_ai_db_ex.py) and economic personality (descr_strat faction line)
-STYLE = {"undead": "hold", "forest": "frenzy", "hell": "methodical", "norgebor": "turtle", "laconum": "turtle", "lindon": "turtle"}
+STYLE = {**{d: "hold" for d in ["undead", "ironbound", "marshknights", "drowned", "cairndead", "deadelves"]},
+         **{b: "frenzy" for b in ["forest", "ratswarm", "ratclans", "marshkin", "lizards", "saurians"]}, "hell": "methodical", "norgebor": "turtle", "laconum": "turtle", "lindon": "turtle"}
 PERSONALITY = {"harad": "trader", "norgebor": "fortified", "laconum": "fortified", "lindon": "fortified"}
 START_ALLIANCES = [("imperium", "europa"), ("silvan", "galadhrim")]
 START_WARS = [("thorns", "ondonti")]
@@ -74,6 +79,10 @@ def relations():
         s(h, FACTIONS, "horde")
         for f in FACTIONS:
             s(f, h, "horde")
+    # horde split 2026-12-11 (user): the dead are indifferent to each other - neutral, never allied, never at war
+    for d in DEAD:
+        s(d, DEAD, "neutral")
+        no(d, DEAD)
     # elves like one another, hate orcs and attack them at every chance
     for e in ELVES:
         s(e, ELVES, "like")
@@ -154,6 +163,14 @@ def relations():
     # Rhudaur: hostile to everyone
     s("rhudaur", nonhorde, "hate")
     no("rhudaur", FACTIONS)
+
+    # --- the two realms of the Americas (user's factions 2026-12-18; attitudes are Claude's) ---
+    s("numeriil", ["commonwealth", *DUNEDAIN], "like"); s("numeriil", ORCS, "cool")
+    for f in ("commonwealth", *DUNEDAIN):
+        s(f, "numeriil", "like")
+    for f in ("commonwealth", *ORCS, *ELVES, *DWARVES):          # Sudmerigo takes in elves, orcs and dwarves
+        s("sudmerigo", f, "neutral"); s(f, "sudmerigo", "neutral")
+        NOALLY.discard((f, "sudmerigo")); NOALLY.discard(("sudmerigo", f))
 
     for (a, b), k in REL.items():
         if k in NO_ALLY_KINDS:

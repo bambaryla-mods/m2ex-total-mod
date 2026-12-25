@@ -170,6 +170,32 @@ class TestMen(unittest.TestCase):
         self.assertIn("men", gen())
         self.assertTrue(gen()["why_men"])
 
+    def test_one_unit_can_have_its_own_count(self):
+        """men.json "units" (2026-12-12, user: "ushabti great bows need nerfing the count"): 125 stone giants with
+        ballista bolts, because the rule takes them for common undead"""
+        tb = dict(TABLES, men=dict(TABLES["men"], units={"giant archers": 14}))
+        t = tags(species="undead", social="slave")
+        n, why = M.men(facts(type="Giant Archers"), t, tb)
+        self.assertEqual((n, why), (14, [("unit", 14)]))
+        self.assertEqual(M.men(facts(type="Giant Archers Guard"), t, tb)[0], M.men(facts(), t, tb)[0])
+        self.assertIn(("men", "units|giant archers"), M.uses(facts(type="Giant Archers"), t, tb))
+
+    def test_one_unit_can_have_its_own_hit_points(self):
+        """men.json "unit_hp" (2026-12-12, user: "keep counts restore hitpoints")"""
+        tb = dict(TABLES, men=dict(TABLES["men"], unit_hp={"giant archers": 3}))
+        s = M.generate(facts(type="Giant Archers"), tags(), tb)
+        self.assertEqual((s["hp"], s["men"]), (3, gen()["men"]))
+        self.assertEqual(M.generate(facts(type="Other"), tags(), tb)["hp"], 1)
+        self.assertIn(("men", "unit_hp|giant archers"), M.uses(facts(type="Giant Archers"), tags(), tb))
+
+    def test_men_json_reads_single_units_in_any_case(self):
+        import json
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "men.json"), "w", encoding="utf-8") as f:
+                json.dump(dict(self.MEN, units={"Giant Archers": 14}, unit_hp={"Giant Archers": 3}), f)
+            got = TB.load_men(d)
+            self.assertEqual((got["units"], got["unit_hp"]), ({"giant archers": 14}, {"giant archers": 3}))
+
     def test_men_json_rejects_a_word(self):
         with tempfile.TemporaryDirectory() as d:
             with open(os.path.join(TB.FOLDER, "men.json"), encoding="utf-8") as f:
@@ -883,7 +909,9 @@ class TestCommand(unittest.TestCase):
             text = open(path, encoding="utf-8", newline="").read()
             open(path, "w", encoding="utf-8", newline="").write(text.replace("Snaga,2,1,", "Snaga,7,1,", 1))
         p = self._preview(snaga)
-        moved = [u for u in p["units"] if "pri_atk" in u["changes"]]
+        # a unit whose tag changed since the last --write moves on its own (the Dismounted Sejmguard, retagged 2026-12-18)
+        waiting = {u["type"] for u in self._preview()["units"] if "pri_atk" in u["changes"]}
+        moved = [u for u in p["units"] if "pri_atk" in u["changes"] and u["type"] not in waiting]
         self.assertTrue(moved)
         self.assertTrue(all(new - old == 5 for u in moved for old, new in [u["changes"]["pri_atk"]]
                             if old is not None and new is not None and old > 1))

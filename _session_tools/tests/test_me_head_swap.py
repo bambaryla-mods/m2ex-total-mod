@@ -6,7 +6,7 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [os.path.join(HERE, "..", "unit_models"), os.path.join(HERE, "..", "me_build")]
 SD = os.path.abspath(os.path.join(HERE, "..", "..", "data"))
-TARGETS = ["me_ringlovale_pike", "gun_amroth_rifle"]
+TARGETS = ["me_ringlovale_pike"]        # gun_amroth_rifle got a head of its own (Amroth back hair, 2026-12-07)
 DONOR = "me_gondor_archers"
 
 
@@ -36,7 +36,7 @@ class TestHeadSwap(unittest.TestCase):
         for n in TARGETS:
             e = E[n]
             m, st = head_stats(e)
-            self.assertEqual(len(st["head"]), 3 if n == "me_ringlovale_pike" else 2, n)   # the rifle gave one to the bayonet
+            self.assertEqual(len(st["head"]), 3, n)
             self.assertTrue(all(k == 1380 for k, _ in st["head"]), n)
             # 'i meant whole head with helmet': the helmets (and hair/beards) are the donor's too
             _, hst = head_stats(e, cats=("helmet", "hair"))

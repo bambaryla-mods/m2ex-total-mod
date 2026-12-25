@@ -2,6 +2,9 @@
 block of export_descr_ancillaries.txt and their texts. They sit at the END of the block (spec: appended, so no held
 ancillary shifts its saved index)."""
 import os, re, unittest
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 MOD = os.path.abspath(os.path.join(HERE, "..", ".."))
 EDA = os.path.join(MOD, "data", "export_descr_ancillaries.txt")
@@ -63,6 +66,7 @@ class TestRealmCrowns(unittest.TestCase):
             self.assertIn("Authority", keys.get(n + "_effects_desc", ""), n)
         self.assertEqual(len(re.findall(r"(?m)^\{cw_crown_dominus\}", t)), 1)
 
+    @need("_backup_dominions_2026-12-02")
     def test_existing_unchanged(self):
         old = read(os.path.join(BAK, "export_descr_ancillaries.txt"))
         cut = self.t.index("\r\nAncillary cw_crown_dominus\r\n")

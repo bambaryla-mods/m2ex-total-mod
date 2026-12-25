@@ -34374,7 +34374,7 @@
   "tier": "elite",
   "tier_src": "orders"
  },
- "ord_livonian_bow": {
+ "ord_tau_bow": {
   "call": [],
   "cavalry": false,
   "home": "commonwealth",
@@ -34383,7 +34383,7 @@
   "hp_drop": false,
   "level": 2,
   "monster": false,
-  "name": "Livonian Sergeant Bowmen",
+  "name": "Tau Sergeant Bowmen",
   "pri_ranged": true,
   "role": "bow",
   "rung": 0,
@@ -34392,7 +34392,7 @@
   "tier": "prof",
   "tier_src": "orders"
  },
- "ord_livonian_dism": {
+ "ord_tau_dism": {
   "call": [],
   "cavalry": false,
   "home": "commonwealth",
@@ -34401,7 +34401,7 @@
   "hp_drop": false,
   "level": 3,
   "monster": false,
-  "name": "Livonian Dismounted Knights",
+  "name": "Tau Dismounted Knights",
   "pri_ranged": false,
   "role": "sword",
   "rung": 0,
@@ -34410,7 +34410,7 @@
   "tier": "elite",
   "tier_src": "orders"
  },
- "ord_livonian_gun": {
+ "ord_tau_gun": {
   "call": [],
   "cavalry": false,
   "home": "commonwealth",
@@ -34419,7 +34419,7 @@
   "hp_drop": false,
   "level": 2,
   "monster": false,
-  "name": "Livonian Sergeant Arquebusiers",
+  "name": "Tau Sergeant Arquebusiers",
   "pri_ranged": true,
   "role": "gun",
   "rung": 0,
@@ -34428,7 +34428,7 @@
   "tier": "prof",
   "tier_src": "orders"
  },
- "ord_livonian_halb": {
+ "ord_tau_halb": {
   "call": [],
   "cavalry": false,
   "home": "commonwealth",
@@ -34437,7 +34437,7 @@
   "hp_drop": false,
   "level": 3,
   "monster": false,
-  "name": "Livonian Knight Halberdiers",
+  "name": "Tau Knight Halberdiers",
   "pri_ranged": false,
   "role": "halberd",
   "rung": 0,
@@ -34446,7 +34446,7 @@
   "tier": "elite",
   "tier_src": "orders"
  },
- "ord_livonian_knights": {
+ "ord_tau_knights": {
   "call": [],
   "cavalry": true,
   "home": "commonwealth",
@@ -34455,7 +34455,7 @@
   "hp_drop": false,
   "level": 3,
   "monster": false,
-  "name": "Livonian Knights",
+  "name": "Tau Knights",
   "pri_ranged": false,
   "role": "cav",
   "rung": 0,
@@ -34464,7 +34464,7 @@
   "tier": "elite",
   "tier_src": "orders"
  },
- "ord_livonian_lcav": {
+ "ord_tau_lcav": {
   "call": [],
   "cavalry": true,
   "home": "commonwealth",
@@ -34473,7 +34473,7 @@
   "hp_drop": false,
   "level": 2,
   "monster": false,
-  "name": "Livonian Sergeant Light Cavalry",
+  "name": "Tau Sergeant Light Cavalry",
   "pri_ranged": false,
   "role": "cav",
   "rung": 0,
@@ -34482,7 +34482,7 @@
   "tier": "prof",
   "tier_src": "orders"
  },
- "ord_livonian_spear": {
+ "ord_tau_spear": {
   "call": [],
   "cavalry": false,
   "home": "commonwealth",
@@ -34491,7 +34491,7 @@
   "hp_drop": false,
   "level": 2,
   "monster": false,
-  "name": "Livonian Sergeant Spearmen",
+  "name": "Tau Sergeant Spearmen",
   "pri_ranged": false,
   "role": "spear",
   "rung": 0,
@@ -34500,7 +34500,7 @@
   "tier": "prof",
   "tier_src": "orders"
  },
- "ord_livonian_sword": {
+ "ord_tau_sword": {
   "call": [],
   "cavalry": false,
   "home": "commonwealth",
@@ -34509,7 +34509,7 @@
   "hp_drop": false,
   "level": 2,
   "monster": false,
-  "name": "Livonian Sergeant Swordsmen",
+  "name": "Tau Sergeant Swordsmen",
   "pri_ranged": false,
   "role": "sword",
   "rung": 0,
@@ -34518,7 +34518,7 @@
   "tier": "prof",
   "tier_src": "orders"
  },
- "ord_livonian_twoh": {
+ "ord_tau_twoh": {
   "call": [],
   "cavalry": false,
   "home": "commonwealth",
@@ -34527,7 +34527,7 @@
   "hp_drop": false,
   "level": 3,
   "monster": false,
-  "name": "Livonian Knight Two-handers",
+  "name": "Tau Knight Two-handers",
   "pri_ranged": false,
   "role": "halberd",
   "rung": 0,
@@ -34536,7 +34536,7 @@
   "tier": "elite",
   "tier_src": "orders"
  },
- "ord_livonian_xbow": {
+ "ord_tau_xbow": {
   "call": [],
   "cavalry": false,
   "home": "commonwealth",
@@ -34545,7 +34545,7 @@
   "hp_drop": false,
   "level": 3,
   "monster": false,
-  "name": "Livonian Knight Crossbowmen",
+  "name": "Tau Knight Crossbowmen",
   "pri_ranged": true,
   "role": "xbow",
   "rung": 0,
@@ -34896,7 +34896,7 @@
   "tier": "royal",
   "tier_src": "orders"
  },
- "ord_redcross_bow": {
+ "ord_eaglewatch_bow": {
   "call": [],
   "cavalry": false,
   "home": "commonwealth",
@@ -34905,7 +34905,7 @@
   "hp_drop": false,
   "level": 2,
   "monster": false,
-  "name": "Red Cross Sergeant Bowmen",
+  "name": "Eagle Watch Sergeant Bowmen",
   "pri_ranged": true,
   "role": "bow",
   "rung": 0,
@@ -34914,7 +34914,7 @@
   "tier": "prof",
   "tier_src": "orders"
  },
- "ord_redcross_dism": {
+ "ord_eaglewatch_dism": {
   "call": [],
   "cavalry": false,
   "home": "commonwealth",
@@ -34923,7 +34923,7 @@
   "hp_drop": false,
   "level": 3,
   "monster": false,
-  "name": "Red Cross Dismounted Knights",
+  "name": "Eagle Watch Dismounted Knights",
   "pri_ranged": false,
   "role": "sword",
   "rung": 0,
@@ -34932,7 +34932,7 @@
   "tier": "elite",
   "tier_src": "orders"
  },
- "ord_redcross_gun": {
+ "ord_eaglewatch_gun": {
   "call": [],
   "cavalry": false,
   "home": "commonwealth",
@@ -34941,7 +34941,7 @@
   "hp_drop": false,
   "level": 2,
   "monster": false,
-  "name": "Red Cross Sergeant Arquebusiers",
+  "name": "Eagle Watch Sergeant Arquebusiers",
   "pri_ranged": true,
   "role": "gun",
   "rung": 0,
@@ -34950,7 +34950,7 @@
   "tier": "prof",
   "tier_src": "orders"
  },
- "ord_redcross_halb": {
+ "ord_eaglewatch_halb": {
   "call": [],
   "cavalry": false,
   "home": "commonwealth",
@@ -34959,7 +34959,7 @@
   "hp_drop": false,
   "level": 3,
   "monster": false,
-  "name": "Red Cross Knight Halberdiers",
+  "name": "Eagle Watch Knight Halberdiers",
   "pri_ranged": false,
   "role": "halberd",
   "rung": 0,
@@ -34968,7 +34968,7 @@
   "tier": "elite",
   "tier_src": "orders"
  },
- "ord_redcross_knights": {
+ "ord_eaglewatch_knights": {
   "call": [],
   "cavalry": true,
   "home": "commonwealth",
@@ -34977,7 +34977,7 @@
   "hp_drop": false,
   "level": 3,
   "monster": false,
-  "name": "Red Cross Knights",
+  "name": "Eagle Watch Knights",
   "pri_ranged": false,
   "role": "cav",
   "rung": 0,
@@ -34986,7 +34986,7 @@
   "tier": "elite",
   "tier_src": "orders"
  },
- "ord_redcross_lcav": {
+ "ord_eaglewatch_lcav": {
   "call": [],
   "cavalry": true,
   "home": "commonwealth",
@@ -34995,7 +34995,7 @@
   "hp_drop": false,
   "level": 2,
   "monster": false,
-  "name": "Red Cross Sergeant Light Cavalry",
+  "name": "Eagle Watch Sergeant Light Cavalry",
   "pri_ranged": false,
   "role": "cav",
   "rung": 0,
@@ -35004,7 +35004,7 @@
   "tier": "prof",
   "tier_src": "orders"
  },
- "ord_redcross_spear": {
+ "ord_eaglewatch_spear": {
   "call": [],
   "cavalry": false,
   "home": "commonwealth",
@@ -35013,7 +35013,7 @@
   "hp_drop": false,
   "level": 2,
   "monster": false,
-  "name": "Red Cross Sergeant Spearmen",
+  "name": "Eagle Watch Sergeant Spearmen",
   "pri_ranged": false,
   "role": "spear",
   "rung": 0,
@@ -35022,7 +35022,7 @@
   "tier": "prof",
   "tier_src": "orders"
  },
- "ord_redcross_sword": {
+ "ord_eaglewatch_sword": {
   "call": [],
   "cavalry": false,
   "home": "commonwealth",
@@ -35031,7 +35031,7 @@
   "hp_drop": false,
   "level": 2,
   "monster": false,
-  "name": "Red Cross Sergeant Swordsmen",
+  "name": "Eagle Watch Sergeant Swordsmen",
   "pri_ranged": false,
   "role": "sword",
   "rung": 0,
@@ -35040,7 +35040,7 @@
   "tier": "prof",
   "tier_src": "orders"
  },
- "ord_redcross_twoh": {
+ "ord_eaglewatch_twoh": {
   "call": [],
   "cavalry": false,
   "home": "commonwealth",
@@ -35049,7 +35049,7 @@
   "hp_drop": false,
   "level": 3,
   "monster": false,
-  "name": "Red Cross Knight Two-handers",
+  "name": "Eagle Watch Knight Two-handers",
   "pri_ranged": false,
   "role": "halberd",
   "rung": 0,
@@ -35058,7 +35058,7 @@
   "tier": "elite",
   "tier_src": "orders"
  },
- "ord_redcross_xbow": {
+ "ord_eaglewatch_xbow": {
   "call": [],
   "cavalry": false,
   "home": "commonwealth",
@@ -35067,7 +35067,7 @@
   "hp_drop": false,
   "level": 3,
   "monster": false,
-  "name": "Red Cross Knight Crossbowmen",
+  "name": "Eagle Watch Knight Crossbowmen",
   "pri_ranged": true,
   "role": "xbow",
   "rung": 0,

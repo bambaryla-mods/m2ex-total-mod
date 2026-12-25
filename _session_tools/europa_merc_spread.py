@@ -10,7 +10,11 @@ gen_merc_pools.py is SUPERSEDED (it rebuilds from a 2026-11-11 backup), so this 
 - merc_pool_data.nut: ethnic idx values are recomputed (entries shifted) and a `europe` list is written:
   { pool, idx, unit, on, off, max, init, r1, r2 } - script/ss63/merc_pools.nut keeps each entry on only while its
   window (ep_common.ESC ladder) is open.
-EUROPE = realm_data clusters with 420 <= x < 1150 and y > 430 (map coords), minus Anatolia and Jazira."""
+EUROPE = realm_data clusters with 1210 <= x < 1805 and y > 995 (satellite map of 2026-12-17), minus Anatolia and Jazira.
+
+The spread itself cannot run again (its backup is deleted). What still can:
+  python europa_merc_spread.py --retag [--dry]   re-read every record's `prot` (the protectorate region its pool stands
+  in) from protectorate_data.nut + realm_data.nut. Run it after the nations or the realm regions change."""
 import os, re, sys, random, shutil, collections
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -54,7 +58,7 @@ def europe_provinces():
         if name in EXCLUDE:
             continue
         ys, xs = np.nonzero(np.isin(key, [pk[p] for p in provs if p in pk]))
-        if len(xs) and 420 <= xs.mean() < 1150 and (H - 1 - ys.mean()) > 430:
+        if len(xs) and 1210 <= xs.mean() < 1805 and (H - 1 - ys.mean()) > 995:
             out |= set(provs)
     return out
 
@@ -137,6 +141,33 @@ def spread(mer, nut, europe):
     return new_mer, body, records
 
 
+def retag(nut, mer):
+    """-> (merc_pool_data text with every Europe record's prot as the realms are now, how many changed)"""
+    prov = {name: p for name, p in re.findall(r"(?m)^pool (\S+)[^\n]*\n[^\n]*?regions (\S+)", mer)}
+    prot_of, n = protectorate_provinces(), 0
+
+    def fix(m):
+        nonlocal n
+        want = prot_of.get(prov[m.group(2)])
+        want = "null" if want is None else f'"{want}"'
+        n += want != m.group(4)
+        return m.group(1) + m.group(3) + want
+    head, tail = nut.split("europe = [", 1)
+    tail = re.sub(r'(pool = "([^"]+)")(, idx = [^}]*?prot = )(null|"[^"]*")', fix, tail)
+    return head + "europe = [" + tail, n
+
+
+def main_retag(dry):
+    with open(NUT, encoding="utf-8", newline="") as f:
+        nut = f.read()
+    with open(MER, encoding="latin-1", newline="") as f:
+        new, n = retag(nut, f.read())
+    print(f"{n} records with another protectorate region", "(dry)" if dry else "")
+    if n and not dry:
+        with open(NUT, "w", encoding="utf-8", newline="") as f:
+            f.write(new)
+
+
 def main(dry):
     os.makedirs(BK, exist_ok=True)
     for p in (MER, NUT):
@@ -158,4 +189,4 @@ def main(dry):
 
 
 if __name__ == "__main__":
-    main("--dry" in sys.argv)
+    (main_retag if "--retag" in sys.argv else main)("--dry" in sys.argv)

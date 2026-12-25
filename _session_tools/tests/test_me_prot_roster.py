@@ -17,18 +17,18 @@ class TestMeProtRoster(unittest.TestCase):
         cls.R = pr.roster()
         cls.by_type = {u["type"]: u for u in cls.R["units"]}
 
-    def test_17_peoples(self):
+    def test_peoples(self):
         keys = [p["key"] for p in self.pr.PEOPLES]
-        self.assertEqual(len(keys), 17)
-        self.assertEqual(len(set(keys)), 17)
+        self.assertEqual(len([p for p in self.pr.PEOPLES if not p["legion"]]), 11)
+        self.assertEqual({p["key"] for p in self.pr.PEOPLES if p["legion"]}, {"lindon", "alpenluin", "numeriil", "sudmerigo"})
+        self.assertEqual(len(set(keys)), 15)
         eu = json.load(open(os.path.join(ST, "protectorate_rosters.json"), encoding="utf-8"))["nations"]
         eu_ids = {v["id"] for v in eu.values()}
         self.assertFalse(set(keys) & eu_ids)
 
     def test_demonym_labels(self):
         L = {p["key"]: p["label"] for p in self.pr.PEOPLES}
-        self.assertEqual(L["gondor"], "Gondorian")
-        self.assertEqual(L["lamedon"], "Lamedon")
+        self.assertEqual(self.pr.ENEIDAIN["label"], "Eneidain")
         self.assertEqual(L["dorwinion"], "Thornland")
         self.assertNotIn("Dorwinion", " ".join(L.values()))
 
@@ -55,11 +55,7 @@ class TestMeProtRoster(unittest.TestCase):
         self.assertEqual(len(types), len(set(types)))
 
     def test_fief_assignment(self):
-        want = {"lebennin": ["Pelargir Archers", "Lossarnach Nobles", "Pelspears", "me_lebennin_marines"],
-                "lamedon": ["Blackroot Archers", "me_lamedon_clansmen", "me_pinnath_gelin_cavalry"],
-                "gondor": ["Ithilien Rangers", "Gondor Infantry", "Knights Minas Tirith"],
-                "cardolan": ["me_cardolan_men_at_arms", "me_tharbad_warhammer"],
-                "eriador": ["Dunedain Rangers"],
+        want = {"eriador": ["Breeland Militia"],
                 "enedwaith": ["me_enedwaith_guardsmen", "me_faolan_borderguard"]}
         for key, types in want.items():
             for t in types:
@@ -76,16 +72,15 @@ class TestMeProtRoster(unittest.TestCase):
             for t in types:
                 if t in self.by_type:
                     self.assertEqual(self.by_type[t]["nation_id"], key, t)
-        self.assertEqual(self.by_type["gun_lamedon_arq"]["nation_id"], "lamedon")
-        self.assertEqual(self.by_type["gun_cardolan_arq"]["nation_id"], "cardolan")
+        self.assertEqual(self.by_type["gun_anduin_arq"]["nation_id"], "anduin")
 
     def test_gun_manifest_wins(self):
         with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
-            json.dump({"lamedon": ["Gondor Infantry"]}, f)
+            json.dump({"dale": ["Lumbermen"]}, f)
         try:
             R = self.pr.roster(guns_path=f.name)
-            u = next(u for u in R["units"] if u["type"] == "Gondor Infantry")
-            self.assertEqual(u["nation_id"], "lamedon")
+            u = next(u for u in R["units"] if u["type"] == "Lumbermen")
+            self.assertEqual(u["nation_id"], "dale")
         finally:
             os.remove(f.name)
 
@@ -101,8 +96,8 @@ class TestMeProtRoster(unittest.TestCase):
             if u["cat"] == "siege":
                 self.assertEqual(u["me_role"], "gun", u["type"])
         ex = {e["type"] for e in self.R["excluded"]}
-        for t in ("Kingsguard BG", "Durins Guard", "Zenith Guard", "High Paladins", "me_frekkalingir_stalwarts",
-                  "Elf Archer1", "me_woodland_realm_axemen"):
+        # (Kingsguard BG and Elf Archer1 are deleted; me_woodland_realm_axemen became a levy, bg_swaps.py 2026-12-08)
+        for t in ("Durins Guard", "Zenith Guard", "High Paladins", "me_frekkalingir_stalwarts"):
             self.assertIn(t, ex)
 
     def test_tiers_from_stats(self):
@@ -120,16 +115,13 @@ class TestMeProtRoster(unittest.TestCase):
         for u in self.R["units"]:
             self.assertTrue(u["role"] == "artillery" or (u["role"], u["tier"]) in T, (u["type"], u["role"], u["tier"]))
 
-    def test_counts_2026_12_08(self):
-        # the roster as it stands after comment batch 5 (deletions + Rohan Militia Archers); the 2026-11-25 numbers
-        # had already drifted with the Dorwinion, Lindon and tier batches
-        want = {"gondor": 25, "lebennin": 13, "lamedon": 8, "amroth": 18, "rohan": 29, "arthedain": 29, "cardolan": 6,
-                "eriador": 23, "dale": 22, "erebor": 18, "khazad_dum": 15, "dorwinion": 34, "enedwaith": 17,
-                "imladris": 22, "lorien": 25, "woodland": 22, "anduin": 19}
-        got = {}
-        for u in self.R["units"]:
-            got[u["nation_id"]] = got.get(u["nation_id"], 0) + 1
-        self.assertEqual(got, want)
+    def test_every_people_recruits_its_roster(self):
+        """was a fixed count per people, stale after every unit batch; what matters is that the live recruit lines exist"""
+        with open(os.path.join(ST, "..", "data", "export_descr_buildings.txt"), encoding="latin-1") as f:
+            live = {(m[1], m[2]) for m in re.finditer(r'(?m)^\s*recruit_pool\s+"([^"]+)"[^\r\n]*(?<!not )hidden_resource prot_(\w+)', f.read())}
+        missing = {u["type"] for u in self.R["units"] if (u["type"], u["nation_id"]) not in live}
+        self.assertEqual(missing, set())
+        self.assertEqual({p["key"] for p in self.pr.PEOPLES} - {u["nation_id"] for u in self.R["units"]}, set())
 
 
 if __name__ == "__main__":

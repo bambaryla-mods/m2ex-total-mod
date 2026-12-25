@@ -41,6 +41,8 @@ class TestOndonti(unittest.TestCase):
 
     def test_pure_orcs(self):
         for t, b in self.B.items():
+            if t in ("Mount Gram Marauders", "Mount Gram Raiders"):     # given to the Ondonti by the user (2026-12-02)
+                continue
             if "ondonti" in own(b) and len(own(b)) <= 6:
                 self.assertTrue(t.startswith(("me_", "gun_")), t)      # gun_ = plan 2 Gundabad gun units (orc crews)
                 self.assertNotRegex(b, r"(?i)hillmen|rhudaur", t)
@@ -48,7 +50,7 @@ class TestOndonti(unittest.TestCase):
 
     def test_shared_kept(self):
         self.assertEqual(own(self.B["Snow Trolls"]), ["dominion"])
-        self.assertEqual(own(self.B["Angmar Bodyguards"]), ["dominion"])
+        self.assertNotIn("Angmar Bodyguards", self.B)     # deleted 2026-12-02 (comments_batch2.py)
         self.assertNotIn("Heavy Orcs Mercs", self.B)      # Goblin Marauders, deleted 2026-12-08 (rulings6.py)
         self.assertEqual(set(own(self.B["Goblin Spears Mercs"])), {"goblins"})
         self.assertEqual(set(own(self.B["Snaga Band Mercs"])), {"yrch", "goblins"})

@@ -7,10 +7,10 @@ sys.path.insert(0, os.path.join(HERE, "..", "me_build"))
 SS = os.path.abspath(os.path.join(HERE, "..", ".."))
 CAMP = os.path.join(SS, "data", "world", "maps", "campaign", "imperial_campaign")
 ARRIVERS = ["tanarukk", "europa", "imperium", "rhudaur", "hell"]
-HOLDERS = {"Kalmar": "slave", "Visby": "slave", "Curland": "slave", "Groningen": "slave", "Munster": "slave",
-           "Hamburg": "slave", "Havana": "slave", "Cubanacan": "slave", "Santiago_de_Cuba": "slave",
-           "Camaguey": "slave", "Nassau": "slave", "Jerusalem": "undead", "Acre": "undead", "Gaza": "undead",
-           "Hamar": "forest", "Elverum": "slave", "Deep_Far_Harad": "slave"}
+DORMANT = ["tanarukk", "europa", "imperium", "hell"]          # Rhudaur holds Hudson Bay from turn 0 (2026-12-18)
+HOLDERS = {"Riga": "ratswarm", "Reval": "ratswarm", "Curland": "slave", "Groningen": "slave", "Bruges": "ratclans",
+           "Antwerp": "ratclans", "Baghdad": "undead", "Basra": "undead", "Mosul": "undead",
+           "Kitchi": "rhudaur", "Kenora": "rhudaur", "Pickle_Lake": "rhudaur", "Deep_Far_Harad": "slave"}
 
 
 class TestLandless(unittest.TestCase):
@@ -25,7 +25,7 @@ class TestLandless(unittest.TestCase):
                 cls.owner[r] = f
 
     def test_dormant(self):
-        for f in ARRIVERS:
+        for f in DORMANT:
             s = self.sections[f]
             self.assertRegex(s, r"(?m)^dead_until_resurrected", f)
             self.assertNotRegex(s, r"(?m)^[ \t]+region\s", f)
@@ -34,7 +34,9 @@ class TestLandless(unittest.TestCase):
 
     def test_homes_held(self):
         for sett, f in HOLDERS.items():
-            self.assertEqual(self.owner.get(sett), f, sett)
+            from horde_split.common import FACTIONS as HS   # horde split 2026-12-11: any member of the old faction's kind
+            kin = [n for n, v in HS.items() if v["template"] == f] or [f]
+            self.assertIn(self.owner.get(sett), kin, sett)
 
     def test_no_live_surge(self):
         live = "\n".join(l for l in self.script.split("\n") if not l.lstrip().startswith(";"))

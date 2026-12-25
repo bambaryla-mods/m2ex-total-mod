@@ -54,13 +54,16 @@ MOVES = {"me_auroch_riders": "duergar", "me_teraig_infantry": "scros", "me_terai
 _EL, _LO = ["highel_captain_early_flag", "high_elves_captain"], ["lorien_captain_early_flag", "lorien_captain"]
 _ER, _DA = ["banner_eriador", "eriador_captain_early_flag", "eriador_captain"], ["banner_anduin", "dale_captain_early_flag", "dale_captain"]
 _RH, _AN = ["banner_rhun", "rhun_captain_early_flag", "rhun_captain"], ["banner_rhudaur", "angmarim_captain_early_flag"]
+# own banners and captains since 2026-12-07 (unit_models/own_banners_2026_12_07.py); before: Lorien, Eriador, Rhun
+_NO, _VA = ["banner_noldor", "high_elves_captain"], ["banner_variags", "variag_captain"]
+_DU = ["banner_dunland", "dunland_captain_early_flag", "dunland_captain"]
 _OR = ["angmar_captain_early_flag", "orcsmm_captain"]
 OFFICERS = {
-    "lindon": {"foot": _EL, "mounted": _EL}, "noldor": {"foot": _LO, "mounted": _LO},
+    "lindon": {"foot": _EL, "mounted": _EL}, "noldor": {"foot": _NO, "mounted": _NO},
     "scros": {"foot": ["me_crag_orc_blunt_upg_dourhands"], "mounted": []},     # the Iron Axes model (foot only)
     "duergar": {"foot": ["me_belegost_warriors"], "mounted": []},              # the Dourhand Axemen model (foot only)
-    "dunland": {"foot": _ER, "mounted": _ER}, "anduin": {"foot": _DA, "mounted": _DA},
-    "variags": {"foot": _RH, "mounted": _RH}, "rhudaur": {"foot": _AN, "mounted": _AN},
+    "dunland": {"foot": _DU, "mounted": _DU}, "anduin": {"foot": _DA, "mounted": _DA},
+    "variags": {"foot": _VA, "mounted": _VA}, "rhudaur": {"foot": _AN, "mounted": _AN},
     "ondonti": {"foot": _OR, "mounted": _OR},
 }
 

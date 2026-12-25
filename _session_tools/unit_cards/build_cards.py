@@ -39,6 +39,7 @@ RIDE_ACTS = ["stand_a_idle", "ready", "default"]
 # waist and the bust crop cuts its head off, so these stand at idle with the pole upright
 POLE_ACTS = ["stand_a_idle", "ready", "default"]
 POLE_RE = re.compile(r"pike|halberd|spear|bill|glaive|partisan", re.I)
+STAND = {"tuskarr_longtusks", "orc_skeletons"}          # bent so low in "ready" that the weapon hides the face
 CREW_ACTS = ["crew_stand", "stand_a_idle", "ready", "default"]
 # siege cards (user 2026-12-03, picked from rendered variants): the whole gun with its two front crewmen, alternating
 # per unit (stable hash of the type name) between two looks:
@@ -50,6 +51,10 @@ SIEGE_PRESETS = {
     "guard": {"yaw": 40, "pitch": 10, "pose": "stand", "frame": {"mode": "fit", "margin": 0.04, "anchor": 1.0,
                                                                  "zoom": 2.1, "shift_x": -0.12}},
 }
+# Warhammer orcs (Tanarukk; user 2026-12-11 "need zooming out, they look samey"): short, hunched, very bulky bodies
+# with huge heads - the man-sized bust showed only a face, so their crop is this much wider
+WIDE_SKEL = re.compile(r"^(warhammer_orc(?!_botet)|special_orc|botet_blackorc)", re.I)
+WIDE_SCALE = 1.8
 STATION_ACTS = {"left": ["crew_left_stoke_2", "crew_left"], "right": ["crew_right_load_2", "crew_right"]}
 
 
@@ -74,6 +79,8 @@ def plan_of(u):
         return {"kind": "cav", "gear": "missile" if missile else "melee",
                 "acts": (MISSILE_ACTS if missile else []) + RIDE_ACTS, "frac": 0.5 if missile else 0.0,
                 "yaw": 35}
+    if u["type"] in STAND:
+        return {"kind": "foot", "gear": "melee", "acts": POLE_ACTS, "frac": 0.3, "yaw": -20, "pose": "stand"}
     if not missile and POLE_RE.search(u["type"]):
         return {"kind": "foot", "gear": "melee", "acts": POLE_ACTS, "frac": 0.3, "yaw": -30, "pose": "pole"}
     return {"kind": "foot", "gear": "missile" if missile else "melee",
@@ -182,6 +189,8 @@ def build_render(mod, engines, u, fac, p, rid):
         parts = [{"glb": horse_glb, "action": h["action"], "frac": 0.0},
                  {"glb": rider_glb, "action": r["action"], "frac": p["frac"], "carry": h["carry"],
                   "focus": True}]
+        if u["soldier"].lower() in ("frost_giant_rider", "mire_colossus_rider"):     # nobody sits on it: the giant is the unit
+            parts = [dict(parts[0], focus=True)]
     elif p["kind"] == "siege":
         sc = engines.crew_scene(mod, u.get("engine", ""))
         if not sc.get("mesh_exists"):
@@ -219,6 +228,25 @@ def build_render(mod, engines, u, fac, p, rid):
     frame = {"foot": {"mode": "bust", "H": 1.25, "above": 0.3},
              "cav": {"mode": "bust", "H": 1.9, "above": 0.35},
              "siege": SIEGE_PRESETS[p["preset"]]["frame"] if p.get("preset") else None}[p["kind"]]
+    if p["kind"] in ("foot", "cav") and WIDE_SKEL.match(r.get("skeleton", "")):
+        frame = dict(frame, H=frame["H"] * WIDE_SCALE, above=frame["above"] * WIDE_SCALE)
+    if p["kind"] == "foot" and r.get("skeleton", "").lower().startswith("warhammer_dwarf"):
+        frame = dict(frame, H=1.45, above=0.5)                     # tall hats over a low head bone: they were cut off
+    if u["soldier"].lower() == "orc_skeletons":      # horns and shoulder plates as wide as a warhammer orc
+        frame = dict(frame, H=1.85, above=0.62)
+    if u["soldier"].lower() in ("risen_elf_swords", "qt_foot_knights", "brightwing_vindicators"):   # tall crests and horns
+        frame = dict(frame, H=1.75, above=0.55)
+    if u["soldier"].lower() == "drowned_ghouls":       # the bent back stands above the head
+        frame = dict(frame, H=1.6, above=0.5)
+    own = {"frost_giant_rider": (1.55, 0.5), "mire_colossus_rider": (1.9, 0.75), "barrow_trolls": (1.7, 0.6), "icebound_wraiths": (1.75, 0.6),    # barrow_batch.py
+           "frostborn_bear_riders": (3.1, 0.55), "iron_stoneguards": (1.6, 0.4),
+           **dict.fromkeys(("dwf_ref_ram_riders", "dwf_ref_ram_guard", "dwf_ref_ram_hammerers"), (2.7, 0.6))}.get(u["soldier"].lower())
+    if own:
+        frame = dict(frame, H=own[0], above=own[1])
+        if p["kind"] == "cav" and len(parts) == 2:
+            frame["shift"] = [-0.35, -0.35, 0]                     # the bear's head hangs out in front
+    if u["soldier"].lower() == "pit_lords":
+        frame = dict(frame, H=3.3, above=1.25)                     # twice a rider's height, with wings above the head
     job = {"out": out_png, "yaw": p["yaw"], "parts": parts, "frame": frame, "res": [480, 640]}
     if p.get("preset"):
         job["pitch"] = SIEGE_PRESETS[p["preset"]]["pitch"]

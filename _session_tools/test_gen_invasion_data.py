@@ -107,6 +107,19 @@ def test_unit_stages():
     assert G.stage_dates()["ESC_STANDING"] == 315
 
 
+def test_every_other_faction_is_covered():
+    # provoke.nut (2026-12-25) raises a host for any neighbour
+    sm = re.findall(r"(?m)^faction\s+(\w+)", open(G.SM, encoding="latin-1").read())
+    for f in set(sm) - {"commonwealth", "papal_states", "slave"} - set(G.DEAD):
+        assert units_of(f), f"{f}: no units"
+    others, G.OTHERS = G.OTHERS, []   # the invaders' lists must not depend on the others
+    try:
+        alone = G.build()
+    finally:
+        G.OTHERS = others
+    assert {f: D[f] for f in HOSTILE} == alone and list(D)[:12] == HOSTILE
+
+
 def test_render():
     s = G.render(D)
     assert s.count("{") == s.count("}"), "unbalanced braces"

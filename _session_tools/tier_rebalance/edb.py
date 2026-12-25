@@ -10,7 +10,7 @@ with the tier in three kinds of line; every other line keeps its gates and its b
   C  other factions' faith-gated lines in barracks / castle_barracks / missiles / equestrian: faith threshold by tier
      (capped at the highest that faction uses), first building level by tier. Guns keep their levels.
 
-Left exactly as they are: lines of units that are skipped, unknown or untiered, and on/off pools (max below 1 or
+Left exactly as they are: the outposts' own chains (outpost_*), lines of units that are skipped, unknown or untiered, and on/off pools (max below 1 or
 refill at or below 0.001).
 """
 import json
@@ -97,6 +97,8 @@ def parse(text):
 
 
 def _eligible(r, rows):
+    if (r.get("chain") or "").startswith("outpost_"):       # one man every few years, whatever the tier (outposts/rules.py)
+        return False
     row = rows.get(r.get("unit"))
     return bool(row) and not row.get("skip") and row.get("tier") in TIER_IDX and r["max"] >= 1 and r["gain"] > 0.001
 

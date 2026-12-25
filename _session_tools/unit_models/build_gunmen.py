@@ -23,7 +23,7 @@ Per target:
     shieldbelts hidden. Group count unchanged.
 Writes <out>/<model>_lod0.mesh, changed sheets as <model>_{att,body}_{diff,norm}.texture and <out>/manifest.json
 (what install_gunmen.py needs for the modeldb entries)."""
-import sys, os, json
+import sys, os, re, json
 import numpy as np
 from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -159,6 +159,37 @@ def rhand_centroid(m):
     return P[h].mean(0)
 
 
+def lhand_centroid(m):
+    """the left-hand twin of rhand_centroid: left-hand-bound vertices that belong to no weapon"""
+    B, P = m.bone_idx(), m.positions()
+    skip = {i for g in m.groups if g.cat.lower().startswith(WEAPON_CATS) for t in g.tris for i in t}
+    h = [i for i in range(m.N) if B[i, 2] == 16 and i not in skip]
+    assert len(h) > 20, "no left-hand vertices"
+    return P[h].mean(0)
+
+
+def bone_names(m):
+    """the mesh's own bone list: vertex bone numbers are positions in it (a bow body has bowoffset, bowstring and sling
+    at 20-22, where the others have weapon01 ...)"""
+    return [n.decode() for n in re.findall(rb"bone_[A-Za-z0-9_]+", m.rest[m.arr_offs[-1] + 4 + m.strides[-1] * m.N:])]
+
+
+# a target without these bones holds the piece in the hand: the bow in the left, the nocked arrow in the right
+# (rigid_bows.py's cure; the string does not draw)
+HELD_IN = {"bone_bowoffset": "bone_lhand", "bone_bowstring": "bone_lhand", "bone_sling": "bone_rhand"}
+
+
+def bone_map(sm, tm):
+    """source bone number -> (target bone number, True when the bone was missing and a hand stands in for it)"""
+    S, T = bone_names(sm), bone_names(tm); out = {}
+    for i, n in enumerate(S):
+        if n in T:
+            out[i] = (T.index(n), False)
+        elif HELD_IN.get(n) in T:
+            out[i] = (T.index(HELD_IN[n]), True)
+    return out
+
+
 def coverage(m, UV, half, W, H):
     """texels of one sheet (half 0 = body, 1 = att) that original triangles sample, dilated 6 px"""
     im = Image.new("L", (W, H), 0); d = ImageDraw.Draw(im)
@@ -202,7 +233,9 @@ def paste_norm(src, sbox, src_ref, dst, dpos, dst_ref, s=1.0):
     gx, gy = dst.size[0] / dst_ref[0], dst.size[1] / dst_ref[1]
     crop = src.crop((round(sbox[0] * fx), round(sbox[1] * fy), round(sbox[2] * fx), round(sbox[3] * fy)))
     w, h = round((sbox[2] - sbox[0]) * s * gx), round((sbox[3] - sbox[1]) * s * gy)
-    dst.paste(crop.resize((max(1, w), max(1, h))), (round(dpos[0] * gx), round(dpos[1] * gy)))
+    # per channel: Pillow's RGBA resize premultiplies, and relief maps keep alpha 0 -> black normals (2026-12-23)
+    crop = Image.merge(crop.mode, [c.resize((max(1, w), max(1, h))) for c in crop.split()])
+    dst.paste(crop, (round(dpos[0] * gx), round(dpos[1] * gy)))
 
 
 def _axis(m, tris):
@@ -276,7 +309,8 @@ def check(data, E, name):
     return None
 
 
-def build(data, out, name, E, prefix="unit_models/_Units/ss63_custom/"):
+def build(data, out, name, E=None, prefix="unit_models/_Units/ss63_custom/"):
+    E = E if E is not None else load_db(data)
     why = check(data, E, name)
     if why:
         raise BuildError(f"{name}: {why}")
@@ -297,6 +331,8 @@ def build(data, out, name, E, prefix="unit_models/_Units/ss63_custom/"):
     SB = sm.bone_idx(); SUV = np.frombuffer(sm.array(0), '<f4').reshape(-1, 2)
     TUV = np.frombuffer(tm.array(0), '<f4').reshape(-1, 2).copy()
     delta = (rhand_centroid(tm) - rhand_centroid(sm)).astype('<f4')
+    # opts wscale (horde split 2026-12-11, skinks): the hand-held weapon is scaled about the source right hand first
+    wscale = float(opts.get("wscale", 1.0)); src_hand = rhand_centroid(sm).astype('<f4')
 
     gun = [g for g in sm.groups if g.name == G['group']][0]
     if not opts.get("gun_hip", not G.get('drop_hip', False)):
@@ -380,6 +416,10 @@ def build(data, out, name, E, prefix="unit_models/_Units/ss63_custom/"):
         for v in r[4]:
             place[v] = (sh, sx0, sy0, th, dx, dy, s)
 
+    BM = bone_map(sm, tm); SW8 = np.frombuffer(sm.array(1), '<f4').reshape(-1, 2)
+    # a bow: every left-hand part of it moves with the target's left hand
+    bow = any(BM.get(int(b), (0, False)) == (16, True) for b in SB[need, 2])
+    ldelta, lsrc = ((lhand_centroid(tm) - lhand_centroid(sm)).astype('<f4'), lhand_centroid(sm)) if bow else (None, None)
     arrays = [bytearray() for _ in range(tm.narr)]
     for v in need:
         parts = sm.vertex_bytes(v)[:tm.narr]
@@ -389,8 +429,25 @@ def build(data, out, name, E, prefix="unit_models/_Units/ss63_custom/"):
         px, py = (2 * u - sh) * SW, vv * SH
         nu = (th + (dx + (px - sx0) * s) / TW) / 2.0
         parts[0] = np.array([nu, (dy + (py - sy0) * s) / TH], '<f4').tobytes()
-        if SB[v, 2] in (12, 20) or SB[v, 1] == 12:
-            parts[2] = (np.frombuffer(parts[2], '<f4') + delta).astype('<f4').tobytes()
+        main, second = int(SB[v, 2]), int(SB[v, 1]); two = SW8[v, 0] < 1 and second != 255
+        for b in (main, second) if two else (main,):
+            if b not in BM:
+                raise BuildError(f"{name}: bone {bone_names(sm)[b]} of the gun donor is not in the target's bone list")
+        held = BM[main][1] or (two and BM[second][1])
+        main = BM[main][0]
+        if held or main != SB[v, 2] or (two and BM[second][0] != second):
+            ids = bytearray(parts[3]); ids[2] = main; ids[1] = 0 if held else BM[second][0] if two else second
+            parts[3] = bytes(ids)
+            if held:                                          # a stand-in hand holds the piece alone, rigid
+                parts[1] = np.array([1, 0], '<f4').tobytes()
+        if bow and main == 16:
+            pos = np.frombuffer(parts[2], '<f4')
+            parts[2] = ((pos - lsrc) * wscale + lsrc + ldelta).astype('<f4').tobytes()
+        elif main in (12, 20) or SB[v, 1] == 12:
+            pos = np.frombuffer(parts[2], '<f4')
+            if wscale != 1.0:
+                pos = (pos - src_hand) * wscale + src_hand
+            parts[2] = (pos + delta).astype('<f4').tobytes()
         for i in range(tm.narr):
             arrays[i] += parts[i]
     first = tm.append_vertices([bytes(x) for x in arrays], len(need))

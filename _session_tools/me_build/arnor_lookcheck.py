@@ -19,20 +19,21 @@ BACKUP = os.path.join(SD, "_backup_me_lookcheck_2026-11-24")
 UPGRADE = {
     "Dismounted Dunedain Knights": ["dunedain_infantry", "me_dunedain_infantry"],       # Dismounted Eneidain Knights
     "Dunedain Knights2": ["dunedain_knights2", "me_arnor_knights"],                    # Knights of Annuminas
-    "aum Arnor Dismounted Knights": ["aum_arnor_dismounted_knights", "me_arnor_2handed"],  # -> DaC Men at Arms look
+    "aum Arnor Dismounted Knights": ["br_dunedain", "aum_arnor_dismounted_knights", "me_arnor_2handed"],  # br_ base look added later
     "aum Arnor Dismounted Knights me": ["me_grey_company", "dunedain_infantry"],        # -> SS Dismounted Eneidain Knights
-    "Troll Slayers": ["me_dunedain_rangers2", "troll_slayers"],                         # DaC Hollow Steel -> Elite Rangers
-    "aum Arnor Heavy Archers": ["me_rk_marksmen_unupg", "aum_arnor_heavy_archers_upg1"],  # Hollow Steel: Ranger Volunteers' model
+    # Troll Slayers (DaC Hollow Steel -> Elite Rangers): unit deleted 2026-12-02 (comments_batch2.py)
+    "aum Arnor Heavy Archers": ["arnorian_heavy_archers", "me_rk_marksmen_unupg", "aum_arnor_heavy_archers_upg1"],  # Hollow Steel: Ranger Volunteers' model
     "Arnor Pikemen": ["me_tharbad_royal_guard", "arnor_pikemen", "arnor_pikemen_upg2"],  # DaC pikemen -> SS pikemen
     # Arnor Infantry: top = the (strictly Arnorian) look Eriador Protectors showed in ME_Look_3; the unit left Eriador
-    "aum Arnor Heavy MAA": ["aum_arnor_heavy_maa", "aum_arnor_heavy_maa_upg1", "me_eriador_sword_unupg"],
+    # (order turned round by the user's notes of 2026-12-02, comments_batch2.py ORDER)
+    "aum Arnor Heavy MAA": ["me_eriador_sword_unupg", "aum_arnor_heavy_maa", "aum_arnor_heavy_maa"],
 }
 UG_LEVELS = ["0", "4", "5"]                              # base, first upgrade, ultimate (the levels Arnor's 3-look units use)
 SOLDIER = {"aum Arnor Dismounted Knights me": "dunedain_infantry"}
 DELETE = ["Dismounted Dunedain Knights me", "Dunedain Knights2 me", "Dismounted Arnor MAA me", "Arnor Sergeants me",
           "Arnorian Archers me", "aum Arnor Heavy Archers me", "Troll Slayers me", "Arnorian Heavy Archers me",
           "aum Arnor Heavy MAA me", "me_eriador_protectors", "Arnor Pikemen me"]   # Eriador Protectors: an Arnor look, now Arnor Infantry's
-TO_ERIADOR = {"Arnor Militia me": ("Breeland Militia", "Eneidain Wardens")}
+TO_ERIADOR = {"Arnor Militia me": ("Breeland Militia", "Eriador Volunteers")}     # "Eneidain Wardens" until 2026-12-02
 rd = lambda p: open(p, encoding="latin-1", newline="").read()
 
 

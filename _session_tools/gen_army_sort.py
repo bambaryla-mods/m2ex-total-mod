@@ -40,7 +40,7 @@ def melee_from_skeleton(sk):
         return "spearwall"
     if "halberd" in sk or "poleaxe" in sk:
         return "halberd"
-    if "2h" in sk:
+    if "2h" in sk or sk == "warhammer_swordmaster":       # both hands on the hilt
         return "twohand"
     if "spear" in sk or "lance" in sk:
         return "spear"
@@ -66,7 +66,7 @@ def classify(b):
         return {"bow": "archer", "xbow": "crossbow", "gun": "gun"}[cwi.weapon(b)]
     if "long_pike" in field(b, "stat_pri_attr"):
         return "spearwall"
-    m = re.search(r"(?m)^soldier\s+([^,\s]+)", b)
+    m = re.search(r"(?m)^soldier\s+([^,\s]+)", b) or re.search(r"(?m)^\s+skeleton\s+(\S+)", b)     # several looks: a soldiers block
     mount = skel.get(m.group(1).lower()) if m else None
     if mount:
         sk = mount["pskel"].lower()

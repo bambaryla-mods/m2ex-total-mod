@@ -1,0 +1,3435 @@
+[
+ {
+  "name": "num_mil_spear_ak",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_spear_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_nm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_nm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_nm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Spear",
+    "sskel": "",
+    "pri": [
+     "MTW2_Spear_primary",
+     "fs_test_shield"
+    ],
+    "sec": []
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_halb_ak",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_halb_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/ss63_realms/num_mil_halb_ak_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_ak_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/num_mil_halb_ak_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_ak_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/num_mil_halb_ak_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_ak_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Halberd_Primary",
+    "sskel": "MTW2_Halberd_Secondary",
+    "pri": [
+     "MTW2_Pike_primary"
+    ],
+    "sec": [
+     "MTW2_Pike_primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_xbow_ak",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_xbow_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_ak_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_ak_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_ak_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_ak_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_ak_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_ak_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Fast_Crossbow",
+    "sskel": "MTW2_Non_Shield_Fast",
+    "pri": [
+     "MTW2_Crossbow_Primary"
+    ],
+    "sec": [
+     "MTW2_Sword_Primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_axerider_ak",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_axerider_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_nm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_nm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/ak_nm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "Horse",
+    "pskel": "MTW2_HR_Sword",
+    "sskel": "",
+    "pri": [
+     "MTW2_Sword_Primary",
+     "fs_test_shield"
+    ],
+    "sec": []
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_spear_bk",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_spear_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_nm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_nm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_nm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Spear",
+    "sskel": "",
+    "pri": [
+     "MTW2_Spear_primary",
+     "fs_test_shield"
+    ],
+    "sec": []
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_halb_bk",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_halb_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/ss63_realms/num_mil_halb_bk_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_bk_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/num_mil_halb_bk_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_bk_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/num_mil_halb_bk_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_bk_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Halberd_Primary",
+    "sskel": "MTW2_Halberd_Secondary",
+    "pri": [
+     "MTW2_Pike_primary"
+    ],
+    "sec": [
+     "MTW2_Pike_primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_xbow_bk",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_xbow_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_bk_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_bk_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_bk_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_bk_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_bk_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_bk_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Fast_Crossbow",
+    "sskel": "MTW2_Non_Shield_Fast",
+    "pri": [
+     "MTW2_Crossbow_Primary"
+    ],
+    "sec": [
+     "MTW2_Sword_Primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_axerider_bk",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_axerider_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_nm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_nm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bk_nm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "Horse",
+    "pskel": "MTW2_HR_Sword",
+    "sskel": "",
+    "pri": [
+     "MTW2_Sword_Primary",
+     "fs_test_shield"
+    ],
+    "sec": []
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_spear_flk",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_spear_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_nm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_nm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_nm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Spear",
+    "sskel": "",
+    "pri": [
+     "MTW2_Spear_primary",
+     "fs_test_shield"
+    ],
+    "sec": []
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_halb_flk",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_halb_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/ss63_realms/num_mil_halb_flk_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_flk_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/num_mil_halb_flk_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_flk_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/num_mil_halb_flk_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_flk_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Halberd_Primary",
+    "sskel": "MTW2_Halberd_Secondary",
+    "pri": [
+     "MTW2_Pike_primary"
+    ],
+    "sec": [
+     "MTW2_Pike_primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_xbow_flk",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_xbow_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_flk_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_flk_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_flk_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_flk_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_flk_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_flk_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Fast_Crossbow",
+    "sskel": "MTW2_Non_Shield_Fast",
+    "pri": [
+     "MTW2_Crossbow_Primary"
+    ],
+    "sec": [
+     "MTW2_Sword_Primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_axerider_flk",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_axerider_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_nm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_nm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/flk_nm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "Horse",
+    "pskel": "MTW2_HR_Sword",
+    "sskel": "",
+    "pri": [
+     "MTW2_Sword_Primary",
+     "fs_test_shield"
+    ],
+    "sec": []
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_spear_hjl",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_spear_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_nm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_nm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_nm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Spear",
+    "sskel": "",
+    "pri": [
+     "MTW2_Spear_primary",
+     "fs_test_shield"
+    ],
+    "sec": []
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_halb_hjl",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_halb_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/ss63_realms/num_mil_halb_hjl_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_hjl_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/num_mil_halb_hjl_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_hjl_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/num_mil_halb_hjl_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_hjl_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Halberd_Primary",
+    "sskel": "MTW2_Halberd_Secondary",
+    "pri": [
+     "MTW2_Pike_primary"
+    ],
+    "sec": [
+     "MTW2_Pike_primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_xbow_hjl",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_xbow_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_hjl_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_hjl_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_hjl_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_hjl_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_hjl_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_hjl_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Fast_Crossbow",
+    "sskel": "MTW2_Non_Shield_Fast",
+    "pri": [
+     "MTW2_Crossbow_Primary"
+    ],
+    "sec": [
+     "MTW2_Sword_Primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_axerider_hjl",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_axerider_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_nm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_nm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/hjl_nm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "Horse",
+    "pskel": "MTW2_HR_Sword",
+    "sskel": "",
+    "pri": [
+     "MTW2_Sword_Primary",
+     "fs_test_shield"
+    ],
+    "sec": []
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_spear_slt",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_spear_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_nm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_nm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_nm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Spear",
+    "sskel": "",
+    "pri": [
+     "MTW2_Spear_primary",
+     "fs_test_shield"
+    ],
+    "sec": []
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_halb_slt",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_halb_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/ss63_realms/num_mil_halb_slt_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_slt_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/num_mil_halb_slt_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_slt_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/num_mil_halb_slt_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_slt_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Halberd_Primary",
+    "sskel": "MTW2_Halberd_Secondary",
+    "pri": [
+     "MTW2_Pike_primary"
+    ],
+    "sec": [
+     "MTW2_Pike_primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_xbow_slt",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_xbow_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_slt_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_slt_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_slt_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_slt_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_slt_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_slt_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Fast_Crossbow",
+    "sskel": "MTW2_Non_Shield_Fast",
+    "pri": [
+     "MTW2_Crossbow_Primary"
+    ],
+    "sec": [
+     "MTW2_Sword_Primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_axerider_slt",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_axerider_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_nm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_nm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/slt_nm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "Horse",
+    "pskel": "MTW2_HR_Sword",
+    "sskel": "",
+    "pri": [
+     "MTW2_Sword_Primary",
+     "fs_test_shield"
+    ],
+    "sec": []
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_spear_wht",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_spear_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_nm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_nm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_nm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Spear",
+    "sskel": "",
+    "pri": [
+     "MTW2_Spear_primary",
+     "fs_test_shield"
+    ],
+    "sec": []
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_halb_wht",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_halb_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/ss63_realms/num_mil_halb_wht_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_wht_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/num_mil_halb_wht_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_wht_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/num_mil_halb_wht_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_wht_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Halberd_Primary",
+    "sskel": "MTW2_Halberd_Secondary",
+    "pri": [
+     "MTW2_Pike_primary"
+    ],
+    "sec": [
+     "MTW2_Pike_primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_xbow_wht",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_xbow_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_wht_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_wht_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_wht_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_wht_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_wht_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_wht_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Fast_Crossbow",
+    "sskel": "MTW2_Non_Shield_Fast",
+    "pri": [
+     "MTW2_Crossbow_Primary"
+    ],
+    "sec": [
+     "MTW2_Sword_Primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_axerider_wht",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_axerider_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_nm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_nm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wht_nm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "Horse",
+    "pskel": "MTW2_HR_Sword",
+    "sskel": "",
+    "pri": [
+     "MTW2_Sword_Primary",
+     "fs_test_shield"
+    ],
+    "sec": []
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_spear_eas",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_spear_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_nm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_nm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_nm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Spear",
+    "sskel": "",
+    "pri": [
+     "MTW2_Spear_primary",
+     "fs_test_shield"
+    ],
+    "sec": []
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_halb_eas",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_halb_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/ss63_realms/num_mil_halb_eas_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_eas_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/num_mil_halb_eas_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_eas_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/num_mil_halb_eas_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_eas_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Halberd_Primary",
+    "sskel": "MTW2_Halberd_Secondary",
+    "pri": [
+     "MTW2_Pike_primary"
+    ],
+    "sec": [
+     "MTW2_Pike_primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_xbow_eas",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_xbow_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_eas_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_eas_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_eas_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_eas_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_eas_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_eas_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Fast_Crossbow",
+    "sskel": "MTW2_Non_Shield_Fast",
+    "pri": [
+     "MTW2_Crossbow_Primary"
+    ],
+    "sec": [
+     "MTW2_Sword_Primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_axerider_eas",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_axerider_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_nm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_nm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/eas_nm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "Horse",
+    "pskel": "MTW2_HR_Sword",
+    "sskel": "",
+    "pri": [
+     "MTW2_Sword_Primary",
+     "fs_test_shield"
+    ],
+    "sec": []
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_spear_wtr",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_spear_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_nm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_nm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_nm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Spear",
+    "sskel": "",
+    "pri": [
+     "MTW2_Spear_primary",
+     "fs_test_shield"
+    ],
+    "sec": []
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_halb_wtr",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_halb_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/ss63_realms/num_mil_halb_wtr_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_wtr_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/num_mil_halb_wtr_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_wtr_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/num_mil_halb_wtr_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_halb_wtr_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Halberd_Primary",
+    "sskel": "MTW2_Halberd_Secondary",
+    "pri": [
+     "MTW2_Pike_primary"
+    ],
+    "sec": [
+     "MTW2_Pike_primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_xbow_wtr",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_xbow_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_bowmen_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_wtr_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_wtr_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_wtr_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_wtr_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_wtr_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_mil_xbow_wtr_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Fast_Crossbow",
+    "sskel": "MTW2_Non_Shield_Fast",
+    "pri": [
+     "MTW2_Crossbow_Primary"
+    ],
+    "sec": [
+     "MTW2_Sword_Primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_mil_axerider_wtr",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_mil_axerider_ak_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_nm.texture",
+    "unit_sprites/tw_testwup/scotland_arrow_in_the_knee_hs_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_nm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_nm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_tx.texture",
+    "unit_models/_Units/tw_testwup/Enhanced/textures/wtr_nm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "Horse",
+    "pskel": "MTW2_HR_Sword",
+    "sskel": "",
+    "pri": [
+     "MTW2_Sword_Primary",
+     "fs_test_shield"
+    ],
+    "sec": []
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_sol_spear",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_sol_spear_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_nm.texture",
+    "unit_sprites/tw_testwup/scotland_nordplate_cavalry_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_nm.texture",
+    "unit_sprites/tw_testwup/scotland_nordplate_cavalry_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_nm.texture",
+    "unit_sprites/tw_testwup/scotland_nordplate_cavalry_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_nm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_nm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_nm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Spear",
+    "sskel": "",
+    "pri": [
+     "MTW2_Spear_primary",
+     "fs_test_shield"
+    ],
+    "sec": []
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_sol_halb",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_sol_halb_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_nm.texture",
+    "unit_sprites/tw_testwup/scotland_skyrim_huscarles_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_nm.texture",
+    "unit_sprites/tw_testwup/scotland_skyrim_huscarles_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_nm.texture",
+    "unit_sprites/tw_testwup/scotland_skyrim_huscarles_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/ss63_realms/num_sol_halb_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_sol_halb_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/num_sol_halb_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_sol_halb_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/num_sol_halb_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_sol_halb_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Halberd_Primary",
+    "sskel": "MTW2_Halberd_Secondary",
+    "pri": [
+     "MTW2_Pike_primary"
+    ],
+    "sec": [
+     "MTW2_Pike_primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_sol_bow",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_sol_bow_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_nm.texture",
+    "unit_sprites/tw_testwup/scotland_skyrim_huscarles_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_nm.texture",
+    "unit_sprites/tw_testwup/scotland_skyrim_huscarles_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_nm.texture",
+    "unit_sprites/tw_testwup/scotland_skyrim_huscarles_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/ss63_realms/num_sol_bow_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_sol_bow_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/num_sol_bow_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_sol_bow_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/num_sol_bow_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_sol_bow_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Fast_Shortbowman_String",
+    "sskel": "MTW2_Non_Shield_Fast",
+    "pri": [
+     "MTW2_Bowman_Primary"
+    ],
+    "sec": [
+     "MTW2_Sword_Primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_sol_xbow",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_sol_xbow_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_nm.texture",
+    "unit_sprites/tw_testwup/scotland_skyrim_huscarles_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_nm.texture",
+    "unit_sprites/tw_testwup/scotland_skyrim_huscarles_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_nm.texture",
+    "unit_sprites/tw_testwup/scotland_skyrim_huscarles_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/ss63_realms/num_sol_xbow_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_sol_xbow_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/num_sol_xbow_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_sol_xbow_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/num_sol_xbow_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_sol_xbow_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Fast_Crossbow",
+    "sskel": "MTW2_Non_Shield_Fast",
+    "pri": [
+     "MTW2_Crossbow_Primary"
+    ],
+    "sec": [
+     "MTW2_Sword_Primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_sol_lightcav",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_sol_lightcav_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_nm.texture",
+    "unit_sprites/tw_testwup/scotland_skyrim_huscarles_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_nm.texture",
+    "unit_sprites/tw_testwup/scotland_skyrim_huscarles_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_nm.texture",
+    "unit_sprites/tw_testwup/scotland_skyrim_huscarles_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_nm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_nm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_tx.texture",
+    "unit_models/_Units/tw_testwup/skyrim/textures/bs_nm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "Horse",
+    "pskel": "MTW2_HR_Sword",
+    "sskel": "",
+    "pri": [
+     "MTW2_Sword_Primary",
+     "fs_test_shield"
+    ],
+    "sec": []
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_rep_halb",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_rep_halb_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_tx.texture",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_nm.texture",
+    "unit_sprites/tw_testwup/venice_dismounted_daggerfall_guard_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_tx.texture",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_nm.texture",
+    "unit_sprites/tw_testwup/venice_dismounted_daggerfall_guard_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_tx.texture",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_nm.texture",
+    "unit_sprites/tw_testwup/venice_dismounted_daggerfall_guard_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/ss63_realms/num_rep_halb_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_rep_halb_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/num_rep_halb_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_rep_halb_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/num_rep_halb_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_rep_halb_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Halberd_Primary",
+    "sskel": "MTW2_Halberd_Secondary",
+    "pri": [
+     "MTW2_Pike_primary"
+    ],
+    "sec": [
+     "MTW2_Pike_primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_rep_xbow",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_rep_xbow_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_tx.texture",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_nm.texture",
+    "unit_sprites/tw_testwup/venice_dismounted_daggerfall_bowmen_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_tx.texture",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_nm.texture",
+    "unit_sprites/tw_testwup/venice_dismounted_daggerfall_bowmen_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_tx.texture",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_nm.texture",
+    "unit_sprites/tw_testwup/venice_dismounted_daggerfall_bowmen_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/ss63_realms/num_rep_xbow_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_rep_xbow_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/num_rep_xbow_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_rep_xbow_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/num_rep_xbow_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_rep_xbow_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Fast_Crossbow",
+    "sskel": "MTW2_Non_Shield_Fast",
+    "pri": [
+     "MTW2_Crossbow_Primary"
+    ],
+    "sec": [
+     "MTW2_Sword_Primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_rep_lightcav",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_rep_lightcav_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_tx.texture",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_nm.texture",
+    "unit_sprites/tw_testwup/venice_dismounted_daggerfall_bowmen_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_tx.texture",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_nm.texture",
+    "unit_sprites/tw_testwup/venice_dismounted_daggerfall_bowmen_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_tx.texture",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_nm.texture",
+    "unit_sprites/tw_testwup/venice_dismounted_daggerfall_bowmen_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_tx.texture",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_nm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_tx.texture",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_nm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_tx.texture",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_nm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "Horse",
+    "pskel": "MTW2_HR_Non_Shield",
+    "sskel": "",
+    "pri": [
+     "MTW2_Sword_Primary"
+    ],
+    "sec": []
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "num_rep_lancer",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/num_rep_lancer_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "numeriil",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_tx.texture",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_nm.texture",
+    "unit_sprites/tw_testwup/venice_daggerfall_lances_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_tx.texture",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_nm.texture",
+    "unit_sprites/tw_testwup/venice_daggerfall_lances_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_tx.texture",
+    "unit_models/_Units/tw_testwup/breton/textures/dg_nm.texture",
+    "unit_sprites/tw_testwup/venice_daggerfall_lances_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "numeriil",
+    "unit_models/_Units/ss63_realms/num_rep_lancer_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_rep_lancer_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/num_rep_lancer_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_rep_lancer_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/num_rep_lancer_att_diff.texture",
+    "unit_models/_Units/ss63_realms/num_rep_lancer_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "Horse",
+    "pskel": "MTW2_HR_Lance",
+    "sskel": "MTW2_HR_Sword",
+    "pri": [
+     "MTW2_HR_Lance_Primary",
+     "fs_test_shield"
+    ],
+    "sec": [
+     "MTW2_Sword_Primary",
+     "fs_test_shield"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "sud_cas_halb",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/sud_cas_halb_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "sudmerigo",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_tx.texture",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_nm.texture",
+    "unit_sprites/tw_testwup/england_elite_swordsmen_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_tx.texture",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_nm.texture",
+    "unit_sprites/tw_testwup/england_elite_swordsmen_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_tx.texture",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_nm.texture",
+    "unit_sprites/tw_testwup/england_elite_swordsmen_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "sudmerigo",
+    "unit_models/_Units/ss63_realms/sud_cas_halb_att_diff.texture",
+    "unit_models/_Units/ss63_realms/sud_cas_halb_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/sud_cas_halb_att_diff.texture",
+    "unit_models/_Units/ss63_realms/sud_cas_halb_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/sud_cas_halb_att_diff.texture",
+    "unit_models/_Units/ss63_realms/sud_cas_halb_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Halberd_Primary",
+    "sskel": "MTW2_Halberd_Secondary",
+    "pri": [
+     "MTW2_Pike_primary"
+    ],
+    "sec": [
+     "MTW2_Pike_primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "sud_cas_xbow",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/sud_cas_xbow_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "sudmerigo",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_tx.texture",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_nm.texture",
+    "unit_sprites/tw_testwup/england_elite_archers_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_tx.texture",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_nm.texture",
+    "unit_sprites/tw_testwup/england_elite_archers_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_tx.texture",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_nm.texture",
+    "unit_sprites/tw_testwup/england_elite_archers_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "sudmerigo",
+    "unit_models/_Units/ss63_realms/sud_cas_xbow_att_diff.texture",
+    "unit_models/_Units/ss63_realms/sud_cas_xbow_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/sud_cas_xbow_att_diff.texture",
+    "unit_models/_Units/ss63_realms/sud_cas_xbow_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/sud_cas_xbow_att_diff.texture",
+    "unit_models/_Units/ss63_realms/sud_cas_xbow_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Fast_Crossbow",
+    "sskel": "MTW2_Non_Shield_Fast",
+    "pri": [
+     "MTW2_Crossbow_Primary"
+    ],
+    "sec": [
+     "MTW2_Sword_Primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "sud_cas_lightcav",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/sud_cas_lightcav_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "sudmerigo",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_tx.texture",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_nm.texture",
+    "unit_sprites/tw_testwup/england_elite_archers_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_tx.texture",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_nm.texture",
+    "unit_sprites/tw_testwup/england_elite_archers_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_tx.texture",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_nm.texture",
+    "unit_sprites/tw_testwup/england_elite_archers_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "sudmerigo",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_tx.texture",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_nm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_tx.texture",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_nm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_tx.texture",
+    "unit_models/_Units/tw_testwup/EEC/textures/xaue_nm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "Horse",
+    "pskel": "MTW2_HR_Non_Shield",
+    "sskel": "",
+    "pri": [
+     "MTW2_Sword_Primary"
+    ],
+    "sec": []
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "sud_orc_cav",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/sud_orc_cav_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "sudmerigo",
+    "unit_models/_Units/tw_testwup/orsinium/textures/ow_tx.texture",
+    "unit_models/_Units/tw_testwup/orsinium/textures/ow_nm.texture",
+    "unit_sprites/tw_testwup/denmark_orsinium_warriors_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/orsinium/textures/ow_tx.texture",
+    "unit_models/_Units/tw_testwup/orsinium/textures/ow_nm.texture",
+    "unit_sprites/tw_testwup/denmark_orsinium_warriors_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/orsinium/textures/ow_tx.texture",
+    "unit_models/_Units/tw_testwup/orsinium/textures/ow_nm.texture",
+    "unit_sprites/tw_testwup/denmark_orsinium_warriors_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "sudmerigo",
+    "unit_models/_Units/tw_testwup/orsinium/textures/ow_tx.texture",
+    "unit_models/_Units/tw_testwup/orsinium/textures/ow_nm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/orsinium/textures/ow_tx.texture",
+    "unit_models/_Units/tw_testwup/orsinium/textures/ow_nm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/orsinium/textures/ow_tx.texture",
+    "unit_models/_Units/tw_testwup/orsinium/textures/ow_nm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "Horse",
+    "pskel": "MTW2_HR_Sword",
+    "sskel": "",
+    "pri": [
+     "MTW2_Sword_Primary",
+     "fs_test_shield"
+    ],
+    "sec": []
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "sud_ond_halb",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/sud_ond_halb_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "sudmerigo",
+    "unit_models/_Units/tw_testwup/EnhancedC/textures/camlorn_infantry.texture",
+    "unit_models/_Units/tw_testwup/EnhancedC/textures/camlorn_infantry_normal.texture",
+    "unit_sprites/tw_testwup/england_auxilly_swordsmen_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/EnhancedC/textures/camlorn_infantry.texture",
+    "unit_models/_Units/tw_testwup/EnhancedC/textures/camlorn_infantry_normal.texture",
+    "unit_sprites/tw_testwup/england_auxilly_swordsmen_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/EnhancedC/textures/camlorn_infantry.texture",
+    "unit_models/_Units/tw_testwup/EnhancedC/textures/camlorn_infantry_normal.texture",
+    "unit_sprites/tw_testwup/england_auxilly_swordsmen_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "sudmerigo",
+    "unit_models/_Units/ss63_realms/sud_ond_halb_att_diff.texture",
+    "unit_models/_Units/ss63_realms/sud_ond_halb_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/sud_ond_halb_att_diff.texture",
+    "unit_models/_Units/ss63_realms/sud_ond_halb_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/sud_ond_halb_att_diff.texture",
+    "unit_models/_Units/ss63_realms/sud_ond_halb_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Halberd_Primary",
+    "sskel": "MTW2_Halberd_Secondary",
+    "pri": [
+     "MTW2_Pike_primary"
+    ],
+    "sec": [
+     "MTW2_Pike_primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "sud_ond_bow",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/sud_ond_bow_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "sudmerigo",
+    "unit_models/_Units/tw_testwup/EnhancedC/textures/camlorn_crossbow.texture",
+    "unit_models/_Units/tw_testwup/EnhancedC/textures/camlorn_crossbow_normal.texture",
+    "unit_sprites/tw_testwup/merc_free_company_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/EnhancedC/textures/camlorn_crossbow.texture",
+    "unit_models/_Units/tw_testwup/EnhancedC/textures/camlorn_crossbow_normal.texture",
+    "unit_sprites/tw_testwup/merc_free_company_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/EnhancedC/textures/camlorn_crossbow.texture",
+    "unit_models/_Units/tw_testwup/EnhancedC/textures/camlorn_crossbow_normal.texture",
+    "unit_sprites/tw_testwup/merc_free_company_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "sudmerigo",
+    "unit_models/_Units/ss63_realms/sud_ond_bow_att_diff.texture",
+    "unit_models/_Units/ss63_realms/sud_ond_bow_att_norm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/ss63_realms/sud_ond_bow_att_diff.texture",
+    "unit_models/_Units/ss63_realms/sud_ond_bow_att_norm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/ss63_realms/sud_ond_bow_att_diff.texture",
+    "unit_models/_Units/ss63_realms/sud_ond_bow_att_norm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "None",
+    "pskel": "MTW2_Fast_Shortbowman_String",
+    "sskel": "MTW2_Non_Shield_Fast",
+    "pri": [
+     "MTW2_Bowman_Primary"
+    ],
+    "sec": [
+     "MTW2_Sword_Primary"
+    ]
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ },
+ {
+  "name": "sud_ond_lightcav",
+  "flag": "1",
+  "lods": [
+   [
+    "unit_models/_Units/ss63_realms/sud_ond_lightcav_lod0.mesh",
+    6400
+   ]
+  ],
+  "tex": [
+   [
+    "sudmerigo",
+    "unit_models/_Units/tw_testwup/EnhancedC/textures/camlorn_crossbow.texture",
+    "unit_models/_Units/tw_testwup/EnhancedC/textures/camlorn_crossbow_normal.texture",
+    "unit_sprites/tw_testwup/merc_free_company_sprite.spr"
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/EnhancedC/textures/camlorn_crossbow.texture",
+    "unit_models/_Units/tw_testwup/EnhancedC/textures/camlorn_crossbow_normal.texture",
+    "unit_sprites/tw_testwup/merc_free_company_sprite.spr"
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/EnhancedC/textures/camlorn_crossbow.texture",
+    "unit_models/_Units/tw_testwup/EnhancedC/textures/camlorn_crossbow_normal.texture",
+    "unit_sprites/tw_testwup/merc_free_company_sprite.spr"
+   ]
+  ],
+  "att": [
+   [
+    "sudmerigo",
+    "unit_models/_Units/tw_testwup/breton/textures/fc_tx.texture",
+    "unit_models/_Units/tw_testwup/breton/textures/fc_nm.texture",
+    0
+   ],
+   [
+    "slave",
+    "unit_models/_Units/tw_testwup/breton/textures/fc_tx.texture",
+    "unit_models/_Units/tw_testwup/breton/textures/fc_nm.texture",
+    0
+   ],
+   [
+    "merc",
+    "unit_models/_Units/tw_testwup/breton/textures/fc_tx.texture",
+    "unit_models/_Units/tw_testwup/breton/textures/fc_nm.texture",
+    0
+   ]
+  ],
+  "mounts": [
+   {
+    "type": "Horse",
+    "pskel": "MTW2_HR_Non_Shield",
+    "sskel": "",
+    "pri": [
+     "MTW2_Sword_Primary"
+    ],
+    "sec": []
+   }
+  ],
+  "torch": [
+   "16",
+   "-0.090000004",
+   "0",
+   "0",
+   "-0.34999999",
+   "0.80000001",
+   "0.60000002"
+  ]
+ }
+]

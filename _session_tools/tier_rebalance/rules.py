@@ -12,6 +12,10 @@ ENEIDAIN = ("gondor", "arnor", "amroth", "adunaim")
 ELVES = ("eldar", "noldor", "silvan", "galadhrim", "lindon")
 DWARVES = ("norgebor", "laconum", "alpenluin", "svart", "duergar")
 NORTHMEN = ("eriador", "rohan", "dale", "thorns", "anduin", "dunland", "dominion", "harad", "variags")
+EVIL = ("forest", "undead", "ratswarm", "ratclans", "marshkin", "lizards", "saurians",      # horde split 2026-12-11:
+        "ironbound", "marshknights", "drowned", "cairndead", "deadelves")                  # the families sit with their template
+
+REALMS = ("numeriil", "sudmerigo")                   # 2026-12-18: armed with units the Commonwealth used to have
 
 
 def _table(groups):
@@ -20,26 +24,24 @@ def _table(groups):
 
 RUNG = _table([
     (0.5, ("hell",)),
-    (0, ("commonwealth", "tanarukk")),
+    (0, ("commonwealth", "tanarukk") + REALMS),
     (-0.5, ENEIDAIN + ELVES + DWARVES + ("yrch", "rhudaur", "eneidain", "elves", "dwarves")),
     (-1, ("rhun", "uruks", "scros", "europa", "imperium")),
     (-1.5, NORTHMEN + ("ondonti", "northmen")),
     (-2, ("goblins",)),
-    (-2.5, ("forest", "undead")),
+    (-2.5, EVIL),
 ])
 SIZE = _table([
     (1.5, ("hell", "tanarukk")),                                                          # Swarm
-    (1.3, ("ondonti", "goblins", "uruks", "scros", "yrch", "forest", "undead")),          # Horde
-    (1.0, ("commonwealth", "rhudaur", "northmen") + NORTHMEN),                            # Large
+    (1.3, ("ondonti", "goblins", "uruks", "scros", "yrch") + EVIL),                       # Horde
+    (1.0, ("commonwealth", "rhudaur", "northmen") + NORTHMEN + REALMS),                            # Large
     (0.85, ENEIDAIN + ("rhun", "europa", "imperium", "eneidain")),                        # Standard
     (0.65, ELVES + DWARVES + ("elves", "dwarves")),                                       # Few
 ])
 
 # protectorate nation id -> home; nations not listed are European and sit at Europa level
-CW_NATIONS = {"kievan_rus", "pskov", "vladimir_suzdal", "lithuania", "hungary", "bohemia", "poland", "jerusalem",
-              "ondonti_rem", "yrchstomp", "cascadia", "republic"}
-NATION_HOME = {"gondor": "gondor", "lebennin": "gondor", "lamedon": "gondor", "amroth": "amroth",
-               "arthedain": "arnor", "cardolan": "arnor", "rohan": "rohan", "eriador": "eriador", "dale": "dale",
+CW_NATIONS = {"kievan_rus", "pskov", "vladimir_suzdal", "lithuania", "hungary", "bohemia", "poland", "jerusalem"}
+NATION_HOME = {"eneidain": "eneidain", "rohan": "rohan", "eriador": "eriador", "dale": "dale",
                "anduin": "anduin", "dorwinion": "thorns", "enedwaith": "dunland", "erebor": "dwarves",
                "khazad_dum": "dwarves", "imladris": "elves", "lorien": "elves", "woodland": "elves"}
 NATION_HOME.update({n: "commonwealth" for n in CW_NATIONS})
@@ -51,7 +53,10 @@ def nation_home(nation_id):
 
 # knightly orders: ord_<order>_<slot>
 ORDER_SLOT_TIER = {"spear": "prof", "sword": "prof", "bow": "prof", "lcav": "prof", "gun": "prof",
-                   "knights": "elite", "dism": "elite", "xbow": "elite", "twoh": "elite", "halb": "elite"}
+                   "knights": "elite", "dism": "elite", "xbow": "elite", "twoh": "elite", "halb": "elite",
+                   # the Warcraft orders' extra slots (2026-12-14)
+                   "sxbow": "prof", "marines": "elite", "vanguard": "elite", "royalguard": "elite", "tyr": "elite",
+                   "silverhand": "elite", "paladins": "elite"}
 ROYAL_ORDERS = {"dawnguard", "hunters", "oathkeepers"}
 
 # units no source gives a tier (spec: "Units with no tier anywhere")
@@ -60,9 +65,9 @@ FALLBACK_TIER = _table([
                  "Goblin Orcs Mercs", "Mercenary Wardogs", "Mordor Archers Mercs", "Southron Spearmen Mercs2",
                  "Harad Archers Mercs2", "Easterling Clansmen Mercs2", "Mordor Orcs Crusade", "Mordor Archers Crusade",
                  "Mordor Archers Invasion", "Southron Spearmen Mercs", "Harad Archers Mercs", "Balchoth Horde Mercs",
-                 "Easterling Archers Mercs", "Easterling Archers Mercs2")),
-    ("prof", ("tw_sejm_levy_veterans", "Corsairs Mercs2", "me_desert_uruk_camel_riders", "Corsairs Mercs")),
-    ("elite", ("Moria Orcs Mercs", "Scythed Chariot")),
+                 "Easterling Archers Mercs", "Easterling Archers Mercs2", "Dol Amroth Arquebusiers")),
+    ("prof", ("gun_dol_amroth_rifle", "Corsairs Mercs2", "me_desert_uruk_camel_riders", "Corsairs Mercs")),
+    ("elite", ("Moria Orcs Mercs", "Scythed Chariot", "bt_rat_ogres", "bt_kroxigors")),   # big beasts: horde split 2026-12-11
     ("royal", ("Royal Guard BG", "Mounted Nazgul", "Black Numenorians1", "Black Numenorians2", "me_melkor_s_chosen")),
 ])
 NEVER = {"Mordor Orcs Super"}

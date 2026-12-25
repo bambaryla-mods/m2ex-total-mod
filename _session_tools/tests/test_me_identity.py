@@ -30,8 +30,9 @@ class TestIdentity(unittest.TestCase):
             sym = self.f[fac]["symbol"]
             self.assertEqual(sym.lower(), f"models_strat/symbol_{fac}.cas", fac)
             cas = open(os.path.join(SD, sym), "rb").read()
-            self.assertIn(f"textures\\#banner_symbol_{fac}.tga".encode(), cas)
-            self.assertTrue(os.path.getsize(os.path.join(SD, "models_strat", "textures", f"#banner_symbol_{fac}.tga.dds")) > 128)
+            tex = {"noldor": "eregion"}.get(fac, fac)     # the Noldor were 'eregion' until 2026-12-04; the picture kept its name
+            self.assertIn(f"textures\\#banner_symbol_{tex}.tga".encode(), cas)
+            self.assertTrue(os.path.getsize(os.path.join(SD, "models_strat", "textures", f"#banner_symbol_{tex}.tga.dds")) > 128)
 
     def test_loading_logos(self):
         from PIL import Image

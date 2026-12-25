@@ -112,7 +112,9 @@ from cw_tiers import TIERS, TIER_ORDER
 FAM_OF_SCHOOL = {'polonus': 'polonus', 'romanus': 'romanus', 'burgher': 'burgher', 'britonus': 'british'}
 ROLE_FALLBACK = {'halberd': ['spear', 'sword'], 'spear': ['halberd', 'sword'], 'sword': ['halberd'],
                  'xbow': ['bow'], 'bow': ['xbow'], 'cav_missile': ['cav'], 'cav': ['cav_missile'], 'gun': []}
-TIER_XP = {'prof': 4, 'elite': 7}
+# never an upgrade target: other races' companies (user 2026-12-23: Thunderers are dwarves, no human unit becomes them)
+NOT_A_TARGET = {'Thunderers', 'Elven Rifle Company'}
+TIER_XP = {'prof': 4, 'elite': 7, 'royal': 7}
 for n, (school, role, tier) in TIERS.items():
     blk = re.search(r'(?ms)^type\s+' + re.escape(n) + r'[ \t]*\r?$.*?(?=^type\s|\Z)', t)
     if blk:
@@ -129,7 +131,7 @@ for n, (school, role, tier) in TIERS.items():
         continue
     for nt in TIER_ORDER[i + 1:]:      # a missing professional (Britonus sword/spear/bow) skips straight to elite
         for r in [role] + ROLE_FALLBACK.get(role, []):
-            cands = [m for m, (s2, r2, t2) in TIERS.items() if s2 == school and r2 == r and t2 == nt]
+            cands = [m for m, (s2, r2, t2) in TIERS.items() if s2 == school and r2 == r and t2 == nt and m not in NOT_A_TARGET]
             if cands:
                 nxt[n] = cands[0]
                 break

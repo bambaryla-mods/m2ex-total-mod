@@ -213,6 +213,9 @@ def main():
     with open(FACTIONS, encoding="latin-1", newline="") as fh:   # keep the file's mixed CRLF/LF line ends
         text = fh.read()
     facs = read_factions(text)
+    if "--only" in sys.argv:   # --only a,b,c: move just these, every other faction keeps its colour
+        only = set(sys.argv[sys.argv.index("--only") + 1].split(","))
+        FIXED.update(n for n, _, _ in facs if n not in only)
     before = {n: c for n, c, _ in facs}
     dmin, chosen, _orig = solve(facs)
     after = {n: (chosen[n][0] if n in chosen else c) for n, c, _ in facs}

@@ -3,6 +3,8 @@
 their shields. Shieldless ones get a shield (on the back = decoration; held by lancers that only had a strap), and
 every shield carries the nation's flag, laid on like a decal (upright, not mirrored, whole). Replaces the cloth repaint."""
 import os, sys, json, re, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 import numpy as np
 from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -94,6 +96,7 @@ class TestModeldbRoundTrip(unittest.TestCase):
         self.assertEqual(shields.restore_entries(db1, originals), db0)
 
 
+@need("CRPFR")
 class TestShields(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

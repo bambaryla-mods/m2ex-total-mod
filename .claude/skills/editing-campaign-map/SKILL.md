@@ -12,6 +12,8 @@ The map is four aligned TGA layers in `data/world/maps/base/`. The game compiles
 
 Tools are in `_session_tools/map/`: `landbridge.py` is the template for small bridges, `aland.py` fills a strait and adds a region, `aland_coast.py` makes a coast irregular, and `check_map.py` validates the result. Details are in [reference.md](reference.md).
 
+**Whole-map rebuilds** (satellite world map, 2026-12-17, 2355x1610) go through `_session_tools/map/world_sat/run_all.sh` + `regen.sh`; see MAP_TOOLS_PROMPT.md. Towns are moved, added, dropped and renamed in `world_sat/towns.py`. Small edits below still apply; tile coordinates in old notes are from older map sizes.
+
 ## Workflow
 1. **Locate.** Read region colours from `descr_regions.txt` (line 6 of each entry), find their tiles in `map_regions.tga`, and print an ASCII grid of the area (one letter per region, `~` for sea, `p` for port, `*` for settlement). Plan the work in region-tile coordinates (x, row). The game's y is `287 - row`.
 2. **Check what's on the tiles.** Grep `descr_strat.txt` for `x X, y Y` near the target. No character, fleet or resource may end up on the wrong terrain.
@@ -34,10 +36,11 @@ Tools are in `_session_tools/map/`: `landbridge.py` is the template for small br
 | Close a strait | Ships lose that route. Tell the user. |
 | Port | Put it on a water tile whose hi-res block is at most ~3/9 sea (add a small jetty), with open sea beyond it. It must touch only its own region's land. |
 | New region | See the checklist in reference.md (6 files). |
-| Dense forest | Ground `(0,64,0)`, sparse forest `(0,128,128)`, fertile `(0,128,0)`. |
+| Dense forest | Ground `(0,64,0)`, sparse forest `(0,128,0)`, fertile `(101,124,0)`, poor land `(0,128,128)`. |
 | Irregular coast | Move the tile edge per column by −1 to +2, and roughen the hi-res edge by 1 px. |
 
 ## Common mistakes
+- **Passes that only touch at the corners:** armies move side to side, never diagonally between two blocked tiles. Make passes 3 tiles wide and run `_session_tools/tests/test_map_reach.py`.
 - **Unknown ground colour:** M2EX crashes.
 - **Port tile mostly sea:** the engine logs "move this port … it is in the sea" and drops it.
 - **Leaving `map.rwm` in place:** the edit is silently ignored.

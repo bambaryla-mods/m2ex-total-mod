@@ -54,6 +54,8 @@ def allowed(chain, lvl, fac, slevel, castle):
     for name, typ, facs, extra, smin in edb().get(chain, []):
         if name != lvl:
             continue
+        # the castle-keep twin rule (secondary castles, 2026-11-27) is no bar to a settlement's own start buildings
+        extra = re.sub(r"^and not building_present_min_level castle_keep \w+$", "", extra.strip())
         if (typ and (typ == "castle") != castle) or extra:
             return False
         if not ({fac, culture(fac), "all"} & facs):

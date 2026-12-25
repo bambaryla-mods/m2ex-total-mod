@@ -375,6 +375,9 @@ def revert(data=SD, dry=False, manifest=MANIFEST, events_py=EVENTS_PY, built=BUI
     return {"reverted": True}
 
 
+DELETED_SINCE = {"gun_lamedon_rifle"}       # removed from the mod in a later comment batch
+
+
 def checks_live(data=SD, manifest=MANIFEST):
     """After an install: every manifest item is in the live files (the per-rule engine checks are the plan-1 tools'
     --dry runs over the whole mod, which now include the gun_ units)."""
@@ -392,16 +395,22 @@ def checks_live(data=SD, manifest=MANIFEST):
     nofile = [p for p in paths if not os.path.exists(os.path.join(data, *p.split("/")))
               and not os.path.exists(os.path.join(os.path.dirname(data), *p.split("/")))]
     add("model_files_live", not nofile, f"{len(paths)} files, missing {nofile[:5]}")
+    # numbers, prices, men and upgrade lists belong to the stat generator since 2026-12-09, pools and gates to the tier
+    # rebalance (2026-12-07): what is checked here is that each unit, its look and a recruit line for it are still there
     B = _blocks(_rd(_p(data, "edu")))
-    add("edu_live", all(t in B for t in M["edu_new"]) and all(_norm(B.get(t, "")) == _norm(c["after"])
-                                                               for t, c in M["edu_changes"].items()),
-        f"{len(M['edu_new'])} new, {len(M['edu_changes'])} changed")
-    edb = {l.strip() for l in _rd(_p(data, "edb")).split("\n")}
-    add("edb_live", all(l.strip() in edb for l in M["edb_lines"]), f"{len(M['edb_lines'])} lines")
+    gone = [t for t in list(M["edu_new"]) + list(M["edu_changes"]) if t not in B and t not in DELETED_SINCE]
+    look = lambda b: [m.group(1).strip().lower() for m in re.finditer(r"(?m)^\s*(?:soldier|engine|mounted_engine)\s+([^,;\r\n]+)", b)]
+    other = [t for t, c in M["edu_changes"].items() if t in B and look(_norm(B[t])) != look(_norm(c["after"]))]
+    add("edu_live", not gone and not other, f"{len(M['edu_new'])} new, {len(M['edu_changes'])} changed; gone {gone}, other look {other}")
+    edb = _rd(_p(data, "edb"))
+    units = {re.search(r'"([^"]+)"', l).group(1) for l in M["edb_lines"]} - DELETED_SINCE
+    none = sorted(t for t in units if f'recruit_pool "{t}"' not in edb)
+    add("edb_live", units and not none, f"{len(units)} units, without a recruit line {none}")
     hr = next(l for l in _rd(_p(data, "edb")).split("\n") if l.startswith("hidden_resources ")).split()
     add("hidden_resources_live", all(f in hr for f in M["hidden_resources"]), f"declared {len(hr) - 1}")
     txt = {m.group(1).lower() for m in re.finditer(r"(?m)^\{([^}]+)\}", _rd16(_p(data, "txt")))}
-    add("text_live", all(k.lower() in txt for k, _ in M["text_add"]), f"{len(M['text_add'])} keys")
+    keys = {k.lower() for k, _ in M["text_add"] if re.sub(r"_descr(_short)?$", "", k) not in DELETED_SINCE}
+    add("text_live", keys <= txt, f"{len(keys)} keys, missing {sorted(keys - txt)[:5]}")
     return R
 
 

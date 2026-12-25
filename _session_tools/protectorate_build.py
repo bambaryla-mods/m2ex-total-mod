@@ -325,8 +325,8 @@ def main(dry):
     tw = {"militia": "militia", "prof": "professional", "elite": "elite"}
     add = []
     for u in P["units"]:
-        add += [f"{{{u['dic']}}}{u['type']}", f"{{{u['dic']}_descr}}{u['demonym']} {tw[u['tier']]} regiment, raised only in the {u['nation']} protectorate.",
-                f"{{{u['dic']}_descr_short}}{u['demonym']} {tw[u['tier']]} regiment (protectorate)."]
+        add += [f"{{{u['dic']}}}{u['type']}", f"{{{u['dic']}_descr}}{u['demonym']} {tw[u['tier']]} regiment, raised only in the region where its foreign legion has its headquarters.",
+                f"{{{u['dic']}_descr_short}}{u['demonym']} {tw[u['tier']]} regiment (foreign legion)."]
     open(targets[2][0], "w", encoding="utf-16", newline="").write(t.rstrip("\r\n") + "\n" + "\n".join(add) + "\n")
     open(targets[3][0], "w", encoding="utf-8", newline="\n").write(protectorate_data(P))
     nocard = 0

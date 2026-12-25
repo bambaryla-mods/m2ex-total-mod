@@ -156,6 +156,9 @@ def men(facts, tags, tb, beast=False):
     """(men, why): why = [(label, factor)], first entry the base. Raises KeyError on a species or social value
     men.json does not have (a typo must not quietly count 1.0). A nation counts only through override.csv."""
     m = tb["men"]
+    own = m.get("units", {}).get((facts.get("type") or "").lower())
+    if own is not None:
+        return int(own), [("unit", own)]                # one unit's own count, nothing multiplies it
     sp = tags.get("species")
     word = next((w for w in m.get("beast_words", {}) if w in (facts.get("words") or "")), None)
     if beast and word:
@@ -202,7 +205,7 @@ def training(tags, tb):
 def uses(facts, tags, tb):
     """{(table, row key)} of every table row that applies to the unit, whether or not it moves a number (the stat
     tables tab's reach, 2026-12-09). Keys: the csv's first column; speciality "who|gear"; training "kind|v" /
-    "level|v"; men.json "species|v" / "social|v" / "beast_men|v" / "beast_words|w". Never raises: a missing row is
+    "level|v"; men.json "species|v" / "social|v" / "beast_men|v" / "beast_words|w" / "units|type" / "unit_hp|type". Never raises: a missing row is
     still named (generate reports it as the unit's error)."""
     out = set()
     beast = tags.get("nation") == BIG_BEAST
@@ -226,6 +229,10 @@ def uses(facts, tags, tb):
         pass
     m = tb.get("men", {})
     sp = tags.get("species") or ""
+    own = (facts.get("type") or "").lower()
+    for k in ("units", "unit_hp"):
+        if own in m.get(k, {}):
+            out.add(("men", "%s|%s" % (k, own)))
     if beast:
         out.add(("beast", sp if sp in tb.get("beast", {}) else "default"))
         word = next((w for w in m.get("beast_words", {}) if w in (facts.get("words") or "")), None)
@@ -352,6 +359,7 @@ def generate(facts, tags, tb):
         hp = facts["crew_hp"]           # units on a beast keep today's hit points, like their crew (user 2026-12-09)
     else:
         hp = nhp or 1
+    hp = int(tb["men"].get("unit_hp", {}).get((facts.get("type") or "").lower(), hp))     # one unit's own
     out = {k: sum(v for _l, v in parts) for k, parts in why.items()}
     n_men, why_men = men(facts, tags, tb, beast)
     out["training"], out["why_training"] = training(tags, tb)

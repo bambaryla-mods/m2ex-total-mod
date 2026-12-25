@@ -12,7 +12,14 @@ class TestWeaponNames(unittest.TestCase):
         self.assertEqual(wn.NAMES["Dismounted Eored Lancers"], "Eorling Spearmen")
         text = open(os.path.join(SD, "text", "export_units.txt"), encoding="utf-16").read()
         edu = open(os.path.join(SD, "export_descr_unit.txt"), encoding="latin-1").read()
+        later = {"Dorwinion Armsmen": None,                                  # deleted (Dorwinion batch, 2026-12-07)
+                 "Longbeard Swordsmen": "Altishar Longbeard Spearmen",       # tier naming (2026-12-02)
+                 "Silvan Heavy Swordsmen": "Galadhrim Elite Axemen"}
         for t, name in wn.NAMES.items():
+            name = later.get(t, name)
+            if name is None:
+                self.assertNotRegex(edu, r"(?m)^type\s+" + re.escape(t) + r"\s*$")
+                continue
             b = re.search(r"(?ms)^type\s+" + re.escape(t) + r"\s*$.*?(?=^type\s|\Z)", edu).group(0)
             dic = re.search(r"(?m)^dictionary[ \t]+([^;\s]+)", b).group(1)
             self.assertRegex(text, r"(?m)^\{" + re.escape(dic) + r"\}" + re.escape(name) + r"\s*$", t)

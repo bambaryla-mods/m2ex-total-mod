@@ -34,8 +34,9 @@ class TestMeStats(unittest.TestCase):
                 self.assertGreater(self.ms.score(r), self.ms.score(m), fac)
 
     def test_scros_skill_over_armour(self):
-        y = self.ms.target_stats("yrch", "melee", "prof", "orcs")
-        r = self.ms.stats_for("scros", "melee", PEERS[1], PEERS)
+        # elite, not prof: the stat generator (2026-12-09) left Yrch professionals with no armour to trade for skill
+        y = self.ms.target_stats("yrch", "melee", "elite", "orcs")
+        r = self.ms.stats_for("scros", "melee", PEERS[2], PEERS)
         self.assertLess(r["arm"], y["arm"])
         self.assertGreater(r["atk"], y["atk"])
         self.assertLessEqual(abs(self.ms.score(r) - self.ms.score(y)), 1)

@@ -23,10 +23,15 @@ def load(p):
     return Image.open(io.BytesIO(b[48:])).convert("RGBA")
 
 
+def shrink(img, size, how=Image.LANCZOS):
+    """channel by channel: Pillow's RGBA resize blackens pixels whose alpha is 0, and relief maps have alpha 0"""
+    return Image.merge(img.mode, [c.resize(size, how) for c in img.split()])
+
+
 def dxt5_level(im):
     bio = io.BytesIO()
     w, h = im.size
-    pad = im if (w % 4 == 0 and h % 4 == 0) else im.resize((max(4, w), max(4, h)))
+    pad = im if (w % 4 == 0 and h % 4 == 0) else shrink(im, (max(4, w), max(4, h)))
     pad.save(bio, "DDS", pixel_format="DXT5")
     data = bio.getvalue()[128:]
     blocks = max(1, (w + 3) // 4) * max(1, (h + 3) // 4) * 16
@@ -44,7 +49,7 @@ def write_dds(img):
         if w == 1 and h == 1:
             break
         w, h = max(1, w // 2), max(1, h // 2)
-        cur = img.resize((w, h), Image.LANCZOS)
+        cur = shrink(img, (w, h))
     struct.pack_into('<I', hdr, 8, struct.unpack_from('<I', hdr, 8)[0] | 0x20000)   # DDSD_MIPMAPCOUNT
     struct.pack_into('<I', hdr, 28, len(levels))
     struct.pack_into('<I', hdr, 108, 0x1000 | 0x8 | 0x400000)                        # TEXTURE|COMPLEX|MIPMAP

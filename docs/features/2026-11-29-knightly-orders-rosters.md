@@ -1,5 +1,12 @@
 # Knightly orders: decisions so far and the roster survey (2026-11-29)
 
+> **2026-12-14: five orders changed (built).** The **Knights of the Tau** replace the Livonians and the **Eagle Watch** the Red
+> Cross, with the same characteristics. Their units, the Teutons', the Lazarites' and Montesa's knights use Warcraft models
+> from the unit library: archers and crossbowmen in the order's colours are the sergeants, the footmen are the knights.
+> Montesa's sergeants wear the order's old knights' model. These five orders also have Sergeant Crossbowmen. Special
+> units: Knights of Tyr and Paladins of the Silver Hand (Tau), Eagle Watch Paladins, and Lazarite Marines, Vanguard
+> Two-handers and Royal Guard Halberdiers. Tools: `_session_tools/wtw_orders/`. The survey below is the 2026-11-29 state.
+
 Brainstorm in progress. Nothing built. The order mechanics are settled; the rosters are being worked out.
 
 ## Decisions so far (user)

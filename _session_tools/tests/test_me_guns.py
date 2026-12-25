@@ -2,6 +2,8 @@
 usage: python -m unittest guns_tests -v      (from _session_tools/me_build; stage = guns_stage/, built by guns_models.py,
        guns_units.py)   ME_GUNS_STAGE=<dir> points it at another stage."""
 import os, sys, re, json, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 if os.path.basename(HERE) == "tests":
     HERE = os.path.join(os.path.dirname(HERE), "me_build")
@@ -43,12 +45,14 @@ class People(unittest.TestCase):
 
 
 class Picks(unittest.TestCase):
+    @need("DAC")
     def test_goblin_crews_are_dacs(self):
         crews = {c["key"]: c for c in gpn.plan()["crews"]}
         self.assertEqual((crews["moria"]["origin"], crews["moria"]["model"]), ("dac", "moria_catapult_crew"))
         # Blue-Crag: goblin proportions mis-animated on the human crew skeleton (user round 2) -> an orc of Rath
         self.assertEqual((crews["bluecrag"]["origin"], crews["bluecrag"]["model"]), ("live", "me_swords_rath"))
 
+    @need("DAC")
     def test_user_answers_2026_11_25(self):
         """Goblin Bandolet Infantry becomes 'Moria Arquebusiers'; Lebennin's and Lamedon & Anfalas' gun units recruit
         only in their own fief (static hidden resource fief_<key>), Gondor's own set everywhere"""
@@ -64,6 +68,7 @@ class Picks(unittest.TestCase):
                     else:
                         self.assertNotIn("fief_", row["line"])
 
+    @need("DAC")
     def test_look_check_2026_11_25(self):
         """user's gun look-check: Dol Amroth arquebusiers on the Amrothian Archers' look (not Gondor's), Lebennin
         riflemen on the Lebennin Marines' look (not a second Minas Tirith guard), an elf crew for Imladris, Blue-Crag
@@ -95,6 +100,7 @@ class Picks(unittest.TestCase):
         self.assertIn("Anfalas_Province", provs["fief_lamedon"])
         self.assertFalse(set(provs["fief_lebennin"]) & set(provs["fief_lamedon"]))
 
+    @need("DAC")
     def test_crew_is_cheap_by_stats_not_cost(self):
         """the pick sits in its people's militia band (score <= 1.5 x the lowest) whenever the band has a one-handed
         or spear unit; cost never enters (crew_candidates reads no stat_cost)."""

@@ -1,11 +1,13 @@
 """ME plan 5 Task 1 (rev. 2): realm cores for the Middle-earth factions + the title branches that read them.
 Rulings: core = start provinces + the realms they lie in, no filler; anduin = the Anduin Vale realm; adunaim = Dol Amroth +
 Lamedon & Anfalas realms; variags = the 12 northernmost steppe provinces; rhudaur = the Uplands realm (Hamar, Elverum);
-Ceara keeps realm id Crateus (CAPITALS pin)."""
+Ceara keeps realm id Crateus (CAPITALS pin).
+Faction moves (2026-12-18, map/world_sat/faction_moves.py): a moved faction's core = its home realm region + the whole realm
+regions around it, nearest first, 8-12 provinces (noldor, adunaim, variags, rhudaur among them)."""
 import os, re, sys, contextlib, io, unittest
 HERE = os.path.dirname(os.path.abspath(__file__))
 ST = os.path.abspath(os.path.join(HERE, ".."))
-sys.path[:0] = [ST, os.path.join(ST, "map")]
+sys.path[:0] = [ST, os.path.join(ST, "map"), os.path.join(ST, "map", "world_sat")]
 NUT = os.path.join(ST, "..", "script", "ss63", "realm_data.nut")
 OLD_ADUNAIM = ["Melilla", "Oran", "Algiers", "Beleb_el_Anab", "Tunis", "Al-Mahdiya", "Tripoli", "Sirte", "Benghazi",
                "Tobruk", "Alexandria", "Damietta"]
@@ -38,7 +40,13 @@ class TestRealmCores(unittest.TestCase):
         cls.C = cores_of(cls.text)
         cls.R = realms(cls.text)
         import place_factions as pf
-        cls.PL = pf.PLACEMENT
+        import faction_moves as fm
+        cls.fm = fm
+        own, _ = fm.owners(pf.rd(pf.STRAT))
+        cls.own = own                                                                      # live start provinces
+
+    def held(self, f):
+        return sorted(s + "_Province" for s, o in self.own.items() if o == f)
 
     def realm_of(self, prov):
         return next(name for name, (_, ps) in self.R.items() if prov in ps)
@@ -51,18 +59,24 @@ class TestRealmCores(unittest.TestCase):
             self.assertTrue(all(re.search(r'"%s" : \{' % re.escape(p), self.text) for p in c), f)
 
     def test_cores_rule(self):
-        def union(f):
-            return sorted({p for s in self.PL[f] for p in self.R[self.realm_of(s if s.endswith("_Province") else s + "_Province")][1]})
-        for f, n in (("lindon", 6), ("noldor", 6), ("dunland", 3), ("duergar", 9)):
-            self.assertEqual(sorted(self.C[f]), union(f), f)
-            self.assertEqual(len(self.C[f]), n, f)
+        def union(provs):
+            return sorted({p for s in provs for p in self.R[self.realm_of(s)][1]})
+        for f in ("lindon", "dunland", "duergar"):                  # not moved: start provinces + their realms
+            self.assertTrue(self.held(f), f)
+            self.assertEqual(sorted(self.C[f]), union(self.held(f)), f)
         self.assertEqual(sorted(self.C["anduin"]), sorted(self.R["Anduin Vale"][1]))
-        self.assertEqual(sorted(self.C["adunaim"]), sorted(self.R["Dol Amroth"][1] + self.R["Lamedon & Anfalas"][1]))
-        self.assertIn("Belfalas_Province", self.C["adunaim"])
         self.assertFalse(set(self.C["adunaim"]) & {s + "_Province" for s in OLD_ADUNAIM})
-        self.assertTrue({"Hamar_Province", "Elverum_Province"} <= set(self.C["rhudaur"]))
-        v = [p if p.endswith("_Province") else p + "_Province" for p in self.PL["variags"]][:12]
-        self.assertEqual(sorted(self.C["variags"]), sorted(v))
+        for f, home in self.fm.HOMES.items():                      # moved: home realm first, then whole realms around it
+            c = self.C[f]
+            homes = home if isinstance(home, tuple) else (home,)                     # the Thorns hold two regions
+            first = [q for h in homes for q in self.R[self.realm_of(h + "_Province")][1]]
+            self.assertEqual(c[:len(first)], first, f)
+            self.assertTrue(8 <= len(c) <= 12, (f, len(c)))
+            for name in {self.realm_of(p) for p in c}:
+                self.assertTrue(set(self.R[name][1]) <= set(c), (f, name))
+            self.assertTrue(set(self.held(f)) <= set(c), f)       # it starts inside its core
+        self.assertIn("Kitchi_Province", self.C["rhudaur"])
+        self.assertIn("Mistrand_Province", self.C["variags"])
 
     def test_live_cores_are_generated(self):
         """final review: the live realm_data.nut carries the generated cores (not only the generator)"""

@@ -2,7 +2,7 @@
 picks one set at random (script/ss63/evil_marches.nut). Writes script/ss63/evil_sets_data.nut.
 Also: the undead units the stacks use get `slave` ownership, and every model they (and the beastmen) use gets a slave
 texture row, so rebel-owned stacks can field them.
-usage: python gen_evil_sets.py <SS6.3 mod dir> [--dry]"""
+usage: python gen_evil_sets.py <SS6.3 mod dir> [--dry | --sets-only]   (--sets-only: write evil_sets_data.nut alone)"""
 import sys, os, re, random, shutil
 import numpy as np
 from PIL import Image
@@ -32,7 +32,7 @@ H, W = reg.shape[:2]
 assert gt.shape[:2] == (H, W), (gt.shape, reg.shape)
 col = lambda a, c: (a[:, :, 0] == c[0]) & (a[:, :, 1] == c[1]) & (a[:, :, 2] == c[2])
 land = ~(col(reg, (41, 140, 233)) | col(reg, (1, 1, 1)) | col(reg, (13, 171, 244)) | col(reg, (0, 0, 0)) | col(reg, (255, 255, 255)))
-land[:100, :] = False                  # the permafrost strip and the northern forest belt (beastmen come from there anyway)
+land[:30, :] = False                  # the permafrost strip and the northern forest belt (beastmen come from there anyway)
 setl = np.argwhere(col(reg, (0, 0, 0)))
 near = np.zeros((H, W), bool)
 for y, x in setl:
@@ -111,6 +111,8 @@ c2, _, E2 = parse(body); assert c2 == count and len(E2) == len(E)
 print(f"sets: {SETS} x ({BEASTS} beastmen + {DEAD} undead); units given rebel ownership: {nown}; models given slave textures: {nslave}")
 for i, st_ in enumerate(sets[:2]):
     print(f"  set {i}: " + ", ".join(f"{a['kind'][0]}@{a['x']},{a['y']}({len(a['units'])})" for a in st_))
+if "--sets-only" in sys.argv:             # after a map change: units and models already have their rebel rows
+    open(OUT, "w", encoding="utf-8", newline="\n").write("\n".join(L) + "\n"); print("written", OUT); sys.exit()
 if DRY:
     print("DRY RUN"); sys.exit()
 os.makedirs(BK, exist_ok=True)

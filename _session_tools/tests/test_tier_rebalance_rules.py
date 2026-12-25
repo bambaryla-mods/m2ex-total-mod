@@ -7,7 +7,7 @@ from tier_rebalance import rules as R
 class TestRules(unittest.TestCase):
     def test_every_faction_has_rung_and_size(self):
         self.assertEqual(set(R.RUNG), set(R.SIZE))
-        self.assertEqual(len(R.RUNG), 41)          # 37 factions + 4 people ids
+        self.assertEqual(len(R.RUNG), 53)          # 49 factions (10 from the horde split, 2 new realms) + 4 people ids
 
     def test_ladder(self):
         self.assertEqual([R.RUNG[f] for f in ("hell", "tanarukk", "gondor", "rhun", "rohan", "goblins", "undead")],
@@ -32,7 +32,7 @@ class TestRules(unittest.TestCase):
         self.assertEqual(R.NATION_HOME["bohemia"], "commonwealth")
         self.assertEqual(R.NATION_HOME["dorwinion"], "thorns")
         self.assertEqual(R.nation_home("france"), "europa")
-        self.assertEqual(len(R.CW_NATIONS), 12)
+        self.assertEqual(len(R.CW_NATIONS), 8)
 
 
 if __name__ == "__main__":

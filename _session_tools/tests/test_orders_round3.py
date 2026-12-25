@@ -3,6 +3,8 @@ units, held shields for Hospitaller sergeants, light cavalry on spears (and a we
 sergeants and knights swapped, Hunters' halberdiers without shields, far LOD of the shielded bodies, weapon badges on
 the order unit cards.  python -m unittest tests.test_orders_round3 (from _session_tools)."""
 import os, re, sys, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, ".."))
 for _p in ("unit_models", "me_build"):
@@ -24,7 +26,6 @@ class Roster(unittest.TestCase):
             s = o["slots"]["lcav"][0]
             if s[0] == "conv":
                 self.assertEqual(s[1], "rider_spear", o["id"])
-        self.assertEqual(src("lazarus", "lcav")[0], "rider_spear")
 
     def test_rider_spear_recipe(self):
         """the Oathkeeper light cavalry showed no weapon: 'MTW2_HR_Spear_Primary' is not the engine's name
@@ -34,17 +35,6 @@ class Roster(unittest.TestCase):
         self.assertEqual(donor["mount"]["pri"][0], "MTW2_HR_spear_Primary")
         self.assertTrue(donor.get("sec_group"))
         self.assertTrue(opts.get("sidearm"))
-
-    def test_redcross_sergeants_and_knights_swapped(self):
-        """'the sergeants should be swapped with knight models (aside from two handers)'"""
-        for slot in SGT:
-            self.assertEqual(src("redcross", slot)[1], "kn", slot)
-        for slot in ("knights", "dism", "xbow", "halb"):
-            self.assertEqual(src("redcross", slot)[1], "sp", slot)
-        self.assertEqual(src("redcross", "twoh")[0], "imp")
-        sh = RS.BY_ID["redcross"]["shields"]
-        self.assertEqual(list(sh), ["sp"])
-        self.assertEqual(sh["sp"][0], ("redcross", "kn"))
 
     def test_hunters_halberdiers_on_the_plain_body(self):
         self.assertEqual(src("hunters", "halb"), ("halberd", "pk"))
@@ -65,6 +55,7 @@ class Roster(unittest.TestCase):
         self.assertFalse(cw.skipped("Polish_Spearmen"))
 
 
+@need("MEDM")
 class Applied(unittest.TestCase):
     """the live files after `python -m orders_build.apply all`"""
     @classmethod

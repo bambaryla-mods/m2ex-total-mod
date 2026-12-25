@@ -30,15 +30,15 @@ class TestTable(unittest.TestCase):
 
     def test_refugees_and_mercs(self):
         self.assertEqual(self.row("ene_ref_swordsmen")["home"], "eneidain")
-        self.assertEqual(self.row("tw_elf_ref_archers_black")["home"], "elves")
+        self.assertEqual(self.row("sud_elf_archers")["home"], "sudmerigo")
         self.assertEqual(self.row("Elven Rifle Company")["home"], "elves")
         self.assertEqual(self.row("Thunderers")["home"], "dwarves")
         self.assertEqual(self.row("Romanus Equites")["home"], "commonwealth")
         self.assertEqual(self.row("European Men-at-Arms")["home"], "europa")
 
-    def test_sejm_levy(self):
-        self.assertEqual(self.row("tw_sejm_levy_veterans")["tier"], "prof")
-        self.assertEqual(self.row("tw_sejm_levy_infantry")["tier"], "militia")
+    def test_the_new_realms(self):
+        for t, tier in (("tw_sejm_levy_infantry", "militia"), ("tw_yrch_stompers", "prof"), ("num_rep_halberdiers", "elite")):
+            self.assertEqual((self.row(t)["tier"], self.row(t)["home"]), (tier, "numeriil"), t)
 
     def test_skips(self):
         # the viewer's marks are emptied whenever a comment batch applies them (batch 5, 2026-12-08), so one live
@@ -54,7 +54,9 @@ class TestTable(unittest.TestCase):
         self.assertTrue(all(self.rows[m]["skip"] == "marked" for m in real() if m in self.rows))
         self.assertEqual(self.row("Mordor Orcs Super")["skip"], "never")
         self.assertEqual(self.row("Arnor Bodyguard")["skip"], "general")
-        self.assertEqual([t for t, r in self.rows.items() if r["skip"] == "no_tier"], [])
+        # no recruit line by design: these only rise on the battlefield (risen_kin.nut, 2026-12-13)
+        self.assertEqual({t for t, r in self.rows.items() if r["skip"] == "no_tier"},
+                         {"orc_skeletons", "skel_archers", "risen_elf_swords", "risen_elf_riders"})
 
     def test_levels(self):
         self.assertTrue(all(-1.5 <= r["level"] <= 4.5 for r in self.rows.values() if not r["skip"]))
@@ -95,11 +97,9 @@ class TestTable(unittest.TestCase):
         def home(name):
             return next(r for r in self.rows.values() if not r["skip"] and r["name"] == name
                         and "rebel-only unit" in r["call"])["home"]
-        self.assertEqual(home("Dol Amroth Squires"), "eneidain")      # several of the old examples were deleted or
-        self.assertEqual(home("Vault Wardens"), "dwarves")           # handed back on 2026-12-08 (rulings6.py)
+        self.assertEqual(home("Vault Wardens"), "dwarves")           # several of the old examples were deleted or
+        self.assertEqual(home("Dwarven Miners"), "dwarves")          # handed back on 2026-12-08 (rulings6.py)
         self.assertEqual(home("Dunland Spearmen"), "northmen")
-        orc = next(r for r in self.rows.values() if not r["skip"] and r["name"] == "Ranged Orc Looters")
-        self.assertEqual((orc["rung"], orc["size"]), (-1, 1.0))
 
     def test_regional_swaps_keep_the_tier_of_their_keep_line(self):
         """the viewer derives these from the stale tier table of unit_upgrade_data.nut (found 2026-12-07)"""
@@ -108,7 +108,8 @@ class TestTable(unittest.TestCase):
                 "Aragonese Light Crossbows": "prof", "Aragonese Light Horse": "prof",
                 "Khwarazmian Light Halberds": "prof", "me_fylani_war_wagons": "prof"}
         self.assertEqual({t: self.row(t)["tier"] for t in want}, want)
-        self.assertEqual({self.row(t)["tier_src"] for t in want}, {"keep"})
+        # (the war wagons' tier in unit_upgrade_data.nut was put right on 2026-12-18, so they need no Keep line any more)
+        self.assertEqual({self.row(t)["tier_src"] for t in want if t != "me_fylani_war_wagons"}, {"keep"})
         self.assertEqual(self.row("Merchants")["tier"], "prof")             # Eriador's own lines had it professional
 
 
@@ -165,9 +166,9 @@ class TestTierSources(unittest.TestCase):
 
     def test_live_skirmish_class_shooters(self):
         rows = T.build_live()
-        self.assertEqual({t: rows[t]["role"] for t in ("European Pavise Crossbowmen", "Axethrowers", "me_carinquar_riders",
+        self.assertEqual({t: rows[t]["role"] for t in ("European Pavise Crossbowmen", "Erebor Axethrowers", "me_carinquar_riders",
                                                        "European Late Arquebusiers")},
-                         {"European Pavise Crossbowmen": "xbow", "Axethrowers": "bow", "me_carinquar_riders": "cav_missile",
+                         {"European Pavise Crossbowmen": "xbow", "Erebor Axethrowers": "bow", "me_carinquar_riders": "cav_missile",
                           "European Late Arquebusiers": "gun"})
         self.assertEqual(rows["dismounted Reiksguard"]["role"], "sword")                   # the school table still rules
 

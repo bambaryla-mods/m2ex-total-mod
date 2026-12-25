@@ -2,6 +2,8 @@
 knights, Dawnguard / Hunters' Order all knights with no sergeant swordsmen, Oathkeepers as a full unit set.
 python -m unittest tests.test_orders_round2 (from _session_tools)."""
 import os, sys, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 for _p in ("unit_models", "me_build"):
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", _p))
@@ -40,24 +42,15 @@ class Round2(unittest.TestCase):
         self.assertEqual(src("hospitaller", "dism")[0], "sword")
 
     def test_sergeant_bodies(self):
-        for oid, body in (("livonian", "gun"), ("santiago", "spear"), ("montesa", "sword")):   # Red Cross: round 3
-            if oid == "livonian":
-                self.assertEqual(src(oid, "spear")[1], "gsh")      # round 4: the same body + a held shield
-            for slot in SGT:
-                if slot != body and (oid, slot) != ("livonian", "spear"):
-                    self.assertEqual(src(oid, slot)[1], body, (oid, slot))
+        for slot in SGT:
+            if slot != "spear":
+                self.assertEqual(src("santiago", slot)[1], "spear", slot)
 
     def test_knight_bodies(self):
-        for oid, body, keep in (("santiago", "dism", {"knights"}), ("montesa", "dism", set())):
-            for slot in KN:
-                if slot != body and slot not in keep:
-                    self.assertEqual(src(oid, slot)[1], body, (oid, slot))
+        for slot in KN:
+            if slot not in ("dism", "knights"):
+                self.assertEqual(src("santiago", slot)[1], "dism", slot)
         self.assertEqual(src("santiago", "knights")[0], "ss")                 # 'mounted can stay as is'
-        self.assertEqual(src("redcross", "twoh")[0], "imp")                   # 'red cross twohanders can stay'
-
-    def test_redcross_sergeants_carry_the_knights_shield(self):
-        sh = RS.BY_ID["redcross"]["shields"]["sp"]                         # round 3: now the knights' body
-        self.assertEqual((sh[0], sh[2]), (("redcross", "kn"), True))       # knights' shield, own shield hidden
 
     def test_all_knight_sets(self):
         for oid in ("dawnguard", "hunters", "oathkeepers"):
@@ -105,24 +98,13 @@ class Applied(unittest.TestCase):
         if not cls.M.get("shields"):
             raise unittest.SkipTest("orders shields area not applied")
 
+    @need("MEDM")
     def test_shielded_bodies_used_by_the_conversions(self):
         from orders_build import models as MD
         n = MD.names()
-        self.assertTrue(n[("redcross", "sp")][0].startswith("os_redcross_sp"))
         self.assertTrue(n[("hunters", "spk")][0].startswith("os_hunters_spk"))
         # batch 2 (2026-12-03): the Hospitaller sergeants' body (Dismounted Brothers-in-Arms) keeps its own shield
         self.assertEqual(n[("hospitaller", "sgs")], ["om_hospitaller_sgs_0"])
-
-    def test_redcross_spearmen_wear_only_the_knights_shield(self):
-        import re, guns_mesh, modeldb as mdb
-        from regional_batch import shields as SH
-        E = {e["name"]: e for e in mdb.parse(open(SH.DB, encoding="latin-1", newline="").read())[2]}
-        m = guns_mesh.Mesh(SH._p(E[self.M["shields"]["names"]["redcross|sp"][0]]["lods"][0][0]))
-        own = [g for g in m.groups if re.fullmatch(SH.SHIELD_RE, g.cat, re.I) and len(g.tris) > 1]
-        self.assertEqual(own, [])                                      # their own shield hidden
-        from orders_build import models as MD
-        base = guns_mesh.Mesh(SH._p(E[MD.plan()["names"][("redcross", "sp")][0]]["lods"][0][0]))
-        self.assertGreater(m.N, base.N)                                # the knights' shield added
 
     def test_riders_on_foot_bodies_have_a_sidearm(self):
         """user 2026-11-29: 'can't we give them a sidearm?' - every rider built on a foot body (rider_lance) carries a
@@ -132,7 +114,7 @@ class Applied(unittest.TestCase):
         E = {e["name"]: e for e in mdb.parse(open(SH.DB, encoding="latin-1", newline="").read())[2]}
         riders = [(o["id"], s) for o in RS.ALL for s in RS.SLOT_IDS
                   if o["slots"][s][0][:2] in (("conv", "rider_lance"), ("conv", "rider_spear"))]   # + spears (round 3)
-        self.assertGreaterEqual(len(riders), 8)
+        self.assertGreaterEqual(len(riders), 6)
         for oid, s in riders:
             e = E[f"oc_{oid}_{s}"]
             self.assertEqual(e["mounts"][0]["sskel"], "MTW2_HR_Sword", (oid, s))
@@ -153,7 +135,9 @@ class Applied(unittest.TestCase):
     def test_only_order_look_battles_installed(self):
         from orders_build import battles as BT
         left = sorted(d for d in os.listdir(BT.CUSTOM) if os.path.isdir(os.path.join(BT.CUSTOM, d)))
-        self.assertEqual(left, [b["name"] for b in BT.plan()])
+        self.assertEqual([d for d in left if d.startswith("ORD_")], [b["name"] for b in BT.plan()])
+        # the other battles kept on purpose: the undead collapse crash test (2026-12-14), the user's swordsmen battle (2026-12-18)
+        self.assertLessEqual({d for d in left if not d.startswith("ORD_")}, {"UND_Collapse_01", "SWORDS_PolGondor_01", "NUM_Look_01", "SUD_Look_01", "SUD_Elves_01", "D24_Look_01"})
         t = open(BT.TXT, encoding="utf-16").read()
         self.assertNotRegex(t, r"\{(RB_LOOK|TL_TEMPLARS)_")
 

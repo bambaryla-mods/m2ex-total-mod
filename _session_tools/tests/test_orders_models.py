@@ -1,14 +1,17 @@
 """Knightly orders, models area (2026-11-29). python -m unittest tests.test_orders_models (from _session_tools)."""
 import os, sys, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import missing, need
 from orders_build import models, roster as RS
 from orders_build.common import SD, MODDB, rd
 from modeldb import parse, emit
 from regional_batch.models import strip_entries
 
-P = models.plan()
+P = None if missing("MEDM") else models.plan()     # the installed units are checked by test_live_units
 
 
+@need("MEDM")
 class Models(unittest.TestCase):
     def test_every_non_conv_slot_has_models(self):
         for o in RS.ORDERS:
@@ -23,16 +26,6 @@ class Models(unittest.TestCase):
     def test_copied_sources_exist(self):
         for src in P["files"]:
             self.assertTrue(os.path.exists(src), src)
-
-    def test_coats_applied(self):
-        # round 2 (user 2026-11-29): the Templar light cavalry and Red Cross swordsmen became weapon swaps on their tier
-        # bodies; the coats still in use are checked instead
-        e = next(x for x in P["entries"] if x["name"] == "om_montesa_sword_0")
-        self.assertTrue(e["tex"][0][1].lower().endswith("en_lmail_hmail_montesa.texture"))
-        self.assertTrue(e["att"][0][1].lower().endswith("final heater_montesa_diff.texture"))
-        e = next(x for x in P["entries"] if x["name"] == "om_redcross_twoh_0")
-        self.assertTrue(e["tex"][0][1].lower().endswith("mtw2_en_pplate_redcross.texture"), e["tex"][0][1])
-        self.assertTrue(e["tex"][0][1].startswith("unit_models/_Units/orders/"), e["tex"][0][1])
 
     def test_install_then_strip_is_exact(self):
         st = rd(MODDB)
@@ -50,6 +43,7 @@ class Models(unittest.TestCase):
 
 
 
+@need("MEDM")
 class Installed(unittest.TestCase):
     """After `models` + `convert` are applied."""
     @classmethod

@@ -1,0 +1,484 @@
+{
+ "elf_guard2": [
+  {
+   "type": "horse",
+   "pskel": "MTW2_HR_Bow",
+   "sskel": "",
+   "pri": [
+    "MTW2_HR_Bow_Primary"
+   ],
+   "sec": []
+  },
+  {
+   "type": "camel",
+   "pskel": "MTW2_HR_Bow",
+   "sskel": "",
+   "pri": [
+    "MTW2_HR_Bow_Primary"
+   ],
+   "sec": []
+  },
+  {
+   "type": "elephant",
+   "pskel": "MTW2_Elephant_Crew",
+   "sskel": "",
+   "pri": [
+    "MTW2_Sword_Primary"
+   ],
+   "sec": []
+  }
+ ],
+ "bodyguard": [
+  {
+   "type": "horse",
+   "pskel": "MTW2_Dwarf_HR_Sword_new",
+   "sskel": "",
+   "pri": [
+    "MTW2_Dwarf_Sword_Primary_new"
+   ],
+   "sec": []
+  },
+  {
+   "type": "camel",
+   "pskel": "MTW2_Dwarf_HR_Sword_new",
+   "sskel": "",
+   "pri": [
+    "MTW2_Dwarf_Sword_Primary_new"
+   ],
+   "sec": []
+  },
+  {
+   "type": "elephant",
+   "pskel": "MTW2_Elephant_Crew",
+   "sskel": "",
+   "pri": [
+    "MTW2_Sword_Primary"
+   ],
+   "sec": []
+  }
+ ],
+ "me_morgul_mauler": [
+  {
+   "type": "horse",
+   "pskel": "MTW2_HR_Spear",
+   "sskel": "",
+   "pri": [
+    "MTW2_HR_spear_Primary",
+    "fs_test_shield"
+   ],
+   "sec": []
+  },
+  {
+   "type": "camel",
+   "pskel": "MTW2_HR_Spear",
+   "sskel": "",
+   "pri": [
+    "MTW2_HR_spear_Primary",
+    "fs_test_shield"
+   ],
+   "sec": []
+  },
+  {
+   "type": "elephant",
+   "pskel": "MTW2_Elephant_Crew",
+   "sskel": "",
+   "pri": [
+    "MTW2_Sword_Primary"
+   ],
+   "sec": []
+  }
+ ],
+ "me_nazg_hai": [
+  {
+   "type": "horse",
+   "pskel": "MTW2_HR_Javelin",
+   "sskel": "",
+   "pri": [
+    "MTW2_HR_Javelin_Primary"
+   ],
+   "sec": []
+  },
+  {
+   "type": "camel",
+   "pskel": "MTW2_HR_Javelin",
+   "sskel": "",
+   "pri": [
+    "MTW2_HR_Javelin_Primary"
+   ],
+   "sec": []
+  },
+  {
+   "type": "elephant",
+   "pskel": "MTW2_Elephant_Crew",
+   "sskel": "",
+   "pri": [
+    "MTW2_Sword_Primary"
+   ],
+   "sec": []
+  }
+ ],
+ "moria_orcs": [
+  {
+   "type": "horse",
+   "pskel": "EUR_Goblin_HR_Sword",
+   "sskel": "",
+   "pri": [
+    "MTW2_Goblin_Mace_Primary",
+    "fs_test_shield"
+   ],
+   "sec": []
+  },
+  {
+   "type": "camel",
+   "pskel": "EUR_Goblin_HR_Sword",
+   "sskel": "",
+   "pri": [
+    "MTW2_Goblin_Mace_Primary",
+    "fs_test_shield"
+   ],
+   "sec": []
+  },
+  {
+   "type": "elephant",
+   "pskel": "MTW2_Elephant_Crew",
+   "sskel": "",
+   "pri": [
+    "MTW2_Sword_Primary"
+   ],
+   "sec": []
+  }
+ ],
+ "dun_chieftain": [
+  {
+   "type": "horse",
+   "pskel": "MTW2_HR_Sword",
+   "sskel": "",
+   "pri": [
+    "MTW2_Sword_Primary",
+    "fs_test_shield"
+   ],
+   "sec": []
+  },
+  {
+   "type": "camel",
+   "pskel": "MTW2_HR_Sword",
+   "sskel": "",
+   "pri": [
+    "MTW2_Sword_Primary",
+    "fs_test_shield"
+   ],
+   "sec": []
+  },
+  {
+   "type": "elephant",
+   "pskel": "MTW2_Elephant_Crew",
+   "sskel": "",
+   "pri": [
+    "MTW2_Sword_Primary"
+   ],
+   "sec": []
+  }
+ ],
+ "imortalz": [
+  {
+   "type": "horse",
+   "pskel": "warhammer_orc_boar_scale1.2_sword",
+   "sskel": "",
+   "pri": [
+    "MTW2_Sword_Primary",
+    "fs_test_shield"
+   ],
+   "sec": []
+  },
+  {
+   "type": "camel",
+   "pskel": "warhammer_orc_boar_scale1.2_sword",
+   "sskel": "",
+   "pri": [
+    "MTW2_Sword_Primary",
+    "fs_test_shield"
+   ],
+   "sec": []
+  },
+  {
+   "type": "elephant",
+   "pskel": "MTW2_Elephant_Crew",
+   "sskel": "",
+   "pri": [
+    "MTW2_Sword_Primary"
+   ],
+   "sec": []
+  }
+ ],
+ "naru_house_guard": [
+  {
+   "type": "horse",
+   "pskel": "warhammer_hr_2h",
+   "sskel": "",
+   "pri": [
+    "MTW2_Mace_Primary"
+   ],
+   "sec": []
+  },
+  {
+   "type": "camel",
+   "pskel": "warhammer_hr_2h",
+   "sskel": "",
+   "pri": [
+    "MTW2_Mace_Primary"
+   ],
+   "sec": []
+  },
+  {
+   "type": "elephant",
+   "pskel": "MTW2_Elephant_Crew",
+   "sskel": "",
+   "pri": [
+    "MTW2_Sword_Primary"
+   ],
+   "sec": []
+  }
+ ],
+ "banner_imperium": [
+  {
+   "type": "horse",
+   "pskel": "MTW2_HR_Mace",
+   "sskel": "",
+   "pri": [
+    "MTW2_Mace_Primary",
+    "fs_test_shield"
+   ],
+   "sec": []
+  },
+  {
+   "type": "camel",
+   "pskel": "MTW2_HR_Mace",
+   "sskel": "",
+   "pri": [
+    "MTW2_Mace_Primary",
+    "fs_test_shield"
+   ],
+   "sec": []
+  },
+  {
+   "type": "elephant",
+   "pskel": "MTW2_Elephant_Crew",
+   "sskel": "",
+   "pri": [
+    "MTW2_Sword_Primary"
+   ],
+   "sec": []
+  }
+ ],
+ "im_empire_counts_champion": [
+  {
+   "type": "horse",
+   "pskel": "warhammer_hr_2h",
+   "sskel": "",
+   "pri": [
+    "MTW2_Mace_Primary"
+   ],
+   "sec": []
+  },
+  {
+   "type": "camel",
+   "pskel": "warhammer_hr_2h",
+   "sskel": "",
+   "pri": [
+    "MTW2_Mace_Primary"
+   ],
+   "sec": []
+  },
+  {
+   "type": "elephant",
+   "pskel": "MTW2_Elephant_Crew",
+   "sskel": "",
+   "pri": [
+    "MTW2_Sword_Primary"
+   ],
+   "sec": []
+  }
+ ],
+ "im_empire_standard_bearer_heavy": [
+  {
+   "type": "horse",
+   "pskel": "MTW2_HR_Mace",
+   "sskel": "",
+   "pri": [
+    "MTW2_Mace_Primary",
+    "fs_test_shield"
+   ],
+   "sec": []
+  },
+  {
+   "type": "camel",
+   "pskel": "MTW2_HR_Mace",
+   "sskel": "",
+   "pri": [
+    "MTW2_Mace_Primary",
+    "fs_test_shield"
+   ],
+   "sec": []
+  },
+  {
+   "type": "elephant",
+   "pskel": "MTW2_Elephant_Crew",
+   "sskel": "",
+   "pri": [
+    "MTW2_Sword_Primary"
+   ],
+   "sec": []
+  }
+ ],
+ "dwarfs_hammers_ug3": [
+  {
+   "type": "horse",
+   "pskel": "MTW2_Dwarf_HR_Sword_new",
+   "sskel": "",
+   "pri": [
+    "MTW2_Dwarf_Sword_Primary_new"
+   ],
+   "sec": []
+  },
+  {
+   "type": "camel",
+   "pskel": "MTW2_Dwarf_HR_Sword_new",
+   "sskel": "",
+   "pri": [
+    "MTW2_Dwarf_Sword_Primary_new"
+   ],
+   "sec": []
+  },
+  {
+   "type": "elephant",
+   "pskel": "MTW2_Elephant_Crew",
+   "sskel": "",
+   "pri": [
+    "MTW2_Sword_Primary"
+   ],
+   "sec": []
+  }
+ ],
+ "dismounted_Reiksguard": [
+  {
+   "type": "horse",
+   "pskel": "MTW2_HR_Sword",
+   "sskel": "",
+   "pri": [
+    "MTW2_Sword_Primary",
+    "fs_test_shield"
+   ],
+   "sec": []
+  },
+  {
+   "type": "camel",
+   "pskel": "MTW2_HR_Sword",
+   "sskel": "",
+   "pri": [
+    "MTW2_Sword_Primary",
+    "fs_test_shield"
+   ],
+   "sec": []
+  },
+  {
+   "type": "elephant",
+   "pskel": "MTW2_Elephant_Crew",
+   "sskel": "",
+   "pri": [
+    "MTW2_Sword_Primary"
+   ],
+   "sec": []
+  }
+ ],
+ "me_crag_orc_blunt_upg_dourhands": [
+  {
+   "type": "horse",
+   "pskel": "MTW2_HR_Mace",
+   "sskel": "",
+   "pri": [
+    "MTW2_Mace_Primary",
+    "fs_test_shield"
+   ],
+   "sec": []
+  },
+  {
+   "type": "camel",
+   "pskel": "MTW2_HR_Mace",
+   "sskel": "",
+   "pri": [
+    "MTW2_Mace_Primary",
+    "fs_test_shield"
+   ],
+   "sec": []
+  },
+  {
+   "type": "elephant",
+   "pskel": "MTW2_Elephant_Crew",
+   "sskel": "",
+   "pri": [
+    "MTW2_Sword_Primary"
+   ],
+   "sec": []
+  }
+ ],
+ "me_belegost_warriors": [
+  {
+   "type": "horse",
+   "pskel": "MTW2_Dwarf_HR_Sword_new",
+   "sskel": "",
+   "pri": [
+    "MTW2_Dwarf_Sword_Primary_new"
+   ],
+   "sec": []
+  },
+  {
+   "type": "camel",
+   "pskel": "MTW2_Dwarf_HR_Sword_new",
+   "sskel": "",
+   "pri": [
+    "MTW2_Dwarf_Sword_Primary_new"
+   ],
+   "sec": []
+  },
+  {
+   "type": "elephant",
+   "pskel": "MTW2_Elephant_Crew",
+   "sskel": "",
+   "pri": [
+    "MTW2_Sword_Primary"
+   ],
+   "sec": []
+  }
+ ],
+ "ban_warrior_of_chaos": [
+  {
+   "type": "horse",
+   "pskel": "warhammer_scale1.1_hr_mace",
+   "sskel": "",
+   "pri": [
+    "warhammer_scale1.1_mace_primary",
+    "fs_test_shield"
+   ],
+   "sec": []
+  },
+  {
+   "type": "camel",
+   "pskel": "warhammer_scale1.1_hr_mace",
+   "sskel": "",
+   "pri": [
+    "warhammer_scale1.1_mace_primary",
+    "fs_test_shield"
+   ],
+   "sec": []
+  },
+  {
+   "type": "elephant",
+   "pskel": "MTW2_Elephant_Crew",
+   "sskel": "",
+   "pri": [
+    "MTW2_Sword_Primary"
+   ],
+   "sec": []
+  }
+ ]
+}

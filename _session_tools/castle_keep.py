@@ -1,5 +1,8 @@
 """Secondary castles' Keep (2026-11-26; docs/features/2026-11-26-secondary-castles-design.md 6.2).
 usage: python castle_keep.py [--check | --apply]
+STALE (2026-12-18), do not run: later tools edit the Keep in place. Since the outposts a Commonwealth castle also builds smiths,
+towers and its own Keep levels (the walls), and artillery sits in the foundry only; a re-run would undo that. After ANY tool
+that rewrites the building file run `python -m outposts --apply` last.
 
 One EDB chain `castle_keep` (keep_motte keep_wooden keep_castle keep_fortress keep_citadel) that nobody can build;
 ss63/castles.nut plants it in every castle and swaps its level in step with the castle. It carries EVERY castle recruit
@@ -230,7 +233,7 @@ def keep_block(regional, volunteers, ai):
 def text_lines():
     lines = ["{castle_keep_name}Castle Keep"]
     for lvl, name, short, _t, _b in LEVELS:
-        desc = short + " Only temples can be raised beside it. It pays no taxes and costs its holder upkeep; it raises volunteers, and once the whole region is held, the region's own troops."
+        desc = short + " Only temples can be raised beside it. It pays no taxes and costs its holder upkeep; it raises volunteers and, once the whole region is held, the region's regiments and the foreign legion seated there."
         for k in [lvl] + [f"{lvl}_{c}" for c in CULTURES]:
             lines += [f"{{{k}}}{name}", f"{{{k}_desc}}{desc}", f"{{{k}_desc_short}}{short}"]
     return lines

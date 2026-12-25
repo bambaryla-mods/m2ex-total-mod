@@ -35,7 +35,7 @@ GROUPS = ("armour", "helmet", "social", "kind", "level", "homeland", "species", 
 
 # ---------------------------------------------------------------------------------------------- species, nation
 SPECIES_OF_HOME = {
-    "commonwealth": "commonwealth",
+    "commonwealth": "commonwealth", "numeriil": "commonwealth", "sudmerigo": "commonwealth",
     "europa": "europeans", "imperium": "europeans",
     "gondor": "eneidain", "amroth": "eneidain", "arnor": "eneidain", "adunaim": "eneidain", "eneidain": "eneidain",
     "northmen": "northmen", "rohan": "northmen", "dale": "northmen", "eriador": "northmen", "dunland": "northmen",
@@ -49,7 +49,7 @@ SPECIES_OF_HOME = {
     "undead": "undead", "forest": "beastmen", "hell": "daemons",
 }
 NATION_OF_HOME = {
-    "commonwealth": "Commonwealth", "europa": "Europa", "imperium": "Imperium",
+    "commonwealth": "Commonwealth", "numeriil": "Numeriil", "sudmerigo": "Sudmerigo", "europa": "Europa", "imperium": "Imperium",
     "gondor": "Gondor", "amroth": "Dol Amroth", "arnor": "Arnor", "adunaim": "Adunaim", "eneidain": "Eneidain",
     "northmen": "Northmen", "rohan": "Rohan", "dale": "Dale", "eriador": "Eriador", "dunland": "Dunland",
     "anduin": "Anduin Vale", "rhudaur": "Rhudaur", "dominion": "Angmar", "thorns": "Thornland",
@@ -387,7 +387,7 @@ NATION_HOMELAND = {
     "Vladimir": "forest", "Cascadian": "forest", "Milanese": "riverside",
 }
 HOME_HOMELAND = {
-    "commonwealth": "rural", "europa": "rural", "imperium": "rural",
+    "commonwealth": "rural", "numeriil": "riverside", "sudmerigo": "coast", "europa": "rural", "imperium": "rural",
     "gondor": "grasslands", "amroth": "coast", "arnor": "hills", "adunaim": "coast", "eneidain": "grasslands",
     "northmen": "rural", "rohan": "grasslands", "dale": "riverside", "eriador": "rural", "dunland": "hills",
     "anduin": "riverside", "rhudaur": "hills", "dominion": "mountains", "thorns": "riverside",
@@ -611,7 +611,28 @@ def _live():
     seen = _read(VISUAL, {}).get("models") or {}
     new, where, unsure = build(*facts, runs=runs, tagged=tagged, seen=seen, learned=learned)
     out = ruled(freeze(new, shown, set(clicks)), new, where, home, clicks)
+    out, unsure = horde_ruled(out, unsure)
     return out, where, {t: g for t, g in unsure.items() if t not in clicks}
+
+
+def horde_ruled(units, unsure):
+    """the horde split's role tags (_session_tools/horde_split/tags.json, 2026-12-11) beat the guesses; the user's
+    picks still win in the viewer"""
+    from horde_split.tags import ruled as hs_ruled
+    from tanarukk_orcs.tags import ruled as tan_ruled          # the Warcraft orcs, 2026-12-13
+    from tuskarr_longtusks import ruled as tusk_ruled
+    from doomforge_dwarves import ruled as doom_ruled
+    from pit_lords import ruled as pit_ruled
+    from plated_skeletons import ruled as skel_ruled
+    from orc_skeletons import ruled as orcsk_ruled
+    from undead_batch2 import ruled as ud2_ruled
+    from barrow_batch import ruled as barrow_ruled
+    from dwarf_refugees import ruled as dwf_ruled
+    from mire_colossus import ruled as mire_ruled
+    from new_realms.units import ruled as realm_ruled
+    out = realm_ruled(mire_ruled(dwf_ruled(barrow_ruled(ud2_ruled(orcsk_ruled(skel_ruled(pit_ruled(doom_ruled(tusk_ruled(tan_ruled(hs_ruled(units))))))))))))
+    ruled_keys = {t for t in out if out[t] is not units.get(t)}
+    return out, {t: g for t, g in unsure.items() if t not in ruled_keys}
 
 
 def _read(path, default):

@@ -10,14 +10,14 @@ NUMBERS = dict(
     REFUSE_EVERY=3,         # every 3rd refusal ... (Claude's call)
     REFUSE_GIVE=2,          # ... gives the emptiest order 2 companies (user)
     FREEZE_TURNS=3,         # the Sejm petition stops all recruiting this long (user)
-    PREKILL_SHARE=0.10,     # Templars / Red Cross / Dawnguard (user)
+    PREKILL_SHARE=0.10,     # Templars / Eagle Watch / Dawnguard (user)
     LAZARUS_SHARE=0.15,     # user
-    LIVONIAN_MOVE=1.2,      # user
+    TAU_MOVE=1.2,      # user
     SCAR_HEAL=3,            # Hospitallers: scars heal +3 a turn (user approved)
     SANTIAGO_FAITH=0.02,    # Santiago: each non-Polish faith -2 points a turn (user approved)
     HUNTERS_FAITH=0.03,     # Hunters' Order: beastmen faith -3 points a turn (user approved)
 )
-PREKILL = {"templar": "hell", "redcross": "forest", "dawnguard": "undead"}
+PREKILL = {"templar": "hell", "eaglewatch": "forest", "dawnguard": "undead"}
 
 
 def q(s):

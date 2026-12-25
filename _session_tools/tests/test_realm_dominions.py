@@ -1,17 +1,18 @@
 """Dominion ranks, Task 1 (docs/superpowers/plans/2026-12-02-realm-dominions.md): the dominions / continents tables that
-gen_realms.py writes into realm_data.nut."""
+gen_realms.py writes into realm_data.nut. Faction moves (2026-12-18): a dominion named after a land keeps that land (the
+faction cores before the moves); one named after a people (gen_realms.FOLLOW, id = its faction) follows the faction."""
 import os, re, sys, contextlib, io, unittest
 HERE = os.path.dirname(os.path.abspath(__file__))
 ST = os.path.abspath(os.path.join(HERE, ".."))
-sys.path[:0] = [ST, os.path.join(ST, "map")]
+sys.path[:0] = [ST, os.path.join(ST, "map"), os.path.join(ST, "map", "world_sat")]
 NUT = os.path.join(ST, "..", "script", "ss63", "realm_data.nut")
 PROT = os.path.join(ST, "..", "script", "ss63", "protectorate_data.nut")
 
 CONTINENTS = [("slowianszczyzna", ["rus", "nowogrod", "wolga", "balkany", "czechy"]),
               ("europa", ["francja", "brytania", "hiszpania", "italia", "germania", "skandynawia", "hellada", "bizancjum"]),
               ("wschod", ["kaukaz", "turan", "tarym", "syberia", "indie", "arabia"]),
-              ("srodziemie", ["lindon", "noldor", "duergar", "dunland", "anduin", "adunaim", "rhudaur"]),
-              ("nowy_swiat", ["svart", "uruks", "yrch", "dominion", "variags"])]
+              ("srodziemie", ["lindon", "noldor", "duergar", "dunland", "anduin", "adunaim", "variags"]),   # Rhun since the moves
+              ("nowy_swiat", ["rhudaur", "svart", "uruks", "yrch", "dominion"])]                         # Hudson Bay since the moves
 FACTION_SOURCES = {"rus": ["rohan"], "nowogrod": ["dale"], "wolga": ["thorns"], "francja": ["eldar"], "brytania": ["silvan"],
                    "hiszpania": ["arnor", "galadhrim"], "italia": ["gondor"], "germania": ["europa"], "skandynawia": ["norgebor"],
                    "hellada": ["laconum"], "bizancjum": ["amroth"], "kaukaz": ["eriador"], "turan": ["rhun"],
@@ -64,8 +65,20 @@ class TestRealmDominions(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         import gen_realms
-        with contextlib.redirect_stdout(io.StringIO()):
-            cls.text = gen_realms.generate(NUT)
+        cls.gr = gen_realms
+        seen = {}
+        orig = gen_realms.build_dominions
+
+        def capture(cores, rows, land_cores):                 # the cores before the moves are the generator's own
+            seen["land"] = land_cores
+            return orig(cores, rows, land_cores)
+        gen_realms.build_dominions = capture
+        try:
+            with contextlib.redirect_stdout(io.StringIO()):
+                cls.text = gen_realms.generate(NUT)
+        finally:
+            gen_realms.build_dominions = orig
+        cls.land = seen["land"]
         cls.D = dominions_of(cls.text)
         cls.C = continents_of(cls.text)
         cls.cores = cores_of(cls.text)
@@ -84,9 +97,33 @@ class TestRealmDominions(unittest.TestCase):
                 self.assertEqual(self.D[i]["continent"], c["id"])
 
     def test_core_sources(self):
+        follow = {d for d, facs in FACTION_SOURCES.items() if facs == [d]}     # named after a people
+        self.assertEqual(self.gr.FOLLOW, follow)
         for d, facs in FACTION_SOURCES.items():
-            want = list(dict.fromkeys(p for f in facs for p in self.cores[f]))
+            src = self.cores if d in follow else self.land
+            want = list(dict.fromkeys(p for f in facs for p in src[f]))
             self.assertEqual(self.D[d]["provinces"], want, d)
+        # a land dominion of a moved faction keeps the land: Rus is Ruthenia, not Rohan's new Andalusian core
+        self.assertIn("Kiev_Province", self.D["rus"]["provinces"])
+        self.assertNotIn("Cordoba_Province", self.D["rus"]["provinces"])
+        self.assertIn("Cordoba_Province", self.cores["rohan"])
+
+    def test_shuffle_moves_no_dominion(self):
+        """a shuffled start moves no dominion (a people dominion on another's land would count one conquest twice)"""
+        self.assertNotIn("dominionFactions", self.text)
+        nut = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "script", "ss63", "start_shuffle.nut"),
+                   encoding="utf-8").read()
+        self.assertNotIn("R.dominions", nut)
+
+    def test_people_dominion_continent(self):
+        """a people dominion sits on the landmass its faction moved to (faction_moves.zone_of)"""
+        import json, faction_moves as fm
+        pj = json.load(open(os.path.join(fm.ST, "places.json"), encoding="utf-8"))
+        sett = {p: n for n, p in pj["prov_of"].items()}
+        cont = {"me": "srodziemie", "americas": "nowy_swiat"}
+        for d in sorted(self.gr.FOLLOW):
+            zones = {fm.zone_of(pj["towns"][sett.get(p, p[:-len("_Province")])]) for p in self.D[d]["provinces"]}
+            self.assertEqual({cont.get(z, z) for z in zones}, {self.D[d]["continent"]}, d)
 
     def test_protectorate_sources(self):
         def provs(nations):

@@ -2,6 +2,7 @@
 import os, re, sys, unittest
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "map"))
+sys.path.insert(0, os.path.join(HERE, "..", "map", "world_sat"))
 
 
 class TestStratFixes(unittest.TestCase):
@@ -28,13 +29,21 @@ class TestStratFixes(unittest.TestCase):
 
     def test_one_army_per_settlement(self):
         """'trying to place an army' (CHARACTER::character_arrival_status) x 8: the heir shared the capital with the
-        leader. Every placed character stands in a settlement of its own faction, no two in the same one."""
-        tiles = self.pf.settlement_tiles()
-        for fac, provs in self.pf.PLACEMENT.items():
-            s = self.pf.sections(self.t)[fac]
-            xy = [(int(a), int(b)) for a, b in re.findall(r"(?m)^character\t[^\n]*x (\d+), y (\d+)", s)]
-            self.assertEqual(len(xy), len(set(xy)), fac)
-            self.assertTrue(set(xy) <= {tiles[p] for p in provs}, fac)
+        leader. No two characters stand on the same tile, and one standing in a settlement stands in one of its own
+        faction's (live owners; since the 2026-12-18 faction moves generals may also stand in the field)."""
+        import faction_moves as fm
+        own, _ = fm.owners(self.t)
+        sett = {xy: p for p, xy in self.pf.settlement_tiles().items()}
+        seen, foreign = {}, []
+        for fac, s in self.pf.sections(self.t).items():
+            for a, b in re.findall(r"(?m)^character\t[^\n]*x (\d+), y (\d+)", s):
+                xy = (int(a), int(b))
+                self.assertNotIn(xy, seen, (fac, xy, seen.get(xy)))
+                seen[xy] = fac
+                if xy in sett and own.get(sett[xy][:-len("_Province")]) != fac:
+                    foreign.append((fac, xy, sett[xy]))
+        self.assertEqual(foreign, [])
+        self.assertGreater(len(seen), 100)
 
     def test_names_file_unique_keys(self):
         """'duplicate key Rhun' in settlement_text_data.nut: a stale {Rhun}Venice next to DaC's {Rhun}Lest."""

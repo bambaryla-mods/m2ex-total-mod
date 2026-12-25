@@ -54,6 +54,7 @@ def descr_events(titles):
         kind = r["kind"]
         if kind == "historic":
             kind = "escalation" if r["id"].upper().startswith("ESC_") else (
+                "plague" if r["id"].startswith("black_death") else
                 "council" if "council" in r["id"] else "historic")
         if title is None:
             title = r["id"].replace("_", " ").capitalize()
@@ -90,7 +91,8 @@ def script_beats(names):
             out.append({"turn": turn, "turnMax": turn, "kind": "flood_undead",
                         "title": "The Flood: the dead rise in every undead city"})
         elif "surge" in text:   # rehome 2026-11-13: "<title> (ESC_KEY), turn N: the <faction> surge ..."
-            f = re.search(r"the ([a-z_]+) surge", text)
+            # "the faction's surge" does not name it: the block's own condition does
+            f = re.search(r"the ([a-z_]+) surge", text) or re.search(r"I_NumberOfSettlements ([a-z_]+) >", block)
             nm = names.get(f.group(1).upper()) if f else None
             out.append({"turn": turn, "turnMax": turn, "kind": "surge", "title": (nm + ": the surge") if nm else text.split(" (")[0]})
         else:

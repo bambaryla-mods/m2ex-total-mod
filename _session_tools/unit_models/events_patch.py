@@ -1,5 +1,5 @@
 """Patch unit names into the COMPILED sound pack data/sounds/events.dat (+ events.idx).
-usage: python events_patch.py <SS6.3/data> [--apply]
+usage: python events_patch.py <SS6.3/data> [--only "ANCHOR,ANCHOR"] [--apply]
 
 Why: the game reads events.dat, not the descr_sounds*.txt files, and rebuilding the pack from text fails in SS6.3
 (export_descr_sounds_stratmap_voice.txt does not parse, accent table mismatch). A unit missing from the lists gets the
@@ -39,6 +39,9 @@ ART = {  # anchor already in the pack -> new artillery (Commonwealth templates i
     "NE Mortar": ["Empire Mortar", "Imperial Mortar", "Isengard Mortar", "Gondor Mortar", "Arnorian Mortar",
                   "Dol Amroth Mortar", "Erebor Mortar", "Ered Luin Mortar", "Khazad-dum Mortar", "Britonus Mortar", "Romanus Mortar", "Army Mortars", "Renaissance Mortar", "Native Mortar"],
 }
+
+# peon-crewed engines (tanarukk_orcs/install.py, 2026-12-13)
+ART |= {"Orcs Ballista": ["tan_ballista"], "Orcs Catapult": ["tan_catapult"]}
 
 # ME plan 2 guns (guns_install.py) BEGIN
 GUN_NEW += ["gun_gondor_rifle", "gun_lebennin_arq", "gun_lebennin_rifle", "gun_lamedon_arq", "gun_lamedon_rifle", "gun_amroth_rifle", "gun_arthedain_rifle", "gun_cardolan_arq", "gun_dorwinion_arq", "gun_imladris_arq", "gun_lorien_rifle", "gun_woodland_arq", "gun_anduin_arq", "gun_rhun_arq", "gun_rhun_rifle", "gun_isengard_arq", "gun_gundabad_arq", "gun_bluecrag_arq", "gun_noldor_arq", "gun_noldor_rifle", "gun_lindon_arq", "gun_lindon_rifle"]
@@ -136,6 +139,10 @@ def main():
     q, nn = ADD["Handgunners"]
     ADD["Handgunners"] = (q + inf + cav, nn + inf)          # weapon (bullet fly/hit) lists + infantry fire lists
     ADD["Merc Cuirassiers"] = ([], cav)                      # cavalry gunner fire lists (Elephants/Reiters/...)
+    if "--only" in sys.argv:                                 # --only "Orcs Ballista,Orcs Catapult": just these anchors
+        only = sys.argv[sys.argv.index("--only") + 1].split(",")
+        for k in [k for k in ADD if k not in only]:
+            del ADD[k]
     print(f"EDU gunmen: {len(inf)} infantry, {len(cav)} cavalry; gun only as secondary (left alone): {sec}")
 
     # one list can hold several anchors (NE Cannon + NE Serpentine + NE Mortar): merge per list position

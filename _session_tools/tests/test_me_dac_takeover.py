@@ -2,6 +2,8 @@
 approach. change it so they work based on DaC and that's it, rename or sth'. Each now IS its DaC counterpart: DaC's
 soldier (skeleton) model and looks, weapons, name; its own type id, owners and recruitment stay."""
 import os, re, sys, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [os.path.join(HERE, "..", "me_build"), os.path.join(HERE, ".."), os.path.join(HERE, "..", "unit_models")]
 SD = os.path.abspath(os.path.join(HERE, "..", "..", "data"))
@@ -25,6 +27,7 @@ class TestDacTakeover(unittest.TestCase):
     def test_eleven(self):
         self.assertEqual(len(self.dt.TAKEOVER), 11)
 
+    @need("DAC")
     def test_units_are_their_dac_counterparts(self):
         for ss, dac in self.dt.TAKEOVER.items():
             d = self.di.dac_unit(dac)

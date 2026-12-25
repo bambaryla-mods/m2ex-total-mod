@@ -26,7 +26,18 @@ class TestArrivalsScript(unittest.TestCase):
 
     def test_full_surge_spawn_fallback(self):
         """24 Hell stacks / 12 Tanarukk stacks: a crowded home falls back to a wider ring around the capital"""
-        self.assertRegex(self.src, r"if \(army == null && home != cap\)[^\n]*\n\s*army = Spawn\.spawnNear\(f, cap\.tileX, cap\.tileY, gen, \{[^}]*radius = 12")
+        self.assertRegex(self.src, r"if \(army == null && fallback != at\)[^\n]*\n\s*army = Spawn\.spawnNear\(f, fallback\.tileX, fallback\.tileY, gen, \{[^}]*radius = 12")
+
+    def test_the_engine_wakes_an_arriver(self):
+        """2026-12-21 crash: a sleeping faction woken by hand (status = 0) has no AI; only a spawn while it sleeps makes one"""
+        rise = re.search(r"\nfunction rise\(.*?\n}", self.src.replace("\r", ""), re.S).group(0)
+        self.assertNotRegex(rise, r"f\.status = ")
+        self.assertIn("f.ai == null", rise)
+
+    def test_old_saves_get_their_ai(self):
+        heal = re.search(r"\nfunction healAI\(.*?\n}", self.src.replace("\r", ""), re.S).group(0)
+        self.assertLess(heal.index("f.status = 3"), heal.index("Spawn.spawnNear"))
+        self.assertIn('U.onMapReady("arrivals_ai", healAI)', self.src)
 
     def test_no_backspace(self):
         self.assertNotIn(chr(8), self.src)

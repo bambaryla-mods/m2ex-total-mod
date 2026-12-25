@@ -1,5 +1,7 @@
 """Task 4: spear -> halberd / pike conversion (wraps build_gunmen with two polearm donors)."""
 import os, sys, tempfile, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 UM = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "unit_models")
 sys.path.insert(0, UM)
 from m2mesh import Mesh
@@ -8,6 +10,9 @@ TARGET = "medm_nspear_milit16"      # an MEDM spear-militia model SS6.3 already 
 OUT = os.path.join(tempfile.gettempdir(), "ss63_polearm_test")
 
 
+# both donor meshes went with the unused models (model cleanup, 2026-12-05): nothing can be converted without them
+@need("data/unit_models/_Units/crpfr_halberds/_Units/LN_Peasant_Padded/halberd_militia_lod0.mesh",
+      "data/unit_models/_Units/LN_Peasant_Padded/pike_militia_lod0.mesh")
 class TestPolearmSwap(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

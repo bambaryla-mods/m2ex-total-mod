@@ -24,7 +24,7 @@ SIDES = [   # (faction, [(unit, armour step)]) - side 0 attacks, the rest defend
                       ("tw_republican_guard_archers", 0), ("ord_hunters_bow", 0),
                       ("tw_elf_ref_archers_black", 0), ("tw_elf_ref_archers_red", 0),
                       ("tw_elf_ref_archers_blue", 0), ("tw_elf_ref_archers_green", 0)]),
-    ("undead", [("tw_draugr_archers", 0)]),
+    ("cairndead", [("tw_draugr_archers", 0)]),     # barrow dead own them since the horde split (2026-12-11)
     ("slave", [("tw_thrall_archers", 0)]),
 ]
 AREAS = [((-380, -236), (-191, -114), 90), ((-60, -236), (130, -114), -90), ((-60, -380), (130, -258), -90)]
@@ -37,11 +37,11 @@ def descr():
          f"battle\t\t{NAME}", "playable"] + [f"\t{f}" for f in facs] + ["end", "nonplayable", "end", "", "",
          "start_date\t1200 summer", "end_date\t1200 summer", "", "", "; >>>> start of factions section <<<<", ""]
     for fac, units in SIDES:
-        L += [f"faction\t{fac}", f"character\t{lb._name(fac)}, general, male, age 30, x 141, y 120", "army"]
+        L += [f"faction\t{fac}", f"character\t{lb._name(fac)}, general, male, age 30, x {lb.battle_tile()[0]}, y {lb.battle_tile()[1]}", "army"]
         L += [f"unit\t\t{t}\t\t\t\tsoldiers {min(600, round(lb._men(blocks[t]) * lb.UNIT_SCALE))} exp 0 armour {a} weapon_lvl 0"
               for t, a in units]
         L.append("")
-    L += ["; >>>> start of battle section <<<<", "", "battle\t141, 120", "battle_time\t12.00\t0.00", "weather\tclear", "",
+    L += ["; >>>> start of battle section <<<<", "", "battle\t%d, %d" % lb.battle_tile(), "battle_time\t12.00\t0.00", "weather\tclear", "",
           f"home_faction\t{facs[0]}", f"alliance\t{facs[0]}, attacking", f"alliance\t{', '.join(facs[1:])}, defending", ""]
     for (fac, units), ((x0, y0), (x1, y1), face) in zip(SIDES, AREAS):
         L += [f"army\t{fac}, 0, no_withdraw, supporting_armies 0", ""]

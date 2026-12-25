@@ -44,8 +44,11 @@ LOOKUP_TOPS = ("unit_models", "ui", "unit_sprites", "animations", "text", "siege
                "models_missile", "models_engine", "models_effects", "overlaytextures")
 TEXT_PREFIX = "text/export_units"
 #: when a named file is not there, the same file under these extensions is
-SIBLINGS = {".texture": (".dds",), ".dds": (".texture",), ".cas": (".cmi",),
+SIBLINGS = {".texture": (".dds", ".tga"), ".dds": (".texture", ".tga"), ".cas": (".cmi",),
             ".tga": (".tga.dds", ".dds")}
+#: meshes and .cas files that name their textures inside the binary
+BINARY_TOPS = ("siege_engines/", "models_missile/", "models_engine/")
+BINARY_TEX = re.compile(rb"[A-Za-z0-9_ ./\\#-]{1,150}?\.(?:texture|dds|tga)", re.I)
 SPRITE_PAGE = re.compile(r"_\d{3}\.(texture|dds)$")
 ENC = "latin-1"
 
@@ -195,6 +198,24 @@ def build_plan(mod_root: Path) -> Plan:
     for key in sorted(set(loose) | set(packed)):
         if key.startswith(FOLDERS):
             take(key)
+
+    # textures an engine mesh names outside the folders above (WTW's siege
+    # engines wear unit_models/ textures); one the mod lacks is not reported
+    packs: Dict[str, gamepack.GamePack] = {}
+    for it in list(plan.items):
+        low = it.rel.lower()
+        if not (low.startswith(BINARY_TOPS) and low.endswith((".mesh", ".cas"))):
+            continue
+        if it.where == "loose":
+            raw = Path(it.src).read_bytes()
+        else:
+            if it.pack not in packs:
+                packs[it.pack] = gamepack.GamePack(Path(it.pack))
+            raw = packs[it.pack].read(it.src)
+        for s in set(BINARY_TEX.findall(raw)):
+            stem = os.path.splitext(norm(s.decode(ENC)))[0]
+            for ext in (".texture", ".dds", ".tga", ".tga.dds"):
+                take(stem + ext)
 
     # a sprite's pages sit beside it: <stem>_000.texture, _001 ...
     for it in list(plan.items):

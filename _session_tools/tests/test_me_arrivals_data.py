@@ -7,12 +7,18 @@ SS = os.path.abspath(os.path.join(HERE, "..", ".."))
 DATA = os.path.join(SS, "script", "ss63", "arrivals_data.nut")
 REGIONS = os.path.join(SS, "data", "world", "maps", "base", "descr_regions.txt")
 AIDB = os.path.join(SS, "data", "descr_campaign_ai_db_ex.xml")
-# armies: the full old surge (user 2026-11-25); Rhudaur has none and keeps the 4-army package
-WANT = {"tanarukk": (205, ["Kalmar", "Visby", "Curland"], 12, 250000),
-        "europa": (350, ["Groningen", "Munster", "Hamburg"], 9, 250000),
-        "imperium": (450, ["Jerusalem", "Acre", "Gaza"], 14, 1000000),
-        "rhudaur": (450, ["Hamar", "Elverum"], 4, 250000),
-        "hell": (555, ["Deep_Far_Harad", "Deep_Haradwaith", "Deep_Far_Desert"], 24, 2000000)}
+STRAT = os.path.join(SS, "data", "world", "maps", "campaign", "imperial_campaign", "descr_strat.txt")
+sys.path.insert(0, os.path.join(HERE, "..", "map", "world_sat"))
+import faction_moves as fm                                         # homes moved with the faction moves (2026-12-18)
+_MOVES = fm.load()
+# armies: the full old surge (user 2026-11-25); Rhudaur has none and keeps the 4-army package.
+# homes: the arrivers' ARRIVE regions and Rhudaur's realm home (Hudson Bay), from ws_stage/faction_moves.json
+WANT = {"tanarukk": (205, _MOVES["arrive"]["tanarukk"], 12, 1000000),
+        "europa": (350, _MOVES["arrive"]["europa"], 9, 750000),
+        "imperium": (450, _MOVES["arrive"]["imperium"], 14, 1500000),
+        "rhudaur": (450, _MOVES["home"]["rhudaur"], 4, 1000000),
+        "hell": (555, ["Deep_Far_Harad", "Deep_Haradwaith", "Deep_Far_Desert"], 24, 3000000)}
+PRESENT = {"rhudaur"}                                              # holds its homes from turn 0 (2026-12-18)
 
 
 def settlements():
@@ -48,8 +54,27 @@ class TestArrivalsData(unittest.TestCase):
             self.assertEqual(d["capital"], homes[0], f)
             self.assertEqual(d["armies"], armies, f)
             self.assertEqual(d["money"], money, f)
-            for h in homes:
+            for h in homes + d["landings"]:
                 self.assertIn(h, sett, (f, h))
+
+    def test_landings(self):
+        """every arriver lands in six other places too, none of them a home or landing of another"""
+        for f, d in self.data.items():
+            self.assertEqual(len(set(d["landings"])), 6, f)
+        every = sum((d["landings"] + d["homes"] for d in self.data.values()), [])
+        self.assertEqual(len(every), len(set(every)))
+
+    def test_present(self):
+        """only Rhudaur holds its homes from turn 0 (descr_strat gives it those settlements); the rest arrive landless"""
+        self.assertEqual({f for f, d in self.data.items() if d["present"]}, PRESENT)
+        strat = open(STRAT, encoding="latin-1").read()
+        for f in WANT:
+            sec = re.search(r"(?ms)^faction\t%s,.*?(?=^faction\t|\Z)" % f, strat).group(0)
+            held = re.findall(r"(?m)^\s*region\s+(\S+)_Province", sec)
+            if f in PRESENT:
+                self.assertEqual(sorted(held), sorted(self.data[f]["homes"]), f)
+            else:
+                self.assertEqual(held, [], f)
 
     def test_stacks_owned(self):
         own = self.ga.ownership()

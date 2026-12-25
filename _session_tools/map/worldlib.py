@@ -8,7 +8,9 @@ from scipy import ndimage
 
 SEA_R, PORT, SETTLE, WASTE = (41, 140, 233), (255, 255, 255), (0, 0, 0), (1, 1, 1)
 NONLAND = {SEA_R, PORT, SETTLE, WASTE}
-WILD, SPARSE, DENSE, HILLS, LOWF, MEDF, HIGHF = (0, 0, 0), (0, 128, 128), (0, 64, 0), (128, 128, 64), (101, 124, 0), (96, 160, 64), (0, 128, 0)
+# the engine's own table (M2EX.exe). Until 2026-12-18 three of them were mixed up here and in the older one-off scripts
+# (extend_*, build_middle_earth, polish_*, aland*: their SPARSE is really low fertility): woods came out as bare farmland
+WILD, SPARSE, DENSE, HILLS, LOWF, MEDF, HIGHF = (0, 0, 0), (0, 128, 0), (0, 64, 0), (128, 128, 64), (0, 128, 128), (96, 160, 64), (101, 124, 0)
 SWAMP, IMPASS, MNT_HI, MNT_LO = (0, 255, 128), (64, 64, 64), (196, 128, 128), (98, 65, 65)
 SEA_SH, SEA_DEEP, SEA_CLI, LAKE_CLI = (196, 0, 0), (64, 0, 0), (0, 0, 249), (0, 0, 252)
 CONIF, DECID, STEPPE, SANDY, ROCKY, SEMI, TROP, MEDIT, HIGHL, ALPINE, SNOWMT, PERMA = (
@@ -34,7 +36,7 @@ def tga_write(path, a, header, tail):
     open(path, "wb").write(bytes(hdr) + np.ascontiguousarray(b[:, :, ::-1]).tobytes() + tail)
 
 
-is_ = lambda a, c: (a == np.array(c, np.uint8)).all(-1)
+is_ = lambda a, c: (a[..., 0] == c[0]) & (a[..., 1] == c[1]) & (a[..., 2] == c[2])      # three compares, 5x quicker than all(-1)
 
 
 class World:
