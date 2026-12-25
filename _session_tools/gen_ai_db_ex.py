@@ -14,7 +14,7 @@ Also kept: "surge" (generic, unused unless a script links it).
 run: python gen_ai_db_ex.py [--apply]
 """
 import os, re, sys
-from attitudes import relations, FACTIONS, STYLE, ORCS
+from attitudes import relations, FACTIONS, STYLE, ORCS, DEAD
 
 MOD = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(MOD, "data", "descr_campaign_ai_db.xml")
@@ -163,7 +163,15 @@ def inject(block, new_name, defend="", invade=""):
     return block[:pos] + "\n" + invade + block[pos:]
 
 
-def main():
+# the dead are indifferent to each other (user, horde split 2026-12-11): never at war, never allied, no invasion -
+# a terminal entry per dead target, placed before PLAYER FIRST and the style's catch-all war entries (review I1)
+def kin_peace(t):
+    return entry(f"KIN {t}: the dead leave each other be", {"target_faction": t}, {"target_faction": t},
+                 {"at_war": "false", "want_peace": "true", "want_ally": "false", "invade": "invade_none",
+                  "can_force_invade": "false", "continue": "false"})
+
+
+def build_n():
     raw = open(SRC, "rb").read().decode("latin-1")
     text = raw.replace("\r\n", "\n")
     REL, NOALLY, NEAR = relations()
@@ -175,11 +183,13 @@ def main():
             if t == a:
                 continue
             dd, mm, xx = target_entries(a, t, REL.get((a, t)), (a, t) in NOALLY, (a, t) in NEAR)
+            if a in DEAD and t in DEAD:
+                xx = kin_peace(t) + xx
             d += dd; m += mm; x += xx
         style = STYLE.get(a)
         if style == "turtle":
             m += TURTLE_MOD
-        tail = PLAYER_FIRST.get(a, "") + STYLE_INV.get(style, "")
+        tail = PLAYER_FIRST.get("undead" if a in DEAD else a, "") + STYLE_INV.get(style, "")   # every dead domain (horde split 2026-12-11)
         extra.append((a, inject(label_block(text, base), a, d, m + x + tail)))
         if a in SURGERS:
             extra.append((a + "_surge", inject(label_block(text, base), a + "_surge", d, m + x + SURGE_INV + tail)))
@@ -191,7 +201,16 @@ def main():
     out = text[:k] + body + text[k:]
     assert out.count("<faction_ai_label ") == text.count("<faction_ai_label ") + len(extra)
     assert out.count("<decision_entry>") == out.count("</decision_entry>")
-    print(len(names), "labels added; file", len(out) // 1024, "KB")
+    return out, len(names)
+
+
+def build():
+    return build_n()[0]
+
+
+def main():
+    out, n = build_n()
+    print(n, "labels added; file", len(out) // 1024, "KB")
     if "--apply" in sys.argv:
         open(OUT, "wb").write(out.replace("\n", "\r\n").encode("latin-1"))
         print("written", OUT, len(out.splitlines()), "lines")

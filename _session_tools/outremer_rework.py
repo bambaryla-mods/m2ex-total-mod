@@ -265,10 +265,10 @@ def edb_edit(t):
 
 # ---------------------------------------------------------------- text
 NEW_TEXT = {
-    "Prot_Outremer_Light_Archers": ("Outremer Light Archers", "Outremer militia regiment, raised only in the Jerusalem protectorate.",
-                                    "Outremer militia regiment (protectorate)."),
-    "Prot_Outremer_Medium_Spears": ("Outremer Medium Spears", "Outremer professional regiment, raised only in the Jerusalem protectorate.",
-                                    "Outremer professional regiment (protectorate)."),
+    "Prot_Outremer_Light_Archers": ("Outremer Light Archers", "Outremer militia regiment, raised only in the region where its foreign legion has its headquarters.",
+                                    "Outremer militia regiment (foreign legion)."),
+    "Prot_Outremer_Medium_Spears": ("Outremer Medium Spears", "Outremer professional regiment, raised only in the region where its foreign legion has its headquarters.",
+                                    "Outremer professional regiment (foreign legion)."),
 }
 
 

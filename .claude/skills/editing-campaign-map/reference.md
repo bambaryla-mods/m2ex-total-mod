@@ -14,7 +14,7 @@
 - Game coords: `x = x`, `y = 287 - row`.
 - PIL loads the TGAs top-down. Patch bytes in place to keep the header (the `Tga` class in `landbridge.py` handles orientation).
 - Coastal tiles legitimately mix land and sea pixels. A port tile needs at most ~3/9 sea pixels.
-- Ground colours seen: (0,0,0) wilderness, (0,128,0) fertile, (96,160,64) medium, (101,124,0) low fertility, (0,64,0) dense forest, (0,128,128) sparse forest, (0,255,128) swamp, (64,64,64) impassable, (255,255,255) beach.
+- Ground colours (the engine's own table): (0,0,0) wilderness, (0,128,128) low fertility, (96,160,64) medium, (101,124,0) high fertility, (0,64,0) dense forest (impassable), (0,128,0) sparse forest (passable, also draws trees). Older tools had low/high fertility and sparse forest mixed up, (0,255,128) swamp, (64,64,64) impassable, (255,255,255) beach.
 
 ## New region checklist
 1. `descr_regions.txt`: append an entry after the last one. Copying a neighbour's 10 lines works. The trailing `Wasteland_Province` (a 3-line `wasteland` entry) can stay before it. Fields: name, `legion:`, settlement, creator faction, rebels, colour `R G B` (must be unused), resources, triumph, farm level, `religions {...}`.

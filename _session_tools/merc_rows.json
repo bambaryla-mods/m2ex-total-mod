@@ -1,0 +1,1695 @@
+{
+ "tomb_warrior": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ]
+ },
+ "tomb_warrior_ug1": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ]
+ },
+ "tomb_warrior_ug2": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ]
+ },
+ "tomb_banner": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ]
+ },
+ "tomb_spear": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ]
+ },
+ "tomb_spear_ug1": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ]
+ },
+ "tomb_spear_ug2": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ]
+ },
+ "tomb_skeleton_archer": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ]
+ },
+ "tomb_spear_rider": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ]
+ },
+ "tomb_horse": {
+  "tex": [
+   "cairndead",
+   "drowned",
+   "hell",
+   "ironbound"
+  ],
+  "att": []
+ },
+ "tomb_skeleton_harcher": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ]
+ },
+ "tomb_guard": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ]
+ },
+ "tomb_halberd": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ]
+ },
+ "mummy": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ]
+ },
+ "ushabti": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ]
+ },
+ "ushabtiarcher": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ]
+ },
+ "tomb_scorp_legion": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ]
+ },
+ "tomb_scorp_banner": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ]
+ },
+ "tomb_skeleton_crew": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ]
+ },
+ "casket_crew": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ]
+ },
+ "gondor_ballista_crew": {
+  "tex": [
+   "amroth",
+   "arnor"
+  ],
+  "att": [
+   "amroth",
+   "arnor"
+  ]
+ },
+ "gondor_officer": {
+  "tex": [
+   "amroth"
+  ],
+  "att": [
+   "amroth"
+  ]
+ },
+ "gondor_banner_carrier": {
+  "tex": [
+   "amroth"
+  ],
+  "att": [
+   "amroth"
+  ]
+ },
+ "peasants": {
+  "tex": [
+   "scros"
+  ],
+  "att": [
+   "scros"
+  ]
+ },
+ "peasants_ug1": {
+  "tex": [
+   "adunaim",
+   "amroth",
+   "arnor",
+   "gondor",
+   "scros",
+   "tanarukk"
+  ],
+  "att": [
+   "adunaim",
+   "amroth",
+   "arnor",
+   "gondor",
+   "scros",
+   "tanarukk"
+  ]
+ },
+ "dwarven_miners": {
+  "tex": [
+   "alpenluin",
+   "duergar",
+   "laconum",
+   "svart"
+  ],
+  "att": [
+   "alpenluin",
+   "duergar",
+   "laconum",
+   "svart"
+  ]
+ },
+ "dwarf_captain_early_flag": {
+  "tex": [
+   "duergar",
+   "svart"
+  ],
+  "att": [
+   "duergar",
+   "svart"
+  ]
+ },
+ "Heavy_uruk_sword": {
+  "tex": [
+   "goblins",
+   "ondonti",
+   "papal_states",
+   "scros",
+   "tanarukk",
+   "uruks"
+  ],
+  "att": [
+   "goblins",
+   "ondonti",
+   "papal_states",
+   "scros",
+   "tanarukk",
+   "uruks"
+  ]
+ },
+ "isengard_captain_early_flag": {
+  "tex": [
+   "goblins",
+   "ondonti",
+   "papal_states",
+   "tanarukk"
+  ],
+  "att": [
+   "goblins",
+   "ondonti",
+   "papal_states",
+   "tanarukk"
+  ]
+ },
+ "IS_captain": {
+  "tex": [
+   "goblins",
+   "ondonti",
+   "papal_states",
+   "tanarukk"
+  ],
+  "att": [
+   "goblins",
+   "ondonti",
+   "papal_states",
+   "tanarukk"
+  ]
+ },
+ "uruk_archers": {
+  "tex": [
+   "goblins",
+   "ondonti",
+   "papal_states",
+   "scros",
+   "tanarukk",
+   "yrch"
+  ],
+  "att": [
+   "goblins",
+   "ondonti",
+   "papal_states",
+   "scros",
+   "tanarukk",
+   "yrch"
+  ]
+ },
+ "mordor_captain_early_flag": {
+  "tex": [
+   "goblins",
+   "ondonti",
+   "scros",
+   "yrch"
+  ],
+  "att": [
+   "goblins",
+   "ondonti",
+   "scros",
+   "yrch"
+  ]
+ },
+ "mordor_captain": {
+  "tex": [
+   "goblins",
+   "scros",
+   "yrch"
+  ],
+  "att": [
+   "goblins",
+   "scros",
+   "yrch"
+  ]
+ },
+ "mordor_orcs": {
+  "tex": [
+   "goblins",
+   "ondonti",
+   "scros",
+   "tanarukk",
+   "yrch"
+  ],
+  "att": [
+   "goblins",
+   "ondonti",
+   "scros",
+   "tanarukk",
+   "yrch"
+  ]
+ },
+ "mordor_orcs_upg": {
+  "tex": [
+   "goblins",
+   "ondonti",
+   "scros",
+   "tanarukk",
+   "yrch"
+  ],
+  "att": [
+   "goblins",
+   "ondonti",
+   "scros",
+   "tanarukk",
+   "yrch"
+  ]
+ },
+ "morgul_uruks": {
+  "tex": [
+   "goblins",
+   "ondonti",
+   "papal_states",
+   "scros",
+   "tanarukk",
+   "yrch"
+  ],
+  "att": [
+   "goblins",
+   "ondonti",
+   "papal_states",
+   "scros",
+   "tanarukk",
+   "yrch"
+  ]
+ },
+ "goblin_spear": {
+  "tex": [
+   "papal_states",
+   "scros",
+   "tanarukk",
+   "uruks",
+   "yrch"
+  ],
+  "att": [
+   "papal_states",
+   "scros",
+   "tanarukk",
+   "uruks",
+   "yrch"
+  ]
+ },
+ "angmar_captain_early_flag": {
+  "tex": [
+   "papal_states",
+   "scros",
+   "tanarukk",
+   "uruks"
+  ],
+  "att": [
+   "papal_states",
+   "scros",
+   "tanarukk",
+   "uruks"
+  ]
+ },
+ "orcsmm_captain": {
+  "tex": [
+   "papal_states",
+   "scros",
+   "tanarukk"
+  ],
+  "att": [
+   "papal_states",
+   "scros",
+   "tanarukk"
+  ]
+ },
+ "nurgling": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "marauders": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "marauders_ug1": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "tw_daedric_general": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "marauder_axe": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "marauder_axe_ug1": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "mounted_marauders": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "mounted_marauders_ug1": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "light_horse_chaos": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": []
+ },
+ "daemonettes_ug2": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "daemonettes": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "daemonettes_ug1": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "daemonettes_ug3": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "warrior_of_chaos": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "warrior_of_chaos_ug1": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "ban_warrior_of_chaos": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "warrior_of_chaos_halberd": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "warrior_of_chaos_halberd_ug1": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "chosen_sh": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "horrors": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "horrors_ug1": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "horrors_ug2": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "horrors_ug3": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "plaguebearers": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "plaguebearers_ug1": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "plaguebearers_ug2": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "plaguebearers_ug3": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "bloodletters": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "chosen_of_chaos": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "knights_of_chaos": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "knights_of_chaos_ug1": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "chaos_mount_armoured_horse": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": []
+ },
+ "champion_of_khorne": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "champion_of_tzeentch_ug1": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "champion_of_tzeentch": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "champion_of_slaanesh_ug1": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "champion_of_slaanesh": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "champions_knights_of_slaanesh": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "champion_armoured_horse": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": []
+ },
+ "champions_knights_of_nurgl": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "champion_of_nurgl_ug1": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "champion_of_nurgl": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "champions_knights_of_khorne": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "ironbound",
+   "marshknights",
+   "undead"
+  ]
+ },
+ "mordor_catapult_crew": {
+  "tex": [
+   "goblins",
+   "ondonti",
+   "papal_states",
+   "scros",
+   "yrch"
+  ],
+  "att": [
+   "goblins",
+   "ondonti",
+   "papal_states",
+   "scros",
+   "yrch"
+  ]
+ },
+ "rhunsw": {
+  "tex": [
+   "variags"
+  ],
+  "att": [
+   "variags"
+  ]
+ },
+ "dun_horsemen": {
+  "tex": [
+   "goblins",
+   "ondonti",
+   "papal_states",
+   "scros",
+   "tanarukk",
+   "uruks",
+   "yrch"
+  ],
+  "att": [
+   "goblins",
+   "ondonti",
+   "papal_states",
+   "scros",
+   "tanarukk",
+   "uruks",
+   "yrch"
+  ]
+ },
+ "dunland_captain_early_flag": {
+  "tex": [
+   "goblins",
+   "ondonti",
+   "papal_states",
+   "tanarukk",
+   "uruks"
+  ],
+  "att": [
+   "goblins",
+   "ondonti",
+   "papal_states",
+   "tanarukk",
+   "uruks"
+  ]
+ },
+ "dunland_captain": {
+  "tex": [
+   "goblins",
+   "ondonti",
+   "papal_states",
+   "tanarukk",
+   "uruks"
+  ],
+  "att": [
+   "goblins",
+   "ondonti",
+   "papal_states",
+   "tanarukk",
+   "uruks"
+  ]
+ },
+ "mount_simple_horse": {
+  "tex": [
+   "galadhrim",
+   "goblins",
+   "lindon",
+   "noldor",
+   "ondonti",
+   "papal_states",
+   "scros",
+   "tanarukk",
+   "uruks",
+   "yrch"
+  ],
+  "att": []
+ },
+ "ud_vampire_skeleton": {
+  "tex": [
+   "hell"
+  ],
+  "att": [
+   "hell"
+  ]
+ },
+ "ud_vampire_skeleton_ug1": {
+  "tex": [
+   "hell"
+  ],
+  "att": [
+   "hell"
+  ]
+ },
+ "vampire_skeleton_ug3": {
+  "tex": [
+   "hell"
+  ],
+  "att": [
+   "hell"
+  ]
+ },
+ "ud_vampire_skeleton_spears": {
+  "tex": [
+   "hell"
+  ],
+  "att": [
+   "hell"
+  ]
+ },
+ "ud_vampire_skeleton_spears_ug1": {
+  "tex": [
+   "hell"
+  ],
+  "att": [
+   "hell"
+  ]
+ },
+ "vampire_skeleton_spears_ug3": {
+  "tex": [
+   "hell"
+  ],
+  "att": [
+   "hell"
+  ]
+ },
+ "silvan_mounted_archers": {
+  "tex": [
+   "eldar",
+   "galadhrim",
+   "lindon",
+   "noldor"
+  ],
+  "att": [
+   "eldar",
+   "galadhrim",
+   "lindon",
+   "noldor"
+  ]
+ },
+ "silvan_captain_early_flag": {
+  "tex": [
+   "eldar",
+   "lindon",
+   "noldor"
+  ],
+  "att": [
+   "eldar",
+   "lindon",
+   "noldor"
+  ]
+ },
+ "mirk_captain": {
+  "tex": [
+   "eldar",
+   "lindon",
+   "noldor"
+  ],
+  "att": [
+   "eldar",
+   "lindon",
+   "noldor"
+  ]
+ },
+ "zombies": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound"
+  ]
+ },
+ "black_riders": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound"
+  ]
+ },
+ "grave_guard_greatswords": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound"
+  ]
+ },
+ "grave_guard_halberd": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound"
+  ]
+ },
+ "ud_black_knights": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound"
+  ]
+ },
+ "ud_grail_skeleton_horse": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound"
+  ],
+  "att": []
+ },
+ "ghoul": {
+  "tex": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound"
+  ],
+  "att": [
+   "cairndead",
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound"
+  ]
+ },
+ "tw_draugr_infantry": {
+  "tex": [
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ],
+  "att": [
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ]
+ },
+ "tw_draugr_spearmen": {
+  "tex": [
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ],
+  "att": [
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ]
+ },
+ "tw_draugr_archers": {
+  "tex": [
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ],
+  "att": [
+   "deadelves",
+   "drowned",
+   "hell",
+   "ironbound",
+   "marshknights"
+  ]
+ }
+}

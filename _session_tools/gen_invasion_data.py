@@ -28,6 +28,11 @@ OUT = os.path.join(ROOT, "script", "ss63", "invasion_rosters.nut")
 
 HOSTILE = ["yrch", "uruks", "goblins", "ondonti", "tanarukk", "scros", "adunaim", "noldor", "imperium", "rhun",
            "duergar", "laconum"]
+# every other nation: one host of its own when the player provokes it with no army near (provoke.nut, 2026-12-25)
+SM = os.path.join(ROOT, "data", "descr_sm_factions.txt")
+DEAD = ["undead", "ironbound", "marshknights", "drowned", "cairndead", "deadelves"]   # never provoked
+OTHERS = [f for f in re.findall(r"(?m)^faction\s+(\w+)", open(SM, encoding="latin-1").read())
+          if f not in HOSTILE + ["commonwealth", "papal_states", "slave"] + DEAD]
 QUANT = {"militia": 0.2, "prof": 0.5, "elite": 0.85}
 TIERS = ("militia", "prof", "elite")
 
@@ -67,7 +72,7 @@ def roster_units():
     """faction -> { unit type -> set of the ESC_* stages its LIVE recruit_pool lines need (None = an ungated line) }, any
     building. A line whose max pool is below 1 (e.g. `0 0.000001 0.1`) never yields a unit and does not count (final
     review #2, 2026-12-06)."""
-    out = {f: {} for f in HOSTILE}
+    out = {f: {} for f in HOSTILE + OTHERS}
     pat = r'recruit_pool\s+"([^"]+)"\s+([\d.]+)\s+([\d.]+)\s+([\d.]+)[^\n]*?factions\s*\{([^}]*)\}([^\n]*)'
     for m in re.finditer(pat, open(EDB, encoding="latin-1").read()):
         if float(m.group(4)) < 1:
@@ -150,7 +155,9 @@ def render(d):
              "// faction -> tier -> [{ n = unit type, k = inf|missile|cav, g = true on gunpowder units,",
              "//                       e = the ESC_* stage that unlocks it, d = that stage's turn (none when ungated) }] (border invasions, 2026-12-06)",
              "return {"]
-    for f in HOSTILE:
+    for f in HOSTILE + OTHERS:
+        if f == OTHERS[0]:
+            lines.append("    // not invaders: for provoke.nut only")
         lines.append(f"    {f} = {{")
         for t in TIERS:
             items = ", ".join(render_unit(u) for u in d[f][t])
@@ -167,7 +174,7 @@ def main():
             fh.write(render(d))
         print("wrote", OUT)
         return
-    for f in HOSTILE:
+    for f in HOSTILE + OTHERS:
         print(f"== {f}")
         for t in TIERS:
             print(f"  {t:8} " + ", ".join(f"{u['n']} ({u['k']}{', gun' if u['g'] else ''}{', ' + u['e'] if u['e'] else ''})"

@@ -375,6 +375,15 @@ class TestChanges(unittest.TestCase):
         self.assertEqual(a["cost"], _RULE.price(dict(men=50, hp=1, pri_atk=7, pri_chg=3, sec_atk=0, sec_chg=0, arm=5,
                                                      dfn=3, shd=6, mor=5), False, False)["cost"])
 
+    def test_kings_legion_costs_no_upkeep(self):
+        """2026-12-18: the 2026-12-09 write gave the 108 Legion units an upkeep again (legion_upkeep.py had set it to 0)"""
+        t = "Romanus Militia Legion Spearmen"
+        self.base["edu"][t] = self.base["edu"]["A"]
+        ch = W.changes([_row("A"), _row(t)], self.base, _RULE)[0]
+        self.assertGreater(ch["A"]["upkeep"], 0)
+        self.assertEqual(ch[t]["upkeep"], 0)
+        self.assertEqual(ch[t]["cost"], ch["A"]["cost"])
+
     def test_armour_levels_follow_the_file_as_it_is_now(self):
         """review 2026-12-09: the frozen model list wrote old models back over a later swap, and a unit whose
         armour_ug lines went away after the freeze crashed the write"""

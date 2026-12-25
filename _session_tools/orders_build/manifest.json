@@ -1407,5 +1407,18 @@
   "nocard": [],
   "edu_tail": "",
   "txt_tail": "\r\n"
+ },
+ "battles": {
+  "dirs": [
+   "world/maps/battle/custom/ORD_Look_01",
+   "world/maps/battle/custom/ORD_Look_02",
+   "world/maps/battle/custom/ORD_Look_03",
+   "world/maps/battle/custom/ORD_Look_04",
+   "world/maps/battle/custom/ORD_Look_05",
+   "world/maps/battle/custom/ORD_Look_06",
+   "world/maps/battle/custom/ORD_Look_07",
+   "world/maps/battle/custom/ORD_Look_08"
+  ],
+  "txt_tail": "\r\n"
  }
 }

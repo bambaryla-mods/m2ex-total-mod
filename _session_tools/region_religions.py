@@ -57,6 +57,20 @@ ZONES["southron"] += ["Near Harad", "Far Harad", "The Abyss"]                   
 ZONES["orcish"] += ["Sikkim", "Bengal", "Kalinga", "Gorkha", "Jharkhand", "Videha"]              # next to goblin India
 ZONES["northmen"] += ["Mangazeya", "Narym", "Yenisei", "Chulym", "Kuznetsk"]  # far-east Siberia, sib-2026-12-04
 ZONES["rhun"] += ["Altai", "Upper Irtysh", "Dzungaria", "Uyghuria", "Tarim Basin"]  # far-east Siberia, sib-2026-12-04
+ZONES["northmen"] += ["Halogaland", "Norrland", "Lapland", "Bjarmia", "Komi", "Yugra", "Yamal", "Hy-Brasil"]  # towns-2026-12-18
+ZONES["southron"] += ["Najd"]  # split-3-2026-12-24
+ZONES["northmen"] += ["Belomorie"]  # split-3-2026-12-24
+ZONES["orcish"] += ["Inupiat Land", "Yupik Land", "Tanana", "Klondike", "Nunavik"]  # split-na-2026-12-24
+ZONES["angmari"] += ["Mackenzie", "Kitikmeot", "Netsilik", "Keewatin"]  # split-na-2026-12-24
+ZONES["northmen"] += ["Missinipi"]  # split-na-2026-12-24
+ZONES["northmen"] += ["Nenets Land", "Yugorsky", "Taz", "Pur", "Taymyr", "Putorana", "Iset", "Kulunda"]  # split-2026-12-24
+ZONES["rhun"] += ["Torgai", "Sary-Arka", "Betpak-Dala", "Ustyurt", "Kyzylkum"]  # split-2026-12-24
+ZONES["eneidain"] += ["Tafilalt", "Mzab", "Djerid", "Fezzan"]  # split-2026-12-24
+ZONES["southron"] += ["Libyan Desert", "Thebaid", "Nubia"]  # split-2026-12-24
+ZONES.setdefault("eneidain", []).extend(["Anahuac", "Jalisco", "Nuevo Leon", "Yucatan", "Peten", "Honduras", "Nicaragua", "Darien", "Tairona", "Muisca", "Coquivacoa", "Paria", "Quitu", "Chimor", "Chinchaysuyu", "Cuzco", "Collasuyu", "Atacama", "Tucuman"])  # the Americas, world-2026-12-17
+ZONES.setdefault("orcish", []).extend(["Orinoco", "Guiana", "Rio Negro", "Caqueta", "Maynas", "Ucayali", "Solimoes", "Madeira", "Tapajos", "Xingu", "Grao-Para", "Maranhao", "Mato Grosso", "Moxos", "Chiquitania", "Bahia", "Minas", "Guanabara", "Pernambuco", "Goias", "Guayra", "Paraguay", "Gran Chaco"])  # the Americas, world-2026-12-17
+ZONES.setdefault("northmen", []).extend(["Rio Grande", "Rio de la Plata", "Banda Oriental", "Cuyo", "Chile", "Araucania", "Pampas"])  # the Americas, world-2026-12-17
+ZONES.setdefault("angmari", []).extend(["Patagonia", "Tierra del Fuego"])  # the Americas, world-2026-12-17
 PROVINCE = {  # per-province exceptions to the realm zone
     "Ahvaz": "southron",                                  # Khuzestan, Mesopotamian side of Fars
     "Trebizond": "northmen", "Samsun": "northmen",     # Pontus, with Georgia

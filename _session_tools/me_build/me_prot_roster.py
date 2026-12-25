@@ -22,18 +22,13 @@ OUT_MD = os.path.join(SS, "docs", "ME_PROTECTORATE_FIEFS.md")
 REALMS_NUT = os.path.join(SS, "script", "ss63", "realm_data.nut")
 
 
-def P(key, label, faction, realms, rule=None):
-    return {"key": key, "label": label, "faction": faction, "realms": realms, "rule": rule}
+def P(key, label, faction, realms, rule=None, legion=False):
+    """legion: a Foreign Legion nation only, whose Commonwealth lines legion_nations.py writes (me_protectorates skips it)"""
+    return {"key": key, "label": label, "faction": faction, "realms": realms, "rule": rule, "legion": legion}
 
 
 PEOPLES = [   # labels = demonyms (user 2026-11-25); "Dorwinion" is an internal name, never shown
-    P("gondor", "Gondorian", "gondor", ["Anorien", "Ithilien"]),
-    P("lebennin", "Lebennin", "gondor", ["Lebennin"], ("kw", r"lebennin|pelargir|lossarnach|^pel(spears|swords)\b")),
-    P("lamedon", "Lamedon", "gondor", ["Lamedon & Anfalas"], ("kw", r"lamedon|anfalas|pinnath|blackroot|ringl|ethring")),
-    P("amroth", "Amrothian", "amroth", ["Dol Amroth"]),
     P("rohan", "Rohirric", "rohan", ["Kingsland", "Westfold"]),
-    P("arthedain", "Arthedain", "arnor", ["Arthedain"]),
-    P("cardolan", "Cardolan", "eriador", ["Cardolan"], ("kw", r"cardolan|tharbad")),
     P("eriador", "Eriadorian", "eriador", ["The Shire"]),
     P("dale", "Dalish", "dale", ["Dale & Erebor"]),
     P("erebor", "Iron Hills", "norgebor", ["Iron Hills"]),
@@ -44,7 +39,16 @@ PEOPLES = [   # labels = demonyms (user 2026-11-25); "Dorwinion" is an internal 
     P("lorien", "Galadhrim", "galadhrim", ["Lothlorien"]),
     P("woodland", "Woodland", "silvan", ["Northern Mirkwood"]),
     P("anduin", "Anduin Vale", "anduin", ["Anduin Vale"]),
+    # Foreign Legion Agreements only (user 2026-12-23): no realm region of their own, their units come from
+    # legion_nations.py (Keep lines written there, not by me_protectorates.py)
+    P("lindon", "Lindon", "lindon", [], legion=True),
+    P("alpenluin", "Altishar-Luin", "alpenluin", [], legion=True),
+    P("numeriil", "Numeriilic", "numeriil", [], legion=True),
+    P("sudmerigo", "Sudmerigan", "sudmerigo", [], legion=True),
 ]
+# the peoples of Gondor, Arnor and Dol Amroth are one nation since 2026-12-18, with seven units of their own that only the
+# Commonwealth raises (new_realms/recruit.py writes them); it is in the nation data, not among the shared rosters
+ENEIDAIN = P("eneidain", "Eneidain", None, ["Anorien", "Ithilien", "Lebennin", "Lamedon & Anfalas", "Dol Amroth", "Arthedain", "Cardolan"])
 FACTIONS = {p["faction"] for p in PEOPLES}
 CW_ROLE = {"melee": "sword", "monster": "sword", "spear": "spear", "pike": "spear", "polearm": "halberd", "bow": "bow",
            "skirmisher": "bow", "crossbow": "xbow", "gun": "gun", "cav light": "cav", "cav heavy": "cav",
@@ -102,6 +106,13 @@ def stat_tier(u):
     return tier_of(u["stats"], _c["peers"][u["faction"]])
 
 
+with open(os.path.join(ST, "prot_trim_cut.json"), encoding="utf-8") as _f:      # limited rosters (user 2026-12-18, prot_trim.py)
+    CUT = {t for ts in json.load(_f).values() for t in ts}
+# units that joined a people's faction after the protectorates were built; user 2026-12-18: "i'd rather delete than add"
+NOT_GIVEN = {"me_numenorean_marksmen", "me_pharazim_swordmasters", "gun_dol_amroth_rifle", "me_alqualonde_accursed",
+             "me_woodland_realm_axemen", "Avari Shadows", "Avari Spearmen", "Avari Warriors", "Moriquendi Sentinels"}
+
+
 def _excluded(r):
     if r["cat"] == "ship":
         return "ship"
@@ -109,8 +120,10 @@ def _excluded(r):
         return "general's bodyguard unit"
     if r["cat"] == "siege" and r["me_role"] != "gun":
         return "non-gunpowder siege engine"
-    if r["type"] in ("Gondor Militia", "Gondor Cavalry Militia"):   # user 2026-11-27 (tw_build/gondor_militia.py)
-        return "Dol Amroth look; the Commonwealth takes a Gondor-look copy (cw_gondor_...) in this fief instead"
+    if r["faction"] == "eriador" and re.search("cardolan|tharbad", (r["name"] + " " + r["type"]).lower()):
+        return "Cardolan's: part of the one Eneidain nation since 2026-12-18"
+    if r["type"] in CUT or r["type"] in NOT_GIVEN:
+        return "limited Commonwealth roster: one unit per role and tier (2026-12-18)"
     return None
 
 
@@ -157,7 +170,7 @@ def _realm_ids():
 def nations():
     ids = _realm_ids()
     out = []
-    for p in PEOPLES:
+    for p in [ENEIDAIN] + PEOPLES:
         regs = []
         for name in p["realms"]:
             assert len(ids[name]) == 1, (name, ids[name])

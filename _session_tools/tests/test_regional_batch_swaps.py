@@ -1,5 +1,7 @@
 """Regional batch Task 4: existing nations' units re-pointed at better models; nothing else in their blocks changes."""
 import os, re, sys, json, shutil, tempfile, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, ".."))
 sys.path.insert(0, os.path.join(HERE, "..", "unit_models"))
@@ -13,6 +15,18 @@ def blocks(edu):
             for b in re.split(r"\r?\n(?=\s*type\s)", edu) if re.match(r"\s*type\s", b)}
 
 
+class TestLive(unittest.TestCase):
+    def test_swapped_types_belong_to_their_nation(self):
+        R = json.load(open(os.path.join(HERE, "..", "regional_batch", "rosters.json"), encoding="utf-8"))
+        edb = rd(os.path.join(SD, "export_descr_buildings.txt"))
+        types = {sw["type"]: nid for nid, v in R["nations"].items() for sw in v.get("swaps", [])}
+        del types["Serbian Archers"]                                        # deleted from the mod since
+        self.assertGreater(len(types), 60)
+        for t, nid in types.items():
+            self.assertRegex(edb, r'recruit_pool "%s"[^\r\n]*hidden_resource prot_%s\b' % (re.escape(t), nid), t)
+
+
+@need("CRPFR", "data/_backup_regional_batch_2026-11-28")
 class TestSwaps(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -49,12 +63,6 @@ class TestSwaps(unittest.TestCase):
             want = mounts.mount_for(sw["src"])
             if want:
                 self.assertIn(want, sw.get("new_mount", ""), sw["type"])
-
-    def test_swapped_types_belong_to_their_nation(self):
-        edb = rd(os.path.join(SD, "export_descr_buildings.txt"))
-        for sw in self.P:
-            self.assertRegex(edb, r'recruit_pool "%s"[^\r\n]*hidden_resource prot_%s\b' % (re.escape(sw["type"]), sw["nation"]),
-                             sw["type"])
 
     def test_skipped_swaps_are_reported(self):
         listed = sum(len(v.get("swaps", [])) for v in self.R["nations"].values())

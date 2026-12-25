@@ -48,7 +48,7 @@ class TestLookBattles(unittest.TestCase):
         arnor = [u for fac, us in self.B[0]["sides"] if fac == "arnor" for u in us]
         for t, looks in al.UPGRADE.items():
             self.assertEqual(len([a for u, a in arnor if u == t]), len(looks), t)
-        self.assertRegex(self.lb.descr_battle(self.B[0]), r"(?m)^unit\t+aum Arnor Heavy MAA\t+soldiers \d+ exp 0 armour 5 ")
+        self.assertRegex(self.lb.descr_battle(self.B[0]), r"(?m)^unit\t+aum Arnor Heavy MAA\t+soldiers \d+ exp 0 armour 2 ")     # its top level, re-spaced by the stat generator
 
     def test_text_written_for_each(self):
         for b in self.B:

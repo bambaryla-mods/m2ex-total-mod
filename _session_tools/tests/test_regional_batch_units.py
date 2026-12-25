@@ -1,5 +1,7 @@
 """Regional batch Task 3: new units (EDU blocks, text, cards) for the 14 nations + the Regiment of Foot pairs."""
 import os, re, sys, json, shutil, tempfile, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, ".."))
 sys.path.insert(0, os.path.join(HERE, "..", "unit_models"))
@@ -24,6 +26,7 @@ def temp_root():
     return root
 
 
+@need("CRPFR")
 class TestUnits(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

@@ -129,6 +129,9 @@ def melee_kind(s, name, cavalry, shield, main=True):
     return "sword"
 
 
+HUGE_SHIELDS = {"qt_foot_knights", "brightwing_vindicators"}        # user 2026-12-13: "they have gigantic shields"
+
+
 def shield_size(number, cavalry, tb):
     """the size whose from_* threshold is the highest one today's shield number reaches; 0 = none"""
     col = "from_cavalry" if cavalry else "from_infantry"
@@ -156,9 +159,9 @@ def classify(u, tb, name=None):
     """facts for model.generate (levels are filled in by the caller from the viewer's armour-level runs)"""
     name = name or u["type"]
     cavalry = u["category"].startswith("cavalry") or bool(u["mount_name"])
-    shield = shield_size(u["shd"], cavalry, tb)
+    shield = "huge" if u["type"].lower() in HUGE_SHIELDS else shield_size(u["shd"], cavalry, tb)
     out = {"shield": shield, "mount": mount_kind(u["mount_name"], tb), "cavalry": cavalry, "levels": [0],
-           "words": (name + " " + u["type"]).lower(), "mount_word": mount_word(u["mount_name"], tb)}
+           "type": u["type"], "words": (name + " " + u["type"]).lower(), "mount_word": mount_word(u["mount_name"], tb)}
     ridden = out["mount"] == "beast"
     if ridden:
         out["crew"] = u["men"]          # crew of elephants, chariots, spiders...: keeps today's count (user 2026-12-09)
@@ -219,10 +222,13 @@ def named_live():
                     _read(os.path.join(MOD, "data", "descr_rebel_factions.txt")))
 
 
-_LEGION = re.compile(r"^\w+ (Militia|Professional|Elite) Legion \w")   # legion_rules.nut unitType(), built at run time
+LEGION = re.compile(r"^\w+ (Militia|Professional|Elite) Legion \w")   # legion_rules.nut unitType(), built at run time
+
+NO_LINES = set()             # units the user keeps without recruit lines (the Doomforge dwarves until they became refugees)
 
 
 def handed_out(u, named):
-    """named by a giver, a general's bodyguard (the engine picks general_unit units), or a King's Legion type"""
+    """named by a giver, a general's bodyguard (the engine picks general_unit units), a King's Legion type, or a unit the
+    user keeps without recruit lines"""
     return (u["type"].lower() in named or "general_unit" in u["attributes"]
-            or bool(_LEGION.match(u["type"])))
+            or bool(LEGION.match(u["type"])) or u["type"].lower() in NO_LINES)

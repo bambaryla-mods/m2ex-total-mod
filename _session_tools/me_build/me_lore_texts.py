@@ -84,10 +84,10 @@ TEXTS = {
             "north.\\n\\nThe Hell Host has no ranks to climb.",
         "IMPERIAL_CAMPAIGN_IMPERIUM_DESCR":
             "What this world will see of the Imperium of Man is only an expeditionary force. One day a phase-shift will set it "
-            "down in Judea, around Jerusalem, Acre and Gaza. It will not notice. Its commanders will believe their home "
-            "provinces lie just across the sea, and they will act accordingly.\\n\\nThe Imperium holds its Emperor to be the "
+            "down in Mesopotamia, around Baghdad, Basra and Mosul. It will not notice. Its commanders will believe their home "
+            "provinces lie just beyond the desert, and they will act accordingly.\\n\\nThe Imperium holds its Emperor to be the "
             "lord of all, and it expects every people it meets to accept that. Few will. The dead are strong in the deserts "
-            "around Judea, and nobody is going to tell the Imperium where it really is.\\n\\nThe Imperium has no ranks to "
+            "around them, and nobody is going to tell the Imperium where it really is.\\n\\nThe Imperium has no ranks to "
             "climb. It is the Imperium of Man from the first day, and it answers only to the Emperor.",
     },
 }

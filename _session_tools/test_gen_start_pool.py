@@ -37,9 +37,10 @@ def test_rules():
 def test_named_exclusions():
     names = {r["name"] for r in POOL["regions"]}
     assert "Prussia" not in names
+    # Galadhrim (Jerusalem) and Rhudaur (Kenora since the faction moves of 2026-12-18, Hamar before)
     for r in POOL["regions"]:
         for s in region_setts(r):
-            assert dist(s, "Jerusalem") >= G.CUT and dist(s, "Hamar") >= G.CUT, (r["name"], s)
+            assert dist(s, "Jerusalem") >= G.CUT and dist(s, "Kenora") >= G.CUT, (r["name"], s)
 
 
 def test_missing_part_raises():

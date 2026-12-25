@@ -63,20 +63,25 @@ for l in open(STRAT, encoding="latin-1"):
 seadist = ndimage.distance_transform_edt(~sea)
 out = {}
 st = (reg == 0).all(-1)
+boxes = ndimage.find_objects(pid + 1, max_label=len(plist))                 # work in each province's own box
 for i, p in enumerate(plist):
-    mask = pid == i
+    if boxes[i] is None:
+        continue
+    r0, c0 = (max(0, s.start - RING - 1) for s in boxes[i]); sl = (slice(r0, boxes[i][0].stop + RING + 1), slice(c0, boxes[i][1].stop + RING + 1))
+    mask = pid[sl] == i
     n = int(mask.sum())
     if n == 0:
         continue
-    ring = ndimage.binary_dilation(mask, iterations=RING) & ~mask & ~sea
+    ring = ndimage.binary_dilation(mask, iterations=RING) & ~mask & ~sea[sl]
     rows, xs = np.where(mask)
     # settlement: the black pixel adjacent to this province
-    near = ndimage.binary_dilation(mask, iterations=1) & st
-    sr, sx = (np.where(near)[0][0], np.where(near)[1][0]) if near.any() else (int(rows.mean()), int(xs.mean()))
+    near = ndimage.binary_dilation(mask, iterations=1) & st[sl]
+    sr, sx = (np.where(near)[0][0], np.where(near)[1][0]) if near.any() else (int((rows + r0).mean()) - r0, int((xs + c0).mean()) - c0)
+    sr, sx = sr + r0, sx + c0
     out[p] = dict(settlement=prov2sett[p], realm=realm.get(p, ""), owner=owner.get(p, ""), tiles=n,
-                  x=int(sx), y=int(TH - 1 - sr), forest=round(float(forest[mask].mean()), 3),
-                  desert=round(float(desert[mask].mean()), 3),
-                  ring_desert=round(float(desert[ring].mean()) if ring.any() else 0.0, 3),
+                  x=int(sx), y=int(TH - 1 - sr), forest=round(float(forest[sl][mask].mean()), 3),
+                  desert=round(float(desert[sl][mask].mean()), 3),
+                  ring_desert=round(float(desert[sl][ring].mean()) if ring.any() else 0.0, 3),
                   coast=round(float(seadist[sr, sx]), 1))
 dst = sys.argv[1] if len(sys.argv) > 1 else os.path.join(MOD, "_session_tools", "province_terrain.json")
 json.dump(out, open(dst, "w", encoding="utf-8"), indent=0)

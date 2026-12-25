@@ -1,5 +1,7 @@
 """ME plan 1, Task 1.4: model swaps, Arnor clones, top upgrade and renames (me_build/build_models.plan())."""
 import os, re, sys, json, shutil, tempfile, unittest, collections
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 for p in ("..", os.path.join("..", "unit_models"), os.path.join("..", "me_build")):
     sys.path.insert(0, os.path.join(HERE, p))
@@ -15,6 +17,7 @@ def lst(b, k):
     return [x.strip() for x in get(b, k).split(";")[0].split(",") if x.strip()]
 
 
+@need("DAC")
 class TestBuildModels(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

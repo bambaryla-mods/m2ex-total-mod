@@ -22,8 +22,9 @@ TXT = os.path.join(SD, "text", "export_units.txt")
 STORE = os.path.join(TOOLS, "castle_keep_lines.json")
 MAN = os.path.join(TOOLS, "me_build", "me_protectorates_manifest.json")
 BK = os.path.join(SD, "_backup_tw_phase3_2026-11-27", "gondor_militia")
-SWAPS = [("Gondor Militia", "gondor light swordsmen", "cw_gondor_militia"),           # applied first (backup at BK)
-         ("Gondor Cavalry Militia", "Gondor Cavalry", "cw_gondor_cavalry_militia")]
+# ("Gondor Militia", "gondor light swordsmen", "cw_gondor_militia") was the first swap (backup at BK); that unit was deleted
+# on 2026-12-18 with the limited protectorate rosters (prot_trim.py)
+SWAPS = [("Gondor Cavalry Militia", "Gondor Cavalry", "cw_gondor_cavalry_militia")]
 rd = lambda p: open(p, encoding="latin-1", newline="").read()
 
 
@@ -83,7 +84,7 @@ def swap(old, src, new, apply):
           f"manifest owned_added had it: {old in man['owned_added']}; CW card copies to drop {len(cards)}", "" if apply else "(dry)")
     if not apply:
         return
-    bk = BK if new == SWAPS[0][2] else os.path.join(BK, new)
+    bk = os.path.join(BK, new)
     os.makedirs(bk, exist_ok=True)
     for f in (EDU, TXT, STORE, MAN):
         if not os.path.exists(os.path.join(bk, os.path.basename(f))):

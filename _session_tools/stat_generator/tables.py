@@ -213,6 +213,11 @@ def load_men(folder=FOLDER):
     if not isinstance(words, dict):
         raise ValueError("men.json beast_words must be an object")
     out["beast_words"] = {w.lower(): _num(n, "beast_words.%s" % w) for w, n in words.items()}
+    for k in ("units", "unit_hp"):              # one unit's own men / hit points, by its type
+        own = m.get(k, {})
+        if not isinstance(own, dict):
+            raise ValueError("men.json %s must be an object" % k)
+        out[k] = {t.lower(): _num(n, "%s.%s" % (k, t)) for t, n in own.items()}
     if "default" not in out["beast_men"]:
         raise ValueError("men.json beast_men needs a 'default'")
     return out

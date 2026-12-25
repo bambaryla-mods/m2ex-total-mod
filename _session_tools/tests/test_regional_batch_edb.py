@@ -2,6 +2,8 @@
 The real SS6.3 files are checked AFTER `python -m regional_batch.apply --edb --apply`; the text transforms are checked
 on their own (pure functions)."""
 import os, re, sys, json, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [os.path.join(HERE, ".."), os.path.join(HERE, "..", "unit_models"), os.path.join(HERE, "..", "me_build")]
 SS = os.path.abspath(os.path.join(HERE, "..", ".."))
@@ -9,6 +11,14 @@ SD = os.path.join(SS, "data")
 rd = lambda p, e="latin-1": open(p, encoding=e, newline="").read()
 NEW = ["bohemia", "austria", "bavaria", "romania", "vlach", "albania", "bosnia", "croatia", "genoa", "florence",
        "naples", "papal", "karaman", "tatars"]
+
+
+# the user's comment batches of 2026-12-02..08 deleted three of the 164 units and moved ten to another tier
+DELETED_SINCE = {"Croatian Heavy Lancers", "Neapolitan Heavy Handgunners", "Papal Heavy Swords"}
+RETIERED = {"Bohemian Light Spears": "prof", "Bohemian Medium Spears": "militia", "Bohemian Medium Horse": "elite",
+            "Bohemian Heavy Lancers": "prof", "Austrian Light Two-Handers": "elite", "Bavarian Medium Swords": "elite",
+            "Bavarian Medium Billmen": "elite", "Romanian Heavy Archers": "prof", "Papal Light Swords": "prof",
+            "Papal Heavy Handgunners": "militia"}
 
 
 def keep_levels(edb):
@@ -89,6 +99,7 @@ class TestEdbTransforms(unittest.TestCase):
 class TestEdbTextRoundTrip(unittest.TestCase):
     """final review minor 2026-11-29: no apply-twice / remove round trip for the EDB text (done in memory on the live
     EDB, before castle_keep moves the lines)"""
+    @need("CRPFR")
     def test_apply_twice_and_remove(self):
         import me_protectorates as mp
         from regional_batch import edb
@@ -182,13 +193,18 @@ class TestEdbApplied(unittest.TestCase):
             raise unittest.SkipTest("edb area not applied")
         cls.edb = rd(os.path.join(SD, "export_descr_buildings.txt"))
         cls.keep = keep_levels(cls.edb)
+        edu = rd(os.path.join(SD, "export_descr_unit.txt"))
+        have = set(re.findall(r"(?m)^type[ \t]+(.+?)[ \t]*(?:;.*)?\r?$", edu))
+        cls.types = [t for t in cls.M["units"]["types"] if t not in DELETED_SINCE]
+        assert not set(cls.types) - have, sorted(set(cls.types) - have)
         cls.nut = rd(os.path.join(SS, "script", "ss63", "protectorate_data.nut"), "utf-8")
         cls.cdata = rd(os.path.join(SS, "script", "ss63", "castle_data.nut"), "utf-8")
 
     def test_lines_per_unit(self):
         mu = self.M["units"]
+        tiers = dict(mu["tiers"], **RETIERED)
         first = {"militia": "keep_motte", "prof": "keep_castle", "elite": "keep_citadel"}
-        for t in mu["types"]:
+        for t in self.types:
             mine = [(lv, l) for lv, l in self.keep if f'"{t}"' in l]
             self.assertTrue(mine, t)
             nid = mu["nations"][t]
@@ -196,7 +212,7 @@ class TestEdbApplied(unittest.TestCase):
                 self.assertIn("factions { commonwealth, }", l, t)
                 self.assertIn(f"hidden_resource prot_{nid}", l, t)
                 self.assertIn("hidden_resource region_full", l, t)
-            self.assertEqual(mine[0][0], first[mu["tiers"][t]], t)
+            self.assertEqual(mine[0][0], first[tiers[t]], t)
             outside = [l for l in self.edb.splitlines() if f'recruit_pool "{t}"' in l]
             self.assertEqual(len(outside), len(mine), t)              # nothing left outside the Keep
 
@@ -218,26 +234,27 @@ class TestEdbApplied(unittest.TestCase):
         for n in NEW:
             self.assertRegex(self.nut, r'(?m)^\s+%s = \{ label = "[^"]+", title = "[^"]+", res = "prot_%s"' % (n, n))
 
-    def test_castle_nation_flags(self):
+    def test_castle_sites(self):
         for prov in ("Prague", "Vienna", "Munich", "Baia", "Brasov", "Durazzo", "Bobovac", "Zagreb", "Genoa", "Florence",
                      "Naples", "Rome", "Iconium", "Caffa", "Venice"):
-            m = re.search(r'"%s_Province" : \{[^\n]*nation = (true|false)' % prov, self.cdata)
+            m = re.search(r'"%s_Province" : \{[^\n]*site = (null|\[\d+, \d+\])' % prov, self.cdata)
             self.assertTrue(m, prov)
-            self.assertEqual(m.group(1), "true", prov)
+            self.assertNotEqual(m.group(1), "null", prov)
 
     def test_sicily_retired_and_aragonese_archers_elite(self):
         self.assertFalse([l for l in self.edb.splitlines() if 'recruit_pool "Sicilian Light Halberds"' in l])
         ar = [(lv, l) for lv, l in self.keep if '"Aragonese Archers"' in l]
         self.assertTrue(ar)
         self.assertEqual(ar[0][0], "keep_citadel")
-        # castle_keep normalises the tier gates away (the Keep level carries the tier); the elite pools stay
-        self.assertRegex(ar[0][1], r'"Aragonese Archers"\s+1\s+0\.1\s+1\s')
+        # castle_keep normalises the tier gates away (the Keep level carries the tier); the pool is the tier rebalance's
+        # elite one (2026-12-07)
+        self.assertRegex(ar[0][1], r'"Aragonese Archers"\s+1\s+0\.085\s+2\s')
 
     def test_research_groups_list_new_units(self):
         """final review minor 2026-11-29: gen_research_data was not in the chain, so research_groups.nut (school research
         proposals) never listed the 164 new units"""
         t = rd(os.path.join(SS, "script", "ss63", "research_groups.nut"), "utf-8")
-        missing = [ty for ty in self.M["units"]["types"] if f'"{ty}"' not in t]
+        missing = [ty for ty in self.types if f'"{ty}"' not in t]
         self.assertFalse(missing[:5], len(missing))
 
     def test_orders_untouched(self):

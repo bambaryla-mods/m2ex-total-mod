@@ -1,10 +1,11 @@
 """Plan 4b Tasks 2-5 (rev. 2): Commonwealth Middle-earth protectorates (me_build/me_protectorates.py)."""
 import os, sys, re, json, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 HERE = os.path.dirname(os.path.abspath(__file__))
 ST = os.path.abspath(os.path.join(HERE, ".."))
 sys.path[:0] = [ST, os.path.join(ST, "me_build"), os.path.join(ST, "unit_models")]
 SD = os.path.join(ST, "..", "data")
-KEYS = ["gondor", "lebennin", "lamedon", "amroth", "rohan", "arthedain", "cardolan", "eriador", "dale", "erebor",
+KEYS = ["rohan", "eriador", "dale", "erebor",
         "khazad_dum", "dorwinion", "enedwaith", "imladris", "lorien", "woodland", "anduin"]
 
 
@@ -26,7 +27,7 @@ class TestBuild(unittest.TestCase):
         man = mp.load_manifest()
         if man:                                   # live already applied: start from the reverted text
             cls.edu0, cls.edb0 = mp.revert(cls.edu0, cls.edb0, man)
-        cls.R = pr.roster()
+        cls.R = mp.ours(pr.roster())          # the Foreign Legion nations are legion_nations.py's
         cls.B = mp.build(cls.edu0, cls.edb0, cls.R, None)
 
     def new_lines(self):
@@ -37,6 +38,9 @@ class TestBuild(unittest.TestCase):
             a, b = block(self.edu0, u["type"]), block(self.B["edu"], u["type"])
             own_a = re.search(r"(?m)^ownership[ \t]+([^\r\n;]*)", a).group(1)
             own_b = re.search(r"(?m)^ownership[ \t]+([^\r\n;]*)", b).group(1)
+            if "commonwealth" in own_a:                 # a later unit that was the Commonwealth's from the start
+                self.assertEqual(b, a, u["type"])
+                continue
             self.assertEqual([x.strip() for x in own_b.split(",")][-1], "commonwealth", u["type"])   # appended LAST
             self.assertEqual(b.replace(", commonwealth", "", 1), a, u["type"])
 
@@ -70,7 +74,7 @@ class TestBuild(unittest.TestCase):
         for k in KEYS:
             self.assertEqual(hr.count(f"prot_{k}"), 1, k)
         self.assertNotIn("school_renaissance", hr)
-        self.assertLessEqual(len(hr), 135)   # TESTWUP phase 3 added 4 (2026-11-27), the regional batch 14 (2026-11-29; 135 proven in game)
+        self.assertLessEqual(len(hr), 138)   # 135 after the regional batch, + bm_snow, bm_shore, bm_steppe (2026-12-13); 138 proven in game
         self.assertEqual(self.B["report"]["resources_total"], len(hr))
 
     def test_school_renaissance_unused(self):
@@ -89,7 +93,7 @@ class TestBuild(unittest.TestCase):
         self.assertEqual(B2["edu"], self.B["edu"])
         self.assertEqual(B2["edb"], self.B["edb"])
         drop = self.R["units"][0]
-        extra = dict(drop, type="me_clan_axemen", name="Clan Axemen", nation_id="lebennin", tier="militia", role="sword")
+        extra = dict(drop, type="me_clan_axemen", name="Clan Axemen", nation_id="enedwaith", tier="militia", role="sword")
         R3 = {"units": self.R["units"][1:] + [extra], "excluded": []}
         B3 = self.mp.build(self.B["edu"], self.B["edb"], R3, self.B["manifest"])
         self.assertNotIn(f'"{drop["type"]}"', "\n".join(l for l in B3["edb"].split("\n") if "hidden_resource prot_" in l))
@@ -141,7 +145,7 @@ class TestLivery(unittest.TestCase):
         if man:
             edu0, edb0 = mp.revert(edu0, edb0, man)
             cls.db0 = mp.revert_modeldb(cls.db0, man)
-        cls.R = pr.roster()
+        cls.R = mp.ours(pr.roster())
         cls.edu = mp.build(edu0, edb0, cls.R, None)["edu"]
         cls.db1, cls.rows = mp.texture_rows(cls.R, cls.db0, cls.edu)
         cls.db2, cls.banners = mp.banner_rows(cls.R, cls.db1, cls.edu)
@@ -192,7 +196,10 @@ class TestLivery(unittest.TestCase):
         man = self.mp.load_manifest()
         if not man:
             self.skipTest("4b not applied")
-        owned = set(man["cards_copied"]) | set(man["cards_replaced"])
+        dics = {u["dic"].lower() for u in self.R["units"]}         # cards of units deleted or moved away since stay out
+        owned = {p for p in set(man["cards_copied"]) | set(man["cards_replaced"])
+                 if re.sub(r"^#|_info$", "", os.path.splitext(os.path.basename(p))[0].lower()) in dics}
+        self.assertGreater(len(owned), 200)            # 249 since the one Eneidain nation (2026-12-18)
         copies, missing, conflicts = self.mp.card_copies(self.R, owned=owned)
         self.assertEqual({os.path.normcase(d) for _, d in copies} >= {os.path.normcase(p) for p in owned}, True)
 
@@ -226,13 +233,14 @@ class TestNationsData(unittest.TestCase):
         rn = re.findall(r'(?m)^    \["([^"]+)"\] = "([^"]+)",', self.text)
         ids = [r for r, _ in rn]
         self.assertEqual(len(ids), len(set(ids)))
-        self.assertEqual(sum(1 for _, n in rn if n in KEYS), 19)
+        self.assertEqual(sum(1 for _, n in rn if n in KEYS), 12)
+        self.assertEqual(sum(1 for _, n in rn if n == "eneidain"), 7)
 
     def test_label_text(self):
         rn = dict(re.findall(r'(?m)^    \["([^"]+)"\] = "([^"]+)",', self.text))
         lab = dict(re.findall(r'(?m)^    (\w+) = \{ label = "([^"]+)"', self.text))
-        self.assertEqual(lab[rn["Anorien"]], "Gondorian")
-        self.assertEqual(lab[rn["Anfalas"]], "Lamedon")
+        self.assertEqual(lab[rn["Anorien"]], "Eneidain")
+        self.assertEqual(lab[rn["Anfalas"]], "Eneidain")
         self.assertNotIn("Dorwinion", " ".join(lab.values()))
 
 
@@ -245,7 +253,7 @@ class TestChains(unittest.TestCase):
         sc = os.path.join(ST, "..", "script", "ss63")
         cls.upg = open(os.path.join(sc, "unit_upgrade_data.nut"), encoding="utf-8").read()
         cls.grp = open(os.path.join(sc, "recruit_groups.nut"), encoding="utf-8").read()
-        cls.bg = open(os.path.join(sc, "bodyguard_data.nut"), encoding="utf-8").read()
+        cls.bg = open(os.path.join(sc, "bodyguard_lines.nut"), encoding="utf-8").read()
 
     def test_me_chains_inside_people(self):
         fam = dict(re.findall(r'(?m)^    "([^"]+)" : "(protectorate:[^"]+)"', self.upg))
@@ -269,9 +277,18 @@ class TestChains(unittest.TestCase):
 class TestLive(unittest.TestCase):
     @unittest.skipUnless(os.path.exists(os.path.join(ST, "me_build", "me_protectorates_manifest.json")), "4b not applied")
     def test_exclusive_live(self):
-        """every CW line a protectorate province could meet is a prot line (guard; already true before 4b)"""
+        """every CW line a protectorate province could meet is a prot line, except the ones meant for every province:
+        refugees (counter-gated), the Battlereme, and the volunteers of the Keep (castle_keep.py drops their gate)"""
         import prot_exclusive as pe
-        self.assertEqual(pe.transform(rd(os.path.join(SD, "export_descr_buildings.txt")))[1], {"removed": 0, "excluded": 0})
+        edb = rd(os.path.join(SD, "export_descr_buildings.txt"))
+        new, rep = pe.transform(edb)
+        self.assertEqual(rep["removed"], 0)
+        a, b = edb.split("\n"), new.split("\n")
+        self.assertEqual(len(a), len(b))
+        volunteers = {"Battlereme", "Crusader Sergeants", "LuchnikiC", "Merc Cuirassiers", "Outlaw Infantry", "Wolosi",
+                      "bord spe", "carlsson cav", "carlsson inf"}
+        odd = {re.search(r'"([^"]+)"', x).group(1) for x, y in zip(a, b) if x != y and "event_counter REFUGEE_" not in x}
+        self.assertEqual(odd - volunteers, set())
 
 
 if __name__ == "__main__":

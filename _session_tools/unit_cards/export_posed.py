@@ -75,6 +75,12 @@ def groups_for(m, gear):
     drop = set(prim) - set(prim_hand) if prim_hand else set()
     # sidearms: the sheathed copy, never the drawn one
     drop |= {i for i, n in enumerate(low) if n.startswith("secondary") and inhand[i]}
+    if gear == "missile" and prim_hand:
+        # a body-bound "sidearm" that is a copy of the gun in hand (Legion handgunners: a second arquebus slung on
+        # the back, its stock standing up by the head read as an axe - user 2026-12-11) is not shown
+        ph = max(len(m.groups[i].indices) for i in prim_hand)
+        drop |= {i for i, n in enumerate(low) if n.startswith("secondary") and not inhand[i]
+                 and abs(len(m.groups[i].indices) - ph) <= 0.05 * ph}
     keep = [i for i in range(len(names)) if i not in drop]
     shields = [i for i in keep if names[i].lower().startswith("shield")]
     if shields:

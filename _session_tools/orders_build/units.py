@@ -186,7 +186,8 @@ def text_lines(units):
         o = RS.BY_ID[u["order"]]
         what = {"spear": "spearmen", "sword": "swordsmen", "bow": "bowmen", "lcav": "light horsemen", "gun": "arquebusiers",
                 "knights": "knights on horseback", "dism": "knights on foot", "xbow": "knights with the crossbow",
-                "twoh": "knights with two-handed weapons", "halb": "knights with the halberd"}[u["slot"]]
+                "twoh": "knights with two-handed weapons", "halb": "knights with the halberd",
+                **{x[0]: x[4] for x in o.get("extra", [])}}[u["slot"]]
         if o.get("set"):                              # a unit set, not an order (Oathkeepers, round 2)
             out += [f"{{{u['dic']}}}{u['display']}",
                     f"{{{u['dic']}_descr}}{u['display']}: {what} of {o['title']}. They come when a dying general's last "

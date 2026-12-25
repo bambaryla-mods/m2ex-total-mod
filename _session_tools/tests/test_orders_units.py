@@ -1,15 +1,18 @@
 """Knightly orders, units area (2026-11-29). python -m unittest tests.test_orders_units (from _session_tools)."""
 import os, re, sys, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import missing, need
 from orders_build import units as UN, roster as RS
 from orders_build.common import EDU, UNITS_TXT, MODDB, rd
 from modeldb import parse
 
-P = UN.plan()
+P = None if missing("MEDM") else UN.plan()     # the installed units are checked by test_live_units
 E = {e["name"].lower(): e for e in parse(rd(MODDB))[2]}
 g = lambda b, k: (re.search(r"(?m)^%s\s+([^;\r\n]*)" % k, b) or [None, ""])[1].strip()
 
 
+@need("MEDM")
 class Units(unittest.TestCase):
     def test_hundred_unique(self):
         U = P["units"]
@@ -60,6 +63,7 @@ class Units(unittest.TestCase):
 
 
 
+@need("MEDM")
 class StripKeepsFollowing(unittest.TestCase):
     def test_content_after_our_block_survives(self):
         s = "HEAD\r\nlast line" + P["edu_block"] + "type other\r\n"

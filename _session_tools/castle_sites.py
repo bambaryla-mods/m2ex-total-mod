@@ -14,7 +14,9 @@ from scipy import ndimage
 MOD = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = os.path.join(MOD, "data", "world", "maps", "base")
 OUT = sys.argv[1]
-ASK = sys.argv[2:]
+ASK = sys.argv[2:]; JOBS = 6; PART = None
+if "--part" in ASK:
+    PART = int(ASK[ASK.index("--part") + 1]); ASK = ASK[:ASK.index("--part")]
 os.makedirs(OUT, exist_ok=True)
 
 reg = np.array(Image.open(os.path.join(BASE, "map_regions.tga")).convert("RGB"))
@@ -32,7 +34,7 @@ impass = eq(gro, (64, 64, 64)) | sea
 mtn_hi = eq(gro, (196, 128, 128))
 mtn_lo = eq(gro, (98, 65, 65))
 dense = eq(gro, (0, 64, 0))
-sparse = eq(gro, (0, 128, 128))
+sparse = eq(gro, (0, 128, 0))
 hills = eq(gro, (128, 128, 64))
 swamp = eq(gro, (0, 255, 128))
 # map_features: blue river, white river source, cyan ford (the only place an army crosses), yellow cliff
@@ -314,14 +316,17 @@ def render(info, path):
 
 
 def nation_provinces():
-    """provinces of every realm region that has a regional nation (protectorate_data regionNation)"""
+    """provinces of every realm region that has a regional nation (protectorate_data regionNation), plus every other
+    region's capital province (nation ""): a legion headquarters can stand in any region (2026-12-14)"""
     p = open(os.path.join(MOD, "script", "ss63", "protectorate_data.nut"), encoding="utf-8").read()
     rn = dict(re.findall(r'\["([^"]+)"\]\s*=\s*"([a-z_]+)"', p[p.index("regionNation"):]))
     r = open(os.path.join(MOD, "script", "ss63", "realm_data.nut"), encoding="utf-8").read()
     out = []
-    for m in re.finditer(r'\{ id = "([^"]+)", name = "([^"]+)", capital = "[^"]+", provinces = \[([^\]]*)\]', r):
+    for m in re.finditer(r'\{ id = "([^"]+)", name = "([^"]+)", capital = "([^"]+)", provinces = \[([^\]]*)\]', r):
         if m.group(1) in rn:
-            out += [(q, m.group(2), rn[m.group(1)]) for q in re.findall(r'"([^"]+)"', m.group(3))]
+            out += [(q, m.group(2), rn[m.group(1)]) for q in re.findall(r'"([^"]+)"', m.group(4))]
+        else:
+            out.append((m.group(3), m.group(2), ""))
     return out
 
 
@@ -331,6 +336,15 @@ else:
     meta = {q: ("", "") for q in ASK}
 targets = [plist.index(p) for p in meta if p in plist] if meta else list(town.keys())
 res = {}
+if ASK == ["--nations"] and PART is None:            # the provinces do not depend on each other: JOBS processes, every JOBS-th province each
+    import subprocess
+    kids = [subprocess.Popen([sys.executable, os.path.abspath(__file__), *sys.argv[1:], "--part", str(k)]) for k in range(JOBS)]
+    assert not any([k.wait() for k in kids]), "a part failed"
+    parts = [json.load(open(os.path.join(OUT, f"sites_part{k}.json"))) for k in range(JOBS)]; done = {p: v for q in parts for p, v in q.items()}
+    [os.remove(os.path.join(OUT, f"sites_part{k}.json")) for k in range(JOBS)]
+    res = {plist[i]: done[plist[i]] for i in targets if plist[i] in done}; targets = []
+elif PART is not None:
+    targets = targets[PART::JOBS]
 for n, i in enumerate(targets):
     info = analyse(i)
     if not info:
@@ -340,6 +354,8 @@ for n, i in enumerate(targets):
     res[info["province"]] = {k: v for k, v in info.items() if not k.startswith("_")}
     res[info["province"]]["region"], res[info["province"]]["nation"] = meta.get(info["province"], ("", ""))
     print(n + 1, len(targets), json.dumps(res[info["province"]]), flush=True)
+if PART is not None:
+    json.dump(res, open(os.path.join(OUT, f"sites_part{PART}.json"), "w")); sys.exit()
 json.dump(res, open(os.path.join(OUT, "sites.json"), "w"), indent=1)
 
 if meta:

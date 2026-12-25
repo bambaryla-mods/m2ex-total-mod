@@ -1,0 +1,104 @@
+"""Build SS6.3's HD campaign-map ground set from the M2EX base one (2026-12-11).
+
+M2EX ships 1024 px campaign ground art (data/terrain/aerial_map/ground_types, `texture_density 2` = twice as
+sharp as a 512 px set). SS6.3 has its own descr_aerial_map_ground_types.txt (256-512 px art), which shadows the
+base file, so the HD art was never used. This writes mods/SS6.3/data/descr_aerial_map_ground_types_hd.txt for an
+AERIAL_MAP configuration in descr_toggles_ex.txt to point at:
+
+- the base file, unchanged, except that textures SS6.3 has its own file for (the mod's copy is found first and
+  would be drawn at the HD density) are copied into the mod as m2ex_<name> and referenced under that name;
+- plus SS6.3's two extra climates (unused1 = snow mountains, unused2 = permafrost) made from M2EX art.
+
+Re-run after an M2EX update. Run without --apply for a dry run.
+
+    python -I gen_hd_ground.py [--apply]
+"""
+import os, re, shutil, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+MOD = os.path.dirname(HERE)
+GAME = os.path.dirname(os.path.dirname(MOD))
+TEX = "terrain/aerial_map/ground_types"
+OUT = os.path.join(MOD, "data", "descr_aerial_map_ground_types_hd.txt")
+
+# SS6.3-only climates (descr_climates.txt), in M2EX art. 'base' = the base climate block they start from.
+EXTRA = {
+    "unused1": ("SNOW MOUNTAINS: northern conifer country under high snowy peaks", "temperate_coniferous_forest",
+                {"mountains_high": ("snow_mountain.tga", "snow_mountain.tga"),
+                 "mountains_low": ("temperate_mountain_small.tga", "snow_mountain.tga")}),
+    "unused2": ("PERMAFROST: the far north of the extended map, snow all year", "temperate_coniferous_forest",
+                {k: ("snow_thick.tga", "snow_thick.tga") for k in
+                 ["cultivated_low", "cultivated_medium", "cultivated_high", "fertility_medium", "fertility_high",
+                  "impassable_land"]} | {
+                 "fertility_low": ("snow_thin.tga", "snow_thick.tga"),
+                 "forest_dense": ("snow_thin.tga", "snow_thick.tga"),
+                 "forest_sparse": ("snow_thin.tga", "snow_thick.tga"),
+                 "hills": ("arctic.tga", "arctic.tga"),
+                 "mountains_high": ("snow_mountain.tga", "snow_mountain.tga"),
+                 "mountains_low": ("snow_mountain.tga", "snow_mountain.tga"),
+                 "swamp": ("arctic.tga", "arctic.tga")}),
+}
+
+
+def enhanced(apply):
+    """M2EX 24/12's own enhanced set (PBR, density 4) plus SS6.3's two climates -> descr_aerial_map_ground_types_enh.txt"""
+    t = open(os.path.join(GAME, "data", "descr_aerial_map_ground_types_ex.txt"), "rb").read().decode("latin-1").replace("\r", "")
+    for clim, (why, src, over) in EXTRA.items():
+        body = re.search(r"climate " + src + r"\s*\{(.*?)\}", t, re.S).group(1)
+        for k, pair in over.items():
+            new = "\t\t".join("enhanced\\" + n.replace("snow_thin", "arctic") for n in pair)   # it has no snow_thin
+            body, n = re.subn(r"(?m)^(\s*" + k + r"\s+)\S.*$", lambda m: m[1] + new, body)
+            assert n == 1, (clim, k)
+        t = t.rstrip() + f"\n\nclimate {clim} ; {why} (SS6.3, gen_hd_ground.py)\n{{{body}}}\n"
+    for n in set(re.findall(r"enhanced\\(\w+)\.tga", t)):
+        assert any(os.path.exists(os.path.join(GAME, "data", TEX, "enhanced", n + e)) for e in (".tga", ".dds")), n
+    if apply:
+        open(OUT.replace("_hd.txt", "_enh.txt"), "wb").write(t.replace("\n", "\r\n").encode("latin-1"))
+    print("enhanced set:", "written" if apply else "dry run ok")
+
+
+def main():
+    apply = "--apply" in sys.argv
+    enhanced(apply)
+    base = open(os.path.join(GAME, "data", "descr_aerial_map_ground_types.txt"), "rb").read().decode("latin-1")
+    nl = "\r\n" if "\r\n" in base else "\n"
+    body = re.sub(r";[^\n]*", "", base)
+    names = sorted(set(re.findall(r"([A-Za-z0-9_]+\.tga)", body)))
+    shadowed = [n for n in names if os.path.exists(os.path.join(MOD, "data", TEX, n))]
+    print("textures:", len(names), "shadowed by SS6.3's own art:", shadowed)
+
+    out = base
+    for n in shadowed:
+        out = re.sub(r"(?<![A-Za-z0-9_])" + re.escape(n), "m2ex_" + n, out)
+
+    for clim, (why, src, over) in EXTRA.items():
+        m = re.search(r"climate " + src + r"\s*\{(.*?)\}", out, re.S)
+        lines = []
+        for line in m.group(1).replace("\r", "").split("\n"):
+            parts = line.split()
+            if not parts:
+                continue
+            if parts[0] in over:
+                s, w = over[parts[0]]
+                s, w = ("m2ex_" + s if s in shadowed else s), ("m2ex_" + w if w in shadowed else w)
+                parts = [parts[0], s, w]
+            lines.append("\t" + "\t\t".join(parts))
+        out = out.rstrip() + nl + nl + f"climate {clim} ; {why} (SS6.3, gen_hd_ground.py)" + nl + "{" + nl + \
+            nl.join(lines) + nl + "}" + nl
+
+    head = ("; SS6.3: M2EX's HD campaign ground set (1024 px, texture_density 2), generated by" + nl +
+            "; _session_tools/gen_hd_ground.py from the M2EX base file. Do not edit by hand: re-run the script." + nl)
+    out = head + out
+    for n in re.findall(r"([A-Za-z0-9_]+\.tga)", re.sub(r";[^\n]*", "", out)):
+        src = n[5:] if n.startswith("m2ex_") else n
+        assert os.path.exists(os.path.join(GAME, "data", TEX, src)), n
+    if not apply:
+        print("dry run: would write", OUT)
+        return
+    for n in shadowed:
+        shutil.copy2(os.path.join(GAME, "data", TEX, n), os.path.join(MOD, "data", TEX, "m2ex_" + n))
+    open(OUT, "wb").write(out.encode("latin-1"))
+    print("wrote", OUT, "and copied", len(shadowed), "textures")
+
+
+main()

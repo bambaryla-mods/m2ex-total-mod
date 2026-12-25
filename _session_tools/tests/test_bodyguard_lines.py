@@ -5,7 +5,7 @@ sys.path.insert(0, os.path.join(HERE, ".."))
 SD = os.path.join(HERE, "..", "..", "data")
 
 ROW = {"Infantry": 0, "Halberd": 1, "Spearmen": 2, "Archer": 3, "Gun": 4, "LightCav": 5, "HeavyCav": 6, "MountedMissile": 7}
-ORDERS = ["templar", "hospitaller", "teutonic", "livonian", "santiago", "montesa", "lazarus", "redcross", "dawnguard",
+ORDERS = ["templar", "hospitaller", "teutonic", "tau", "santiago", "montesa", "lazarus", "eaglewatch", "dawnguard",
           "hunters", "oathkeepers"]
 
 
@@ -31,8 +31,8 @@ class TestBodyguardLines(unittest.TestCase):
 
     def test_allegiances(self):
         self.assertEqual(self.bl.ORDER, ["Polonus", "Burgensis", "Romanus", "Britonus", "Apostate", "Hunter"])
-        want = {"Polonus": ["polonus", "black_laurel", "lazarus"], "Burgensis": ["burgensis", "teutonic", "livonian"],
-                "Romanus": ["romanus", "templar", "redcross"], "Britonus": ["britonus", "hospitaller", "montesa"],
+        want = {"Polonus": ["polonus", "black_laurel", "lazarus"], "Burgensis": ["burgensis", "teutonic", "tau"],
+                "Romanus": ["romanus", "templar", "eaglewatch"], "Britonus": ["britonus", "hospitaller", "montesa"],
                 "Apostate": ["oathkeepers", "santiago"], "Hunter": ["dawnguard", "hunters"]}
         for a, lines in want.items():
             self.assertEqual(self.bl.ALLEGIANCES[a]["lines"], lines, a)
@@ -66,13 +66,14 @@ class TestBodyguardLines(unittest.TestCase):
 
     def test_spot_cells(self):
         self.assertEqual(self.cell("polonus", 4, "HeavyCav"), "Late Hussars")
-        self.assertEqual(self.cell("burgensis", 2, "Gun"), "Handgunners")
-        self.assertEqual(self.cell("burgensis", 3, "Archer"), "Handgunners Hv")
+        self.assertIsNone(self.cell("burgensis", 2, "Gun"))                      # the old Handgunners were deleted ...
+        self.assertIsNone(self.cell("burgensis", 3, "Archer"))
+        self.assertEqual(self.cell("burgensis", 3, "Gun"), "Burgher City Handguns")      # ... their line starts here
         self.assertEqual(self.cell("black_laurel", 2, "Infantry"), "Northmen Heavy Infantry A")
         self.assertEqual(self.cell("black_laurel", 2, "Spearmen"), "Elven Heavy Infantry B")
         self.assertEqual(self.cell("black_laurel", 2, "Gun"), "Thunderers")
         self.assertEqual(self.cell("teutonic", 4, "Halberd"), "ord_teutonic_twoh")
-        self.assertEqual(self.cell("livonian", 4, "Halberd"), "ord_livonian_halb")
+        self.assertEqual(self.cell("tau", 4, "Halberd"), "ord_tau_halb")
         self.assertIsNone(self.cell("dawnguard", 3, "Infantry"))
         self.assertEqual(self.cell("dawnguard", 3, "LightCav"), "ord_dawnguard_lcav")
         self.assertEqual(self.cell("romanus", 4, "MountedMissile"), "Roman Medieval Praetorian Cavalry")
@@ -81,7 +82,7 @@ class TestBodyguardLines(unittest.TestCase):
     def test_halb_alternation(self):
         for o in ["teutonic", "templar", "hospitaller", "lazarus", "oathkeepers", "dawnguard"]:
             self.assertEqual(self.cell(o, 4, "Halberd"), f"ord_{o}_twoh")
-        for o in ["livonian", "redcross", "montesa", "santiago", "hunters"]:
+        for o in ["tau", "eaglewatch", "montesa", "santiago", "hunters"]:
             self.assertEqual(self.cell(o, 4, "Halberd"), f"ord_{o}_halb")
 
     def test_no_unit_twice_in_a_line(self):

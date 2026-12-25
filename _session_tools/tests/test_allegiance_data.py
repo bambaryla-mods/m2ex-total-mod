@@ -1,5 +1,7 @@
 """Bodyguard allegiance plan, Task 3: Apostate + Hunter_of_the_Dark traits, their text, Black Laurel unit names."""
 import os, re, sys, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, ".."))
 SD = os.path.join(HERE, "..", "..", "data")
@@ -12,6 +14,7 @@ def rd(p, enc):
 
 
 class TestAllegianceData(unittest.TestCase):
+    @need("data/_backup_allegiance_2026-11-29")
     def test_traits_appended_last(self):
         now = re.findall(r"(?m)^Trait (\S+)", rd(os.path.join(SD, "export_descr_character_traits.txt"), "latin-1"))
         old = re.findall(r"(?m)^Trait (\S+)", rd(os.path.join(BK, "export_descr_character_traits.txt"), "latin-1"))

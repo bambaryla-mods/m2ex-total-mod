@@ -1,5 +1,7 @@
 """Task 12: a protectorate region recruits only its nation's units (prot_exclusive.transform)."""
 import os, re, sys, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, ".."))
 D = os.path.join(HERE, "..", "..", "data")
@@ -34,6 +36,7 @@ class TestProtExclusive(unittest.TestCase):
         self.assertEqual(prot(self.edb), prot(self.edb0))
         self.assertEqual(len(prot(self.edb)), len(prot(self.edb0)))
 
+    @need("data/_backup_prot_exclusive_2026-11-24")
     def test_counts(self):
         self.assertEqual(self.report["removed"], 330)      # +60 lore lines already say "not ... school_native": kept
         self.assertEqual(self.report["excluded"], 21)

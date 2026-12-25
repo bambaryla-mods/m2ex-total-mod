@@ -10,6 +10,10 @@ MOD = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "
 EDU = os.path.join(MOD, "data", "export_descr_unit.txt")
 OUT = os.path.join(MOD, "script", "ss63", "battle_roster_data.nut")
 ROSTERS = ["undead", "hell"]
+# horde split 2026-12-11: "undead" = a type any of the six dead domains owns
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from horde_split.common import DEAD  # noqa: E402
+OWNERS = {"undead": set(DEAD), "hell": {"hell"}}
 
 
 def build(edu_text):
@@ -31,7 +35,7 @@ def build(edu_text):
             body = line.split(";", 1)[0].split(None, 1)   # a trailing ; comment is not an owner
             owners = {o.strip() for o in body[1].split(",")} if len(body) > 1 else set()
             for k in ROSTERS:
-                if k in owners:
+                if owners & OWNERS[k]:
                     out[k].append(cur)
     return {k: sorted(set(v)) for k, v in out.items()}
 

@@ -122,8 +122,17 @@ def render(job):
         if head is not None:
             hw = focus_arm.matrix_world @ head.head
             pw = focus_arm.matrix_world @ pelv.head if pelv is not None else hw
-            top = hw.z + frame.get("above", 0.3)
-            H = frame.get("H", 1.25)
+            # big bodies (trolls, minotaurs, ushabti): the man-sized crop showed only a face, so scale it by the
+            # rest head-pelvis distance (men 0.57-0.66, gors 0.81 look fine; only > 0.85 is scaled)
+            rb = {b.name.lower(): b for b in focus_arm.data.bones}
+            hb, pb_ = rb.get(head.name.lower()), rb.get("bone_pelvis")
+            torso = (hb.head_local - pb_.head_local).length if hb is not None and pb_ is not None else 0.66
+            s = torso / 0.66 if torso > 0.85 else 1.0
+            top = hw.z + frame.get("above", 0.3) * s
+            H = frame.get("H", 1.25) * s
+            if s > 1.0 and focus_objs:
+                # hunched trolls carry head and shoulders above the head bone: start from the body's real top
+                top = max(top, max(p.z for p in mesh_pts(focus_objs)) + 0.05 * s)
             sh = mathutils.Vector(frame.get("shift", [0, 0, 0]))
             ctr = mathutils.Vector(((hw.x + pw.x) / 2, (hw.y + pw.y) / 2, top - H / 2)) + sh
             ortho = H * max(1.0, W_ / H_)

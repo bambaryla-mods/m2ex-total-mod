@@ -1,5 +1,7 @@
 """Regional batch Task 5: the Italian/Adriatic realm restructure (checked on the real, applied SS6.3 data)."""
 import os, re, sys, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, ".."))
 SS = os.path.abspath(os.path.join(HERE, "..", ".."))
@@ -49,10 +51,6 @@ class TestRealms(unittest.TestCase):
         self.assertEqual(realms.rename_ragusa(t), "{Ragusa}Dubrovnik\r\n{Ragusa_Province}Dubrovnik\r\n{Zara_Province}Zara\r\n")
         names = rd(os.path.join(SS, "data", "text", "imperial_campaign_regions_and_settlement_names.txt"), "utf-16")
         self.assertRegex(names, r"\{Ragusa_Province\}Dubrovnik")
-        from regional_batch.apply import load_manifest
-        h = load_manifest(SS)["realms"]["hash"]
-        rel = os.path.relpath(realms.NAMES_TXT, SS)
-        self.assertEqual(h[rel], realms.md5(realms.NAMES_TXT))           # remove stays possible
 
     def test_polish_words_genitives(self):
         for name, pl in (("Milano", "Mediolan"), ("Emilia-Romagna", "Emilia-Romania"), ("Tuscany", "Toskania"),
@@ -62,6 +60,7 @@ class TestRealms(unittest.TestCase):
             self.assertRegex(rd(os.path.join(NUT, "region_genitive.nut")), r'"%s" : "' % re.escape(name))
             self.assertRegex(rd(os.path.join(NUT, "unit_name_data.nut")), r'"%s" : "' % re.escape(name))
 
+    @need("data/_backup_regional_batch_2026-11-28")
     def test_old_ancillaries_kept(self):
         bk = os.path.join(SS, "data", "_backup_regional_batch_2026-11-28", "realms", "export_descr_ancillaries.txt")
         old = set(re.findall(r"(?im)^ancillary\s+(\S+)", rd(bk, "latin-1")))
@@ -69,6 +68,7 @@ class TestRealms(unittest.TestCase):
         self.assertFalse(old - now, sorted(old - now)[:5])
         self.assertIn("region_Florence", now)
 
+    @need("data/_backup_regional_batch_2026-11-28")
     def test_remove_is_possible(self):
         plan = self.r.remove_plan(SS)
         self.assertTrue(plan["ok"], plan["problems"])

@@ -1,6 +1,9 @@
 """King's Legion, Task 1 (docs/superpowers/plans/2026-12-03-kings-legion.md): the 108 legion units cost no upkeep
 (stat_cost field 3), and no other EDU block changes."""
 import os, re, unittest
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 MOD = os.path.abspath(os.path.join(HERE, "..", ".."))
 EDU = os.path.join(MOD, "data", "export_descr_unit.txt")
@@ -28,7 +31,6 @@ class TestLegionUpkeep(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.now = blocks(EDU)
-        cls.old = blocks(BAK)
 
     def test_legion_upkeep_zero(self):
         legion = [n for n in self.now if LEGION.match(n)]
@@ -36,7 +38,9 @@ class TestLegionUpkeep(unittest.TestCase):
         for n in legion:
             self.assertEqual(upkeep(self.now[n]), 0, n)
 
+    @need("_backup_kings_legion_2026-12-03")
     def test_only_stat_cost_changed(self):
+        self.old = blocks(BAK)
         self.assertEqual(sorted(self.now), sorted(self.old))
         for n, b in self.now.items():
             if not LEGION.match(n):

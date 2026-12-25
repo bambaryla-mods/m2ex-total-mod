@@ -2,18 +2,16 @@
 UNITS: type -> (group, role, tier). Roles are cw_tiers roles (sword, spear, bow, xbow, cav, cav_missile) for the
 Commonwealth units and me_stats roles (melee, spear, bow) for the Draugr. Tiers are the user's."""
 
+# kind realm (2026-12-18): the Commonwealth's regional TESTWUP regiments arm the two new realms now (new_realms/units.py)
 GROUPS = {
-    "cascadia": {"kind": "regional", "nation": "Cascadian", "regions": ["Sitka", "Vancouver", "Celilo"], "res": "prot_cascadia"},
-    "republic": {"kind": "regional", "nation": "Republican", "regions": ["Louisville", "Detroit", "Chicago", "New_Orleans"],
-                 "res": "prot_republic"},
-    "yrchstomp": {"kind": "regional", "nation": "Yrch Stomper", "regions": ["Pueblo_Bonito", "Wanuskewin", "Omaha"],
-                  "res": "prot_yrchstomp"},
-    "ondonti_rem": {"kind": "regional", "nation": "Ondonti", "regions": ["Kurgan", "Ulytau", "Kimak", "Hildorien"],
-                    "res": "prot_ondonti_rem"},
+    "cascadia": {"kind": "realm", "nation": "sudmerigo", "regions": [], "res": None},
+    "republic": {"kind": "realm", "nation": "numeriil", "regions": [], "res": None},
+    "yrchstomp": {"kind": "realm", "nation": "numeriil", "regions": [], "res": None},
+    "ondonti_rem": {"kind": "realm", "nation": "sudmerigo", "regions": [], "res": None},
     "dawnguard": {"kind": "reward", "nation": None, "regions": [], "res": None},
     "hunters": {"kind": "reward", "nation": None, "regions": [], "res": None},
     "oathkeepers": {"kind": "reward", "nation": None, "regions": [], "res": None},
-    "sejm_levy": {"kind": "reward", "nation": None, "regions": [], "res": None},
+    "sejm_levy": {"kind": "realm", "nation": "numeriil", "regions": [], "res": None},
     "draugr": {"kind": "undead", "nation": None, "regions": [], "res": None},
 }
 
@@ -22,11 +20,6 @@ UNITS = {
     "tw_cascadian_legion_archers": ("cascadia", "bow", "prof"),
     "tw_cascadian_legion_phalanx": ("cascadia", "spear", "prof"),
     "tw_cascadian_legion_cavalry": ("cascadia", "cav", "prof"),
-    "tw_cascadian_legion_elite_infantry": ("cascadia", "sword", "elite"),
-    "tw_cascadian_legion_swordmasters": ("cascadia", "sword", "elite"),
-    "tw_cascadian_legion_elite_archers": ("cascadia", "bow", "elite"),
-    "tw_cascadian_legion_elite_cavalry": ("cascadia", "cav", "elite"),
-    "tw_cascadian_legion_knights": ("cascadia", "cav", "elite"),
     "tw_republican_guard": ("republic", "sword", "prof"),
     "tw_republican_guard_pikemen": ("republic", "spear", "prof"),
     "tw_republican_guard_archers": ("republic", "bow", "prof"),
@@ -52,7 +45,6 @@ UNITS = {
     "tw_oathkeeper_knights": ("oathkeepers", "cav", "elite"),
     "tw_sejm_levy_infantry": ("sejm_levy", "sword", "prof"),
     "tw_sejm_levy_archers": ("sejm_levy", "bow", "prof"),
-    "tw_sejm_levy_veterans": ("sejm_levy", "sword", "prof"),
     "tw_sejm_levy_patrolmen": ("sejm_levy", "cav", "prof"),
     "tw_draugr": ("draugr", "melee", "prof"),
     "tw_draugr_archers": ("draugr", "bow", "prof"),

@@ -2,7 +2,7 @@
 
 Written by `_session_tools/model_twins.py --apply`. Units in one group use the same body with other weapons (identical body mesh and a shared body texture) on at least one armour level, so the unit viewer shows what you pick on one of them as the guess on the others: armour and helmet for the levels with that body; class, training kind, homeland and nation when it is their first level.
 
-338 groups, 882 units. "x N levels" = the same units share N different bodies (one per armour level).
+350 groups, 902 units. "x N levels" = the same units share N different bodies (one per armour level).
 
 ## 9 units
 
@@ -21,7 +21,6 @@ Written by `_session_tools/model_twins.py --apply`. Units in one group use the s
 ## 7 units
 
 - Eneidain Refugee Archers, Eneidain Refugee Crossbowmen, Eneidain Refugee Halberdiers, Eneidain Refugee Lancers, Eneidain Refugee Mounted Arquebusiers, Eneidain Refugee Swordsmen, Polish-Gondor Rifles
-- Lazarite Sergeant Bowmen, Lazarite Sergeant Arquebusiers, Lazarite Knights, Lazarite Sergeant Light Cavalry, Lazarite Sergeant Swordsmen, Lazarite Knight Two-handers, Lazarite Knight Crossbowmen
 ## 6 units
 
 - Adunaim Ballista, Adunaim Cannon, Adunaim Catapult, Adunaim Trebuchet, Adunaim Professional Crossbowmen, Adunaim Militia Warriors
@@ -33,6 +32,7 @@ Written by `_session_tools/model_twins.py --apply`. Units in one group use the s
 - Burgensis Militia Legion Archers, Burgensis Militia Legion Crossbowmen, Burgensis Militia Legion Halberdiers, Burgensis Militia Legion Handgunners, Burgensis Militia Legion Infantry, Burgensis Militia Legion Mounted Skirmishers (x 3 levels)
 - Norgebor Mortar, Svartalf Bolt Thrower, Svartalf Cannon, Svartalf Flame Cannon, Svartalf Grudge Thrower, Svartalf Organ Gun
 - Lindon Professional Longbowmen, Lindon Elite Axeguard, Lindon Militia Shipwrights, Lindon Professional Horse Archers, Lindon Professional Spear Guard, Lindon Elite Wavebreakers (x 2 levels)
+- Montesa Sergeant Bowmen, Montesa Sergeant Arquebusiers, Montesa Sergeant Light Cavalry, Montesa Sergeant Spearmen, Montesa Sergeant Swordsmen, Montesa Sergeant Crossbowmen
 - Polish Heavy Horse, Polish Heavy Swords, Polish Light Two-Handers, Polish Medium Horse, Polish Medium Swords, Polish Pikes
 - Polonus Elite Legion Archers, Polonus Elite Legion Crossbowmen, Polonus Elite Legion Halberdiers, Polonus Elite Legion Handgunners, Polonus Elite Legion Infantry, Polonus Elite Legion Mounted Skirmishers
 - Polonus Militia Legion Archers, Polonus Militia Legion Crossbowmen, Polonus Militia Legion Halberdiers, Polonus Militia Legion Handgunners, Polonus Militia Legion Infantry, Polonus Militia Legion Mounted Skirmishers (x 3 levels)
@@ -47,15 +47,12 @@ Written by `_session_tools/model_twins.py --apply`. Units in one group use the s
 - Eldar Smiths, Galadhrim Cannon, Galadhrim Rocket Launcher, Galadhrim Serpentine, Sindar Knights
 - Georgian Light Halberds, Georgian Light Horse, Georgian Light Spears, Georgian Medium Halberds, Georgian Pikes
 - Cardolan Arquebusiers, Cardolan Cannon, Cardolan Men-at-Arms, Cardolan Sharpshooters, Cardolan Spearmen
+- Drowned Lord Axemen, Drowned Lord Spearmen, Drowned Lord Swordsmen, Drowned Lord Crossbows, Drowned Lords
 - Knights of the Black Laurel, Foot Knights of the Black Laurel, Black Laurel Crossbowmen, Black Laurel Handgunners, Black Laurel Spearmen
 - Goblin Deep Pit Crossbows, Goblin Deep Pit Spears, Goblin Deep Pit Warg-Riders, Goblin Deep Pit Halberds, Heavy Goblin Infantry (x 2 levels)
 - Noldor Horse Archers, Noldor Swordmasters, Noldor Bowmen, Noldor Halberdiers, Noldor Shadowblades
 - Harad Mûmakil, Southron Archers, Southron Lancers, Southron Pikemen, Southron Warband
 - Hospitaller Dismounted Knights, Hospitaller Knight Halberdiers, Hospitaller Knights, Hospitaller Knight Two-handers, Hospitaller Knight Crossbowmen
-- Livonian Sergeant Bowmen, Livonian Sergeant Arquebusiers, Livonian Sergeant Light Cavalry, Livonian Sergeant Spearmen, Livonian Sergeant Swordsmen
-- Montesa Sergeant Bowmen, Montesa Sergeant Arquebusiers, Montesa Sergeant Light Cavalry, Montesa Sergeant Spearmen, Montesa Sergeant Swordsmen
-- Montesa Dismounted Knights, Montesa Knight Halberdiers, Montesa Knights, Montesa Knight Two-handers, Montesa Knight Crossbowmen
-- Red Cross Sergeant Bowmen, Red Cross Sergeant Arquebusiers, Red Cross Sergeant Light Cavalry, Red Cross Sergeant Spearmen, Red Cross Sergeant Swordsmen
 - Santiago Sergeant Bowmen, Santiago Sergeant Arquebusiers, Santiago Sergeant Light Cavalry, Santiago Sergeant Spearmen, Santiago Sergeant Swordsmen
 - Templar Sergeant Bowmen, Templar Sergeant Arquebusiers, Templar Sergeant Light Cavalry, Templar Sergeant Spearmen, Templar Sergeant Swordsmen
 - Templar Dismounted Knights, Templar Knight Halberdiers, Templar Knights, Templar Knight Two-handers, Templar Knight Crossbowmen
@@ -90,10 +87,10 @@ Written by `_session_tools/model_twins.py --apply`. Units in one group use the s
 - Galadhrim Elite Knights, Galadhrim Elite Guards, Galadhrim Elite Swordsmen, Galadhrim Elite Axemen
 - Uruk Snaga Band, Uruk Snaga Host, Uruk Snaga Archers, Uruk Snaga Raiders
 - Oathkeeper Bowmen, Oathkeeper Arquebusiers, Oathkeeper Halberdiers, Oathkeeper Two-handers
-- Red Cross Dismounted Knights, Red Cross Knight Halberdiers, Red Cross Knights, Red Cross Knight Crossbowmen
 - Santiago Dismounted Knights, Santiago Knight Halberdiers, Santiago Knight Two-handers, Santiago Knight Crossbowmen (x 3 levels)
 - Outremer Light Archers, Outremer Light Halberds, Outremer Light Spears, Outremer Light Swords (x 2 levels)
 - Pskovian Light Halberds, Pskovian Light Spears, Pskovian Light Axes, Pskovian Pikes (x 2 levels)
+- Tanarukk Militia Axemen, Tanarukk Militia Great Axes, Tanarukk Militia Spear Throwers, Tanarukk Militia Spearmen (x 4 levels)
 ## 3 units
 
 - Almohadi Heavy Crossbows, Almohadi Heavy Spears, Almohadi Heavy Swords
@@ -110,6 +107,8 @@ Written by `_session_tools/model_twins.py --apply`. Units in one group use the s
 - Eriador Archer Militia, Eriador Ballista, Eriador Catapult
 - Support Spearmen, Support Infantry, Support Cavalry
 - Britonus Militia Legion Heavy Cavalry, Britonus Militia Legion Light Cavalry, Britonus Militia Legion Spearmen (x 3 levels)
+- Dead Elf Blades, Dead Elf Spears, Dead Elf Riders
+- Lizardling Javelins, Lizardling Spears, Lizardling Warriors
 - Burgensis Elite Legion Heavy Cavalry, Burgensis Elite Legion Light Cavalry, Burgensis Elite Legion Spearmen
 - Burgensis Militia Legion Heavy Cavalry, Burgensis Militia Legion Light Cavalry, Burgensis Militia Legion Spearmen (x 3 levels)
 - Gondor Cavalry Militia, Gondor Cavalry, Gondor Pikemen
@@ -135,6 +134,7 @@ Written by `_session_tools/model_twins.py --apply`. Units in one group use the s
 - Lamedon Arquebusiers, Lamedon Cannon, Lamedon Clansmen
 - Lebennin Arquebusiers, Lebennin Cannon, Lebennin Spearmen
 - Rhûn Cannon, Rhûn Spearmen, Rhûn Warriors
+- Marsh Kin Bows, Marsh Kin Spears, Marsh Kin Blades
 - Imperial Heavy Crossbows, Imperial Mounted Crossbows, Imperial Pikes
 - Imperial Ribault, Imperial Rocket Battery, Sigmarite Temple Handgunners
 - Yrch Ballista, Yrch Catapult, Yrch Archers
@@ -157,9 +157,7 @@ Written by `_session_tools/model_twins.py --apply`. Units in one group use the s
 - Norse Light Halberds, Norse Light Spears, Norse Pikes (x 2 levels)
 - Dawnguard Bowmen, Dawnguard Arquebusiers, Dawnguard Two-handers
 - Hospitaller Sergeant Light Cavalry, Hospitaller Sergeant Spearmen, Hospitaller Sergeant Swordsmen
-- Lazarite Dismounted Knights, Lazarite Knights, Lazarite Knight Two-handers
 - Oathkeeper Dismounted Knights, Oathkeeper Knights, Oathkeeper Light Cavalry
-- Teutonic Knights, Teutonic Sergeant Spearmen, Teutonic Knight Two-handers
 - Ostland Halberdiers, Ostland Mounted Swordsmen, Ostland Swordsmen
 - Outremer Archers, Outremer Medium Halberds, Outremer Medium Swords
 - Polish Heavy Horse, Polish Heavy Lancers, Polish Heavy Swords
@@ -196,6 +194,7 @@ Written by `_session_tools/model_twins.py --apply`. Units in one group use the s
 - Goat Berserker Herd, Chieftain's Bodyguard
 - Bohemian Medium Lancers, Bohemian Heavy Spears
 - Bohemian Heavy Spears, Bohemian Heavy Horse
+- Scaled Warriors, Scaled Spears (x 2 levels)
 - Bulgarian Heavy Lancers, Sicilian Heavy Horse
 - Army Handguns, Army Pikes
 - Town Watch, Wall Guard
@@ -228,6 +227,7 @@ Written by `_session_tools/model_twins.py --apply`. Units in one group use the s
 - Lacon-Um First Legion, Lacon-Um Zenith Guard
 - French Medium Crossbows, French Pikes
 - French Light Horse, French Light Swords (x 2 levels)
+- Frost Giants, Mire Colossus
 - Georgian Archers, Georgian Heavy Spears
 - Gondor Archers, Gondor Arquebusiers
 - Gondor Archers, Gondor Veterans
@@ -314,11 +314,21 @@ Written by `_session_tools/model_twins.py --apply`. Units in one group use the s
 - Norse Light Halberds, Norse Light Spears
 - Northmen Legionnaires, Arquebus Maniple
 - Dawnguard Knights, Dawnguard Light Cavalry
+- Eagle Watch Dismounted Knights, Eagle Watch Knights (x 2 levels)
+- Eagle Watch Sergeant Arquebusiers, Eagle Watch Sergeant Swordsmen
+- Eagle Watch Knight Halberdiers, Eagle Watch Knight Two-handers (x 3 levels)
 - Hospitaller Sergeant Bowmen, Hospitaller Sergeant Arquebusiers
-- Lazarite Knights, Lazarite Knight Two-handers
-- Teutonic Sergeant Bowmen, Teutonic Sergeant Arquebusiers
-- Teutonic Dismounted Knights, Teutonic Knight Two-handers
-- Teutonic Knight Halberdiers, Teutonic Sergeant Swordsmen (x 3 levels)
+- Lazarite Dismounted Knights, Lazarite Knights (x 2 levels)
+- Lazarite Sergeant Arquebusiers, Lazarite Sergeant Swordsmen
+- Lazarite Knight Halberdiers, Lazarite Knight Two-handers (x 3 levels)
+- Montesa Dismounted Knights, Montesa Knights (x 2 levels)
+- Montesa Knight Halberdiers, Montesa Knight Two-handers (x 3 levels)
+- Tau Dismounted Knights, Tau Knights (x 2 levels)
+- Tau Sergeant Arquebusiers, Tau Sergeant Swordsmen
+- Tau Knight Halberdiers, Tau Knight Two-handers (x 3 levels)
+- Teutonic Dismounted Knights, Teutonic Knights (x 2 levels)
+- Teutonic Sergeant Arquebusiers, Teutonic Sergeant Swordsmen
+- Teutonic Knight Halberdiers, Teutonic Knight Two-handers (x 3 levels)
 - Ostland Great Cannon, Ostland Handgunners
 - Ostland Mounted Veterans, Ostland Veteran Swordsmen
 - Outremer Heavy Spears, Outremer Heavy Swords
@@ -333,10 +343,12 @@ Written by `_session_tools/model_twins.py --apply`. Units in one group use the s
 - Serbian Light Halberds, Serbian Light Spears (x 2 levels)
 - Sigmarite Temple Halberdiers, Sigmarite Temple Swordsmen
 - Sindar Spearmen, Sindar Wardens
+- Skeleton Archers, Skeleton Horse Archers
 - Stirland Halberdiers, Stirland Swordsmen
 - Svartalf Axemen, Svartalf Warriors (x 4 levels)
 - Svartalf Longbeard Axemen, Svartalf Longbeards (x 4 levels)
 - Svartalf Norse Quarrellers, Svartalf Norse Warriors
+- Tanarukk Ballista, Tanarukk Catapult
 - Tatar Light Horse, Tatar Light Spears
 - Thorn Crossbowmen, Thorn Patrolers
 - Tomb Skeleton Archers, Tomb Skeleton Horse Archers

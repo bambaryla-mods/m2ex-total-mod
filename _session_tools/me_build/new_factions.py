@@ -157,7 +157,7 @@ def plan_texts(files, texts=None):
                 if t in toks and n not in toks:
                     lines[j] = l[:inner.start(1)] + re.sub(rf"\b{t},", f"{t}, {n},", inner.group(1), count=1) + l[inner.end(1):]
         out["edb"] = "\n".join(lines)
-    out["ex"] = re.sub(r"(?m)^max_factions\s+\d+", "max_factions 40", out["ex"])
+    out["ex"] = re.sub(r"(?m)^max_factions\s+(\d+)", lambda q: f"max_factions {max(40, int(q.group(1)))}", out["ex"])   # never lower (the horde split raised it to 52)
     # our galadhrim are shown as Galadhrim
     key, old, new = GALADHRIM
     out["exp"] = re.sub(rf"(?m)^(\{{(?:EMT_)?{key.upper()}(?:_[^}}]*)?\}})([^\r\n]*)",

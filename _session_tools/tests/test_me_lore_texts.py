@@ -67,9 +67,12 @@ class TestLoreTexts(unittest.TestCase):
                and home.get(k.lower(), "noldor") != "noldor"]
         self.assertEqual(bad, [])
 
-    def test_imperium_lands_in_judea(self):
-        self.assertIn("Judea", self.E["historic_events.txt"]["ESC_IMPERIUM_BODY"])
-        self.assertIn("Judea", self.E["campaign_descriptions.txt"]["IMPERIAL_CAMPAIGN_IMPERIUM_DESCR"])
+    def test_imperium_lands_in_mesopotamia(self):
+        # Judea until the faction moves gave them Baghdad, Basra and Mosul (2026-12-18, surge_texts.py)
+        for t in (self.E["historic_events.txt"]["ESC_IMPERIUM_BODY"],
+                  self.E["campaign_descriptions.txt"]["IMPERIAL_CAMPAIGN_IMPERIUM_DESCR"]):
+            self.assertIn("Mesopotamia", t)
+            self.assertNotIn("Judea", t)
 
     def test_revert_roundtrip(self):
         import me_lore_texts as ml

@@ -17,20 +17,21 @@ class TestFactions(unittest.TestCase):
     def test_order_and_declaration(self):
         ids = re.findall(r"(?m)^faction\s+(\w+)", self.T["smf"])
         self.assertEqual(ids[-1], "slave")
-        self.assertEqual(ids[ids.index("tanarukk") + 1:-1], NEW)
+        from horde_split.common import NEW as HS   # the horde split (2026-12-11) adds its 10 after them
+        self.assertEqual(ids[ids.index("tanarukk") + 1:-1], NEW + HS + ["numeriil", "sudmerigo"])   # the two realms of 2026-12-18 come last
         for n in NEW:
             self.assertRegex(self.T["smf"], rf"(?m)^faction\s+{n}, spawned_on_event")
-            # plan 4 (place_factions.py) starts the landed new factions; Rhudaur stays dormant until plan 3
-            sys.path.insert(0, os.path.join(HERE, "..", "map"))
-            import place_factions as pf
+            # all 8 start with land: plan 4 (place_factions.py) landed 7, Rhudaur holds Hudson Bay since the faction
+            # moves (2026-12-18); none is dormant, all stay nonplayable
             dormant = rf"(?ms)^faction\t{n},[^\n]*\n[^\n]*\ndead_until_resurrected"
-            (self.assertNotRegex if n in pf.PLACEMENT else self.assertRegex)(self.T["strat"], dormant)
+            self.assertNotRegex(self.T["strat"], dormant)
             nonp = re.search(r"(?ms)^nonplayable\r?\n(.*?)^end", self.T["strat"]).group(1)
             self.assertIn(n, nonp.split())
 
     def test_max_factions(self):
-        self.assertRegex(self.T["ex"], r"(?m)^max_factions 40\s*$")
-        self.assertEqual(len(re.findall(r"(?m)^faction\s+\w+", self.T["smf"])), 39)
+        from horde_split.common import NEW as HS
+        self.assertRegex(self.T["ex"], r"(?m)^max_factions 52\s*$")   # 40 before the horde split (2026-12-11)
+        self.assertEqual(len(re.findall(r"(?m)^faction\s+\w+", self.T["smf"])), 41 + len(HS))
 
     def test_character_and_strat_models(self):
         for n, tpl in self.nf.TEMPLATE.items():

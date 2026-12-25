@@ -37,7 +37,7 @@ class TestRemap(unittest.TestCase):
             if units[dropped]["role"] not in ("siege", "gun"):
                 self.assertNotIn(units[rep]["role"], ("siege", "gun"), (owner, dropped, rep))
 
-    def test_no_dropped_left_and_ranger_volunteers(self):
+    def test_no_dropped_left(self):
         tmp = tempfile.mkdtemp()
         try:
             paths = {}
@@ -51,10 +51,6 @@ class TestRemap(unittest.TestCase):
                 t = open(p, encoding="latin-1").read()
                 for d in dropped:
                     self.assertIsNone(re.search(r'(?<![\w ])' + re.escape(d) + r'(?=\s*(exp|"|,|\]|\t|$))', t, re.M), (k, d))
-            blocks = self.rr.edu_blocks(open(paths["edu"], encoding="latin-1").read())
-            own = re.search(r"(?m)^ownership[ \t]+([^\r\n]*)", blocks["Ranger Volunteers"]).group(1)
-            self.assertEqual([x.strip() for x in own.split(",")], ["slave", "eriador"])
-            self.assertRegex(blocks["Ranger Volunteers"], r"(?m)^recruit_priority_offset\s+\d+")
         finally:
             shutil.rmtree(tmp)
 

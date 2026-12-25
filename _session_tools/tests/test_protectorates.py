@@ -1,10 +1,13 @@
 """Task 10: Native Protectorate units (protectorate_build.plan(): everything except the model install)."""
 import os, re, sys, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, ".."))
 sys.path.insert(0, os.path.join(HERE, "..", "unit_models"))
 
 
+@need("MEDM")
 class TestProtectorates(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

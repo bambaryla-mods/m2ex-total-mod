@@ -558,6 +558,8 @@ class TestLive(unittest.TestCase):
                 ruled["social"] = "slave"
                 if self.units[t]["nation"] == "Snaga":
                     ruled["nation"] = "Snaga"
+            # a pick the user has set since the file was written, which the guess now repeats (Frostborn Bear Riders, 12-14)
+            ruled.update({g: v for g, v in clicks.get(t, {}).items() if g in old[t] and self.units[t].get(g) == v})
             self.assertEqual({g: v for g, v in self.units[t].items() if g in old[t]}, dict(old[t], **ruled), t)
             self.assertNotIn(t, self.out["unsure"])
 
@@ -598,7 +600,10 @@ class TestLive(unittest.TestCase):
             if tags["nation"] == "Snaga":
                 self.assertEqual(tags["social"], "slave", t)
             if tags["species"] == "undead":
-                self.assertEqual((tags["social"], tags["kind"]), ("slave", "militia"), t)
+                # user 2026-12-13: the risen have "no militia training", the undead elves' royal units are nobles
+                ruled = {**dict.fromkeys(("orc_skeletons", "risen_elf_swords", "risen_elf_riders"), ("slave", "none")),
+                         **dict.fromkeys(("qt_foot_knights", "brightwing_vindicators", "icebound_wraiths"), ("noble", "professional"))}
+                self.assertEqual((tags["social"], tags["kind"]), ruled.get(t, ("slave", "militia")), t)
 
     def test_filled_units_carry_the_guess_of_every_upgrade_level(self):
         # the rows the user left unclicked on a unit they filled were accepted as shown: they are written down, so
@@ -606,6 +611,16 @@ class TestLive(unittest.TestCase):
         self.assertEqual({g for g in self.units["sea-ward footmen"] if "@" in g}, {"armour@1", "helmet@1"})
         self.assertEqual({g for g in self.units["gondor infantry"] if "@" in g},
                          {"armour@1", "helmet@1", "armour@2", "helmet@2", "armour@3", "helmet@3"})
+
+
+class TestHordeSplitTags(unittest.TestCase):
+    def test_horde_split_table_beats_the_guesses_and_clears_unsure(self):
+        out, unsure = P.horde_ruled({"bt_saurus": {"armour": "none"}, "gor herd": {"armour": "leather"}},
+                                    {"bt_saurus": ["armour"], "gor herd": ["helmet"]})
+        self.assertEqual(out["bt_saurus"]["armour"], "chainmail")
+        self.assertEqual(out["gor herd"], {"armour": "leather"})
+        self.assertNotIn("bt_saurus", unsure)
+        self.assertEqual(unsure["gor herd"], ["helmet"])
 
 
 if __name__ == "__main__":

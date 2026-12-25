@@ -37,5 +37,32 @@
     "half-troll": 20,
     "half_troll": 20,
     "half troll": 20
+  },
+  "_units_note": "One unit's own count (key = the unit's type), instead of everything above. User 2026-12-12: Ushabti great bows wiped out armies in one volley at 125 men; 14 = their count before the generator. Same day, tomb undead nerf: melee Ushabti 125 -> 16 (their old count too); 125 men at 3 hp was 5x the rest of the roster. User 2026-12-15: cut the troll count in half = the 15 troll units at the end.",
+  "units": {
+    "Tomb Ushabti": 16,
+    "Tomb Ushabti Great Bows": 14,
+    "barrow_trolls": 80,
+    "Mountain Trolls": 8,
+    "Battle Trolls": 8,
+    "Snow Trolls": 6,
+    "me_troll_drummers": 8,
+    "me_olog_hai": 8,
+    "me_trolls_of_the_white_hand": 8,
+    "me_trolls": 8,
+    "me_cave_trolls": 8,
+    "me_crag_trolls": 4,
+    "me_armoured_crag_trolls": 4,
+    "me_blue_crag_troll_hurlers": 22,
+    "me_cave_troll_drummers": 8,
+    "me_troll_avengers": 8,
+    "me_snow_trolls": 8,
+    "tw_armored_trolls": 10
+  },
+  "_unit_hp_note": "One unit's own hit points (key = the unit's type). User 2026-12-12: 'keep counts restore hitpoints' = the values from before the generator.",
+  "unit_hp": {
+    "Tomb Ushabti": 3,
+    "Tomb Ushabti Great Bows": 3,
+    "me_blue_crag_troll_hurlers": 6
   }
 }

@@ -57,8 +57,13 @@ def rebuild(mm):
     old = [(a, float(b), float(c)) for a, b, c in ITEM.findall(mm.group(4))]
     rows = levels[(chain, li)]
     k = len(rows)
+    seen = set()
     while k > 0 and rows[k - 1][3]:
+        # a foundry level holds nothing but Commonwealth lines: the plain Cannon lines before the block name the block's units again
+        if chain.startswith("foundry_") and rows[k - 1][0] in seen:
+            break
         k -= 1
+        seen.add(rows[k][0])
     block = [(u, float(r), float(x)) for u, r, x, _ in rows[k:]]
     if block != old:
         sm = difflib.SequenceMatcher(a=[u for u, _, _ in old], b=[u for u, _, _ in block], autojunk=False)

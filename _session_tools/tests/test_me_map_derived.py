@@ -1,7 +1,8 @@
-"""ME plan 4, Task 5: data derived from the map and the placement, checked on the LIVE files."""
+"""ME plan 4, Task 5: data derived from the map and the placement, checked on the LIVE files (since 2026-12-17 the
+satellite world map, 923 provinces; since 2026-12-18 the faction moves, map/world_sat/faction_moves.py)."""
 import os, re, sys, unittest
 HERE = os.path.dirname(os.path.abspath(__file__))
-for p in (os.path.join("..", "map"), "..", os.path.join("..", "me_build")):
+for p in (os.path.join("..", "map"), "..", os.path.join("..", "me_build"), os.path.join("..", "map", "world_sat")):
     sys.path.insert(0, os.path.join(HERE, p))
 SS = os.path.abspath(os.path.join(HERE, "..", ".."))
 BASE = os.path.join(SS, "data", "world", "maps", "base")
@@ -30,29 +31,38 @@ def regions():
 class TestDerived(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        import place_factions as pf
-        cls.pf = pf
+        import faction_moves as fm
+        from horde_split.common import FACTIONS as HS
+        cls.fm = fm
+        cls.parent = {f: v["template"] for f, v in HS.items()}      # horde family -> the faction it split from
         cls.R = regions()
-        secs = pf.sections(pf.rd(pf.STRAT))
-        cls.owner = {m.group(1): f for f, s in secs.items() for m in re.finditer(r"(?m)^\s*region\s+(\S+)", s)}
+        # live owners: the settlement blocks only (the trailing region/watchtower list of the slave section is not one)
+        own, _ = fm.owners(rd(os.path.join(CAMP, "descr_strat.txt")))
+        cls.owner = {s + "_Province": f for s, f in own.items()}
+        cls.moved = sorted(fm.HOMES)
 
     def test_creators_are_owners(self):
-        self.assertEqual(len(self.R), 746)
-        # fix_region_creators.py: a held province's creator is its owner; a rebel one's is the nearest real faction
+        self.assertEqual(len(self.R), 1069)
+        self.assertEqual(sorted(self.owner), sorted(r for r, _, _, _ in self.R))
+        # a held province's creator is its owner (a horde-family faction keeps its parent, forest/undead, on purpose);
+        # a rebel one's is a real faction
         cre = lambda c: c.split(",")[0].strip()
         bad = []
         for r, c, _, _ in self.R:
             own = self.owner.get(r)
-            if (own != "slave" and cre(c) != own) or (own == "slave" and cre(c) == "slave"):
+            ok = cre(c) != "slave" if own == "slave" else cre(c) in (own, self.parent.get(own))
+            if not ok:
                 bad.append((r, c, own))
         self.assertEqual(bad[:5], [], len(bad))
 
     def test_religions(self):
         bad = [(r, sum(rel.values())) for r, _, rel, _ in self.R if sum(rel.values()) != 100]
         self.assertEqual(bad[:5], [])
-        for fac, provs in self.pf.PLACEMENT.items():                 # the holder's faith leads
-            smf = rd(os.path.join(SS, "data", "descr_sm_factions.txt"))
+        smf = rd(os.path.join(SS, "data", "descr_sm_factions.txt"))
+        for fac in self.moved:                                       # the holder's faith leads in the moved homes
             faith = re.search(rf"(?ms)^faction\s+{fac}\b.*?^religion\s+(\w+)", smf).group(1)
+            provs = {r for r, f in self.owner.items() if f == fac}
+            self.assertTrue(provs, fac)
             for r, _, rel, _ in self.R:
                 if r in provs:
                     self.assertEqual(max(rel, key=rel.get), faith, (fac, r, rel))
@@ -72,9 +82,14 @@ class TestDerived(unittest.TestCase):
         have = {r for r, _, _, _ in self.R}
         named = set(re.findall(r"\b(\w+_Province)\b", t))
         self.assertEqual(sorted(named - have), [])
-        for fac, provs in self.pf.PLACEMENT.items():
+        # a moved faction's goal is not (mostly) the old home it left: those were rewritten to the new home provinces
+        old, _ = self.fm.owners(rd(self.fm.SNAP))                    # descr_strat before the moves
+        for fac in self.moved:
             m = re.search(rf"(?ms)^{fac}\s*\nhold_regions ([^\n]*)", t)
-            self.assertTrue(m and set(m.group(1).split()) <= set(provs), fac)
+            self.assertTrue(m, fac)
+            hold = set(m.group(1).split())
+            left = {s + "_Province" for s, f in old.items() if f == fac} - {r for r, f in self.owner.items() if f == fac}
+            self.assertLessEqual(2 * len(hold & left), len(hold), (fac, sorted(hold & left)))
 
     def test_garrisons(self):
         g = open(os.path.join(SS, "script", "ss63", "start_garrison_data.nut"), encoding="latin-1").read()

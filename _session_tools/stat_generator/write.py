@@ -14,7 +14,7 @@ per-level tags by the list position, `armour@<i>`); only armour_ug_levels is re-
 """
 import datetime, json, os, shutil
 
-from stat_generator import baseline as BL, mercs as MC
+from stat_generator import baseline as BL, facts, mercs as MC
 from tier_rebalance import edu as E
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -111,6 +111,8 @@ def changes(rows, base, rule, cur=None):
         speed = round((1.0 if b["speed"] is None else b["speed"]) * s["speed"], 3)
         c["speed"] = None if b["speed"] is None and speed == 1.0 else speed
         c.update(rule.price(_numbers(s), f.get("cavalry"), bool(f.get("pri_missile"))))
+        if facts.LEGION.match(t):
+            c["upkeep"] = 0          # the King's Legion costs no upkeep (legion_upkeep.py, 2026-12-03)
         now = cur.get(t) or b
         ug = _ug(t, b, now, r.get("runs") or [], s["levels"], notes)
         if ug is not None:

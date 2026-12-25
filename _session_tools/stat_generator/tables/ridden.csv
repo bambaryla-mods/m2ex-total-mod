@@ -4,4 +4,7 @@ gorgoroth,11,9,Uruk Great Beasts
 chariot,8,12,scythed chariots: the scythes hit on the charge
 ox_,8,9,oxen platforms
 spider,7,5,great spiders (no rider weapon)
+carnosaur,13,10,"horde split 2026-12-11 (Claude's numbers): apex predator, bite above the elephant's trample"
+stegadon,10,12,"horde split 2026-12-11 (Claude's numbers): horned charge like a chariot, trample like an elephant"
+giant,16,12,"Frost Giants 2026-12-13 (Claude's numbers): above the carnosaur, few of them"
 default,10,9,vanilla Elephants

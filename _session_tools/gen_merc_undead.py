@@ -3,7 +3,9 @@ Only the Undead (ownership cumans) can hire them. Lines are tagged `;undead` so 
  basic (every pool): skeleton warriors / spearmen / archers, zombies, skeleton horsemen / horse archers, black knights
  elite (European pools): grave guards, tomb guards, mummies, ushabti, scorpion legion, barded black knights, crypt ghouls, the two Tomb engines
  coast (coast pools): the Vampire Coast gunner mobs, deck gunners, men o' bones, the two Vampire Coast engines
-usage: python gen_merc_undead.py [--apply]"""
+usage: python gen_merc_undead.py [--apply]
+STALE since gen_merc_pools.py (2026-11-11, per-province pools): its pool names match nothing now and a run would wipe the
+per-province stock. Since the horde split the ;undead lines are filtered per pool by `python -m horde_split.apply --mercs`."""
 import re, sys
 SS = r'C:\Program Files (x86)\Steam\steamapps\common\Medieval II Total War\mods\SS6.3\data'
 P = SS + r'\world\maps\campaign\imperial_campaign\descr_mercenaries.txt'

@@ -1,5 +1,5 @@
-"""Knightly orders, battles area (2026-11-29): look battles ORD_Look_01..03 (historical battles), two orders a side,
-every order unit once: Commonwealth vs rebels (both own the order units). Map files from the regional batch's backup of
+"""Knightly orders, battles area (2026-11-29): look battles ORD_Look_NN (historical battles), one order a side,
+every order unit: Commonwealth vs rebels (both own the order units). Map files from the regional batch's backup of
 AlpineRedux, descr_battle from me_build/look_battles.descr_battle. Text keys appended to battle_descriptions.txt."""
 import os, re, sys, shutil
 from orders_build.common import SS, SD, rd, wr, load_manifest, save_manifest
@@ -9,25 +9,38 @@ sys.path.insert(0, os.path.join(SS, "_session_tools", "me_build"))
 CUSTOM = os.path.join(SD, "world", "maps", "battle", "custom")
 TXT = os.path.join(SD, "text", "battle_descriptions.txt")
 MAP = os.path.join(SD, "..", "_session_tools", "fixtures", "AlpineRedux")
-# user 2026-11-29 (round 4): "remove historical battles existing and new ones only for the things i asked for" - one
-# battle, the six units of that round, three a side
-BATTLES = [("Round 4 fixes", [("hospitaller", "lcav"), ("templar", "bow"), ("livonian", "spear")],
-            [("redcross", "spear"), ("oathkeepers", "gun"), ("oathkeepers", "xbow")])]
+# user 2026-12-14: "clear all historical battles and setup new ones in a way that each is 2 knightly orders so i can check
+# them out": every unit of both orders, once per armour look that differs. (order, only these looks or None = all)
+BATTLES = [("templar", "hospitaller"), ("teutonic", "tau"), ("santiago", "montesa"), ("lazarus", "eaglewatch"),
+           ("dawnguard", "hunters"), ("teutonic+", "tau+"), ("montesa+", "lazarus+"),          # "+" = the looks that did
+           ("oathkeepers", "eaglewatch+")]                                                     # not fit in one army
+SLOTS = ["knights", "tyr", "lcav", "dism", "twoh", "halb", "silverhand", "paladins", "vanguard", "royalguard", "sword", "spear",
+         "marines", "xbow", "sxbow", "bow", "gun"]        # the general first
+AREAS = {0: ((-380, -430), (-191, -190), 90), 1: ((-60, -430), (130, -190), -90)}
+STEP, WIDTH, FULL = 48, 36, 20
 
 
-def _riders():
-    """every rider given a weapon swap (lance or spear, round 3) - they all carry a sword sidearm"""
-    return [RS.unit_type(o["id"], s) for o in RS.ALL for s in RS.pool_slots(o)
-            if o["slots"][s][0][:2] in (("conv", "rider_lance"), ("conv", "rider_spear"))]
+def looks(order):
+    """[(unit, armour step)]: each unit of the order, once per model that differs; at most 20, the middle looks go first"""
+    import look_battles as lb
+    blocks, o, first, middle = lb._blocks(), RS.BY_ID[order.rstrip("+")], [], []
+    for s in sorted(RS.pool_slots(o), key=SLOTS.index):
+        u = RS.unit_type(o["id"], s)
+        models = [m.strip() for m in re.search(r"(?m)^armour_ug_models[ \t]+([^;\r\n]*)", blocks[u]).group(1).split(",")]
+        steps = sorted({m: i for i, m in reversed(list(enumerate(models)))}.values())
+        first += [(u, i) for i in steps]
+        middle += [(u, i) for i in steps[1:-1]]
+    spare = middle if len(first) > FULL else []
+    return spare if order.endswith("+") else [x for x in first if x not in spare]
+
+
+def title(order):
+    return RS.BY_ID[order.rstrip("+")]["name"] + (" (middle armour)" if order.endswith("+") else "")
 
 
 def plan():
-    out = []
-    for n, (title, a, b) in enumerate(BATTLES, 1):
-        side = lambda us: [(RS.unit_type(o, s), 0) for o, s in us]
-        out.append({"name": f"ORD_Look_{n:02d}", "title": f"Knightly orders {n:02d}: {title}",
-                    "sides": [("commonwealth", side(a)), ("slave", side(b))]})
-    return out
+    return [{"name": f"ORD_Look_{n:02d}", "title": f"Orders {n}: {title(a)} vs {title(b)}",
+             "sides": [("commonwealth", looks(a)), ("slave", looks(b))]} for n, (a, b) in enumerate(BATTLES, 1)]
 
 
 def _strip_txt(t):
@@ -45,7 +58,7 @@ def apply(dry):
         os.makedirs(d, exist_ok=True)
         for f in ("map.wfc", "snapshot_battle.tga"):
             shutil.copy2(os.path.join(MAP, f), os.path.join(d, f))
-        open(os.path.join(d, "descr_battle.txt"), "w", encoding="latin-1", newline="").write(lb.descr_battle(bt))
+        open(os.path.join(d, "descr_battle.txt"), "w", encoding="latin-1", newline="").write(lb.descr_battle(bt, AREAS, STEP, WIDTH))
         dirs.append(os.path.relpath(d, SD).replace("\\", "/"))
     M = load_manifest()
     t = _strip_txt(rd(TXT, "utf-16"))
@@ -54,7 +67,7 @@ def apply(dry):
     add = []
     for bt in B:
         k = bt["name"].upper()
-        add += [f"{{{k}_TITLE}}{bt['title']}", f"{{{k}_DESCR}}Look check of the knightly orders (2026-11-29): {bt['title']}."]
+        add += [f"{{{k}_TITLE}}{bt['title']}", f"{{{k}_DESCR}}Every unit of both, once per armour look. The Commonwealth side attacks."]
     wr(TXT, t.rstrip("\r\n") + nl + nl.join(add) + nl, "utf-16")
     sb = TXT + ".strings.bin"
     if os.path.exists(sb):

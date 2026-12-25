@@ -5,13 +5,20 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SC = os.path.join(HERE, "..", "..", "script", "ss63")
 SD = os.path.join(HERE, "..", "..", "data")
 NEW = ["lindon", "noldor", "scros", "duergar", "dunland", "variags", "anduin", "rhudaur"]
+# the ten herds and dead domains of the horde split (2026-12-11): letters_voice.nut fills them from court_voice_kin.nut
+KIN = {"ratswarm", "ratclans", "marshkin", "lizards", "saurians", "ironbound", "marshknights", "drowned", "cairndead",
+       "deadelves"}
 
 
-def blocks(t):
-    v = t[t.index("let V = {"):t.index("let PLAIN")]
+def voices():
+    """faction -> slot -> the whole text of its pool, from court_voice_near/far/dark.nut (2026-11-25: every slot a pool)"""
     out = {}
-    for m in re.finditer(r"(?ms)^    (\w+) = \{[^\n]*\n(.*?)^    \}", v):   # a header may carry a // comment
-        out[m.group(1)] = {k.group(1): k.group(2) for k in re.finditer(r"(?m)^        (\w+) = ([^\n]*)", m.group(2))}
+    for part in ("near", "far", "dark"):
+        with open(os.path.join(SC, f"court_voice_{part}.nut"), encoding="utf-8") as f:
+            t = f.read()
+        for m in re.finditer(r"(?ms)^    (\w+) = \{[^\n]*\n(.*?)^    \}", t):
+            out[m.group(1)] = {k.group(1): k.group(2) for k in
+                               re.finditer(r"(?ms)^        (\w+) = (\[.*?\])[ \t]*$", m.group(2))}
     return out
 
 
@@ -20,20 +27,23 @@ class TestLetterVoices(unittest.TestCase):
     def setUpClass(cls):
         cls.voice = open(os.path.join(SC, "letters_voice.nut"), encoding="utf-8").read()
         cls.data = open(os.path.join(SC, "letters_data.nut"), encoding="utf-8").read()
-        cls.V = blocks(cls.voice)
+        cls.V = voices()
         cls.facs = re.findall(r"(?m)^faction\s+(\w+)", open(os.path.join(SD, "descr_sm_factions.txt"), encoding="latin-1").read())
 
     def test_every_faction_has_a_voice(self):
         keys = set(self.V["gondor"])
-        lam = {k for k, v in self.V["gondor"].items() if v.startswith("@(")}
+        lam = {k for k, v in self.V["gondor"].items() if "@(c)" in v}
         self.assertEqual(len(keys), 16)
+        self.assertEqual(lam, {"take", "lose", "last", "rise"})
+        self.assertEqual({f for f in self.facs if f not in self.V and f != "papal_states"}, KIN)
+        self.assertIn('require("ss63.court_voice_kin")', self.voice)
         for f in self.facs:
-            if f == "papal_states":
+            if f == "papal_states" or f in KIN:
                 continue
             self.assertIn(f, self.V, f)
             self.assertEqual(set(self.V[f]), keys, f)
             for k in lam:
-                self.assertTrue(self.V[f][k].startswith("@("), (f, k))
+                self.assertEqual(self.V[f][k].count('$"'), self.V[f][k].count("@(c)"), (f, k))
 
     def test_galadhrim_not_forgers(self):
         b = " ".join(self.V["galadhrim"].values()).lower()

@@ -1,11 +1,14 @@
 """Regional batch look gate (user 2026-11-28): every imported 1648 model gets the head (face, not the helmet) of the
 Austrian Medium Halberds (Tsardoms Landsknecht Halberdiers, austria texture)."""
 import os, sys, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [os.path.join(HERE, ".."), os.path.join(HERE, "..", "unit_models"), os.path.join(HERE, "..", "me_build")]
 
 
+@need("data/unit_models/_Units/regional/new_Units/kroaten/textures/kroaten.texture")     # the pre-swap sheets were cleaned up
 class TestHeads(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

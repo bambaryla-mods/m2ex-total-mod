@@ -101,7 +101,7 @@ Slot names are the engine's internal faction keys (renamed on 2026-10-25 from th
 
 | In-game name | Slot | Folk | Religion | Engine culture | Start (towns) | Owned | Recruit (inf/cav/siege/ship) | Replaced / earlier name |
 |---|---|---|---|---|---|---|---|---|
-| **Commonwealth** (playable) | `commonwealth` | Poland + Europeans | polish | northern_european | Thorn, Gdansk | 132 | 128 (90/33/5/0) | vanilla Poland; was a Warhammer Empire placeholder "Rzeczpospolita" |
+| **Commonwealth** (playable) | `commonwealth` | Poland + Europeans | polish | northern_european | Olsztyn, Gdansk | 132 | 128 (90/33/5/0) | vanilla Poland; was a Warhammer Empire placeholder "Rzeczpospolita" |
 | Stewardship of Gondor | `gondor` | Dúnedain | islam | greek | Magdeburg, Nuremburg, Frankfurt, Cologne, Groningen | 52 | 33 (23/4/3/3) | vanilla Sicily |
 | Kingdom of Arnor | `arnor` | Dúnedain | islam | greek | Rome, Ancona, Bologna, Pisa | 28 | 18 (11/4/3/0) | vanilla Byzantium |
 | Principality of Dol Amroth | `amroth` | Dúnedain | islam | greek | Constantinople, Adrianople, Canakkale, Nicaea | 26 | 23 (11/6/3/3) | vanilla Aragon |

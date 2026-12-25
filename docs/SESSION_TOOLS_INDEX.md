@@ -6,6 +6,7 @@ Copies of every Python tool written for SS6.3. Originals: S2 = the session files
 
 | src | file | purpose |
 |---|---|---|
+| SS6.3 | outposts/ (`python -m outposts [--apply | --remove]`) | The player's secondary settlements (2026-12-18): building chains, texts, pictures and unit classes. Run it LAST after any tool that rewrites export_descr_buildings.txt. |
 | S2 | accents_fix.py |  |
 | S2 | add_faction.py | Add a NEW (30th) faction slot to SS6.3, cloned from a donor faction's records everywhere the data enumerates factions (Svartalfar = slot `svarta`, don |
 | S2 | add_faction_daemon.py | Add a NEW (30th) faction slot to SS6.3, cloned from a donor faction's records everywhere the data enumerates factions (Svartalfar = slot `svarta`, don |

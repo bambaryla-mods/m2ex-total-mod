@@ -5,6 +5,8 @@
 3. no me_ unit keeps DaC's hit points / secondary attack / upgrade costs scale;
 4. no replaced unit pairs an SS6.3 soldier (skeleton) with a DaC look of another weapon class or body family."""
 import os, re, sys, json, unittest, collections
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 for p in ("..", os.path.join("..", "unit_models"), os.path.join("..", "me_build")):
     sys.path.insert(0, os.path.join(HERE, p))
@@ -30,11 +32,14 @@ class TestRecruitLevels(unittest.TestCase):
     def test_templates_persisted(self):
         import unit_templates as ut
         T = ut.load()
-        me = [t for t in blocks() if t.startswith("me_")]
+        # bg_swaps.py (user 2026-12-08) made this one later: Anduin's general bodyguard, a copy of me_framsguard that no
+        # building recruits, so it has no template lines
+        me = [t for t in blocks() if t.startswith("me_") and t != "me_framsguard_bg"]
         self.assertEqual(sorted(set(me) - set(T)), [])
         for t, v in T.items():
             self.assertEqual(set(v), {"faction", "template", "tf", "officers", "tdic", "source"}, t)
 
+    @need("data/_backup_me_units_2026-11-24")
     def test_levels_match_template(self):
         import unit_templates as ut
         T = ut.load()
@@ -103,9 +108,12 @@ class TestBlocks(unittest.TestCase):
         self.assertTrue(ours * 0.75 < theirs < ours * 1.25, (theirs, ours))
 
     def test_big_creatures_keep_their_numbers(self):
-        """DaC's trolls never take an infantry template's head count: at most 12 men on foot when hit points are above 3."""
-        self.assertEqual([t for t, b in self.me.items() if int(lst(b, "stat_health")[0]) > 3 and int(lst(b, "soldier")[1]) > 12
-                          and lst(b, "category") == ["infantry"]], [])      # mounted ones keep DaC's rider count
+        """DaC's trolls never take an infantry template's head count: at most 12 men on foot when hit points are above 3.
+        The half-trolls stay at 20 (user 2026-12-15: the troll halving leaves them out)."""
+        half = {"me_isengard_half_trolls", "me_armoured_half_trolls", "me_savage_half_trolls"}
+        big = {t: int(lst(b, "soldier")[1]) for t, b in self.me.items() if int(lst(b, "stat_health")[0]) > 3
+               and int(lst(b, "soldier")[1]) > 12 and lst(b, "category") == ["infantry"]}     # mounted: DaC's rider count
+        self.assertEqual(big, {t: 20 for t in half})
 
     def test_custom_cost_follows_cost(self):
         bad = [t for t, b in self.me.items() if lst(b, "stat_cost")[5] != lst(b, "stat_cost")[1]]
@@ -115,7 +123,9 @@ class TestBlocks(unittest.TestCase):
 class TestGeneralUnits(unittest.TestCase):
     def test_every_new_faction_has_a_general_unit(self):
         """'there is no general unit for faction(lindon)' (unit_db.cpp 3974) at every start: each new faction owns a
-        general unit, of the same category as its template faction's, and not a creature or a missile unit."""
+        general unit, of the same category as its template faction's, and not a creature or a missile unit. Two were
+        chosen by the user later: Anduin rides (Framsguard, 2026-12-08), Rhudaur walks (the Morholt's Chosen)."""
+        chosen = {"anduin": ("me_framsguard_bg", "cavalry"), "rhudaur": ("me_morholt_chosen", "infantry")}
         import new_factions as nf, general_units as gu
         B = blocks()
         gens = {f: [t for t, b in B.items() if f in lst(b, "ownership") and "general_unit" in lst(b, "attributes")]
@@ -123,12 +133,16 @@ class TestGeneralUnits(unittest.TestCase):
         self.assertEqual([f for f, g in gens.items() if not g], [])
         for f, g in gens.items():
             b = B[g[0]]
-            self.assertEqual(lst(b, "category"), [gu.template_category(f)], (f, g))
+            if f in chosen:
+                self.assertEqual((g[0], lst(b, "category")[0]), chosen[f])
+            else:
+                self.assertEqual(lst(b, "category"), [gu.template_category(f)], (f, g))
             self.assertEqual(lst(b, "stat_health")[0], "1", (f, g))
             self.assertEqual(lst(b, "stat_pri")[2], "no", (f, g))
 
 
 class TestPairings(unittest.TestCase):
+    @need("DAC")
     def test_classifier(self):
         """Crossbow skeleton + sword look and human skeleton + goblin look are caught; a same-skeleton pair (Arnor
         Militia) and DaC's dwarves-on-goblin-skeletons (Longbeard Phalanx) are not."""
@@ -171,6 +185,7 @@ class TestPairings(unittest.TestCase):
                     bad.append((t, sol))
         self.assertEqual(bad[:5], [], len(bad))
 
+    @need("DAC")
     def test_no_class_or_family_mismatch(self):
         import build_models as bm
         self.assertEqual(bm.mismatches(live=True), [])

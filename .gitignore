@@ -32,6 +32,8 @@
 /_session_tools/vanilla_reference/
 /_session_tools/fixtures/
 /_session_tools/map_layers/
+/_session_tools/map/world_sat/data/
+/_session_tools/map/world_sat/ws_stage/
 /_session_tools/unit_cards/_icon_cache/
 /_session_tools/unit_cards/_stage/
 /_session_tools/unit_cards/_work/
@@ -120,3 +122,9 @@ _backup*/
 
 # Screenshots for the guides (after the image patterns above, so they win)
 !/site/shots/*.png
+
+# copies of other mods' settlement files and the record of what is installed
+/_session_tools/settlement_stretch/originals*/
+
+# a printed copy of the unit file (game data)
+/_session_tools/new_realms/_edu_preview.txt

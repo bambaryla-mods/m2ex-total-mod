@@ -72,6 +72,20 @@ class BuildPlan(unittest.TestCase):
                     "overlaytextures/dirt_01.texture"):
             self.assertIn(rel, {r.lower() for r in self.rels}, rel)
 
+    def test_texture_named_inside_engine_mesh(self):
+        tex = self.mod / "data/unit_models/_Units/fake/textures/ladder.texture"
+        tex.write_bytes(b"t")
+        (self.mod / "data/siege_engines/ladder.mesh").write_bytes(
+            b"\x00\x01unit_models/_Units/fake/textures/ladder.texture\x00")
+        rels = {i.rel.lower() for i in plan.build_plan(self.mod).items}
+        self.assertIn("unit_models/_units/fake/textures/ladder.texture", rels)
+
+    def test_tga_twin_of_named_texture_kept(self):
+        named = next(i.rel for i in self.p.items if i.rel.lower().endswith("a_diff.dds"))
+        (self.mod / "data" / named).with_suffix(".tga").write_bytes(b"t")
+        rels = {i.rel.lower() for i in plan.build_plan(self.mod).items}
+        self.assertIn("unit_models/_units/fake/textures/a_diff.tga", rels)
+
     def test_items_loose_with_size(self):
         a = next(i for i in self.p.items if i.rel.endswith("a_lod0.mesh"))
         self.assertEqual((a.where, a.size), ("loose", 60))

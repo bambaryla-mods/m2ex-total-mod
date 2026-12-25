@@ -118,6 +118,10 @@ NOTAIL = {"eneidain_refugee"}
 BRITISH |= NOTAIL
 STATE |= BRITISH
 NOFRAME = {"royal_banner_scotland"} | NOTAIL
+# 2026-12-14 (user: "remove the wing that's hanging there and replace it with a bigger banner instead (no transparency)"):
+# NO knight cloth has the Lithuanian tail any more. The knight bodies are built with mode "whole" = the flag covers the
+# whole cloth, opaque. no_tail_banners.py then gives every bearer's cloth its final (bigger) size: run it after this
+# script, unit_banners.py and the dec03 / batch bearer builders.
 
 
 def frame_of(fk):
@@ -149,6 +153,8 @@ def upright_piece(fk, pw, ph, mode, opts=None):
     outline; "fit" = cut the cloth down to the flag's own proportions (the hat's square cloth, 2026-11-17): the flag
     hangs from the top of the pole and the rest of the cloth is cut away"""
     e, img = MAN[fk], IMGS[fk]
+    if mode == "whole":      # the flag covers the whole cloth, nothing cut away
+        return shade(art(fk, pw, ph)[0])
     if e.get("fill") and mode in (None, "lith") and not (opts or {}).get("center"):
         # 2026-11-17 (user): the Union Flag keeps its own rectangle on the knight (inside the Lithuanian outline, tail
         # kept) and on the plate: drawn full width at its proportions from the top, the cloth below cut away
@@ -216,12 +222,14 @@ def paint(sheet, fk, rect, orient, aspect, mode=None, opts=None):
     cloth = sheet.crop(rect).split()[3].filter(ImageFilter.MaxFilter(25)).filter(ImageFilter.MinFilter(25))
     piece = piece.convert("RGBA")
     cut = piece.split()[3]
-    piece.putalpha(ImageChops.multiply(cloth, cut))
+    if mode != "whole":                          # a whole cloth is opaque: the sheet's alpha may still hold an old cut-out
+        piece.putalpha(ImageChops.multiply(cloth, cut))
     sheet.paste(piece, rect[:2])
     # where the flag is cut away at the area's border, clear the bleed ring too; a full no-tail rectangle gets its own
     # edge colour there (the vanilla cloth's red-brown rim bled in as a thin red line, user 2026-12-07)
-    if mode or np.asarray(cut).min() < 128 or fk in NOTAIL:
-        RG = 24 if fk in NOTAIL else RING   # no-tail: nothing else near it on the bearer sheet; wider = clean far mips
+    whole = mode == "whole"
+    if mode or np.asarray(cut).min() < 128:
+        RG = 24 if whole else RING   # no-tail: nothing else near it on the bearer sheet; wider = clean far mips
         ext = np.pad(np.asarray(cut), RG, mode="edge")
         X0, Y0 = max(0, x0 - RG), max(0, y0 - RG)
         X1, Y1 = min(sheet.width, x1 + RG), min(sheet.height, y1 + RG)
@@ -234,7 +242,7 @@ def paint(sheet, fk, rect, orient, aspect, mode=None, opts=None):
         col = col[Y0 - (y0 - RG):Y1 - (y0 - RG), X0 - (x0 - RG):X1 - (x0 - RG)]
         keep = ring & (ext >= 128)
         a[Y0:Y1, X0:X1, :3][keep] = col[keep]
-        if fk in NOTAIL:                    # opaque too, or far mips average the edge alpha below the cut-out
+        if whole:                           # opaque too, or far mips average the edge alpha below the cut-out
             a[Y0:Y1, X0:X1, 3][keep] = 255
         sheet.paste(Image.fromarray(a, "RGBA"))
 
@@ -422,7 +430,7 @@ if ONLY in (None, "knight"):
     mesh_rel = f"{REL}/knight/northern_captain_flag_lith_lod0.mesh"
     if not DRY:
         os.makedirs(os.path.dirname(ss_path(mesh_rel)), exist_ok=True); km.save(ss_path(mesh_rel))
-    build_body("knight", tk, t[1], t[2], a[1], a[2], [(tuple(round(v * S) for v in (202, 324, 401, 455)), "up", ASPECT["knight"], "lith", None)],
+    build_body("knight", tk, t[1], t[2], a[1], a[2], [(tuple(round(v * S) for v in (202, 324, 401, 455)), "up", ASPECT["knight"], "whole", None)],
                SD, mesh_rel=mesh_rel)
 
 # ---- knightw: the knight with his cloth stretched away from the pole so a 2:1 banner of arms fills the full height ----
@@ -439,8 +447,7 @@ if ONLY in (None, "knightw"):
     ink = lambda u, v: u >= 0.5 and KR[0] - 3 <= (2 * u - 1) * SIZE <= KR[2] + 3 and KR[1] - 3 <= v * SIZE <= KR[3] + 3
     cl = [v for v in V if ink(*uvk[v])]; wd = [v for v in V if not ink(*uvk[v])]
     cw = pos[wd].mean(0); _, _, vt = np.linalg.svd(pos[wd] - cw, full_matrices=False); ax = vt[0]
-    frac = compose.lith_mask(LITH, 1000, 569)[1]                    # the body's share of the cloth width (0.674)
-    KW = 2.0 / frac                                                 # body 2:1
+    KW = 2.0                                                        # the whole cloth 2:1
     k = KW / ASPECT["knight"]
     tt = (pos[cl] - cw) @ ax; proj = cw + np.outer(tt, ax)
     pos[cl] = proj + k * (pos[cl] - proj)
@@ -452,7 +459,7 @@ if ONLY in (None, "knightw"):
     if not DRY:
         os.makedirs(os.path.dirname(ss_path(mesh_rel)), exist_ok=True); km.save(ss_path(mesh_rel))
     print(f"knightw: {len(cl)} cloth vertices stretched x{k:.2f} across (cloth {KW:.2f}:1)")
-    build_body("knightw", tk, t[1], t[2], a[1], a[2], [(KR, "up", KW, "lith", None)], SD, mesh_rel=mesh_rel)
+    build_body("knightw", tk, t[1], t[2], a[1], a[2], [(KR, "up", KW, "whole", None)], SD, mesh_rel=mesh_rel)
 
 # ---- knightfit: per flag, the knight's cloth stretched across so its body has EXACTLY the flag's proportions ----
 # (2026-11-18, user: "the big flag is small again, you sure it takes 100% possible size?" - a 1.5-1.75:1 flag at its
@@ -461,7 +468,6 @@ if ONLY in (None, "knightw"):
 if ONLY in (None, "knightfit"):
     tk = ss_by["northern_captain_early_flag"]; t, a = tex_of(tk, "poland")
     KR = tuple(round(v * S) for v in (202, 324, 401, 455))
-    frac = compose.lith_mask(LITH, 1000, 569)[1]
     for fk in sorted(k for k in MAN if MAN[k].get("fill") and (not FLAGS_ONLY or k in FLAGS_ONLY)):
         km = Mesh(ss_path(f"{REL}/knight/northern_captain_flag_lith_lod0.mesh"))
         g = [x for x in km.groups if x.name == "pole05"][0]
@@ -471,7 +477,7 @@ if ONLY in (None, "knightfit"):
         cl = [v for v in V if ink(*uvk[v])]; wd = [v for v in V if not ink(*uvk[v])]
         cw = pos[wd].mean(0); _, _, vt = np.linalg.svd(pos[wd] - cw, full_matrices=False); ax = vt[0]
         fa = IMGS[fk].width / IMGS[fk].height
-        KW = fa if fk in NOTAIL else fa / frac           # the whole cloth (body + tail) so the body is fa:1
+        KW = fa                                          # the whole cloth is the flag (no tail since 2026-12-14)
         k = KW / ASPECT["knight"]
         tt = (pos[cl] - cw) @ ax; proj = cw + np.outer(tt, ax)
         pos[cl] = proj + k * (pos[cl] - proj)
@@ -485,7 +491,7 @@ if ONLY in (None, "knightfit"):
             os.makedirs(os.path.dirname(ss_path(mesh_rel)), exist_ok=True); km.save(ss_path(mesh_rel))
         BODY_OPTS[key] = {"only": {fk}}
         n0 = len(new_entries)
-        build_body(key, tk, t[1], t[2], a[1], a[2], [(KR, "up", KW, None if fk in NOTAIL else "lith", None)], SD,
+        build_body(key, tk, t[1], t[2], a[1], a[2], [(KR, "up", KW, "whole", None)], SD,
                    mesh_rel=mesh_rel)
         for e in new_entries[n0:]:
             e['name'] = f"flag_knightfit_{fk}"           # not flag_knightfit_<fk>_<fk>

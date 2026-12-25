@@ -1,5 +1,7 @@
 """ME plan 1, Tasks 1.6 / 2.2 / 2.3: new DaC units (me_build/build_new_units.plan(kind))."""
 import os, re, sys, json, glob, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 for p in ("..", os.path.join("..", "unit_models"), os.path.join("..", "me_build")):
     sys.path.insert(0, os.path.join(HERE, p))
@@ -15,6 +17,7 @@ def lst(b, k):
     return [x.strip() for x in get(b, k).split(",") if x.strip()]
 
 
+@need("DAC")
 class TestNewUnitsExisting(unittest.TestCase):
     KIND = "existing"
 
@@ -118,6 +121,7 @@ class TestNewUnitsExisting(unittest.TestCase):
             self.assertTrue(u["type"].startswith("me_"))
 
 
+@need("DAC")
 class TestNewUnitsNewFactions(TestNewUnitsExisting):
     """Task 2.2: the 8 new factions' full rosters (same rules, plus counts, strength targets and every tier recruitable)."""
     KIND = "new"

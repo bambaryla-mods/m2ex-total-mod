@@ -67,12 +67,20 @@ ok = ~np.isin(code, [SEA, PRT, SET, WST]) & W.tile_land() & ~W.imp_tiles() & ~is
 # the engine also refused the next tile over (2nd load test, 2026-12-04): keep towers 3 tiles away from every refused
 # spot (7x7); BLOCKED_ROUND2 = the tiles refused on that second test
 BLOCKED_ROUND2 = {(698, 232), (781, 371), (784, 367), (720, 414), (734, 385), (710, 221), (660, 397), (662, 344), (479, 559), (666, 343), (706, 233)}   # (666, 343): 3rd load test, 4 tiles from (662, 344); (706, 233): 2026-12-10 after the mountain-split fix
+if TW > 2000:   # satellite world map (2026-12-17): the lists above are tiles of the old map
+    BLOCKED, BLOCKED_ROUND2 = {  # refused by the game on the first load test (cause unknown for those off the fords)
+        (655, 1097), (675, 993), (929, 647), (957, 566), (1155, 792), (1180, 674), (1195, 711), (1238, 824), (1277, 827),
+        (1277, 1034), (1315, 870), (1323, 855), (1327, 769), (1328, 801), (1336, 699), (1363, 690), (1370, 656), (1375, 679),
+        (1383, 872), (1399, 842), (1446, 824), (1448, 828), (1477, 777), (1732, 993), (1929, 1020), (2235, 768),}, set({(1450, 824), (1371, 691), (1371, 660)})   # second load test, 2026-12-18
 BLOCKED = {(bx + dx, by + dy) for bx, by in BLOCKED | BLOCKED_ROUND2 for dx in range(-3, 4) for dy in range(-3, 4)}
 for x, y in [(bx, TH - 1 - by) for bx, by in BLOCKED]:
     ok[y, x] = False
 for x, y in list(W.res) + list(chars) + list(forts):
     if 0 <= y < TH and 0 <= x < TW:
         ok[y, x] = False
+from PIL import Image
+feat = np.array(Image.open(os.path.join(BASE, "map_features.tga")).convert("RGB"))
+ok &= ~feat.any(-1)                     # no tower on a river, ford or pass tile
 near_sett = np.zeros_like(ok)
 for y, x in setts:
     near_sett[max(0, y - SETT_GAP + 1):y + SETT_GAP, max(0, x - SETT_GAP + 1):x + SETT_GAP] = True

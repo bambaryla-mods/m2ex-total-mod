@@ -19,7 +19,7 @@ import me_prot_roster as pr
 
 MANIFEST = os.path.join(HERE, "me_protectorates_manifest.json")
 BACKUP = os.path.join(SD, "_backup_me_protectorates_2026-11-24")
-KEYS = [p["key"] for p in pr.PEOPLES]
+KEYS = [p["key"] for p in pr.PEOPLES if not p["legion"]]      # the Foreign Legion nations: legion_nations.py
 ARTILLERY_TEMPLATE = "Polonus Serpentine"
 RETIRED_RESOURCES = ["school_renaissance"]          # rev. 2 A1: 0 uses; keeps the declared total at 116
 OLD_GATES = ("region_full", "region_cap", "region_noncap", "cw_mil", ct.VOLUNTEER_GATE)
@@ -127,7 +127,13 @@ def _hr(edb, fn):
 
 
 # ---------------------------------------------------------------- build / revert
+def ours(R):
+    """the roster without the Foreign Legion nations (their lines, rows and cards are legion_nations.py's)"""
+    return dict(R, units=[u for u in R["units"] if u["nation_id"] in KEYS])
+
+
 def build(edu, edb, R, manifest):
+    R = ours(R)
     if manifest:
         edu, edb = revert(edu, edb, manifest)
     own = _owners(edu)
@@ -271,7 +277,7 @@ def revert_modeldb(db, man):
     orig = {m: v["orig"] for m, v in man.get("banner_rows", {}).items()}
     orig.update({m: v["orig"] for m, v in man.get("rows_added", {}).items()})
     E = _ents(db)
-    for m in sorted(orig, key=lambda k: -E[k]["span"][0]):
+    for m in sorted((k for k in orig if k in E), key=lambda k: -E[k]["span"][0]):     # a model deleted since stays gone
         s0, s1 = E[m]["span"]
         db = db[:s0] + orig[m] + db[s1:]
     return db
@@ -355,7 +361,7 @@ def main(dry):
     edu, edb, db = rd(FILES["edu"]), rd(FILES["edb"]), rd(FILES["db"])
     if man:
         db = revert_modeldb(db, man)
-    R = pr.roster()
+    R = ours(pr.roster())
     B = build(edu, edb, R, man)
     r = B["report"]
     db1, rows = texture_rows(R, db, B["edu"])

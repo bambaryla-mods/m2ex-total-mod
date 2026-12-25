@@ -7,11 +7,12 @@ TEXCONV = os.environ.get("TEXCONV", "texconv.exe")  # DirectXTex texconv: set TE
 
 
 def save_tc(dst, img, hdr):
-    """BC3 via texconv (Pillow's DXT5 encoder posterizes); .texture = 48-byte header + DDS"""
+    """BC3 via texconv (Pillow's DXT5 encoder posterizes); .texture = 48-byte header + DDS.
+    -sepalpha: else the small copies go black where alpha is 0, which is most of a relief map (2026-12-23)"""
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     with tempfile.TemporaryDirectory() as td:
         src = os.path.join(td, "t.png"); img.save(src)
-        subprocess.run([TEXCONV, "-nologo", "-y", "-f", "BC3_UNORM", "-m", "0", "-o", td, src], check=True,
+        subprocess.run([TEXCONV, "-nologo", "-y", "-f", "BC3_UNORM", "-m", "0", "-sepalpha", "-o", td, src], check=True,
                        stdout=subprocess.DEVNULL)
         dds = open(os.path.join(td, "t.dds"), "rb").read()
     open(dst, "wb").write(hdr + dds)

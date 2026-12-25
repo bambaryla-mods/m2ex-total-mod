@@ -51,6 +51,8 @@ Units are `.mesh` files (Boost binary), `.texture` files (a 48-byte header plus 
 | Transplanted weapon black or dull | Its art was read at u·W instead of (2u−1)·W, or the UVs were packed 1:1 without the rule. |
 | Invisible weapon for some soldiers | A degenerate group still sits in a weapon category. Rename it out of `primaryactive*`/`secondaryactive*`. |
 | Crash or missing model | The modeldb count or a string length is wrong. Only emit entries through `modeldb.py`. |
+| Units turn into blurry sprites a few metres away | The modeldb entry lists only the first LOD distance (121 = 11 m, squared metres). Keep every distance of the source entry, at least up to 6400. |
+| Bow hangs at the right hip, string stretched | Vertex bone numbers are positions in the mesh's OWN bone list: 20 is `bowoffset` in 29-bone bow meshes, `weapon01` in 26-bone bodies. `build_gunmen.py` maps bones by name since 2026-12-12 (bow -> left hand, rigid). |
 | Officers crash or look wrong | The officer model's modeldb entry has no texture for this faction. |
 | Stray scabbard or pouch from the gun's donor model | The gun group also holds parts bound to the pelvis (bone 0). Set the target option `{"gun_hip": False}` in `build_gunmen.py` to drop them. This matters only when the target has no scabbard of its own. |
 | Gun or arms vibrate while aiming | The old 3-frame `attack_missile_hold` clip. Since 2026-11-17 SS6.3 uses 1648's 21-frame clip plus 6 other musket clips (`_session_tools/anim_musket_1648.py`). If the vibration is back, check that the clip swap is still applied. |

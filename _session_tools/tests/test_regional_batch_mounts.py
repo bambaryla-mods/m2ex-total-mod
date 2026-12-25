@@ -1,6 +1,8 @@
 """Regional batch look gate (user 2026-11-28: "I don't like that all the horsemen you default to the barded horse"):
 every cavalry source rides its own mod's horse (descr_mount entry + horse model, in the nation's faction colours)."""
 import os, re, sys, json, shutil, tempfile, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [os.path.join(HERE, ".."), os.path.join(HERE, "..", "unit_models")]
 SS = os.path.abspath(os.path.join(HERE, "..", ".."))
@@ -8,6 +10,7 @@ SD = os.path.join(SS, "data")
 rd = lambda p, e="latin-1": open(p, encoding=e, newline="").read()
 
 
+@need("CRPFR")
 class TestMounts(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

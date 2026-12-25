@@ -1,0 +1,474 @@
+{
+ "num_lancers_bg": {
+  "armour": "plate",
+  "helmet": "full",
+  "homeland": "rural",
+  "kind": "oldguard",
+  "level": "veteran",
+  "nation": "Republican",
+  "social": "noble",
+  "species": "commonwealth"
+ },
+ "num_mil_crossbowmen": {
+  "armour": "chainmail",
+  "helmet": "half",
+  "homeland": "rural",
+  "kind": "militia",
+  "level": "recruit",
+  "nation": "Numeriil",
+  "social": "citizen",
+  "species": "commonwealth"
+ },
+ "num_mil_halberdiers": {
+  "armour": "chainmail",
+  "helmet": "half",
+  "homeland": "rural",
+  "kind": "militia",
+  "level": "recruit",
+  "nation": "Numeriil",
+  "social": "citizen",
+  "species": "commonwealth"
+ },
+ "num_mil_light_cavalry": {
+  "armour": "chainmail",
+  "helmet": "half",
+  "homeland": "rural",
+  "kind": "militia",
+  "level": "recruit",
+  "nation": "Numeriil",
+  "social": "citizen",
+  "species": "commonwealth"
+ },
+ "num_mil_spearmen": {
+  "armour": "chainmail",
+  "helmet": "half",
+  "homeland": "rural",
+  "kind": "militia",
+  "level": "recruit",
+  "nation": "Numeriil",
+  "social": "citizen",
+  "species": "commonwealth"
+ },
+ "num_rep_crossbowmen": {
+  "armour": "halfplate",
+  "helmet": "full",
+  "homeland": "rural",
+  "kind": "oldguard",
+  "level": "veteran",
+  "nation": "Republican",
+  "social": "noble",
+  "species": "commonwealth"
+ },
+ "num_rep_halberdiers": {
+  "armour": "halfplate",
+  "helmet": "full",
+  "homeland": "rural",
+  "kind": "oldguard",
+  "level": "veteran",
+  "nation": "Republican",
+  "social": "noble",
+  "species": "commonwealth"
+ },
+ "num_rep_light_cavalry": {
+  "armour": "halfplate",
+  "helmet": "full",
+  "homeland": "rural",
+  "kind": "oldguard",
+  "level": "veteran",
+  "nation": "Republican",
+  "social": "noble",
+  "species": "commonwealth"
+ },
+ "num_sol_archers": {
+  "armour": "halfplate",
+  "helmet": "full",
+  "homeland": "rural",
+  "kind": "professional",
+  "level": "veteran",
+  "nation": "Yrch Stomper",
+  "social": "soldier",
+  "species": "commonwealth"
+ },
+ "num_sol_crossbowmen": {
+  "armour": "halfplate",
+  "helmet": "full",
+  "homeland": "rural",
+  "kind": "professional",
+  "level": "veteran",
+  "nation": "Yrch Stomper",
+  "social": "soldier",
+  "species": "commonwealth"
+ },
+ "num_sol_halberdiers": {
+  "armour": "halfplate",
+  "helmet": "full",
+  "homeland": "rural",
+  "kind": "professional",
+  "level": "veteran",
+  "nation": "Yrch Stomper",
+  "social": "soldier",
+  "species": "commonwealth"
+ },
+ "num_sol_light_cavalry": {
+  "armour": "halfplate",
+  "helmet": "full",
+  "homeland": "rural",
+  "kind": "professional",
+  "level": "veteran",
+  "nation": "Yrch Stomper",
+  "social": "soldier",
+  "species": "commonwealth"
+ },
+ "num_sol_spearmen": {
+  "armour": "halfplate",
+  "helmet": "full",
+  "homeland": "rural",
+  "kind": "professional",
+  "level": "veteran",
+  "nation": "Yrch Stomper",
+  "social": "soldier",
+  "species": "commonwealth"
+ },
+ "sud_cas_crossbowmen": {
+  "armour": "lamellar",
+  "helmet": "full",
+  "homeland": "forest",
+  "kind": "militia",
+  "level": "veteran",
+  "nation": "Cascadian",
+  "social": "citizen",
+  "species": "commonwealth"
+ },
+ "sud_cas_halberdiers": {
+  "armour": "lamellar",
+  "helmet": "full",
+  "homeland": "forest",
+  "kind": "militia",
+  "level": "veteran",
+  "nation": "Cascadian",
+  "social": "citizen",
+  "species": "commonwealth"
+ },
+ "sud_cas_light_cavalry": {
+  "armour": "lamellar",
+  "helmet": "full",
+  "homeland": "forest",
+  "kind": "militia",
+  "level": "veteran",
+  "nation": "Cascadian",
+  "social": "citizen",
+  "species": "commonwealth"
+ },
+ "sud_elf_archers": {
+  "armour": "halfplate",
+  "helmet": "full",
+  "homeland": "forest",
+  "kind": "professional",
+  "level": "veteran",
+  "nation": "Elves",
+  "social": "soldier",
+  "species": "elves"
+ },
+ "sud_elf_cavalry": {
+  "armour": "halfplate",
+  "helmet": "full",
+  "homeland": "forest",
+  "kind": "professional",
+  "level": "veteran",
+  "nation": "Elves",
+  "social": "soldier",
+  "species": "elves"
+ },
+ "sud_elf_spearmen": {
+  "armour": "halfplate",
+  "helmet": "full",
+  "homeland": "forest",
+  "kind": "professional",
+  "level": "veteran",
+  "nation": "Elves",
+  "social": "soldier",
+  "species": "elves"
+ },
+ "sud_knights_bg": {
+  "armour": "plate",
+  "helmet": "half",
+  "homeland": "steppes",
+  "kind": "oldguard",
+  "level": "veteran",
+  "nation": "Ondonti Remnant",
+  "social": "noble",
+  "species": "northmen"
+ },
+ "sud_ond_archers": {
+  "armour": "plate",
+  "helmet": "half",
+  "homeland": "steppes",
+  "kind": "oldguard",
+  "level": "veteran",
+  "nation": "Ondonti Remnant",
+  "social": "noble",
+  "species": "northmen"
+ },
+ "sud_ond_halberdiers": {
+  "armour": "plate",
+  "helmet": "half",
+  "homeland": "steppes",
+  "kind": "oldguard",
+  "level": "veteran",
+  "nation": "Ondonti Remnant",
+  "social": "noble",
+  "species": "northmen"
+ },
+ "sud_ond_light_cavalry": {
+  "armour": "plate",
+  "helmet": "half",
+  "homeland": "steppes",
+  "kind": "oldguard",
+  "level": "veteran",
+  "nation": "Ondonti Remnant",
+  "social": "noble",
+  "species": "northmen"
+ },
+ "sud_orc_cavalry": {
+  "armour": "halfplate",
+  "helmet": "full",
+  "homeland": "forest",
+  "kind": "professional",
+  "level": "professional",
+  "nation": "Orsimer",
+  "social": "soldier",
+  "species": "orcs"
+ },
+ "tw_cascadian_legion_archers": {
+  "armour": "lamellar",
+  "armour@2": "plate",
+  "helmet": "full",
+  "helmet@2": "full",
+  "homeland": "forest",
+  "kind": "militia",
+  "level": "veteran",
+  "nation": "Cascadian",
+  "social": "citizen",
+  "species": "commonwealth"
+ },
+ "tw_cascadian_legion_cavalry": {
+  "armour": "lamellar",
+  "armour@2": "plate",
+  "helmet": "full",
+  "helmet@2": "full",
+  "homeland": "forest",
+  "kind": "militia",
+  "level": "veteran",
+  "nation": "Cascadian",
+  "social": "citizen",
+  "species": "commonwealth"
+ },
+ "tw_cascadian_legion_phalanx": {
+  "armour": "lamellar",
+  "helmet": "full",
+  "homeland": "forest",
+  "kind": "militia",
+  "level": "veteran",
+  "nation": "Cascadian",
+  "social": "citizen",
+  "species": "commonwealth"
+ },
+ "tw_cascadian_legion_swordsmen": {
+  "armour": "lamellar",
+  "armour@2": "plate",
+  "armour@3": "advplate",
+  "helmet": "full",
+  "helmet@2": "full",
+  "helmet@3": "full",
+  "homeland": "forest",
+  "kind": "militia",
+  "level": "veteran",
+  "nation": "Cascadian",
+  "social": "citizen",
+  "species": "commonwealth"
+ },
+ "tw_ondonti_knights": {
+  "armour": "plate",
+  "helmet": "half",
+  "homeland": "steppes",
+  "kind": "oldguard",
+  "level": "veteran",
+  "nation": "Ondonti Remnant",
+  "social": "noble",
+  "species": "northmen"
+ },
+ "tw_ondonti_remnant_crossbowmen": {
+  "armour": "plate",
+  "helmet": "half",
+  "homeland": "steppes",
+  "kind": "oldguard",
+  "level": "veteran",
+  "nation": "Ondonti Remnant",
+  "social": "noble",
+  "species": "northmen"
+ },
+ "tw_ondonti_remnant_crushers": {
+  "armour": "plate",
+  "helmet": "half",
+  "homeland": "steppes",
+  "kind": "oldguard",
+  "level": "veteran",
+  "nation": "Ondonti Remnant",
+  "social": "noble",
+  "species": "northmen"
+ },
+ "tw_ondonti_remnant_guards": {
+  "armour": "plate",
+  "helmet": "half",
+  "homeland": "steppes",
+  "kind": "oldguard",
+  "level": "veteran",
+  "nation": "Ondonti Remnant",
+  "social": "noble",
+  "species": "northmen"
+ },
+ "tw_ondonti_remnant_infantry": {
+  "armour": "plate",
+  "helmet": "half",
+  "homeland": "steppes",
+  "kind": "oldguard",
+  "level": "veteran",
+  "nation": "Ondonti Remnant",
+  "social": "noble",
+  "species": "northmen"
+ },
+ "tw_orc_ref_berserkers": {
+  "armour": "halfplate",
+  "helmet": "full",
+  "homeland": "forest",
+  "kind": "professional",
+  "level": "professional",
+  "nation": "Orsimer",
+  "social": "soldier",
+  "species": "orcs"
+ },
+ "tw_orc_ref_crossbowmen": {
+  "armour": "halfplate",
+  "helmet": "full",
+  "homeland": "forest",
+  "kind": "professional",
+  "level": "professional",
+  "nation": "Orsimer",
+  "social": "soldier",
+  "species": "orcs"
+ },
+ "tw_orc_ref_halberdiers": {
+  "armour": "halfplate",
+  "helmet": "full",
+  "homeland": "forest",
+  "kind": "professional",
+  "level": "professional",
+  "nation": "Orsimer",
+  "social": "soldier",
+  "species": "orcs"
+ },
+ "tw_republican_guard": {
+  "armour": "halfplate",
+  "helmet": "full",
+  "homeland": "rural",
+  "kind": "oldguard",
+  "level": "veteran",
+  "nation": "Republican",
+  "social": "noble",
+  "species": "commonwealth"
+ },
+ "tw_republican_guard_archers": {
+  "armour": "halfplate",
+  "helmet": "full",
+  "homeland": "rural",
+  "kind": "oldguard",
+  "level": "veteran",
+  "nation": "Republican",
+  "social": "noble",
+  "species": "commonwealth"
+ },
+ "tw_republican_guard_lancers": {
+  "armour": "plate",
+  "helmet": "full",
+  "homeland": "rural",
+  "kind": "oldguard",
+  "level": "veteran",
+  "nation": "Republican",
+  "social": "noble",
+  "species": "commonwealth"
+ },
+ "tw_republican_guard_pikemen": {
+  "armour": "halfplate",
+  "helmet": "full",
+  "homeland": "rural",
+  "kind": "oldguard",
+  "level": "veteran",
+  "nation": "Republican",
+  "social": "noble",
+  "species": "commonwealth"
+ },
+ "tw_sejm_levy_archers": {
+  "armour": "chainmail",
+  "helmet": "half",
+  "homeland": "rural",
+  "kind": "militia",
+  "level": "recruit",
+  "nation": "Numeriil",
+  "social": "citizen",
+  "species": "commonwealth"
+ },
+ "tw_sejm_levy_infantry": {
+  "armour": "chainmail",
+  "helmet": "half",
+  "homeland": "rural",
+  "kind": "militia",
+  "level": "recruit",
+  "nation": "Numeriil",
+  "social": "citizen",
+  "species": "commonwealth"
+ },
+ "tw_sejm_levy_patrolmen": {
+  "armour": "chainmail",
+  "helmet": "half",
+  "homeland": "rural",
+  "kind": "militia",
+  "level": "recruit",
+  "nation": "Numeriil",
+  "social": "citizen",
+  "species": "commonwealth"
+ },
+ "tw_yrch_stomper_plate_cavalry": {
+  "armour": "plate",
+  "armour@1": "advplate",
+  "helmet": "full",
+  "helmet@1": "full",
+  "homeland": "rural",
+  "kind": "professional",
+  "level": "veteran",
+  "nation": "Yrch Stomper",
+  "social": "soldier",
+  "species": "commonwealth"
+ },
+ "tw_yrch_stomper_plate_warriors": {
+  "armour": "halfplate",
+  "armour@2": "plate",
+  "helmet": "full",
+  "helmet@2": "full",
+  "homeland": "rural",
+  "kind": "professional",
+  "level": "veteran",
+  "nation": "Yrch Stomper",
+  "social": "soldier",
+  "species": "commonwealth"
+ },
+ "tw_yrch_stompers": {
+  "armour": "halfplate",
+  "helmet": "full",
+  "homeland": "rural",
+  "kind": "professional",
+  "level": "veteran",
+  "nation": "Yrch Stomper",
+  "social": "soldier",
+  "species": "commonwealth"
+ }
+}

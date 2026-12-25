@@ -1,0 +1,274 @@
+{
+ "sheets": {
+  "orc_shamans": [
+   "unit_models/_Units/tanarukk_wtw/textures/orc_shamans_a_orc_shamans_body.texture",
+   "unit_models/_Units/tanarukk_wtw/textures/orc_shamans_a_orc_shamans_body_normal_n.texture"
+  ],
+  "blackrock_general": [
+   "unit_models/_Units/tanarukk_wtw/textures/blackrock_general_a_brdgen.texture",
+   "unit_models/_Units/tanarukk_wtw/textures/blackrock_general_a_brdgen_normal_n.texture"
+  ],
+  "korkron": [
+   "unit_models/_Units/tanarukk_wtw/textures/korkron_a_korkron.texture",
+   "unit_models/_Units/tanarukk_wtw/textures/korkron_a_korkron_norm_n.texture"
+  ],
+  "orc_spearmens": [
+   "unit_models/_Units/tanarukk_wtw/textures/orc_spearmens_a_orc_horde_grunt2.texture",
+   "unit_models/_Units/tanarukk_wtw/textures/orc_spearmens_a_orc_horde_gruntn_n.texture"
+  ],
+  "blackrock_destroyers": [
+   "unit_models/_Units/tanarukk_wtw/textures/blackrock_destroyers_a_blackrock.texture",
+   "unit_models/_Units/tanarukk_wtw/textures/blackrock_destroyers_a_blackrock_norm_n.texture"
+  ],
+  "orc_spearmensu": [
+   "unit_models/_Units/tanarukk_wtw/textures/orc_spearmensu_a_orc_horde_grunt3.texture",
+   "unit_models/_Units/tanarukk_wtw/textures/orc_spearmensu_a_orc_horde_grunt3n_n.texture"
+  ],
+  "orc_warriors_new": [
+   "unit_models/_Units/tanarukk_wtw/textures/orc_warriors_new_a_orc_horde_warri.texture",
+   "unit_models/_Units/tanarukk_wtw/textures/orc_warriors_new_a_orc_horde_warri_normal_n.texture"
+  ],
+  "korkron_general": [
+   "unit_models/_Units/tanarukk_wtw/textures/korkron_general_a_korkrongen.texture",
+   "unit_models/_Units/tanarukk_wtw/textures/korkron_general_a_korkrongen_n_n.texture"
+  ],
+  "orc_peons": [
+   "unit_models/_Units/tanarukk_wtw/textures/orc_archers_a_orc_spearmen.texture",
+   "unit_models/_Units/tanarukk_wtw/textures/orc_archers_a_orc_spearmen_norm_n.texture"
+  ]
+ },
+ "officers": {
+  "Black Orcs": [
+   "officer          mordor_captain_early_flag\n",
+   "officer          mordor_captain\n"
+  ],
+  "Mutate Boyz": [],
+  "Mutate Stabbas": [],
+  "Mutate Arrer Boyz": [],
+  "Savage Mutates": [],
+  "Mutate Big Uns": [],
+  "Savage Big Uns": [],
+  "Black Orc Destroyers": [
+   "officer          boss_black_orcs\n"
+  ],
+  "Mutate Warlord's Guard": [
+   "officer          imortalz\n"
+  ],
+  "Mutate Boar Boyz": [],
+  "Mutate Boar Big Uns": []
+ },
+ "owners": {
+  "Mordor Ballista": "uruks, tanarukk",
+  "Mordor Catapult": "uruks, tanarukk"
+ },
+ "recruit": [
+  "        recruit_pool \"tan_militia_great_axe\"  2   0.75   4  0  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_axe\"  2   0.75   4  0  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_spear\"  2   0.75   4  0  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_great_axe\"  2   0.825   5  0  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_axe\"  2   0.825   5  0  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_spear\"  2   0.825   5  0  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_blackrock\"  1   0.375   3  0  requires factions { tanarukk, } and region_religion orcish 35 and event_counter ESC_MORDOR 1\r",
+  "        recruit_pool \"tan_blackrock\"  1   0.413   3  1  requires factions { tanarukk, } and region_religion orcish 35 and event_counter ESC_MORDOR 1\r",
+  "        recruit_pool \"tan_militia_great_axe\"  2   0.9   6  1  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_axe\"  2   0.9   6  1  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_spear\"  2   0.9   6  1  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_blackrock\"  1   0.45   3  1  requires factions { tanarukk, } and region_religion orcish 35 and event_counter ESC_MORDOR 1\r",
+  "        recruit_pool \"tan_militia_great_axe\"  2   0.9   6  1  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_axe\"  2   0.9   6  1  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_spear\"  2   0.9   6  1  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_blackrock\"  1   0.45   3  1  requires factions { tanarukk, } and region_religion orcish 35 and event_counter ESC_MORDOR 1\r",
+  "        recruit_pool \"tan_militia_great_axe\"  2   0.9   6  1  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_axe\"  2   0.9   6  1  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_spear\"  2   0.9   6  1  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_blackrock\"  1   0.45   3  1  requires factions { tanarukk, } and region_religion orcish 35 and event_counter ESC_MORDOR 1\r",
+  "        recruit_pool \"tan_militia_great_axe\"  2   0.9   6  1  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_axe\"  2   0.9   6  1  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_spear\"  2   0.9   6  1  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_great_axe\"  2   0.75   4  0  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_axe\"  2   0.75   4  0  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_spear\"  2   0.75   4  0  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_great_axe\"  2   0.825   5  0  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_axe\"  2   0.825   5  0  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_spear\"  2   0.825   5  0  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_blackrock\"  1   0.375   3  0  requires factions { tanarukk, } and region_religion orcish 35 and event_counter ESC_MORDOR 1\r",
+  "        recruit_pool \"tan_blackrock\"  1   0.413   3  1  requires factions { tanarukk, } and region_religion orcish 35 and event_counter ESC_MORDOR 1\r",
+  "        recruit_pool \"tan_militia_great_axe\"  2   0.9   6  1  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_axe\"  2   0.9   6  1  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_spear\"  2   0.9   6  1  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_blackrock\"  1   0.45   3  1  requires factions { tanarukk, } and region_religion orcish 35 and event_counter ESC_MORDOR 1\r",
+  "        recruit_pool \"tan_militia_great_axe\"  2   0.9   6  1  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_axe\"  2   0.9   6  1  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_spear\"  2   0.9   6  1  requires factions { tanarukk, } and region_religion orcish 20\r",
+  "        recruit_pool \"tan_militia_javelin\"  1   0.375   3  0  requires factions { tanarukk, } and region_religion orcish 35\r",
+  "        recruit_pool \"tan_militia_javelin\"  1   0.413   3  1  requires factions { tanarukk, } and region_religion orcish 35\r",
+  "        recruit_pool \"tan_militia_javelin\"  1   0.45   3  0  requires factions { tanarukk, } and region_religion orcish 35\r",
+  "        recruit_pool \"tan_ballista\"  1   0.065   2  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_ballista\"  1   0.04   1  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_catapult\"  1   0.06   1  0  requires factions { tanarukk, } and event_counter ESC_GARRISONS 1\r",
+  "        recruit_pool \"tan_ballista\"  1   0.04   1  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_catapult\"  1   0.06   1  0  requires factions { tanarukk, } and event_counter ESC_GARRISONS 1\r",
+  "        recruit_pool \"tan_ballista\"  1   0.065   2  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_ballista\"  1   0.04   1  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_catapult\"  1   0.06   1  0  requires factions { tanarukk, } and event_counter ESC_GARRISONS 1\r",
+  "        recruit_pool \"tan_ballista\"  1   0.04   1  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_catapult\"  1   0.06   1  0  requires factions { tanarukk, } and event_counter ESC_GARRISONS 1\r",
+  "        recruit_pool \"tan_catapult\"  1  0.15  2  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_catapult\"  1  0.15  1  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_catapult\"  1  0.1  1  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_catapult\"  1  0.2  2  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_catapult\"  1  0.1  1  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_catapult\"  1  0.1  1  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_catapult\"  1  0.2  2  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_catapult\"  1  0.1  1  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_catapult\"  1  0.1  1  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_catapult\"  1  0.13  1  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_catapult\"  1  0.13  1  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_catapult\"  1  0.085  1  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_catapult\"  1  0.17  2  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_catapult\"  1  0.085  1  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_catapult\"  1  0.085  1  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_catapult\"  1  0.17  2  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_catapult\"  1  0.085  1  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_catapult\"  1  0.085  1  0  requires factions { tanarukk, }\r",
+  "        recruit_pool \"tan_militia_javelin\"  1   0.375   3  0  requires factions { tanarukk, }",
+  "        recruit_pool \"tan_blackrock\"  1   0.375   3  0  requires factions { tanarukk, } and event_counter ESC_MORDOR 1",
+  "        recruit_pool \"tan_militia_great_axe\"  2   0.75   4  0  requires factions { tanarukk, }",
+  "        recruit_pool \"tan_militia_axe\"  2   0.75   4  0  requires factions { tanarukk, }",
+  "        recruit_pool \"tan_militia_spear\"  2   0.75   4  0  requires factions { tanarukk, }",
+  "        recruit_pool \"tan_militia_javelin\"  1   0.413   3  0  requires factions { tanarukk, }",
+  "        recruit_pool \"tan_blackrock\"  1   0.413   3  0  requires factions { tanarukk, } and event_counter ESC_MORDOR 1",
+  "        recruit_pool \"tan_militia_great_axe\"  2   0.825   5  0  requires factions { tanarukk, }",
+  "        recruit_pool \"tan_militia_axe\"  2   0.825   5  0  requires factions { tanarukk, }",
+  "        recruit_pool \"tan_militia_spear\"  2   0.825   5  0  requires factions { tanarukk, }",
+  "        recruit_pool \"tan_militia_javelin\"  1   0.45   3  0  requires factions { tanarukk, }",
+  "        recruit_pool \"tan_blackrock\"  1   0.45   3  0  requires factions { tanarukk, } and event_counter ESC_MORDOR 1",
+  "        recruit_pool \"tan_militia_great_axe\"  2   0.9   6  0  requires factions { tanarukk, }",
+  "        recruit_pool \"tan_militia_axe\"  2   0.9   6  0  requires factions { tanarukk, }",
+  "        recruit_pool \"tan_militia_spear\"  2   0.9   6  0  requires factions { tanarukk, }",
+  "        recruit_pool \"tan_militia_javelin\"  1   0.45   3  0  requires factions { tanarukk, }",
+  "        recruit_pool \"tan_blackrock\"  1   0.45   3  0  requires factions { tanarukk, } and event_counter ESC_MORDOR 1",
+  "        recruit_pool \"tan_militia_great_axe\"  2   0.9   6  0  requires factions { tanarukk, }",
+  "        recruit_pool \"tan_militia_axe\"  2   0.9   6  0  requires factions { tanarukk, }",
+  "        recruit_pool \"tan_militia_spear\"  2   0.9   6  0  requires factions { tanarukk, }",
+  "        recruit_pool \"tan_militia_javelin\"  1   0.45   3  0  requires factions { tanarukk, }",
+  "        recruit_pool \"tan_blackrock\"  1   0.45   3  0  requires factions { tanarukk, } and event_counter ESC_MORDOR 1",
+  "        recruit_pool \"tan_militia_great_axe\"  2   0.9   6  0  requires factions { tanarukk, }",
+  "        recruit_pool \"tan_militia_axe\"  2   0.9   6  0  requires factions { tanarukk, }",
+  "        recruit_pool \"tan_militia_spear\"  2   0.9   6  0  requires factions { tanarukk, }"
+ ],
+ "engine_lines": [
+  [
+   "        recruit_pool \"Mordor Ballista\"  1   0.065   2  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Ballista\"  1   0.065   2  0  requires factions { uruks, tanarukk, }\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Ballista\"  1   0.04   1  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Ballista\"  1   0.04   1  0  requires factions { uruks, tanarukk, }\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Catapult\"  1   0.06   1  0  requires factions { uruks, } and event_counter ESC_GARRISONS 1\r",
+   "        recruit_pool \"Mordor Catapult\"  1   0.06   1  0  requires factions { uruks, tanarukk, } and event_counter ESC_GARRISONS 1\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Ballista\"  1   0.04   1  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Ballista\"  1   0.04   1  0  requires factions { uruks, tanarukk, }\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Catapult\"  1   0.06   1  0  requires factions { uruks, } and event_counter ESC_GARRISONS 1\r",
+   "        recruit_pool \"Mordor Catapult\"  1   0.06   1  0  requires factions { uruks, tanarukk, } and event_counter ESC_GARRISONS 1\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Ballista\"  1   0.065   2  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Ballista\"  1   0.065   2  0  requires factions { uruks, tanarukk, }\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Ballista\"  1   0.04   1  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Ballista\"  1   0.04   1  0  requires factions { uruks, tanarukk, }\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Catapult\"  1   0.06   1  0  requires factions { uruks, } and event_counter ESC_GARRISONS 1\r",
+   "        recruit_pool \"Mordor Catapult\"  1   0.06   1  0  requires factions { uruks, tanarukk, } and event_counter ESC_GARRISONS 1\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Ballista\"  1   0.04   1  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Ballista\"  1   0.04   1  0  requires factions { uruks, tanarukk, }\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Catapult\"  1   0.06   1  0  requires factions { uruks, } and event_counter ESC_GARRISONS 1\r",
+   "        recruit_pool \"Mordor Catapult\"  1   0.06   1  0  requires factions { uruks, tanarukk, } and event_counter ESC_GARRISONS 1\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Catapult\"  1  0.15  2  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Catapult\"  1  0.15  2  0  requires factions { uruks, tanarukk, }\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Catapult\"  1  0.15  1  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Catapult\"  1  0.15  1  0  requires factions { uruks, tanarukk, }\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Catapult\"  1  0.1  1  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Catapult\"  1  0.1  1  0  requires factions { uruks, tanarukk, }\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Catapult\"  1  0.2  2  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Catapult\"  1  0.2  2  0  requires factions { uruks, tanarukk, }\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Catapult\"  1  0.1  1  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Catapult\"  1  0.1  1  0  requires factions { uruks, tanarukk, }\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Catapult\"  1  0.1  1  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Catapult\"  1  0.1  1  0  requires factions { uruks, tanarukk, }\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Catapult\"  1  0.2  2  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Catapult\"  1  0.2  2  0  requires factions { uruks, tanarukk, }\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Catapult\"  1  0.1  1  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Catapult\"  1  0.1  1  0  requires factions { uruks, tanarukk, }\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Catapult\"  1  0.1  1  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Catapult\"  1  0.1  1  0  requires factions { uruks, tanarukk, }\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Catapult\"  1  0.13  1  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Catapult\"  1  0.13  1  0  requires factions { uruks, tanarukk, }\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Catapult\"  1  0.13  1  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Catapult\"  1  0.13  1  0  requires factions { uruks, tanarukk, }\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Catapult\"  1  0.085  1  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Catapult\"  1  0.085  1  0  requires factions { uruks, tanarukk, }\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Catapult\"  1  0.17  2  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Catapult\"  1  0.17  2  0  requires factions { uruks, tanarukk, }\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Catapult\"  1  0.085  1  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Catapult\"  1  0.085  1  0  requires factions { uruks, tanarukk, }\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Catapult\"  1  0.085  1  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Catapult\"  1  0.085  1  0  requires factions { uruks, tanarukk, }\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Catapult\"  1  0.17  2  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Catapult\"  1  0.17  2  0  requires factions { uruks, tanarukk, }\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Catapult\"  1  0.085  1  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Catapult\"  1  0.085  1  0  requires factions { uruks, tanarukk, }\r"
+  ],
+  [
+   "        recruit_pool \"Mordor Catapult\"  1  0.085  1  0  requires factions { uruks, }\r",
+   "        recruit_pool \"Mordor Catapult\"  1  0.085  1  0  requires factions { uruks, tanarukk, }\r"
+  ]
+ ]
+}

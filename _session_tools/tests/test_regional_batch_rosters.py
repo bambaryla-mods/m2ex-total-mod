@@ -1,5 +1,7 @@
 """Regional batch Task 1: rosters.json obeys the user's look verdicts (_session_tools/tsardoms/look_verdicts.md)."""
 import os, re, sys, json, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, ".."))
 sys.path.insert(0, os.path.join(HERE, "..", "unit_models"))
@@ -11,6 +13,7 @@ REGIMENT = {"austria": "hre", "bavaria": "portugal", "bohemia": "mongols", "vlac
             "aragon": "papal_states", "hre": "bayreuth", "denmark": "denmark", "france": "france"}
 
 
+@need("CRPFR")
 class TestRosters(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

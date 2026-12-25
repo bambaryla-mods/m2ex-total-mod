@@ -1,10 +1,13 @@
 """ME plan 1, Task 1.1: DaC import library (me_build/dac_import.py)."""
 import os, re, sys, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 for p in ("..", os.path.join("..", "unit_models"), os.path.join("..", "me_build")):
     sys.path.insert(0, os.path.join(HERE, p))
 
 
+@need("DAC")
 class TestDacImport(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

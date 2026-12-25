@@ -9,10 +9,12 @@ import os, re, shutil, sys
 
 MOD = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 CUSTOM = os.path.join(MOD, "data", "world", "maps", "battle", "custom")
-# every look battle is fought at 141,120 on the same terrain: take the first one still installed (ORD_Look_01 is gone)
+# every look battle is fought on one tile, same terrain: take the first one still installed (ORD_Look_01 is gone)
 BASE = next((os.path.join(CUSTOM, b) for b in ("ORD_Look_01", "LL_Look_01", "B2_Look_01")
              if os.path.isdir(os.path.join(CUSTOM, b))), os.path.join(CUSTOM, "ORD_Look_01"))
 TXT = os.path.join(MOD, "data", "text", "battle_descriptions.txt")
+TILE = re.search(r"custom_location\s+Lombardy\s*\{\s*location\s+(\d+)\s+(\d+)",      # kept on land by map/custom_locations.py
+                 open(os.path.join(MOD, "data", "custom_locations.txt"), encoding="latin-1").read()).groups()
 
 MINE = ["Gondor Infantry", "Gondor Infantry", "Gondor Infantry", "Gondor Infantry", "Gondor Spearmen", "Gondor Spearmen",
         "Gondor Spearmen", "Kingsguard", "Kingsguard", "Gondor Infantry"]
@@ -76,7 +78,7 @@ def descr(bid, ai_attacks, enemies, allies):
     factions = mine + enemies
     names = [f for f, _u in factions]
     chars = ["Albert Baranowski", "Adam De_Luca", "Piotr Nowak", "Jan Kowal"]
-    fac_blocks = "\n\n".join(f"faction\t{f}\ncharacter\t{chars[i % 4]}, general, male, age 30, x 141, y 120\narmy\n"
+    fac_blocks = "\n\n".join(f"faction\t{f}\ncharacter\t{chars[i % 4]}, general, male, age 30, x {TILE[0]}, y {TILE[1]}\narmy\n"
                              f"{units_block(u)}" for i, (f, u) in enumerate(factions))
     mine_role, their_role = ("defending", "attacking") if ai_attacks else ("attacking", "defending")
     armies = []
@@ -100,7 +102,7 @@ end_date\t1200 summer
 
 {fac_blocks}
 
-battle\t141, 120
+battle\t{TILE[0]}, {TILE[1]}
 battle_time\t12.00\t0.00
 weather\tclear
 

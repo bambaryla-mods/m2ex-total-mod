@@ -1,5 +1,7 @@
 """Task 14: the old Renaissance units are retired (retire_renaissance.transform on the pre-Task-14 files)."""
 import os, re, sys, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, ".."))
 import retire_renaissance as R
@@ -7,6 +9,27 @@ import retire_renaissance as R
 TYPES = lambda edu: re.findall(r"(?m)^type\s+(.+?)\s*$", edu.replace("\r", ""))
 
 
+class TestLive(unittest.TestCase):
+    """what is still true of the live files"""
+    @classmethod
+    def setUpClass(cls):
+        cls.live = R.read_files(None)
+
+    def test_no_renaissance_lines_left(self):
+        self.assertNotIn("SS63_REN_", self.live["edb"])
+        self.assertEqual(R.renaissance_types(self.live["edb"]), set())
+
+    def test_garrisons_and_armies_name_living_units(self):
+        import json
+        edu = {t.split(";")[0].strip() for t in TYPES(self.live["edu"])}
+        d = json.loads(self.live["garrisons"])
+        self.assertEqual({u for k, v in d.items() if not k.startswith("_") for u in v} - edu, set())
+        units = {u.strip() for u in re.findall(r"(?m)^\s*unit\s+(.+?)\s+exp", self.live["strat"])}
+        self.assertGreater(len(units), 100)
+        self.assertEqual(units - edu, set())
+
+
+@need("data/_backup_retire_renaissance_2026-11-24")
 class TestRetireRenaissance(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

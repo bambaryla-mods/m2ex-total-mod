@@ -1,11 +1,14 @@
 """Task 8: Europa's own roster (europa_roster.plan(): everything except the model install)."""
 import os, re, sys, unittest
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _need import need
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, ".."))
 sys.path.insert(0, os.path.join(HERE, "..", "unit_models"))
 SD = os.path.join(HERE, "..", "..", "data")
 
 
+@need("data/_backup_europa_mercs_2026-11-23")
 class TestEuropaRoster(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
