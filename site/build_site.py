@@ -166,11 +166,21 @@ FEATURES = [
          shots=[("scars", "Open the scroll of a war-damaged settlement", "The war-damage card next to a settlement scroll"),
                ("land-grant", "Select a unit in a town, click Settle beside Disband", "The land grant: veterans settled in a town for people, peace and local recruits")]),
     dict(id="espionage", title="Espionage window", modules=["espionage"],
-         what="A debug window with every faction's treasury, income and settlements, sortable by column. Handy "
-              "when you balance AI money.",
+         what="A debug window whose Treasuries tab lists every faction's treasury, income and settlements, sortable by "
+              "column. Handy when you balance AI money. Its second tab is described under Provoking a neighbour.",
          where="The Espionage button in the strategy map panel's button stack.",
          adapt="Works with any mod. It sits in the strategy map panel's button stack; to use it alone, give it a button of its own.",
          shots=[("espionage", "Click [Espionage] in the map panel's button stack", "The espionage window: every faction's money")]),
+    dict(id="provoke", title="Provoking a neighbour", modules=["provoke", "evil_marches", "invasions"],
+         what="Makes the AI start the war. Pick a neighbour, even an ally or a protectorate, and on its next turn it declares "
+              "war on you and marches with up to three of its own armies; if none is near, it raises a host at the border. The "
+              "march ends with the first battle or siege, with peace, or after five turns, and the Chronicle records who "
+              "attacked whom.",
+         where="The Espionage window's Provoke tab. An order can be called off until the turn ends.",
+         adapt="evil_marches.orderTo() is worth reusing by itself: it gives AI armies march and attack orders one battle at a time "
+               "and only at targets within reach, because the engine otherwise opens the battle from tiles away. The armies "
+               "raised come from invasion_rosters.nut, written by gen_invasion_data.py from your own building and unit files.",
+         shots=[("provoke", "Espionage window, the Provoke tab, with a few neighbours", "The Provoke tab: a button for each kind of neighbour")]),
     dict(id="chronicle", title="The Chronicle", modules=["chronicle_book", "annals", "reigns", "last_wishes", "world_portrait", "chronicle"],
          what="A two-page book of the campaign: annals of what happened, each king's reign with a verdict, "
               "portraits of the world map over time, and the last wishes of great generals.",

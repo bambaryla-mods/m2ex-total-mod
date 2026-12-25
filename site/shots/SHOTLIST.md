@@ -1,6 +1,6 @@
 # Screenshots for the guides
 
-39 of 40 taken. Save each as `site/shots/<name>.png` (PNG, cropped to the feature, at most 1600 px wide), then run `python site/build_site.py`. This file is rewritten by that build.
+40 of 41 taken. Save each as `site/shots/<name>.png` (PNG, cropped to the feature, at most 1600 px wide), then run `python site/build_site.py`. This file is rewritten by that build.
 
 | Done | File | Page | What to show | How to get it on screen |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@
 | x | `map-tint.png` | features | A map mode painted on the 3D map | Campaign map, a mode on, click [On map], zoom out a little |
 | x | `mission-board.png` | features | The mission board | Click [Missions] in the map panel's button stack |
 | x | `orders.png` | features | The order choice window | Win a Hunters' mission (or use a dev hook) |
+| x | `provoke.png` | features | The Provoke tab: a button for each kind of neighbour | Espionage window, the Provoke tab, with a few neighbours |
 | x | `realm-titles.png` | features | A faction title from the realm ladder | Open the faction overview |
 |   | `recruit-filter.png` | features | The recruitment list filtered to one group | Open a big city's recruitment tab, pick a group in the dropdown |
 | x | `research.png` | features | The Research window | Click [Research] in the map panel's button stack |
